@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500">
+  <defs>
+    <style>
+      .container { fill: #e3f2fd; stroke: #1976d2; stroke-width: 2; rx: 8; }
+      .container-db { fill: #e8f5e9; stroke: #388e3c; stroke-width: 2; rx: 8; }
+      .container-ext { fill: #fff3e0; stroke: #f57c00; stroke-width: 2; rx: 8; }
+      .person { fill: #fce4ec; stroke: #c2185b; stroke-width: 2; rx: 50%; }
+      .label { font-family: 'Segoe UI', sans-serif; font-size: 13px; fill: #333; text-anchor: middle; dominant-baseline: middle; font-weight: bold; }
+      .tech { font-family: 'Segoe UI', sans-serif; font-size: 10px; fill: #666; text-anchor: middle; dominant-baseline: middle; }
+      .arrow { stroke: #424242; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+      .edge-label { font-family: 'Segoe UI', sans-serif; font-size: 10px; fill: #424242; }
+      .title { font-family: 'Segoe UI', sans-serif; font-size: 18px; font-weight: bold; fill: #1a1a1a; text-anchor: middle; }
+      .boundary { stroke: #90a4ae; stroke-width: 1.5; stroke-dasharray: 5,5; fill: none; rx: 8; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#424242" />
+    </marker>
+  </defs>
+  
+  <!-- Título -->
+  <text x="500" y="30" class="title" text-anchor="middle">Arquitectura C4 — Nivel Contenedor (Matrícula Service)</text>
+  
+  <!-- Usuario -->
+  <circle cx="150" cy="250" r="50" class="person"/>
+  <text x="150" cy="250" class="label" text-anchor="middle" dominant-baseline="middle">Estudiante</text>
+  <text x="150" y="320" class="tech">Persona</text>
+  
+  <!-- Frontend -->
+  <rect x="50" y="350" width="200" height="80" class="container" rx="8"/>
+  <text x="150" y="375" class="label">Frontend (React)</text>
+  <text x="150" y="405" class="tech">TypeScript, Vite, Tailwind</text>
+  
+  <!-- API Gateway -->
+  <rect x="300" y="350" width="200" height="80" class="container" rx="8"/>
+  <text x="400" y="375" class="label">API Gateway (Kong)</text>
+  <text x="400" y="405" class="tech">Rate limit, Auth, TLS</text>
+  
+  <!-- Matrícula Service -->
+  <rect x="600" y="350" width="220" height="80" class="container" rx="8"/>
+  <text x="710" y="375" class="label">Matrícula Service</text>
+  <text x="710" y="405" class="tech">FastAPI, Python 3.11</text>
+  
+  <!-- PostgreSQL -->
+  <rect x="600" y="150" width="220" height="80" class="container-db" rx="8"/>
+  <text x="710" y="175" class="label">PostgreSQL 15+</text>
+  <text x="710" y="205" class="tech">JSONB, PostGIS, Replicación</text>
+  
+  <!-- Redis Cache -->
+  <rect x="300" y="150" width="150" height="80" class="container-db" rx="8"/>
+  <text x="375" y="175" class="label">Redis Cache</text>
+  <text x="375" y="205" class="tech">Sesiones, Rate limit</text>
+  
+  <!-- Message Broker -->
+  <rect x="50" y="150" width="180" height="80" class="container-ext" rx="8"/>
+  <text x="140" y="175" class="label">RabbitMQ</text>
+  <text x="140" y="205" class="tech">Eventos async, Colas</text>
+  
+  <!-- Flechas -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#424242" />
+    </marker>
+  </defs>
+  
+  <!-- Usuario → Frontend -->
+  <path d="M 150 300 L 150 350" class="arrow" marker-end="url(#arrowhead)"/>
+  <text x="130" y="325" class="edge-label">HTTPS</text>
+  
+  <!-- Frontend → API Gateway -->
+  <path d="M 250 390 H 300" class="arrow" marker-end="url(#arrowhead)"/>
+  <text x="250" y="340" class="edge-label">REST/JSON</text>
+  
+  <!-- API Gateway → Matrícula Service -->
+  <path d="M 500 390 H 600" class="arrow" marker-end="url(#arrowhead)"/>
+  <text x="520" y="340" class="edge-label">gRPC/REST</text>
+  
+  <!-- Matrícula Service → PostgreSQL -->
+  <path d="M 710 350 V 230" class="arrow" marker-end="url(#arrowhead)"/>
+  <text x="850" y="290" class="edge-label">SQL/JSONB</text>
+  
+  <!-- Matrícula Service → Redis -->
+  <path d="M 600 350 L 450 230" class="arrow" marker-end="url(#arrowhead)"/>
+  <text x="480" y="290" class="edge-label">Cache</text>
+  
+  <!-- Matrícula Service → RabbitMQ -->
+  <path d="M 600 350 Q 500 300 300 230" class="arrow" marker-end="url(#arrowhead)"/>
+  <text x="450" y="290" class="edge-label">Eventos async</text>
+  
+  <!-- API Gateway → Redis (rate limit) -->
+  <path d="M 300 350 V 230" class="arrow" marker-end="url(#arrowhead)"/>
+  <text x="280" y="290" class="edge-label">Rate limit</text>
+  
+  <!-- Leyenda -->
+  <rect x="50" y="450" width="900" height="35" fill="#f5f5f5" rx="4"/>
+  <text x="80" y="475" class="label" font-weight="bold">Pie de imagen:</text>
+  <text x="200" y="475" class="edge-label" font-size="10px">1=Frontend (React)  2=API Gateway (Kong)  3=Matrícula Service (FastAPI)  4=PostgreSQL  5=Redis Cache  6=Message Broker (RabbitMQ)</text>
+</svg>

@@ -1,0 +1,35 @@
+openapi: 3.0.3
+info:
+  title: Matrícula API
+  version: 1.0.0
+paths:
+  /matriculas:
+    post:
+      summary: Crear matrícula
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/MatriculaRequest'
+components:
+  schemas:
+    MatriculaRequest:
+      type: object
+      required:
+        - estudiante_id
+        - materia_id
+        - periodo
+      properties:
+        estudiante_id:
+          type: string
+          format: uuid
+          description: ID del estudiante
+        materia_id:
+          type: string
+          format: uuid
+          description: ID de la materia
+        periodo:
+          type: string
+          pattern: '^\d{4}-[12]$'
+          description: Periodo académico (ej: 2026-1)

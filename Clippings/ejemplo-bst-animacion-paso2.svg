@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300">
+  <defs>
+    <style>
+      .node-circle { fill: #e3f2fd; stroke: #1976d2; stroke-width: 2; }
+      .node-new { fill: #c8e6c9; stroke: #388e3c; stroke-width: 3; }
+      .node-text { font-family: 'Segoe UI', sans-serif; font-size: 16px; fill: #1a1a1a; text-anchor: middle; dominant-baseline: middle; font-weight: bold; }
+      .arrow { stroke: #424242; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+      .caption { font-family: 'Segoe UI', sans-serif; font-size: 12px; fill: #424242; text-anchor: middle; }
+      .step-label { font-family: 'Segoe UI', sans-serif; font-size: 13px; fill: #1565c0; font-weight: bold; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#424242" />
+    </marker>
+  </defs>
+  
+  <!-- Título del paso -->
+  <text x="300" y="25" class="step-label" text-anchor="middle">Paso 2: Árbol resultante — Inorder: 5, 7, 10 | Altura: 2 | Balanceado ✓</text>
+  
+  <!-- Árbol final: 10 raíz, 5 izquierda, 7 derecha de 5 -->
+  <!-- Nodo 10 (raíz) -->
+  <circle cx="300" cy="60" r="25" class="node-circle"/>
+  <text x="300" y="65" class="node-text" style="font-family: 'Segoe UI', sans-serif; font-size: 16px; fill: #1a1a1a; text-anchor: middle; dominant-baseline: middle; font-weight: bold;">10</text>
+  
+  <!-- Flecha izquierda -->
+  <path d="M 285 85 Q 225 100 175 135" stroke="#424242" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Nodo 5 -->
+  <circle cx="150" cy="150" r="25" fill="#e3f2fd" stroke="#1976d2" stroke-width="2"/>
+  <text x="150" y="155" font-family="Segoe UI" font-size="16px" fill="#1a1a1a" text-anchor="middle" dominant-baseline="middle" font-weight="bold">5</text>
+  
+  <!-- Flecha de 5 a 7 -->
+  <path d="M 175 175 Q 200 200 225 200" stroke="#424242" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Nodo 7 (nuevo) -->
+  <circle cx="225" cy="220" r="25" fill="#c8e6c9" stroke="#388e3c" stroke-width="3"/>
+  <text x="225" y="225" font-family="Segoe UI" font-size="16px" fill="#1a1a1a" text-anchor="middle" dominant-baseline="middle" font-weight="bold">7</text>
+  
+  <!-- Etiquetas -->
+  <text x="300" y="30" font-family="Segoe UI" font-size="12px" fill="#666" text-anchor="middle">Raíz: 10</text>
+  <text x="150" y="185" class="caption" text-anchor="middle">5</text>
+  <text x="225" y="255" class="caption" fill="#388e3c" font-weight="bold">7</text>
+  
+  <!-- Recorrido Inorder -->
+  <text x="300" y="110" class="label" text-anchor="middle" fill="#1565c0" font-weight="bold">Inorder: 5 → 7 → 10</text>
+  
+  <!-- Pie de imagen -->
+  <rect x="50" y="265" width="500" height="30" fill="#f5f5f5" rx="4"/>
+  <text x="50" y="285" font-family="Segoe UI" font-size="11px" fill="#333" font-weight="bold">Pie de imagen:</text>
+  <text x="120" y="285" font-size="10px" fill="#555">1=Árbol resultante  2=Inorder: 5, 7, 10  3=Altura: 2  4=Balanceado ✓</text>
+</svg>
