@@ -1,0 +1,6 @@
+qa_formato_fundprog — 1er Semestre\Fundamentos de Programación\Módulo 5 - Diccionarios — 1 notas
+
+R7-separador-antes=1
+
+=== Módulo 5.2 Iterar Diccionarios.md (1)
+    143  R7-separador-antes       table | Necesidad | ❌ Ineficiente | ✅ Eficiente |

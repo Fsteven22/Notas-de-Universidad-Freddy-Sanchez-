@@ -1,0 +1,6 @@
+qa_formato_fundprog — 1er Semestre\Fundamentos de Programación\Módulo 4 - Estructuras de control — 1 notas
+
+R7-separador-antes=1
+
+=== Módulo 4.3 Bucle While.md (1)
+    102  R7-separador-antes       table | Paso | Qué Hace | Error Común |

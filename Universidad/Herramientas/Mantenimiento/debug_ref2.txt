@@ -1,0 +1,25 @@
+qa_formato_fundprog — 1er Semestre\Fundamentos de Programación\Módulo 3 - Funciones — 1 notas
+
+R3-seccion-falta=8
+R4-lista-top=7 (H)
+R1-tags=1
+R13-tags-final=1
+
+=== Referencia Rápida - Formulas de Funciones.md (17)
+      1  R1-tags                  frontmatter sin 'tags:'
+      0  R3-seccion-falta         clase: Introducción
+      0  R3-seccion-falta         clase: Definiciones Formales
+      0  R3-seccion-falta         clase: Ejercicios Propuestos
+      0  R3-seccion-falta         clase: Metas de Aprendizaje
+      0  R3-seccion-falta         clase: Referencias
+      0  R3-seccion-falta         clase: Repaso SR
+      0  R3-seccion-falta         clase: Conexiones
+      0  R3-seccion-falta         clase: Seguir estudiando
+    165  R4-lista-top             - 🔸 **Nombres**: Usar nombres descriptivos para funciones (v
+    166  R4-lista-top             - 🔸 **Una responsabilidad**: Cada función debe hacer una sol
+    167  R4-lista-top             - 🔸 **DRY**: Don't Repeat Yourself - si escribes el mismo có
+    168  R4-lista-top             - 🔸 **Parámetros**: Orden recomendado: posicionales, *args, 
+    169  R4-lista-top             - 🔸 **Retorno**: Siempre documenta qué devuelve tu función
+    170  R4-lista-top             - 🔸 **Recursión**: Siempre define un caso base para evitar r
+    171  R4-lista-top             - 🔸 **Testing**: Prueba tus funciones con diferentes inputs,
+    177  R13-tags-final           falta '**Tags:** ...'

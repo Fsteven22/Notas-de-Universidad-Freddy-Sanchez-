@@ -5,160 +5,57 @@ dg-publish: false
 # ☕ FORMATO-POO — contrato de formato de las notas de Programación Orientada a Objetos
 
 > [!info] 📖 Fuente única de verdad
-> Nota de referencia: `Unidad 1 - Fundamentos de la POO/01 - Introducción al Paradigma Orientado a Objetos.md` (la "01"), corregida siguiendo el patrón de `FORMATO-SBD.md`. Cada regla cita los números de línea como ejemplo literal. Este archivo es el contrato: cualquier sesión (humana o asistente) debe escribir notas de POO que **pasen** `qa_formato_poo.py`.
->
-> Además del formato, el contenido debe estar **bien explicado y bien documentado para fácil lectura**: una nota que solo transcribe código o diagramas es tan útil como leer el fuente original. Ver **R14**.
+> Este contrato **hereda** de `FORMATO-MAESTRO.md`. La nota de referencia aprobada es:
+> `2do Semestre/Programación orientada a objetos/Unidad 1 - Fundamentos de la POO/01 - Introducción al Paradigma Orientado a Objetos.md`
+> (6 H2 con emoji, callouts `info`/`note`/`tip`/`success`/`example`/`quote`, tablas, 5 embeds SVG con lectura R14, `**Tags:**` al pie).
 
-## Las 16 reglas
-
-### R1 · Frontmatter
+```yaml
+extends: FORMATO-MAESTRO.md
+modulos: [M-TEORIA, M-CODIGO, M-MERMAID]
+perfil_default: clase
+codigo_catedra: CCPG1044
+flashcards_tag: poo
 ```
+
 ---
-dg-publish: true
-tags: [CCPG1044, unidadN, java, tema]
----
-```
-Sin `dg-publish: true` la nota no se publica (`qa_omitidas.py` la detecta). El código de cátedra es **CCPG1044** (sílabo oficial).
 
-### R2 · Título H1 con emoji
-`# ☕ Introducción al Paradigma Orientado a Objetos` (línea 6 de la referencia). Emoji visible + texto.
+## Especificidades de POO (lo que NO está en el MAESTRO)
 
-### R3 · Secciones H2 con emoji y el esqueleto de la materia
-El esqueleto canónico de una nota de clase de POO (líneas 8, 37, 224, 484, 504, 582 de la referencia):
-```
+### Perfiles y H2 requeridas
+| Perfil | Se aplica a | H2 requeridas |
+|---|---|---|
+| `clase` | `Unidad N - …/NN - ….md` | `Resumen Visual` (**1**) — `Introducción` ya no exigida (la nota 01 de U1 abre con la pregunta "¿Qué es la POO?"; el resto conserva su `## 🎯 Introducción` por costumbre) |
+| `indice` | Raíz (`Programación orientada a objetos.md`, `Índice de Contenido.md`, `Recursos Visuales.md`, `Bienvenida y Syllabus….md`) | 0 (todo H2 con emoji) |
+
+**Esqueleto canónico de una nota de clase:**
+```markdown
 ## 🎯 ¿Qué es la Programación Orientada a Objetos?   (o ## 🎯 Introducción)
 ## <tema con su emoji>   (1..n secciones temáticas)
 ## 📊 Resumen Visual
 ## 💪 Ejercicios Prácticos
 ## 🚀 Próximos Pasos
 ```
+No son requeridas pero recomendadas: `🏋️ Ejercicios Prácticos`, `🚀 Próximos Pasos`, `📚 Referencias`.
 
-**Perfiles.** El validador distingue las notas por su ruta:
-
-| Perfil | Se aplica a | H2 requeridas |
-|---|---|---|
-| `clase` | `Unidad N - …/NN - ….md` | `Resumen Visual` (**1**) — `Introducción` ya no exigida (la nota 01 de U1 abre con la pregunta "¿Qué es la POO?"; el resto conserva su `## 🎯 Introducción` por costumbre) |
-| `indice` | notas raíz (`Programación Orientada a Objetos.md`, `Índice de Contenido.md`, `Recursos Visuales.md`, `Bienvenida y Syllabus….md`) | ninguna (**0**), pero todo H2 que exista lleva emoji |
-
-No son H2 requeridas pero son comunes y recomendadas: `🏋️ Ejercicios Prácticos`, `🚀 Próximos Pasos`, `📚 Referencias`.
-
-### R4 · TODO el contenido dentro de callouts
-Ningún bloque de prosa, tabla, lista, embed, fórmula o fence vive fuera de un callout, en **ningún** perfil. Si un bloque va suelto, se envuelve en un callout con título.
-
-### R5 · Callout con título siempre
-`> [!info] 💡 Del Mundo Real al Código` (línea 10 de la referencia): tipo + emoji + texto. Nunca un callout sin título.
-
-### R6 · Línea en blanco `>` después del encabezado del callout
-El callout arranca con una línea `>` sola (líneas 11, 29, 41, 92, 149, 228, 295, 355, 418, 486 de la referencia). Excepción admitida: callouts de bibliografía.
-
-### R7 · Separadores internos dentro de un callout
-- Antes de un embed `> ![[...]]`: línea `>` vacía (líneas 30-31, 45-46, 218-219, 299-300, 488-489 de la referencia).
-- Antes de una tabla `> |...`: línea `>` vacía (líneas 22-23, 106-107, 234-235, 492-493 de la referencia).
-- Entre dos párrafos de prosa: una línea `>` vacía entre medio (líneas 12-13).
-- Los items del mismo punto/lista van pegados (líneas 16-18; 94-98; 236-239).
-
-### R8 · Callout anidado plegado en los ejercicios y ejemplos
-```
-> [!example] 🎯 Ejemplo
->
-> Enunciado...
->
-> > [!success]- ✅ Solución
-> >
-> > Respuesta...
-```
-Prefijo `> >` en dos niveles. Los bloques de código Java `[!code]` van también dentro de callout.
-
-### R9 · Ejemplos con etiqueta en negrita
-Dentro del callout: `> **Ejemplo:**`, `> **Se lee así:**`, `> **Por qué importa:**` (líneas 32-33, 219-220, 300-301 de la referencia).
-
-### R10 · Metas de Aprendizaje con checkboxes (cuando existen)
-POO no exige Metas, pero las notas que las llevan usan esta forma:
-```
-> [!note] 📋 Nivel Básico
->
-> - [ ] Entiendo X sin mirar.
-```
-(callouts de **Nivel** dentro de la sección de Metas).
-
-### R11 · Flashcards SR (si se usan)
-POO no tiene flashcards hoy. Si se añaden:
-```
-#flashcards/poo-uN
-
-> [!note] 🧠 Repasa con el plugin Spaced Repetition
->
-> - ¿Pregunta?::Respuesta.
-```
-La directiva queda fuera; las líneas `- Q::A` van dentro del callout `🧠`.
-
-### R12 · Rutas de assets correctas y existentes
-
-| La nota vive en | Ejemplo de ruta de asset |
-|---|---|
-| raíz de la materia | `Unidad 0 - Guias y Ejercicios/Diagramas/x.svg` |
-| `Unidad N - …/` (clase) | `../Unidad 0 - Guias y Ejercicios/Diagramas/x.svg` |
-
-El archivo referenciado debe existir. Además:
-
-- **No se embeben PDF/PPTX/DOC/XLS de clase** (`R12-clase-embebida`): el syllabus y las guías se **enlazan** con `[[ruta.pdf|alias]]`; la página transcrita se captura como PNG (DPI 140) si hace falta.
-- **Todo SVG embebido tiene su `.mmd` fuente al lado** (`R12-svg-sin-mmd`).
-- **No se referencia material ajeno** (`R12-ajeno`): `_texto/`, `Contenido Extra/`, `Herramientas/`, `site/`, `reportes/`, `svg-pipeline/`.
-
-### R13 · Tags al pie
-`**Tags:** #CCPG1044 #unidad1 #…` al final de la nota (línea 601 de la referencia).
-
-### R14 · Todo lo visual se explica (no se transcribe) — severidad `P` (pendiente)
-> [!warning] 🚨 La regla que separa "leer la nota" de "leer el PDF"
-> Un embed sin lectura propia es una transcripción: es tan difícil de entender como el material original. Cada pieza visual lleva, **en las líneas siguientes**, una interpretación propia.
-
-**Qué exige R14 (mecanizada en `qa_formato_poo.py`, severidad `P`):**
-
-1. **Cada PNG/captura** va seguido de `**Se lee así:**` · `**Por qué importa:**` · `**Ejemplo(s):**` / `**Ejemplo:**` · `**Nota:**` — o de prosa propia de **≥ 60 caracteres** que no sea la ruta del embed.
-2. **Cada SVG (mermaid)** va seguido de la misma lectura.
-3. La ruta del propio embed **no cuenta** como explicación.
-
-**Etiquetas aceptadas (case-insensitive):** `Se lee así` · `Por qué importa` · `Ejemplo(s)` · `Nota` · `Cómo se lee` · `Verificación` · `Analogía` · `Resumen` · `Resumen Visual` · `Para qué sirve` · `Qué notas` · `Pista`.
-
-**Cómo se escribe una buena lectura** (3 párrafos, en este orden):
-
-| Etiqueta | Qué responde | Mínimo |
-|---|---|---|
-| `**Se lee así:**` | ¿Qué dice la imagen **en su propia forma**? (qué cajas hay, qué flechas, qué filas, qué columnas, qué palabras del deck) | 2–4 frases |
-| `**Por qué importa:**` | ¿Qué **consecuencia** tiene? ¿Qué error evita? ¿Por qué la cátedra la puso? | 1–3 frases |
-| `**Ejemplo:**` | ¿Cómo se aplica a **un caso propio** de la ESPOL o de la carrera? | 1 frase con caso concreto |
-
-> [!example] ✅ Bloque modelo (callout con SVG)
-> ```
-> > [!note] 🖼️ ¿Qué es la Programación Orientada a Objetos?
-> >
-> > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/01_-_Introducción_al_Paradigma_Orientado_a_Objetos_01.svg]]
-> >
-> > **Se lee así:** el diagrama muestra la bifurcación entre "archivos sueltos" y "modelo de datos", con la decisión central "¿el dato tiene contexto y estructura?"…
-> >
-> > **Por qué importa:** si entiendes esa cadena, ya no necesitas memorizar la definición de POO: entiendes por qué existe.
-> ```
-
-### R15 · Enlaces a material de clase con alias legible
-```
+### R15 · Enlaces a material de clase con alias legible (OBLIGATORIO)
+```markdown
 [[Unidad 0 - Guias y Ejercicios/Guías/SPA-Syllabus-….pdf|Syllabus POO (PDF)]]
 ```
-El alias es lo que se ve en el sitio: no puede estar vacío, ni repetir la ruta, ni llevar `/` (`R15-enlace-clase-sin-alias`).
+- El alias es lo que se ve en el sitio: **no vacío**, **no repite la ruta**, **sin `/`** (`R15-enlace-clase-sin-alias`).
+- El material de clase (syllabus, guías) **se ENLACE**, no se embebe (R12).
 
-### R16 · Nada de material ajeno
-`_texto/`, `Contenido Extra/`, docs de `Herramientas/`, `site/`, `reportes/`, `svg-pipeline/` — no se referencian ni se embeben (`R12-ajeno`).
+### R12 · Rutas de assets — tabla por profundidad
+| La nota vive en | Ejemplo de ruta de asset |
+|---|---|
+| Raíz de la materia | `Unidad 0 - Guias y Ejercicios/Diagramas/x.svg` |
+| `Unidad N - …/` (clase) | `../Unidad 0 - Guias y Ejercicios/Diagramas/x.svg` |
 
-## Material que NO entra
-`_texto/`, `Contenido Extra/`, docs de `Herramientas/`. El material de clase (syllabus, guías) **vive en la materia y se enlaza** (R15); no se embebe (R12).
+- Todo SVG embebido tiene su `.mmd` fuente al lado (`R12-svg-sin-mmd` → **W**).
 
-## Receta de producción
-
-### Diagramas (SVG)
-Todos los diagramas viven en `Unidad 0 - Guias y Ejercicios/Diagramas/` y son **mermaid**, con su fuente `.mmd` **al lado** (R12-svg-sin-mmd).
-
+### Diagramas (SVG) — naming POO
 **Naming:** `uX-YY-NN-tipo.mmd` / `uX-YY-NN-tipo.svg`
-- `uX` unidad · `YY` nota (01, 02…) · `NN` correlativo del diagrama en esa nota.
-- `tipo` ∈ catálogo:
+- `uX` unidad · `YY` nota (01, 02…) · `NN` correlativo en la nota.
+- `tipo` ∈ catálogo POO:
 
 | Sufijo | Qué es | Se dibuja como |
 |---|---|---|
@@ -170,35 +67,44 @@ Todos los diagramas viven en `Unidad 0 - Guias y Ejercicios/Diagramas/` y son **
 | `-state` | máquina de estados | `stateDiagram-v2` |
 | `-er` | esquema relacional | `erDiagram` |
 
-**Render:**
-```
-py -3.12 Herramientas/SVG-Pipeline/mmdc_ligero.py -i X.mmd -o X.svg -b white
-```
-
 ### Capturas de material (PNG)
-1. Se captura la página concreta, no se embebe el PDF.
-2. **DPI 140**.
-3. Carpeta: `Archivos/<tema>/`.
-4. Naming: `poo-<tema>-pNN.png`.
-5. En la nota se cita con el número de página.
-6. El contenido se extrae por texto (PyMuPDF), no a ojo.
+Carpeta: `Archivos/<tema>/`.
+Naming: `poo-<tema>-pNN.png`.
+En la nota se cita con número de página. Contenido extraído por texto (PyMuPDF), no a ojo.
 
-### Nota nueva: orden de trabajo
-1. Esqueleto con los H2 del perfil y `---` entre ellos.
-2. Callouts con definiciones y ejemplos (**R4**, **R5**, **R6**, **R9**).
-3. Diagramas: escribir el `.mmd` (si no existe), renderizar, embeber dentro de un callout, y **leerlo** (**R14**).
-4. PDF de clase: enlazar con alias (**R15**); capturar páginas transcritas (**R14**).
-5. Ejercicios con solución plegada (**R8**).
-6. `**Tags:**` al pie (**R13**).
-7. Auditar y corregir hasta 0 hallazgos H y W.
+### R8 · Callout anidado — bloques `[!code]`
+Los bloques de código Java `[!code]` van **dentro de callout** con `> >` en dos niveles.
+
+### R11 · Flashcards (si se usan)
+POO no tiene flashcards hoy. Si se añaden:
+```markdown
+#flashcards/poo-uN
+
+> [!note] 🧠 Repasa con el plugin Spaced Repetition
+>
+> - ¿Pregunta?::Respuesta.
+```
+
+### R14 · Severidad `P` (pendiente)
+En POO, R14 tiene severidad **P** (pendiente de la ronda de lecturas), no W. `--estricto-pendientes` hace fallar los P.
+
+---
 
 ## Cómo se audita
+```bash
+# Auditar una nota
+py -3.12 "Universidad/Herramientas/Mantenimiento/qa_formato_maestro.py" --solo "2do Semestre/Programación orientada a objetos/Unidad 1 - Fundamentos de la POO/01 - Introducción al Paradigma Orientado a Objetos.md" --modulos POO
+
+# Auditar materia completa
+py -3.12 "Universidad/Herramientas/Mantenimiento/qa_formato_maestro.py" --materia POO
+
+# Calibrar (debe dar 0 hallazgos en SBD 01)
+py -3.12 "Universidad/Herramientas/Mantenimiento/qa_formato_maestro.py" --calibrar
 ```
-py -3.12 "Universidad/Herramientas/Mantenimiento/qa_formato_poo.py" --solo "2do Semestre/Programación orientada a objetos"
-py -3.12 "Universidad/Herramientas/Mantenimiento/qa_formato_poo.py" --calibrar
-```
-Severidades: **H** (error duro), **W** (desviación de formato), **P** (pendiente de la ronda de lecturas, solo R14). `--estricto` también hace fallar los W; `--estricto-pendientes` hace fallar además los P. `--calibrar` audita solo `Unidad 1 - Fundamentos de la POO/01 - Introducción al Paradigma Orientado a Objetos.md`.
+Severidades: **H** (error duro), **W** (desviación), **P** (pendiente R14). `--estricto` falla W; `--estricto-pendientes` falla P. `--calibrar` audita solo la nota 01 de POO.
+
+---
 
 ## Nota de referencia (aprobada)
 `2do Semestre/Programación orientada a objetos/Unidad 1 - Fundamentos de la POO/01 - Introducción al Paradigma Orientado a Objetos.md`
-— 6 H2 con emoji, callouts `info`/`note`/`tip`/`success`/`example`/`quote`, tablas, 5 embeds SVG con lectura, `**Tags:**` al pie. Pasa `qa_formato_poo.py` con 0 H y 0 P (solo 44 W de `R12-svg-sin-mmd`, excepción documentada).
+— 6 H2 con emoji, callouts `info`/`note`/`tip`/`success`/`example`/`quote`, tablas, 5 embeds SVG con lectura R14, `**Tags:**` al pie. Pasa `qa_formato_maestro.py --modulos POO` con **0 H, 0 P** (solo 44 W de `R12-svg-sin-mmd`, excepción documentada).
