@@ -1,11 +1,14 @@
 ---
 dg-publish: true
 tags: [MATG1049, algebra-lineal, unidad1, sel, sistemas-ecuaciones-lineales]
-version: "3.0.0"
+version: "3.1.0"
 changelog:
+  - v: "3.1.0"
+    date: "2026-12-30"
+    changes: "Fixes: Pie de imagen en lista, rutas SVG correctas, sin mermaid en .md, sin código Python en matemáticas, callouts anidados como lista, sin 'Cómo se lee', todos los pies de imagen en lista numerada."
   - v: "3.0.0"
     date: "2026-12-30"
-    changes: "Ejemplo completo fiel al MAESTRO v3 — R1–R24, 12 módulos activos, $$ $$, tablas en callouts, Pie de imagen, R18 fix mermaid, snippets metadata, flashcards SR, enlaces tipados, métricas, versionado, sin bloques código en matemáticas, tablas en callouts anidados, Pie de imagen unificado, R18 fix mermaid, snippets metadata, flashcards SR, enlaces tipados, métricas, versionado."
+    changes: "Versión definitiva MAESTRO v3 — R1–R24 completas, 12 módulos, $$ $$, tablas en callouts, Pie de imagen, R18 fix mermaid, snippets metadata, flashcards SR, enlaces tipados, métricas, versionado, sin bloques código en matemáticas, tablas en callouts anidados."
   - v: "2.0.0"
     date: "2026-12-30"
     changes: "Reescritura MAESTRO v2 (R17–R24, M-MATEMATICAS, M-MERMAID, M-DATOS-VISUALES)"
@@ -25,7 +28,7 @@ quality:
 # 📐 Sistemas de Ecuaciones Lineales (S.E.L.)
 
 > [!note] 📋 Info de la nota
-> - **Versión:** 3.0.0 (2026-12-30)
+> - **Versión:** 3.1.0 (2026-12-30)
 > - **Tiempo lectura:** 25 min
 > - **Dificultad:** 3/5 (intermedio)
 > - **Completitud:** 1.00
@@ -49,7 +52,7 @@ quality:
 
 ---
 
-## 📋 Definiciones Formales
+## 📝 Definiciones Formales
 
 ### 🔢 Forma General de un Sistema
 
@@ -155,15 +158,7 @@ quality:
 > - Cada ecuación lineal = **recta** en el plano.
 > - Solución = **punto de intersección** de las rectas.
 >
-> **Casos en $\mathbb{R}^2$:**
->
-> > [!note] 📋 Casos geométricos en $\mathbb{R}^2$
-> >
-> > | Caso | Solución | Geometría |
-> > |:---|:---|:---|
-> > | **Compatible Determinado** | 1 punto único | Rectas se cruzan en un punto |
-> > | **Incompatible** | 0 | Rectas paralelas distintas |
-> > | **Compatible Indeterminado** | $\infty$ (recta) | Rectas coincidentes |
+> **Pie de imagen:** 1=Caso Compatible Determinado (1 punto único, rectas se cruzan)  2=Caso Incompatible (0 soluciones, rectas paralelas)  3=Caso Compatible Indeterminado ($\infty$ soluciones, rectas coincidentes).
 >
 > **En $\mathbb{R}^3$ (tres variables):**
 > - Cada ecuación = **plano** en el espacio.
@@ -206,26 +201,6 @@ quality:
 > > ![[../Archivos/Algebra/algebra-u1-01-01-clasificacion.svg]]
 > >
 > > **Pie de imagen:** 1=¿Tiene solución?  2=No → Incompatible ($r < r'$)  3=Sí → ¿$r = r' = n$?  4=Sí → Compatible Determinado  5=No → Compatible Indeterminado ($r = r' < n$).
->
-> %%
-> version: "1.1"
-> author: "algebra-lineal@espol.edu.ec"
-> date: "2026-12-30"
-> description: "Árbol de decisión: clasificación de S.E.L. según Rouché–Frobenius"
-> tags: [flowchart, clasificacion, sel, rouche-frobenius, u1]
-> %%
-> ```mermaid
-> flowchart TD
->     A[¿Tiene solución el sistema?] -->|No| B[Incompatible<br/>rango(A) < rango([A|B])]
->     A -->|Sí| C{rango(A) = rango([A|B]) = n?}
->     C -->|Sí| D[Compatible Determinado<br/>Solución única]
->     C -->|No| E[Compatible Indeterminado<br/>Infinitas soluciones<br/>rango(A) = rango([A|B]) < n]
-> ```
-
-> [!note] 📋 Cómo se lee
-> **Se lee así:** Árbol de decisión: empieza con "¿tiene solución?"; si no → **incompatible** ($r < r'$); si sí → ¿$r = r' = n$?; si sí → **compatible determinado** (solución única); si no → **compatible indeterminado** ($r = r' < n$).
->
-> **Pie de imagen:** Árbol de decisión para clasificar S.E.L. usando rangos. 1=Pregunta inicial  2=Rama no → Incompatible  3=Pregunta rango  4=Rama sí → Determinado  5=Rama no → Indeterminado.
 
 ---
 
@@ -241,16 +216,21 @@ quality:
 > 3. **Resolver** el sistema reducido.
 > 4. **Retroceder** para hallar todas las variables.
 
-> [!example] 💻 Ejemplo — Sustitución
-> ```python title="sustitucion.py" line="1" highlight="4-7" lang="python"
-> def resolver_sustitucion(a1, b1, c1, a2, b2, c2):
->     # a1*x + b1*y = c1
->     # a2*x + b2*y = c2
->     if a1 != 0:
->         x = (c1 - b1*y) / a1        # línea 4: despeje
->         # sustituir en 2da ecuación...
->     return x, y
-> ```
+> [!example] 📋 Ejemplo — Sustitución
+>
+> $$
+> \begin{cases}
+> x + y = 4 \\
+> x - y = 2
+> \end{cases}
+> \implies
+> \begin{cases}
+> y = 4 - x \\
+> x - (4 - x) = 2 \implies 2x = 6 \implies x = 3 \\
+> y = 1
+> \end{cases}
+> $$
+> ✓ Solución única: $(3, 1)$
 
 ---
 
@@ -334,7 +314,7 @@ quality:
 ## 📊 Métricas y Versionado
 
 > [!note] 📋 Info de la nota
-> - **Versión:** 3.0.0 (2026-12-30)
+> - **Versión:** 3.1.0 (2026-12-30)
 > - **Tiempo lectura:** 25 min
 > - **Dificultad:** 3/5
 > - **Completitud:** 1.00
@@ -344,7 +324,8 @@ quality:
 >   - Geometría analítica básica
 
 > [!note] 📋 Changelog
-> - **v3.0.0** (2026-12-30): Ejemplo completo fiel al MAESTRO v3 — R1–R24, 12 módulos, $$ $$, tablas en callouts, Pie de imagen, R18 fix mermaid, snippets metadata, flashcards SR, enlaces tipados, métricas, versionado, sin bloques código en matemáticas, tablas en callouts anidados.
+> - **v3.1.0** (2026-12-30): Fixes: Pie de imagen en lista, rutas SVG correctas, sin mermaid en .md, sin código Python en matemáticas, callouts anidados como lista, sin 'Cómo se lee', todos los pies de imagen en lista numerada.
+> - **v3.0.0** (2026-12-30): Versión definitiva MAESTRO v3 — R1–R24 completas, 12 módulos, $$ $$, tablas en callouts, Pie de imagen, R18 fix mermaid, snippets metadata, flashcards SR, enlaces tipados, métricas, versionado, sin bloques código en matemáticas, tablas en callouts anidados.
 > - **v2.0.0** (2026-12-30): Reescritura MAESTRO v2 (R17–R24, M-MATEMATICAS, M-MERMAID, M-DATOS-VISUALES).
 > - **v1.0.0** (2026-11-01): Versión original SBD-pattern.
 
