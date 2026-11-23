@@ -221,7 +221,6 @@ tags: [CCPG1005, unidad1, poo, introduccion]
 > - Distingue entre parámetros y atributos con el mismo nombre
 > 
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/01_-_Introducción_al_Paradigma_Orientado_a_Objetos_03.svg]]
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/01_-_Introducción_al_Paradigma_Orientado_a_Objetos_03.svg]]
 >
 > **Se lee así:** el diagrama muestra los tres tipos de constructor: sin parámetros (valores por defecto), con parámetros (inicializa todo) y parcial (solo algunos atributos). Cada uno se invoca con `new` y elige el que coincida con los argumentos pasados.
 >
