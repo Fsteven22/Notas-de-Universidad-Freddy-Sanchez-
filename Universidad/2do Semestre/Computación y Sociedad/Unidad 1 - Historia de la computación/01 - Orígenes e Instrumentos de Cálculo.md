@@ -1,5 +1,6 @@
 ---
 dg-publish: true
+tags: [CYSOC, unidad1, historia, calculo, instrumentos]
 ---
 
 # 🏛️ Orígenes e Instrumentos de Cálculo
@@ -8,10 +9,13 @@ dg-publish: true
 
 > [!info] 💡 ¿Cómo empezó todo?
 >
-> Mucho antes de las computadoras electrónicas, los humanos ya necesitaban calcular: medir el tiempo, contar cosechas, registrar datos. Cada instrumento creado fue un paso hacia lo que hoy conocemos como computación.
+> Mucho antes de las computadoras electrónicas, los humanos ya necesitaban calcular: medir el tiempo, contar cosechas, registrar datos. Cada instrumento creado fue un paso hacia lo que hoy conocemos como computación. Esta nota recorre los hitos desde la prehistoria hasta Babbage y Lovelace, mostrando cómo el cálculo dejó de ser una operación manual para convertirse en un proceso mecánico y, luego, programable.
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/01_-_Orígenes_e_Instrumentos_de_Cálculo_01.svg]]
-
+>
+> **Se lee así:** el diagrama muestra una línea de tiempo bifurcada: por un lado, los instrumentos de cálculo manual (ábaco, reglas de cálculo) y por el otro, las máquinas mecánicas (Pascalina, Motor Analítico). El punto de decisión es si el dispositivo puede operar sin intervención humana continua.
+>
+> **Por qué importa:** entender que el cálculo fue primero una actividad humana y después mecánica ayuda a comprender por qué la programación (instrucciones para una máquina) es el salto conceptual que define la computación moderna.
 ---
 
 ## 🗿 Stonehenge — El primer "computador"
@@ -129,7 +133,11 @@ dg-publish: true
 > [!summary] 📅 Del ábaco a Babbage
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/01_-_Orígenes_e_Instrumentos_de_Cálculo_02.svg]]
+>
+> **Se lee así:** el diagrama resume cronológicamente los hitos de la nota: ábaco (2400 a.C.), Pascalina (s. XVII), Rueda de Leibniz (s. XVII), tarjetas perforadas de Jacquard (s. XVIII), Motor Analítico de Babbage (s. XIX) y algoritmo de Lovelace (s. XIX). Cada entrada muestra el año, el inventor y el avance clave.
+>
+> **Por qué importa:** la línea de tiempo revela el patrón de la materia: cada avance automatiza una capa más del cálculo, hasta llegar a la programación como separación entre instrucciones y máquina.
 
 ---
 
-**Tags:** #historia #computación #ábaco #pascal #leibniz #jacquard #babbage #ada #orígenes #EYAG1037 #unidad1
+**Tags:** #CYSOC #unidad1 #historia #computación #ábaco #pascal #leibniz #jacquard #babbage #ada #orígenes #EYAG1037

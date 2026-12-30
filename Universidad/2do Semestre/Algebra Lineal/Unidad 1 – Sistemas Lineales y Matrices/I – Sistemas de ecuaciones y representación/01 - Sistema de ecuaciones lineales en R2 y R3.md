@@ -284,9 +284,9 @@ tags: [MATG1049, algebra-lineal, unidad1, 01-sistema-de-ecuaciones-lineales-en-r
 >
 > ![[01_-_Sistema_de_ecuaciones_lineales_en_R2_y_R3_01.svg]]
 >
+> **Se lee así:** el diagrama muestra un árbol de decisión: empieza con "¿tiene solución el sistema?"; si no, es **incompatible** (ecuaciones contradictorias, rectas paralelas); si sí, se divide en **compatible determinado** (una única solución, rectas que se cruzan en un punto) y **compatible indeterminado** (infinitas soluciones, rectas coincidentes).
 >
-> **Se lee así:** el diagrama presenta no y sistema de ecuaciones lineales y ¿tiene solución? y incompatible ❌ sin solución ecuaciones contradictorias.
-> **Por qué importa:** conecta el álgebra con la geometría: cuántas soluciones tiene un sistema y por qué.
+> **Por qué importa:** esta clasificación es la base de todo Álgebra Lineal: antes de resolver un sistema, debes saber qué tipo de solución esperar, y el teorema de Rouché-Frobenius (rango) lo decide algebraicamente.
 
 
 ### 📋 Tabla Resumen Comparativa
@@ -1527,9 +1527,9 @@ tags: [MATG1049, algebra-lineal, unidad1, 01-sistema-de-ecuaciones-lineales-en-r
 >
 > ![[01_-_Sistema_de_ecuaciones_lineales_en_R2_y_R3_02.svg]]
 >
+> **Se lee así:** el diagrama de flujo muestra el método paso a paso para resolver un sistema de ecuaciones lineales: escribir la matriz ampliada [A|B], aplicar eliminación de Gauss para llegar a forma escalonada, detectar si hay filas nulas o contradictorias, y hacer sustitución regresiva para hallar los valores de las incógnitas.
 >
-> **Se lee así:** el diagrama presenta sí y sistema de ecuaciones lineales y escribir matriz ampliada ab y aplicar eliminación de gauss.
-> **Por qué importa:** conecta el álgebra con la geometría: cuántas soluciones tiene un sistema y por qué.
+> **Por qué importa:** este flujo es el algoritmo que se usa en la práctica (y en programación) para resolver sistemas de cualquier tamaño; entenderlo evita saltarse pasos y llegar a soluciones incorrectas.
 
 
 ## 🧪 Ejercicios Progresivos

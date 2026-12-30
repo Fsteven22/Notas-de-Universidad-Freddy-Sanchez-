@@ -29,7 +29,10 @@ tags: [CCPG1005, unidad1, poo, introduccion]
 > [!note] 🖼️ ¿Qué es la Programación Orientada a Objetos?
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/01_-_Introducción_al_Paradigma_Orientado_a_Objetos_01.svg]]
-
+>
+> **Se lee así:** el diagrama muestra la bifurcación entre "archivos sueltos" (izquierda) y "modelo de datos" (derecha), con la pregunta de decisión en el centro: "¿el dato tiene contexto y estructura?". Si no, caen en redundancia, inconsistencia y programas a medida. Si sí, obtienen estructura con relaciones, restricciones automáticas e información confiable.
+>
+> **Por qué importa:** este diagrama explica por qué existe la POO: al igual que un modelo de datos evita los problemas de los archivos, POO organiza el código en objetos para evitar el código spaghetti y la duplicación.
 ---
 
 ## 🧩 Conceptos Fundamentales
@@ -41,9 +44,13 @@ tags: [CCPG1005, unidad1, poo, introduccion]
 > **Clase:** El plano o molde que define cómo será algo **Objeto:** Una instancia concreta creada a partir de ese molde
 > 
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/01_-_Introducción_al_Paradigma_Orientado_a_Objetos_02.svg]]
-> 
+>
+> **Se lee así:** el diagrama muestra dos cajas: "Clase" (el molde o plano) y "Objeto" (la galleta concreta). Una flecha va de Clase a Objeto con la etiqueta "instancia de". Debajo, el código Java muestra la clase `Estudiante` y dos objetos `estudiante1` y `estudiante2` creados con `new`.
+>
+> **Por qué importa:** sin entender la distinción entre clase (plano) y objeto (instancia), no se puede escribir código POO: la clase define la estructura, el objeto lleva los datos reales.
+>
 > **Ejemplo básico:**
-> 
+>
 > ```java
 > // La CLASE - El molde
 > public class Estudiante {
@@ -214,7 +221,10 @@ tags: [CCPG1005, unidad1, poo, introduccion]
 > - Distingue entre parámetros y atributos con el mismo nombre
 > 
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/01_-_Introducción_al_Paradigma_Orientado_a_Objetos_03.svg]]
-
+>
+> **Se lee así:** el diagrama muestra los tres tipos de constructor: sin parámetros (valores por defecto), con parámetros (inicializa todo) y parcial (solo algunos atributos). Cada uno se invoca con `new` y elige el que coincida con los argumentos pasados.
+>
+> **Por qué importa:** los constructores garantizan que ningún objeto nazca en un estado inválido: siempre se crea con sus atributos inicializados.
 ---
 
 ## 🎭 Los 4 Pilares de la POO
@@ -293,7 +303,11 @@ tags: [CCPG1005, unidad1, poo, introduccion]
 > La **herencia** permite crear nuevas clases basadas en clases existentes, heredando sus atributos y métodos.
 > 
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/01_-_Introducción_al_Paradigma_Orientado_a_Objetos_04.svg]]
-> 
+>
+> **Se lee así:** el diagrama muestra una jerarquía de clases: `Vehiculo` como clase padre con `marca`, `modelo` y `año`, y `Auto` como clase hija que hereda todo y añade `numPuertas`. Una flecha de `Auto` apunta a `Vehiculo` con la relación "es-un".
+>
+> **Por qué importa:** la herencia evita reescribir código: `Auto` obtiene `encender()` y `mostrarInfo()` de `Vehiculo` sin definirlos de nuevo, y solo añade lo que es propio de un auto.
+>
 > ```java
 > // Clase base (superclase/padre)
 > public class Vehiculo {
@@ -480,6 +494,10 @@ tags: [CCPG1005, unidad1, poo, introduccion]
 > [!note] 🖼️ Resumen Visual
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/01_-_Introducción_al_Paradigma_Orientado_a_Objetos_05.svg]]
+>
+> **Se lee así:** el diagrama resume los 6 conceptos clave de la nota: clase, objeto, encapsulamiento, herencia, polimorfismo y abstracción. Cada uno tiene su definición, cuándo usarlo y un ejemplo de código Java.
+>
+> **Por qué importa:** es la hoja de ruta de toda la materia POO: si entiendes estos 6 conceptos, el resto de las notas (interfaces, colecciones, patrones de diseño) son solo aplicaciones de ellos.
 
 > [!success]  🎯 Tabla Comparativa
 >
