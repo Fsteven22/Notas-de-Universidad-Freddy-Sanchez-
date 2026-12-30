@@ -4408,3 +4408,5 @@ clase. El inventario global del vault está cerrado y no cambia.
   - **Verificado:** qa_formato_ingles3.py --calibrar → 0 hallazgos en la nota de referencia de SBD; nota 01 de Inglés III → 0 hallazgos.
 - **No se tocó:** `Universidad/**` (salvo esta nota en Inglés III), ni `site/scripts/**`. Pathspec explícito en el `git add`.
 - **Merge:** merge normal (preserva mi Inglés III + el Física/CV de la otra sesión).
+> [!success] PUSHEADO 2e9aeb92 · 29/12/2026 — 55c72878 (código) + 2e9aeb92
+> (PUSHEO EN CURSO) + este bloque → merge normal a master → un solo push, sin --force.
