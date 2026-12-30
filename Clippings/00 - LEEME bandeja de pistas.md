@@ -4397,3 +4397,16 @@ clase. El inventario global del vault está cerrado y no cambia.
 > [!success] PUSHEADO b5c899cd · 23/11/2026 — af2c5c75 (código) + b5c899cd
 > (PUSHEO EN CURSO) + este bloque → merge --ff-only a master → un solo push, sin --force.
 
+
+### opencode-site — Inglés III: contrato y nota 01 con el patrón SBD — 29/12/2026
+
+> [!success] PUSHEO EN CURSO · sesion/opencode-masa-animaciones → master (merge normal) → origin/master
+
+- **Hecho (código, 55c72878):**
+  - **Contrato FORMATO-INGLES3.md** + validador qa_formato_ingles3.py en Universidad/Herramientas/Mantenimiento/. Hereda R1..R14 de SBD; añade R15 (sufijo -graph/-mind coincide con tipo del .mmd), R16 (exámenes enlazados con alias 📎), R17 (pronunciación legible).
+  - **Nota 01 reescrita:** 3er Semestre/Ingles III/Unit 1 - Can We Talk/01 - Vocabulary & Use - Communication & Online Life.md — frontmatter con tags [IDIG1008, unit1, vocabulary, communication], SVG embebidos dentro de callouts con lectura R14 (Se lee así / Por qué importa / Ejemplo), vocabulario en tablas dentro de callouts, ejercicios con solución plegada [!success]-, flashcards #flashcards/ingles3-u1 con Q/A ::.
+  - **Verificado:** qa_formato_ingles3.py --calibrar → 0 hallazgos en la nota de referencia de SBD; nota 01 de Inglés III → 0 hallazgos.
+- **No se tocó:** `Universidad/**` (salvo esta nota en Inglés III), ni `site/scripts/**`. Pathspec explícito en el `git add`.
+- **Merge:** merge normal (preserva mi Inglés III + el Física/CV de la otra sesión).
+> [!success] PUSHEADO 2e9aeb92 · 29/12/2026 — 55c72878 (código) + 2e9aeb92
+> (PUSHEO EN CURSO) + este bloque → merge normal a master → un solo push, sin --force.

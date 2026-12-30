@@ -1,31 +1,43 @@
 ---
 dg-publish: true
+tags: [IDIG1008, unit1, vocabulary, communication]
 ---
 
-# 📖 Vocabulary & Use - Communication & Online Life (U7)
+# 💬 Vocabulary & Use: Communication & Online Life
 
 ## 🎯 Introducción
 
-> [!info] 💡 ¿Por Qué Importa?
+> [!info] 💡 ¿Por qué importa este vocabulario?
 >
-> La unidad 7 habla de cómo nos comunicamos — y para discutir necesitas los verbos exactos (*gossip* no es *inform*, *persuade* no es *mention*) más el vocabulario online (*clickbait*, *lurker*, *trending topic*). Sin ellos, todo es "talk"; con ellos, describes con precisión.
+> Esta nota cubre el vocabulario de la **Unit 1 (Can We Talk)** de Keynote / Empower: los verbos para hablar de cómo nos comunicamos y los términos de la vida online. La diferencia entre *gossip* y *inform*, o entre *clickbait* y *newsfeed*, es la diferencia entre decir "hablamos" y describir **cómo** hablamos.
 >
-> **Analogía del mundo real:** son tus herramientas de taller — no usas martillo (*criticize*) donde va destornillador (*persuade*).
+> **¿Dónde se usa?**
+> - **Speaking:** entrevistas y discusiones donde describes cómo te mantienes en contacto.
+> - **Writing:** reportar lo que otros dijeron (enlaza con la nota 02, Reported Speech).
+> - **Listening:** la entrevista de la 7.2B usa este vocabulario literal.
 >
-> | Sin Esto | Con Esto |
+> | Sin esto | Con esto |
 > |---|---|
-> | "We talk with phones." | "We **keep in touch** with family and **catch up with** friends." |
+> | "We talk with phones." | "We **keep in touch with** family and **catch up with** friends." |
 > | "Bad internet things." | "**Clickbait** wastes my time; a **lurker** never posts." |
 >
-> **En esta nota:** classroom language, 12 verbos de comunicación (7.1), 13 términos online (7.2) y drill de categorización.
-
-![[../Unidad 0 - Guias y Ejercicios/Diagramas/en3-u1-02-01-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/en3-u1-02-01-graph.svg]]
+>
+> **Se lee así:** el diagrama es un mapa de la unidad con una raíz, *Communication words*, que se abre en tres bloques: **Classroom**, **Verbs 7.1** y **Online 7.2**. Cada bloque apunta al contraste que lo define: *Classroom* → "How should we start?", *Verbs 7.1* → "gossip vs inform", *Online 7.2* → "clickbait vs newsfeed".
+>
+> **Por qué importa:** las dos cajas resaltadas en amarillo (los contrastes *gossip vs inform* y *clickbait vs newsfeed*) son los pares que más se confunden en el examen. Si memorizas el mapa, ya sabes dónde están las trampas.
+>
+> **Ejemplo:** al preparar la 7.1C puedes recorrer el árbol — "primero Classroom, luego los verbos, y cierro con lo online" — en vez de repasar una lista plana.
 
 ---
 
 ## 📋 Definiciones Formales
 
-> [!note] 📋 Classroom language (úscalo en clase, en inglés)
+### 1️⃣ Classroom language — el inglés del aula
+
+> [!note] 📋 Definición — Classroom language
+>
+> Frases fijas para organizar el trabajo en clase (repartir roles, pedir tiempo, preguntar al docente). No son vocabulario del libro: son las que hacen que la clase funcione **en inglés**.
 >
 > | Situación | Frases |
 > |---|---|
@@ -34,52 +46,82 @@ dg-publish: true
 > | More time | *Sorry, we're not done yet. We need a few more minutes.* |
 > | Finishing | *OK. So are we done with this part? / I think so. What's next?* |
 > | Teacher | *When is…due? / I was out on… Can you tell me what I missed? / Will this be on the test?* |
+>
+> **Ejemplo:** *"Who wants to present? — I'll present, and you be the timekeeper."*
 
-> [!note] 📋 Tabla 1×1 — Verbos de comunicación (7.1)
+### 2️⃣ Communication verbs (7.1) — los verbos de la comunicación
+
+> [!note] 📋 Definición — Communication verbs
+>
+> Los verbos para hablar de **cómo** interactúas con otros. Cada uno pide una **preposición fija**: no se dice "gossip of", se dice "gossip about". Apréndelos en paquete (verbo + preposición).
 >
 > | Verbo | Significado | Ejemplo ES → EN |
 > |---|---|---|
-> | **keep in touch with** | mantenerse en contacto | Nos mantenemos en contacto → *We **keep in touch** with family.* |
+> | **keep in touch with** | mantenerse en contacto | Nos mantenemos en contacto → *We **keep in touch with** family.* |
 > | **catch up with** | ponerse al día | Me pongo al día con amigos → *I **catch up with** friends.* |
 > | **gossip (about)** | chismear | Chismean de famosos → *They **gossip about** celebrities.* |
-> | **congratulate (on)** | felicitar | Felicítalo → ***Congratulate** him on the prize.* |
+> | **congratulate (on)** | felicitar | Felicítalo → ***Congratulate** him **on** the prize.* |
 > | **respond to / reply to** | responder | Responde invitaciones → ***Respond to** invitations.* |
 > | **inform of** | informar | Informan a sus familias → *Apps **inform** them **of** progress.* |
 > | **mention / report** | mencionar / reportar | Greenpeace reportó → *Greenpeace **reported** more use.* |
 > | **contact** | contactar | El app lo contactó → *The app **contacted** him.* |
 > | **persuade** | persuadir | Los convencieron → *Relatives **persuaded** them to buy one.* |
 > | **criticize** | criticar | Critican a usuarios → *They **criticize** people for overuse.* |
+>
+> **Ejemplo:** *"Apps now **inform** migrants **of** their progress and let them **keep in touch with** home."*
 
-> [!note] 📋 Tabla 1×1 — Vida online (7.2)
+### 3️⃣ Online life (7.2) — el vocabulario digital
+
+> [!note] 📋 Definición — Online life
+>
+> Términos para describir lo que pasa en redes sociales y en la web. No basta con "internet things": cada uno nombra un rol o una acción concreta.
 >
 > | Término | Significado | Ejemplo |
 > |---|---|---|
 > | **clickbait** | titular anzuelo | *That "Ten best" list is pure **clickbait**.* |
 > | **hashtag / trending topic** | etiqueta / tendencia | *#SundayBrunch was **trending**.* |
-> | **lurker** | mirón que no publica | *"Hector you're such a **lurker**. Lol."* |
+> | **lurker** | mirón que no publica | *"Hector, you're such a **lurker**. Lol."* |
 > | **newsfeed / timeline** | muro / cronología | *Photos appear in my **newsfeed**.* |
 > | **geo-tag / tag** | geoetiqueta / etiquetar | *They **geo-tagged** the restaurant.* |
 > | **meme / lifecast / podcaster** | meme / transmitir vida / podcastero | *A **meme** about Mondays.* |
+> | **status update / profile** | actualización / perfil | *She posted a **status update** on her **profile**.* |
+>
+> **Ejemplo:** *"A **lurker** reads everything but never posts; a **lifecaster** posts everything."*
 
 ---
 
-## 🛠️ Método / Procedimiento (Categorizar por significado)
+## 🧵 Los tres bloques, dibujados como árbol
 
-> [!note] 📋 Procedimiento (ejercicio 7.1A / 7.2A del libro)
+> [!note] 📋 U7 Vocab — el mapa completo
+>
+> Antes de memorizar listas sueltas, mira cómo se **agrupan**: el mismo árbol que el diagrama de estructura, pero ahora con el vocabulario colgado de cada rama.
+>
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/en3-u1-02-02-mind.svg]]
+>
+> **Se lee así:** es un `mindmap` con raíz *U7 Vocab* y tres ramas: **Classroom** (Roles, Time, Teacher), **Verbs 7.1** (gossip about, congratulate on, persuade) y **Online 7.2** (clickbait, lurker, hashtag). Cada rama cuelga las palabras clave de su bloque, no una lista plana.
+>
+> **Por qué importa:** un `mindmap` (no un flowchart) comunica que el vocabulario es un **conjunto jerárquico**, no una secuencia. Estudia por rama: si dominas "Verbs 7.1" y "Online 7.2", tienes el 80% de la unidad.
+>
+> **Ejemplo:** para un repaso rápido, tapa las hojas y reconstruye cada rama desde la raíz — "Online 7.2 → clickbait, lurker, hashtag…" — hasta que salga sola.
+
+---
+
+## 🛠️ Método: Categorizar por significado
+
+> [!note] 📋 Procedimiento (ejercicios 7.1A / 7.2A del libro)
 >
 > 1. Lee cada palabra y pregúntate: ¿hablar, escribir o reaccionar?
-> 2. **Agrupa por significado:**
->
-> - Responder: *respond, reply, mention, report*.
-> - Opinar: *gossip, criticize*.
-> - Influir: *persuade, congratulate, inform of*.
-> 3. Verifica con ejemplo propio: 1 frase por grupo.
+> 2. **Agrupa por significado**, no por orden de lista:
+>    - Responder: *respond, reply, mention, report*.
+>    - Opinar: *gossip, criticize*.
+>    - Influir: *persuade, congratulate, inform of*.
+> 3. Verifica con un ejemplo propio: 1 frase por grupo.
 >
 > **Principio clave:** nunca memorices listas sueltas — cada palabra entra con su grupo + 1 frase tuya.
 
 ---
 
-## 🎨 Ejemplos Trabajados (Bilingües)
+## 🎨 Ejemplos Trabajados (bilingües)
 
 > [!example] 🟢 Ejemplo 1 — Tres preguntas personales (7.1C)
 >
@@ -90,25 +132,34 @@ dg-publish: true
 > [!example] 🟢 Ejemplo 2 — Online (7.2C)
 >
 > - *What do you usually click on: photos, **memes** or **trending topics**?*
-> - *What **clickbait** do you enjoy? What are consequences of clicking it?*
+> - *What **clickbait** do you enjoy? What are the consequences of clicking it?*
 
 ---
 
-## 📝 Ejercicios del Libro (pp. 66–69, 147)
+## ⚠️ Errores Comunes y Principios Lógicos
 
-> [!example] ✏️ Ejercicio 0 — Smartphone lifeline (7.1B, p. 66)
+> [!danger] ❌ Error 1 — Preposición equivocada (rompe la **collocation**)
 >
-> Elige la frase correcta según el artículo:
->
-> - For migrants, a messaging app is often *a fun way / the only way* to communicate with family.
-> - Charities now provide *charging stations / messaging apps* to help refugees stay in touch.
->
-> > [!success]- ✅ Solución
-> >
-> > - ***the only way*** — sin apps no hay contacto con casa.
-> > - ***charging stations*** — Greenpeace da estaciones de carga (las apps las traen ellos).
+> - ❌ **El error está aquí:** *"congratulate to him"*, *"gossip of celebrities"*.
+> - ✅ Así sí: ***congratulate on**, **gossip about**, **respond/reply to**, **keep in touch with*** — van en paquete.
 
-> [!example] ✏️ Ejercicio 1 — Preposiciones (7.1 drill A)
+> [!danger] ❌ Error 2 — *inform* sin *of/about*
+>
+> - ❌ **El error está aquí:** *"inform them progress"*.
+> - ✅ Así sí: ***inform** them **of** progress* / *tell them **about** things*.
+
+> [!danger] ❌ Error 3 — Confundir *gossip* con *inform*
+>
+> - ❌ **El error está aquí:** usar *gossip* para "dar información oficial".
+> - ✅ Así sí: *inform* = transmitir un dato (formal); *gossip* = hablar de la vida ajena (informal, con *about*).
+
+---
+
+## 📝 Ejercicios Propuestos
+
+### ✏️ Ejercicio 1 — Preposiciones (7.1 drill A)
+
+> [!example] 📋 Planteamiento
 >
 > Elige la preposición correcta:
 >
@@ -122,7 +173,9 @@ dg-publish: true
 > > - *informed **of*** (pasiva: *informed **by*** sería el agente; aquí es *of* = acerca de).
 > > - *catch up **with*** (con personas; *with* fijo).
 
-> [!example] ✏️ Ejercicio 2 — Reporting verbs (7.1 drill B)
+### ✏️ Ejercicio 2 — Reporting verbs (7.1 drill B)
+
+> [!example] 📋 Planteamiento
 >
 > Completa con *comment, congratulate, gossip, persuade*:
 >
@@ -138,7 +191,9 @@ dg-publish: true
 > > - ***gossip*** (chismear vidas privadas).
 > > - ***persuade*** (convencer a alguien).
 
-> [!example] ✏️ Ejercicio 3 — Definiciones online (7.2 drill A)
+### ✏️ Ejercicio 3 — Definiciones online (7.2 drill A)
+
+> [!example] 📋 Planteamiento
 >
 > Une cada definición con su término (*newsfeed, podcaster, status update, lurker, clickbait, trending topic, profile, tag*):
 >
@@ -157,14 +212,15 @@ dg-publish: true
 > > - ***lifecaster*** — lo publica todo (trampa: no es *lurker*, que solo mira).
 > > - ***trending topic*** — historia popular.
 > > - ***tag*** — etiquetar con el nombre.
-> > - ***status update*** — la novedad que publicas (*newest info*).
-> > - ***profile*** — tu ficha biográfica (*biographical info*).
+> > - ***status update*** — la novedad que publicas.
+> > - ***profile*** — tu ficha biográfica.
 
-> [!example] ✏️ Ejercicio 4 — Categorize by meaning (7.1 drill A, p. 66)
+### ✏️ Ejercicio 4 — Categorize by meaning (7.1 drill A)
+
+> [!example] 📋 Planteamiento
 >
-> Agrupa el box por significado parecido (audio 2.02 para verificar):
+> Agrupa el box (*catch up with, comment, congratulate, contact, explain, gossip, inform of, reply to*) por significado:
 >
-> - Box: *catch up with, comment, congratulate, contact, explain, gossip, inform of, reply to*.
 > - A *respond to*, ___ · B *mention, report*, ___, ___, ___ · C *keep in touch with*, ___, ___ · D *criticize, persuade*, ___, ___.
 >
 > > [!success]- ✅ Solución (clave del libro)
@@ -174,72 +230,34 @@ dg-publish: true
 > > - **C (seguir en contacto):** *keep in touch with, **catch up with***.
 > > - **D (influir/opinar fuerte):** *criticize, persuade, **congratulate, gossip***.
 
-> [!example] ✏️ Ejercicio 5 — Interview check (7.2B, p. 68 · 🎧 con audio 2.04)
->
-> Escucha la entrevista completa y marca (✓) las verdaderas:
->
-> - Millennials prefer digital communication, except at work.
-> - Older people felt text messages are professional enough for work.
-> - All age groups use text messages with family members at home.
->
-> > [!success]- ✅ Cómo verificarlo
-> >
-> > - Marca solo lo que el audio **dice literalmente** (nombres de grupos + *reported/claimed*).
-> > - Sin audio a la mano: es tarea de clase — no inventes el ✓.
-
-> [!example] ✏️ Ejercicio 6 — Tus redes (7.2C + Speaking A, modelos)
->
-> Responde y luego reporta con tu compañero:
->
-> > [!success]- ✅ Respuestas modelo
-> >
-> > - *What do you look at on social media? → I look at **photos, memes and trending topics**.*
-> > - *What clickbait do you enjoy? → Animal videos — but clicking has consequences: **wasted time**.*
-> > - *Do you prefer email, text or phone for coworkers? → **Text for quick things, email for formal ones**.*
-> > - Reportas: *Luis said that he **preferred texting his coworkers**.*
->
-> Agrupa el box (*catch up with, comment, congratulate, contact, explain, gossip, inform of, reply to*) con: A *respond to*, ___ · B *mention, report*, ___, ___, ___ · C *keep in touch with*, ___, ___ · D *criticize, persuade*, ___, ___.
->
-> > [!success]- ✅ Solución
-> >
-> > - **A (responder):** *respond to, **reply to***.
-> > - **B (decir algo sobre):** *mention, report, **comment, inform of, explain***.
-> > - **C (seguir en contacto):** *keep in touch with, **catch up with, contact***.
-> > - **D (influir/opinar fuerte):** *criticize, persuade, **congratulate, gossip***.
-
----
-
-## ⚠️ Errores Comunes y Principios Lógicos
-
-> [!danger] ❌ Error 1 — Preposición equivocada (viola **collocation**)
->
-> - ❌ **EL ERROR ESTÁ AQUÍ:** *"congratulate to him"*, *"gossip of celebrities"*.
-> - ✅ Así sí: ***congratulate on**, **gossip about**, **respond/reply to**, **keep in touch with*** — van en paquete.
-
-> [!danger] ❌ Error 2 — *inform* sin *of/about* (viola **verbo + preposición**)
->
-> - ❌ **EL ERROR ESTÁ AQUÍ:** *"inform them progress"*.
-> - ✅ Así sí: ***inform** them **of** progress* / *tell them **about** things*.
-
 ---
 
 ## 🎯 Metas de Aprendizaje
 
-> [!note] 🎯 Nivel Básico
+> [!note] 📋 Nivel Básico
 >
-> - [ ] Digo los 10 verbos con su preposición sin mirar.
-> - [ ] Defino los 13 términos online con 1 ejemplo.
+> - [ ] Digo los verbos de comunicación con su preposición sin mirar.
+> - [ ] Defino los términos online con 1 ejemplo.
 
-> [!note] 🎯 Nivel Intermedio
+> [!note] 📋 Nivel Intermedio
 >
 > - [ ] Respondo las 3 preguntas personales (7.1C) en 1 minuto.
 > - [ ] Uso 5 classroom phrases en clase real, en inglés.
 
 ---
 
+## 📚 Referencias
+
+> [!quote] 📖 Fuentes Consultadas
+>
+> - Empower B1+ (Cambridge): Unit 7, lessons 7.1–7.2 + Classroom Language (pp. 65–69).
+> - Capturas: [[Libro de ingles las primeras unidades]] (§ 7.1, 7.2).
+
+---
+
 ## 🔁 Repaso SR (flashcards)
 
-#flashcards/ingles-iii-u1
+#flashcards/ingles3-u1
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
@@ -251,16 +269,12 @@ dg-publish: true
 
 ---
 
-## 📊 Resumen Visual
+## 🔗 Conexiones
 
-![[../Unidad 0 - Guias y Ejercicios/Diagramas/en3-u1-02-02-mind.svg]]
-
-> [!success] 🔍 Comparación Final
+> [!quote] 🔗 Notas Relacionadas
 >
-> | Aspecto | Sin Esto | Con Esto |
-> |---|---|---|
-> | Hablar | "talk" para todo | Verbo exacto + preposición |
-> | Online | "internet things" | clickbait, lurker, trending |
+> - [[02 - Grammar & Examples - Reported Statements & Questions]] — reportar lo que otros dijeron, con este vocabulario.
+> - [[03 - Functional Language & Pronunciation - Recounting Stories]] — contar historias usando estos verbos.
 
 ---
 
@@ -269,15 +283,7 @@ dg-publish: true
 > [!info] 📚 Seguir estudiando
 >
 > - Índice: [[../Ingles III|Ingles III]]
-> - Anterior: (vacío — primera nota del libro)
 > - Siguiente: [[02 - Grammar & Examples - Reported Statements & Questions]]
-
-## 📚 Referencias
-
-> [!quote] 📖 Fuentes Consultadas
->
-> - Empower B1+ (Cambridge): Unit 7, lessons 7.1–7.2 + Classroom Language (pp. 65–69).
-> - Capturas: [[Libro de ingles las primeras unidades]] (§ 7.1, 7.2).
 
 ---
 
