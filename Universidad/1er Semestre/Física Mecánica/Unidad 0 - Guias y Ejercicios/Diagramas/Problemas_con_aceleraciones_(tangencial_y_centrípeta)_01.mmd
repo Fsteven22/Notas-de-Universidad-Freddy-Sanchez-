@@ -1,0 +1,15 @@
+flowchart TD
+    A[Movimiento circular] --> B[Aceleración tangencial a_t]
+    A --> C[Aceleración centrípeta a_c]
+    B --> D[a_t = α × r]
+    B --> E[Cambia |v|]
+    C --> F[a_c = ω² × r = v²/r]
+    C --> G[Cambia dirección]
+    D --> H[Aceleración total a]
+    F --> H
+    H --> I[|a| = √(a_t² + a_c²)]
+    H --> J[θ = arctan(a_t/a_c)]
+    style A fill:#e3f2fd,stroke:#2196f3,color:#0d2f52
+    style B fill:#e3f2fd,stroke:#2196f3,color:#0d2f52
+    style C fill:#e3f2fd,stroke:#2196f3,color:#0d2f52
+    style H fill:#e8f5e9,stroke:#4caf50,color:#1b5e20

@@ -1,239 +1,229 @@
 ---
 dg-publish: true
+tags: [FISG1001, unidad1, cinematica, graficos, mru, mrua]
 ---
 
-# Problemas de Gráficos (x-t, v-t, a-t)
+# 📊 Problemas de Gráficos (x-t, v-t, a-t)
 
->[!quote] "Un gráfico vale más que mil ecuaciones; en la física, visualizar el movimiento es comprenderlo en su esencia más profunda." 📈
+## 🎯 Introducción
+
+> [!info] 💡 ¿Por Qué los Gráficos Cinemáticos Son Fundamentales?
 >
-
-> [!info] Los gráficos cinemáticos son herramientas fundamentales para analizar el movimiento de los objetos. A través de las representaciones gráficas de posición vs tiempo (x-t), velocidad vs tiempo (v-t) y aceleración vs tiempo (a-t), podemos interpretar y resolver problemas de movimiento de manera visual e intuitiva.
-
-## 📊 Tipos de Gráficos Cinemáticos
-
-> [!info] **Gráfico Posición-Tiempo (x-t)** 📍
-> 
-> ### Características Principales:
-> 
-> - **Eje X**: Tiempo (t) en segundos
-> - **Eje Y**: Posición (x) en metros
-> - **Pendiente**: Representa la velocidad instantánea
-> - **Curvatura**: Indica si hay aceleración
-> 
-> ### Interpretación:
-> |Forma del Gráfico|Tipo de Movimiento|Velocidad|Aceleración|
-> |---|---|---|---|
-> |Línea horizontal|Reposo|v = 0|a = 0|
-> |Línea recta inclinada|MRU|v = constante|a = 0|
-> |Parábola|MRUV|v = variable|a = constante|
-> |Curva compleja|Movimiento complejo|v = variable|a = variable|
-> 
+> Los gráficos de posición-tiempo, velocidad-tiempo y aceleración-tiempo permiten visualizar el movimiento completo sin resolver ecuaciones. La pendiente del x-t da la velocidad, la del v-t da la aceleración, y el área bajo v-t da el desplazamiento. Esta nota enseña a leer, construir y convertir entre los tres tipos de gráficos para resolver cualquier problema de cinemática.
 >
-
-> [!tip] **Gráfico Velocidad-Tiempo (v-t)** 🚀
-> 
-> ### Características Principales:
-> 
-> - **Eje X**: Tiempo (t) en segundos
-> - **Eje Y**: Velocidad (v) en m/s
-> - **Pendiente**: Representa la aceleración
-> - **Área bajo la curva**: Representa el desplazamiento
-> 
-> ### Interpretación:
-> 
-> - **Línea horizontal**: Movimiento rectilíneo uniforme (MRU)
-> - **Línea inclinada**: Movimiento rectilíneo uniformemente variado (MRUV)
-> - **Pendiente positiva**: Aceleración positiva
-> - **Pendiente negativa**: Desaceleración o aceleración negativa
+> ![[../../Unidad 0 - Guias y Ejercicios/Diagramas/Problemas_de_Gráficos_(x-t,_v-t,_a-t)_01.svg]]
 >
->
-
-> [!warning] **Gráfico Aceleración-Tiempo (a-t)** ⚡
-> 
-> ### Características Principales:
-> 
-> - **Eje X**: Tiempo (t) en segundos
-> - **Eje Y**: Aceleración (a) en m/s²
-> - **Área bajo la curva**: Representa el cambio de velocidad
-> 
-> ### Interpretación:
-> 
-> - **a = 0**: Velocidad constante (MRU)
-> - **a = constante > 0**: Aceleración uniforme
-> - **a = constante < 0**: Desaceleración uniforme
-> - **a variable**: Movimiento con aceleración variable
->
->[!success] 🔗 Relaciones Entre Gráficos
-> 
-> ![[Diagramas/Problemas_de_Gráficos_(x-t,_v-t,_a-t)_01.svg]]
-> 
->
-
-> [!note] **Relaciones Matemáticas** 📐
-> 
-> ### Derivadas:
-> 
-> - **v = dx/dt**: La velocidad es la derivada de la posición
-> - **a = dv/dt**: La aceleración es la derivada de la velocidad
-> 
-> ### Integrales:
-> 
-> - **Δx = ∫v dt**: El desplazamiento es el área bajo el gráfico v-t
-> - **Δv = ∫a dt**: El cambio de velocidad es el área bajo el gráfico a-t
-
-## 🎯 Estrategias de Resolución
-
-> [!tip] **Método GAVI (Gráfico-Análisis-Variables-Interpretación)** 🧠
-> 
-> ### **G**ráfico - Identifica el tipo
-> 
-> 1. Observa la forma de la curva
-> 2. Identifica los ejes y unidades
-> 3. Marca puntos importantes
-> 
-> ### **A**nálisis - Extrae información
-> 
-> 4. Calcula pendientes (velocidad o aceleración)
-> 5. Determina áreas bajo la curva
-> 6. Identifica cambios de comportamiento
-> 
-> ### **V**ariables - Define incógnitas
-> 
-> 7. Lista las variables conocidas
-> 8. Identifica las variables a encontrar
-> 9. Relaciona con las ecuaciones cinemáticas
-> 
-> ### **I**nterpretación - Resuelve y concluye
-> 
-> 10. Aplica las relaciones encontradas
-> 11. Verifica la coherencia física
-> 12. Interpreta el resultado en contexto
-> 
-
-## 📚 Problemas Tipo
-
-> [!example] **Problema 1: Análisis de Gráfico x-t** 🏃‍♂️
-> 
-> ### Enunciado:
-> 
-> Un corredor se mueve según el gráfico x-t mostrado. Determina: a) La velocidad en cada tramo b) La velocidad promedio total c) El desplazamiento total
-> 
-> ### Solución:
-> 
-> **Tramo AB (0-2s)**:
-> 
-> - Δx = 10m, Δt = 2s
-> - v₁ = 10/2 = 5 m/s
-> 
-> **Tramo BC (2-4s)**:
-> 
-> - Δx = 0m, Δt = 2s
-> - v₂ = 0 m/s (reposo)
-> 
-> **Tramo CD (4-6s)**:
-> 
-> - Δx = -10m, Δt = 2s
-> - v₃ = -5 m/s
-> 
-> **Velocidad promedio**: v̄ = 0/6 = 0 m/s **Desplazamiento total**: 0 m (regresa al origen)
-> 
->
-
-> [!example] **Problema 2: Del Gráfico v-t al x-t** 🔄
-> 
-> ### Enunciado:
-> 
-> Dado un gráfico v-t donde un objeto acelera uniformemente desde reposo hasta 20 m/s en 4 segundos, construye el gráfico x-t correspondiente.
-> 
-> ### Solución:
-> 
-> **Datos**:
-> 
-> - v₀ = 0 m/s, vf = 20 m/s, t = 4s
-> - a = (20-0)/4 = 5 m/s²
-> 
-> **Ecuación de posición**: x(t) = ½at² = 2.5t²
-> 
-> **Puntos clave**:
-> 
-> - t = 0s → x = 0m
-> - t = 2s → x = 10m
-> - t = 4s → x = 40m
-> 
-> El gráfico x-t será una parábola.
->
-
-> [!example] **Problema 3: Análisis Completo** 📊
-> 
-> ### Enunciado:
-> 
-> Un objeto tiene movimiento descrito por: x(t) = 2t³ - 6t² + 4t + 1 Construye los gráficos v-t y a-t para t ∈ [0,3]s
-> 
-> ### Solución:
-> 
-> **Velocidad**: v(t) = dx/dt = 6t² - 12t + 4 **Aceleración**: a(t) = dv/dt = 12t - 12
-> 
-> **Puntos críticos**:
-> 
-> - v = 0 cuando: 6t² - 12t + 4 = 0 → t ≈ 0.4s, 1.6s
-> - a = 0 cuando: 12t - 12 = 0 → t = 1s
-
-## 🧮 Técnicas de Memorización
-
-> [!tip] **Mnemotecnia: "PAVA"** 🦆 **P**endiente → **A**celeración (en gráfico v-t) **A**rea → **V**elocidad cambio (en gráfico a-t)  
-> **V**elocidad → pendiente en gráfico **A**-t (posición) **A**rea bajo v-t → desplazamiento (**A**vance)
-
-## ⚠️ Errores Comunes
-
-> [!warning] **Confusiones Frecuentes** ⚠️
-> 
-> 1. **Confundir velocidad con posición** en la interpretación de gráficos
-> 2. **Ignorar el signo** de la pendiente o área
-> 3. **Malinterpretar el área** como distancia en lugar de desplazamiento
-> 4. **No considerar las unidades** al calcular pendientes y áreas
-> 5. **Asumir que línea curva = aceleración** sin analizar la pendiente
-> 
-
-## 🎯 Aplicaciones Prácticas
-
-> [!info] **Ejemplos del Mundo Real** 🌍
-> 
-> ### Transporte:
-> 
-> - Análisis de frenado de vehículos
-> - Optimización de rutas de transporte público
-> - Diseño de montañas rusas
-> 
-> ### Deportes:
-> 
-> - Análisis de rendimiento en atletismo
-> - Estrategias en ciclismo y automovilismo
-> - Biomecánica del movimiento humano
-> 
-> ### Ingeniería:
-> 
-> - Control de sistemas automatizados
-> - Diseño de elevadores
-> - Simulación de movimientos robóticos
-> 
-
-## 📖 Referencias
-
-> [!quote] **Notas Relacionadas**
-> 
-> - [[Cinemática Traslacional]] - Fundamentos teóricos
-> - Ecuaciones de Movimiento - Base matemática
-> - [[Momentum Lineal y Su Conservación#Análisis Vectorial|Análisis Vectorial]] - Para movimiento en 2D y 3D
-> - [[Practica de Velocidad Instantánea]] - Aplicación experimental
-
-## 📚 Notas Recomendadas
-
-> [!note] **Prerrequisitos**
-> 
-> - [[Vectores]] - Manejo de magnitudes vectoriales
-> - [[Unidades y Magnitudes Físicas]] - Sistema de unidades
-> - [[Conocimientos Previos a las Prácticas]] - Conceptos básicos
+> **Se lee así:** el diagrama muestra las relaciones entre los tres gráficos: x-t (pendiente = v), v-t (pendiente = a, área = Δx), a-t (área = Δv).
 
 ---
 
-**Tags:** #cinematica #graficos #movimiento #fisica-mecanica #analisis-grafico #problemas #mru #mruv #derivadas #integrales
+## 📋 Definiciones Formales
+
+### 1️⃣ Gráfico Posición-Tiempo (x-t)
+
+> [!note] 📋 Definición — Gráfico x-t
+>
+> El **gráfico posición-tiempo** representa la posición $x$ en el eje vertical y el tiempo $t$ en el horizontal.
+>
+> - **Pendiente** en un punto = velocidad instantánea $v = \frac{dx}{dt}$
+> - **Pendiente media** entre dos puntos = velocidad promedio $\bar{v} = \frac{\Delta x}{\Delta t}$
+> - **Curvatura** indica aceleración: recta = $a=0$, parábola = $a$ constante
+>
+> **Formas típicas:**
+> - Línea horizontal → Reposo ($v=0, a=0$)
+> - Recta inclinada → MRU ($v$ constante, $a=0$)
+> - Parábola → MRUA ($a$ constante)
+> - Curva compleja → Aceleración variable
+>
+> ![[../../Unidad 0 - Guias y Ejercicios/Diagramas/Problemas_de_Gráficos_(x-t,_v-t,_a-t)_01.svg]]
+>
+> **Se lee así:** el diagrama muestra que la pendiente de la curva x-t en cualquier punto es la velocidad instantánea; una parábola indica aceleración constante.
+
+### 2️⃣ Gráfico Velocidad-Tiempo (v-t)
+
+> [!note] 📋 Definición — Gráfico v-t
+>
+> El **gráfico velocidad-tiempo** representa la velocidad $v$ en el eje vertical y el tiempo $t$ en el horizontal.
+>
+> - **Pendiente** = aceleración $a = \frac{dv}{dt}$
+> - **Área bajo la curva** = desplazamiento $\Delta x = \int v\,dt$
+> - **Área signada**: positiva = avance, negativa = retroceso
+>
+> **Formas típicas:**
+> - Línea horizontal → MRU ($a=0$)
+> - Recta inclinada → MRUA ($a$ constante)
+> - Pendiente positiva → Aceleración
+> - Pendiente negativa → Desaceleración
+>
+> ![[../../Unidad 0 - Guias y Ejercicios/Diagramas/Problemas_de_Gráficos_(x-t,_v-t,_a-t)_01.svg]]
+>
+> **Se lee así:** el diagrama muestra que el área bajo la curva v-t (integral) es el desplazamiento, y la pendiente es la aceleración.
+
+### 3️⃣ Gráfico Aceleración-Tiempo (a-t)
+
+> [!note] 📋 Definición — Gráfico a-t
+>
+> El **gráfico aceleración-tiempo** representa la aceleración $a$ en el eje vertical y el tiempo $t$ en el horizontal.
+>
+> - **Área bajo la curva** = cambio de velocidad $\Delta v = \int a\,dt$
+> - **Valor constante** → Aceleración uniforme
+> - **Línea en $a=0$** → Velocidad constante (MRU)
+>
+> **Formas típicas:**
+> - $a=0$ → Velocidad constante
+> - $a=$ constante $>0$ → Aceleración uniforme
+> - $a=$ constante $<0$ → Desaceleración uniforme
+> - $a$ variable → Movimiento con aceleración variable
+>
+> ![[../../Unidad 0 - Guias y Ejercicios/Diagramas/Problemas_de_Gráficos_(x-t,_v-t,_a-t)_01.svg]]
+>
+> **Se lee así:** el diagrama muestra que el área bajo a-t da el cambio de velocidad; integrando dos veces se obtiene la posición.
+
+---
+
+## 📝 Ejercicios Propuestos
+
+### ✏️ Ejercicio 1 — Análisis de Gráfico x-t
+
+> [!example] 📋 Planteamiento
+>
+> Un corredor se mueve según un gráfico x-t con tres tramos: (0-2s) recta subiendo 10 m, (2-4s) horizontal, (4-6s) recta bajando 10 m. Determinar: a) velocidad en cada tramo, b) velocidad promedio total, c) desplazamiento total.
+>
+> **Datos:** Tramo 1: $\Delta x = 10$ m, $\Delta t = 2$ s; Tramo 2: $\Delta x = 0$, $\Delta t = 2$ s; Tramo 3: $\Delta x = -10$ m, $\Delta t = 2$ s
+>
+> > [!success]- ✅ Solución
+> >
+> > **Paso 1:** Velocidades por pendiente: Tramo 1: $v_1 = 10/2 = 5$ m/s; Tramo 2: $v_2 = 0$ m/s (reposo); Tramo 3: $v_3 = -10/2 = -5$ m/s
+> >
+> > **Paso 2:** Desplazamiento total: $\Delta x_{total} = 10 + 0 - 10 = 0$ m
+> >
+> > **Paso 3:** Velocidad promedio: $\bar{v} = \Delta x_{total} / \Delta t_{total} = 0 / 6 = 0$ m/s
+> >
+> > **Respuesta:** a) 5, 0, -5 m/s; b) 0 m/s; c) 0 m (regresa al origen)
+
+### ✏️ Ejercicio 2 — De v-t a x-t
+
+> [!example] 📋 Planteamiento
+>
+> Dado un gráfico v-t donde un objeto acelera uniformemente desde reposo hasta 20 m/s en 4 s, construir el gráfico x-t correspondiente.
+>
+> **Datos:** $v_0 = 0$, $v_f = 20$ m/s, $t = 4$ s
+>
+> > [!success]- ✅ Solución
+> >
+> > **Paso 1:** Aceleración: $a = (20-0)/4 = 5$ m/s²
+> >
+> > **Paso 2:** Ecuación de posición: $x(t) = \frac{1}{2}at^2 = 2.5t^2$
+> >
+> > **Paso 3:** Puntos clave: $t=0 \to x=0$; $t=2 \to x=10$ m; $t=4 \to x=40$ m
+> >
+> > **Paso 4:** El x-t es una parábola abriéndose hacia arriba
+> >
+> > **Respuesta:** Gráfico x-t parabólico con vértice en origen, pasando por (2,10) y (4,40)
+
+### ✏️ Ejercicio 3 — Análisis Completo con Derivadas
+
+> [!example] 📋 Planteamiento
+>
+> Un objeto tiene movimiento $x(t) = 2t^3 - 6t^2 + 4t + 1$ para $t \in [0,3]$ s. Construir gráficos v-t y a-t, y encontrar puntos críticos.
+>
+> **Datos:** $x(t) = 2t^3 - 6t^2 + 4t + 1$
+>
+> > [!success]- ✅ Solución
+> >
+> > **Paso 1:** Velocidad: $v(t) = dx/dt = 6t^2 - 12t + 4$
+> >
+> > **Paso 2:** Aceleración: $a(t) = dv/dt = 12t - 12$
+> >
+> > **Paso 3:** $v=0$ en $6t^2-12t+4=0 \Rightarrow t \approx 0.4$ s y $t \approx 1.6$ s (cambios de sentido)
+> >
+> > **Paso 4:** $a=0$ en $12t-12=0 \Rightarrow t=1$ s (punto de inflexión en x-t)
+> >
+> > **Respuesta:** v-t parabólica, a-t recta; cambios de sentido en $t\approx0.4, 1.6$ s
+
+### ✏️ Ejercicio 4 — Frenado con Áreas
+
+> [!example] 📋 Planteamiento
+>
+> Un auto frena con desaceleración constante desde 25 m/s hasta 0 en 5 s. Calcular la distancia de frenado usando el área del gráfico v-t.
+>
+> **Datos:** $v_0 = 25$ m/s, $v_f = 0$, $t = 5$ s
+>
+> > [!success]- ✅ Solución
+> >
+> > **Paso 1:** El v-t es un triángulo: base = 5 s, altura = 25 m/s
+> >
+> > **Paso 2:** Área (desplazamiento) = $\frac{1}{2} \times 5 \times 25 = 62.5$ m
+> >
+> > **Paso 3:** Verificación: $a = -5$ m/s², $x = v_0t + \frac{1}{2}at^2 = 125 - 62.5 = 62.5$ m
+> >
+> > **Respuesta:** Distancia de frenado = 62.5 m
+
+---
+
+## 🎯 Metas de Aprendizaje
+
+> [!note] 📋 Nivel Básico
+>
+> - [ ] Identifico MRU, MRUA y reposo en gráficos x-t, v-t, a-t.
+> - [ ] Calculo velocidad como pendiente del x-t y aceleración como pendiente del v-t.
+> - [ ] Calculo desplazamiento como área bajo v-t.
+
+> [!note] 📋 Nivel Intermedio
+>
+> - [ ] Convierto entre los tres tipos de gráficos (x-t ↔ v-t ↔ a-t).
+> - [ ] Resuelvo problemas combinando pendientes y áreas.
+> - [ ] Analizo cambios de sentido y puntos de inflexión.
+
+> [!note] 📋 Nivel Avanzado
+>
+> - [ ] Derivo e integro funciones de movimiento para construir gráficos.
+> - [ ] Analizo movimiento con aceleración variable usando cálculo.
+
+---
+
+## 📚 Referencias
+
+> [!quote] 📖 Fuentes Consultadas
+>
+> - J. Serway, R. Jewett, *Física para Ciencias e Ingeniería*, cap. 2 «Movimiento en una dimensión».
+> - Apuntes del curso FISG1001 «Física Mecánica», ESPOL.
+> - Diagramas de la materia (`Unidad 0 - Guias y Ejercicios/Diagramas/`).
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fisica-u1
+
+> [!note] 🧠 Repasa con el plugin Spaced Repetition
+>
+> - ¿Qué representa la pendiente del gráfico x-t?::La velocidad instantánea $v = dx/dt$.
+> - ¿Qué representa el área bajo el gráfico v-t?::El desplazamiento $\Delta x = \int v\,dt$.
+> - ¿Qué representa la pendiente del gráfico v-t?::La aceleración $a = dv/dt$.
+> - ¿Qué representa el área bajo el gráfico a-t?::El cambio de velocidad $\Delta v = \int a\,dt$.
+> - ¿Cómo es el x-t en MRU?::Recta inclinada (velocidad constante, pendiente constante).
+
+---
+
+## 🔗 Conexiones
+
+> [!quote] 🔗 Notas Relacionadas
+>
+> - [[Cinemática Traslacional]] — ecuaciones fundamentales.
+> - [[Problemas de Tiempo-Distancia]] — aplicación práctica de áreas.
+> - [[Practica de Velocidad Instantánea]] - medición experimental.
+
+---
+
+## 🔗 Seguir estudiando
+
+> [!info] 📚 Seguir estudiando
+>
+> - [[Cinemática Rotacional]] — gráficos angulares θ-t, ω-t, α-t.
+> - [[Unidad 0 - Guias y Ejercicios/Diagramas/Problemas_de_Gráficos_(x-t,_v-t,_a-t)_01.svg]] — diagrama de relaciones entre gráficos para repasar.
+> - Repaso: vuelve a las definiciones formales antes de los ejercicios.
+
+---
+
+**Tags:** #FISG1001 #unidad1 #cinematica #graficos #mru #mrua
