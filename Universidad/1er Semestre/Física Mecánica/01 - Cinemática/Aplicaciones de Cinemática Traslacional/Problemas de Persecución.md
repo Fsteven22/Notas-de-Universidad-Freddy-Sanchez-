@@ -1,356 +1,205 @@
 ---
 dg-publish: true
+tags: [FISG1001, unidad1, cinematica, persecucion, alcance]
 ---
 
-# Problemas de Persecución
+# 🏃 Problemas de Persecución
 
->[!quote] _"En la persecución, no importa qué tan lento vayas, siempre que no te detengas y seas más rápido que tu objetivo"_ - Física del alcance
+## 🎯 Introducción
+
+> [!info] 💡 ¿Por Qué los Problemas de Persecución Son Fundamentales?
+>
+> La persecución es una aplicación práctica de la cinemática donde un móvil debe alcanzar a otro que tiene ventaja inicial. Se encuentra en situaciones cotidianas (policía persiguiendo un vehículo, un corredor alcanzando a otro) y en aplicaciones críticas (misiles interceptores, rescates, operaciones militares). Esta enseña a establecer ecuaciones de posición para dos móviles y encontrar el momento y lugar exactos del alcance.
+>
+> ![[../../Unidad 0 - Guias y Ejercicios/Diagramas/Problemas_de_Persecución_01.svg]]
+>
+> **Se lee así:** el diagrama muestra que el perseguidor parte con desventaja inicial y debe alcanzar al objetivo cuando sus posiciones sean iguales: $x_1(t) = x_2(t)$.
 
 ---
 
-## 📋 Definición y Características
+## 📋 Definiciones Formales
 
-> [!info] 🎯 **¿Qué son los Problemas de Persecución?** Son situaciones cinemáticas donde un **móvil perseguidor** busca **alcanzar** a otro **móvil objetivo** que tiene una **ventaja inicial** en posición, tiempo, o ambos. El perseguidor debe tener mayor velocidad para lograr el alcance.
-> 
-> **🔑 Condiciones fundamentales:**
-> 
-> - **Ventaja inicial:** El objetivo tiene head start
+### 1️⃣ Problemas de Persecución
+
+> [!note] 📋 Definición — Problemas de Persecución
+>
+> Son situaciones cinemáticas donde un **móvil perseguidor** busca **alcanzar** a otro **móvil objetivo** que tiene una **ventaja inicial** en posición, tiempo, o ambos. El perseguidor debe tener mayor velocidad que el objetivo para lograr el alcance.
+>
+> **Condiciones fundamentales:**
+> - **Ventaja inicial:** el objetivo parte adelantado ($x_{02} > x_{01}$)
 > - **Velocidad superior:** $v_{perseguidor} > v_{objetivo}$
 > - **Momento de alcance:** $x_{perseguidor}(t) = x_{objetivo}(t)$
-
----
-
-## 🏃‍♂️ Tipos de Problemas de Persecución
-
-> [!tip] 🚗 **Persecución Clásica (Velocidades Constantes)** **Situación:** Ambos móviles mantienen velocidades constantes durante toda la persecución
-> 
-> ![[Diagramas/Problemas_de_Persecución_01.svg]]
-> 
-> **Ejemplos típicos:**
-> 
-> - 👮‍♂️ Policía persiguiendo criminal
-> - 🐆 Depredador cazando presa
-> - 🚗 Auto rápido alcanzando auto lento
-> - 🏃‍♂️ Corredor alcanzando a otro en pista
 >
-
-> [!warning] 🚀 **Persecución con Aceleración** **Situación:** El perseguidor acelera desde reposo o velocidad inicial menor
-> 
-> ![[Diagramas/Problemas_de_Persecución_02.svg]]
-> 
-> **Ejemplos típicos:**
-> 
-> - 🏎️ Auto deportivo alcanzando desde semáforo
-> - ✈️ Caza interceptando bombardero
-> - 🚂 Tren expreso alcanzando tren local
-> - 🚴‍♂️ Ciclista acelerando para alcanzar pelotón
+> ![[../../Unidad 0 - Guias y Ejercicios/Diagramas/Problemas_de_Persecución_01.svg]]
 >
+> **Se lee así:** el diagrama muestra al objetivo con ventaja inicial y al perseguidor cerrando la brecha hasta que sus posiciones coinciden.
 
-> [!note] ⏰ **Persecución con Retardo Temporal** **Situación:** El perseguidor sale después que el objetivo
-> 
-> **Casos típicos:**
-> 
-> - 🚔 Policía saliendo en persecución tras recibir alerta
-> - 🏃‍♂️ Atleta saliendo tarde en una carrera
-> - 🚁 Helicóptero de rescate siguiendo embarcación
-> 
-> **Característica:** Combina ventaja espacial y temporal
+### 2️⃣ Metodología de Resolución
+
+> [!note] 📋 Definición — Metodología de Resolución
 >
-> [!abstract] 🎯 **Persecución Interceptiva** **Situación:** El perseguidor toma una ruta directa hacia donde estará el objetivo
-> 
-> **Aplicaciones:**
-> 
-> - 🚀 Misiles interceptores
-> - ⚽ Portero anticipando trayectoria del balón
-> - 🐕 Perro corriendo hacia donde llegará la pelota
+> El método sistemático para resolver problemas de persecución consiste en: (1) analizar las condiciones iniciales de ambos móviles, (2) establecer las ecuaciones de movimiento $x(t) = x_0 + v_0t + \frac{1}{2}at^2$, (3) aplicar la condición de alcance $x_1(t) = x_2(t)$, (4) resolver para el tiempo, y (5) calcular la posición de alcance.
 >
-
-> [!note] 🚌 **Problemas de Alcance (Caso Especial)** **Situación:** Similar a persecución, pero el móvil más rápido **sale después** que el más lento desde el **mismo punto**
-> 
-> ![[Diagramas/Problemas_de_Persecución_03.svg]]
-> 
-> **Diferencia clave con persecución:**
-> 
-> - **Persecución:** Ventaja **espacial** inicial
-> - **Alcance:** Ventaja **temporal** inicial
-> 
-> **Ejemplos típicos:**
-> 
-> - 🚌 Bus sale de estación, auto lo alcanza después
-> - 🚂 Tren local seguido por tren expreso
-> - 🚴‍♂️ Ciclista alcanzado por motociclista
-> 
-> **Fórmula específica para alcance:** $T = \frac{v_2 \cdot \tau}{v_2 - v_1}$
-> 
-> donde $\tau$ = retardo temporal del móvil rápido
-
----
-
-## 📐 Metodología de Resolución
-
-> [!example] 🛠️ **Pasos para Resolver Problemas de Persecución**
-> 
-> ### Paso 1: Analizar las Condiciones Iniciales
-> 
-> - **Posición inicial** de cada móvil: $x_{01}$, $x_{02}$
-> - **Velocidad inicial** de cada móvil: $v_{01}$, $v_{02}$
-> - **Aceleración** (si la hay): $a_1$, $a_2$
-> - **Retardo temporal** (si existe): $\Delta t$
-> 
-> ### Paso 2: Establecer las Ecuaciones de Movimiento
-> 
-> **Para el objetivo:** $$x_2(t) = x_{02} + v_{02}t + \frac{1}{2}a_2 t^2$$
-> 
-> **Para el perseguidor:** $$x_1(t) = x_{01} + v_{01}t + \frac{1}{2}a_1 t^2$$
-> 
-> ### Paso 3: Aplicar la Condición de Alcance
-> 
-> $$x_1(t_{alcance}) = x_2(t_{alcance})$$
-> 
-> ### Paso 4: Resolver para el Tiempo de Alcance
-> 
-> - Si es lineal: despejar directamente
-> - Si es cuadrática: usar fórmula cuadrática
-> - Verificar que $t > 0$ y sea físicamente posible
-> 
-> ### Paso 5: Calcular Distancias y Verificaciones
-> 
-> - Posición donde ocurre el alcance
-> - Distancia total recorrida por cada móvil
-> - Verificar que $v_{perseguidor} > v_{objetivo}$ en el momento crítico
-
----
-
-## 🧮 Casos Específicos y Fórmulas
-
-> [!abstract] 📊 **Tabla de Fórmulas para Casos Comunes**
-> 
-> |Tipo de Persecución|Condiciones|Tiempo de Alcance|Posición de Alcance|
-> |---|---|---|---|
-> |**Clásica Simple**|$v_1 > v_2$ constantes<br/>$x_1(0) = 0, x_2(0) = d$|$t = \frac{d}{v_1 - v_2}$|$x = \frac{v_1 \cdot d}{v_1 - v_2}$|
-> |**Con Retardo**|Perseguidor sale $\tau$ después|$t = \frac{d + v_2\tau}{v_1 - v_2}$|$x = v_1 \left(\frac{d + v_2\tau}{v_1 - v_2}\right)$|
-> |**Aceleración Uniforme**|$v_1(0) < v_2, a_1 > 0, a_2 = 0$|Ecuación cuadrática|Sustituir $t$ en ecuaciones|
-> |**Ambos Aceleran**|$a_1 > a_2$|$\frac{1}{2}(a_1-a_2)t^2 + (v_1-v_2)t - d = 0$|Compleja|
-
----
-
-## 💡 Análisis de Viabilidad
-
-> [!warning] 🚫 **¿Cuándo NO es Posible la Persecución?**
-> 
-> ### Condición de Imposibilidad
-> 
-> Si $v_{perseguidor} \leq v_{objetivo}$ de manera permanente, la persecución **nunca** se completará.
-> 
-> ### Casos Críticos
-> 
-> 1. **Velocidades iguales:** La distancia permanece constante
-> 2. **Objetivo más rápido:** La distancia aumenta indefinidamente
-> 3. **Aceleración insuficiente:** El perseguidor nunca supera al objetivo
-> 
-> ### Análisis Matemático
-> 
-> Para persecución con aceleración, verificar que el discriminante sea positivo: $$\Delta = b^2 - 4ac \geq 0$$
-> 
-> donde $at^2 + bt + c = 0$ es la ecuación de alcance.
-
----
-
-## 💡 Ejemplos Resueltos
-
-> [!example] 🚔 **Ejemplo 1: Persecución Policial Clásica** **Problema:** Un ladrón escapa en auto a 60 km/h. Después de 10 minutos, la policía sale en persecución a 90 km/h. ¿Cuánto tiempo perseguirá la policía al ladrón y a qué distancia del punto de partida ocurrirá el alcance?
-> 
-> **Solución:**
-> 
-> **Datos:**
-> 
-> - Velocidad del ladrón: $v_2 = 60$ km/h
-> - Velocidad de la policía: $v_1 = 90$ km/h
-> - Retardo policial: $\tau = 10$ min $= \frac{1}{6}$ h
-> 
-> **Ventaja inicial del ladrón:** $$d = v_2 \cdot \tau = 60 \times \frac{1}{6} = 10 \text{ km}$$
-> 
-> **Ecuaciones de posición (desde que sale la policía):**
-> 
-> - Ladrón: $x_2(t) = 10 + 60t$
-> - Policía: $x_1(t) = 90t$
-> 
-> **Condición de alcance:** $$90t = 10 + 60t$$ $$30t = 10$$ $$t = \frac{1}{3} \text{ h} = 20 \text{ minutos}$$
-> 
-> **Posición de alcance:** $$x = 90 \times \frac{1}{3} = 30 \text{ km}$$
-> 
-> **Verificación:**
-> 
-> - Ladrón: $x_2 = 10 + 60 \times \frac{1}{3} = 10 + 20 = 30$ km ✓
-> 
-> **Respuesta:** La policía perseguirá durante 20 minutos y alcanzará al ladrón a 30 km del punto de partida policial.
+> ![[../../Unidad 0 - Guias y Ejercicios/Diagramas/Problemas_de_Persecución_02.svg]]
 >
+> **Se lee así:** el diagrama muestra el flujo lógico desde las condiciones iniciales hasta la verificación del resultado final.
 
-> [!example] 🏎️ **Ejemplo 2: Persecución con Aceleración** **Problema:** Un auto deportivo (inicialmente en reposo) persigue a un auto que pasa por su lado a 20 m/s constante. El deportivo acelera a 4 m/s². ¿Cuándo y dónde alcanzará al auto en movimiento?
-> 
-> **Solución:**
-> 
-> **Datos:**
-> 
-> - Auto objetivo: $v_2 = 20$ m/s, $a_2 = 0$, $x_2(0) = 0$
-> - Auto deportivo: $v_1(0) = 0$, $a_1 = 4$ m/s², $x_1(0) = 0$
-> 
-> **Ecuaciones de posición:**
-> 
-> - Auto objetivo: $x_2(t) = 20t$
-> - Auto deportivo: $x_1(t) = \frac{1}{2}(4)t^2 = 2t^2$
-> 
-> **Condición de alcance:** $$2t^2 = 20t$$ $$2t^2 - 20t = 0$$ $$2t(t - 10) = 0$$
-> 
-> **Soluciones:**
-> 
-> - $t = 0$ (encuentro inicial, no es la persecución)
-> - $t = 10$ s (momento del alcance)
-> 
-> **Posición de alcance:** $$x = 20 \times 10 = 200 \text{ m}$$
-> 
-> **Verificación deportivo:** $$x_1 = 2 \times 10^2 = 200 \text{ m}$$ ✓
-> 
-> **Velocidad del deportivo en el alcance:** $$v_1 = a_1 t = 4 \times 10 = 40 \text{ m/s}$$
-> 
-> **Respuesta:** El auto deportivo alcanzará al objetivo a los 10 segundos, a 200 m del punto de partida. En ese momento, el deportivo viajará a 40 m/s.
+### 3️⃣ Análisis de Viabilidad
+
+> [!note] 📋 Definición — Análisis de Viabilidad
 >
-
-> [!example] 🚌 **Ejemplo 3: Problema de Alcance** **Problema:** Un bus sale de la estación a 60 km/h. 10 minutos después sale un auto a 90 km/h desde la misma estación. ¿Cuándo alcanzará el auto al bus y a qué distancia de la estación?
-> 
-> **Solución:**
-> 
-> **Datos:**
-> 
-> - Bus: $v_1 = 60$ km/h, sale en $t = 0$
-> - Auto: $v_2 = 90$ km/h, sale en $t = \tau = \frac{10}{60} = \frac{1}{6}$ h
-> 
-> **Ecuaciones de posición:**
-> 
-> - Bus: $x_1(t) = 60t$
-> - Auto: $x_2(t) = 90(t - \frac{1}{6})$ para $t \geq \frac{1}{6}$
-> 
-> **Tiempo de alcance:** $T = \frac{v_2 \cdot \tau}{v_2 - v_1} = \frac{90 \times \frac{1}{6}}{90 - 60} = \frac{15}{30} = 0.5 \text{ h} = 30 \text{ min}$
-> 
-> **Posición de alcance:** $x = v_1 \cdot T = 60 \times 0.5 = 30 \text{ km}$
-> 
-> **Verificación con el auto:** $x_2 = 90 \times (0.5 - \frac{1}{6}) = 90 \times \frac{1}{3} = 30 \text{ km}$ ✓
-> 
-> **Respuesta:** El auto alcanzará al bus a los 30 minutos (desde que salió el bus) y a 30 km de la estación.
-
----
-
-## 📊 Análisis Gráfico
-
-> [!note] 📈 **Gráficos Posición vs Tiempo**
-> 
-> ![[Diagramas/Problemas_de_Persecución_04.svg]]
-> 
-> **🎯 Puntos clave en el gráfico:**
-> 
-> - **Pendiente mayor** = velocidad mayor
-> - **Línea recta** = velocidad constante
-> - **Parábola** = aceleración constante
-> - **Punto de intersección** = momento y lugar del alcance
-
----
-
-## 🧠 Técnica Mnemotécnica: "PERSIGO"
-
-> [!tip] 🎯 **Método PERSIGO para Problemas de Persecución**
-> 
-> **P** - **P**osiciones iniciales (ventaja del objetivo) **E** - **E**cuaciones de movimiento para ambos móviles **R** - **R**equisito fundamental: $v_{perseguidor} > v_{objetivo}$ **S** - **S**ustituir en condición de alcance: $x_1(t) = x_2(t)$ **I** - **I**gualar y resolver para tiempo **G** - **G**ráficar para visualizar (opcional pero útil) **O** - **O**btener posición final y verificar
-> 
-> **🔄 Regla nemotécnica:** _"Perseguir Exige Rapidez, Siempre Ir Ganando Oportunamente"_
-
----
-
-## 🎪 Variantes y Casos Especiales
-
-> [!abstract] 🔄 **Persecución Circular** **Situación:** Móviles en pista circular, el perseguidor debe dar una vuelta completa de ventaja
-> 
-> **Consideraciones especiales:**
-> 
-> - Distancia a recorrer = ventaja inicial + circunferencia
-> - Velocidad relativa constante en pista cerrada
-> - Múltiples alcances posibles (cada vuelta)
+> Una persecución es físicamente posible solo si el perseguidor puede superar al objetivo. Si $v_{perseguidor} \leq v_{objetivo}$ de manera permanente, el alcance **nunca** ocurrirá. Para casos con aceleración, se debe verificar que el discriminante de la ecuación cuadrática sea positivo ($\Delta \geq 0$).
 >
-
-> [!note] 🎯 **Persecución Interceptiva** **Situación:** El perseguidor se dirige hacia donde estará el objetivo, no donde está
-> 
-> **Método:**
-> 
-> 1. Predecir posición futura del objetivo
-> 2. Calcular tiempo de encuentro basado en distancias
-> 3. Resolver sistema de ecuaciones simultáneas
-> 
-> **Ejemplo:** Portero atajando penal, misil interceptor
+> ![[../../Unidad 0 - Guias y Ejercicios/Diagramas/Problemas_de_Persecución_03.svg]]
 >
-
-> [!warning] ⚡ **Persecución con Cambio de Velocidad** **Situación:** Las velocidades cambian durante la persecución
-> 
-> **Análisis por tramos:**
-> 
-> - Dividir en fases con velocidades constantes
-> - Aplicar continuidad en posición y tiempo
-> - Sumar efectos acumulativos
+> **Se lee así:** el diagrama muestra que si la velocidad del perseguidor es menor o igual, la persecución es imposible; solo con velocidad superior existe un punto de alcance.
 
 ---
 
-## ⚠️ Errores Comunes y Consejos
+## 📝 Ejercicios Propuestos
 
-> [!warning] 🚫 **Errores Frecuentes**
-> 
-> ### ❌ Error 1: No Considerar la Ventaja Inicial
-> 
-> **Problema:** Asumir que ambos móviles parten del mismo punto **Solución:** Siempre identificar y cuantificar la ventaja inicial
-> 
-> ### ❌ Error 2: Confundir Tiempo Total con Tiempo de Persecución
-> 
-> **Problema:** No distinguir entre tiempo desde que sale el objetivo vs desde que sale el perseguidor **Solución:** Definir claramente el $t = 0$ de referencia
-> 
-> ### ❌ Error 3: No Verificar Viabilidad
-> 
-> **Problema:** No comprobar si la persecución es físicamente posible **Solución:** Verificar que $v_{perseguidor} > v_{objetivo}$ eventualmente
-> 
-> ### ❌ Error 4: Malinterpretar el Momento de "Velocidades Iguales"
-> 
-> **Problema:** Confundir el momento de igual velocidad con el de alcance **Solución:** El alcance ocurre cuando las **posiciones** son iguales, no las velocidades
+### ✏️ Ejercicio 1 — Persecución Policial Clásica
+
+> [!example] 📋 Planteamiento
+>
+> Un ladrón escapa en auto a 60 km/h. Después de 10 minutos, la policía sale en persecución a 90 km/h. ¿Cuánto tiempo perseguirá la policía y a qué distancia del punto de partida ocurrirá el alcance?
+>
+> **Datos:** $v_{ladrón} = 60$ km/h, $v_{policía} = 90$ km/h, retardo $\tau = 10$ min $= 1/6$ h
+>
+> > [!success]- ✅ Solución
+> >
+> > **Paso 1:** Ventaja inicial del ladrón: $d = 60 \times (1/6) = 10$ km
+> >
+> > **Paso 2:** Ecuaciones (desde que sale la policía): Ladrón $x_2 = 10 + 60t$, Policía $x_1 = 90t$
+> >
+> > **Paso 3:** Condición de alcance: $90t = 10 + 60t \Rightarrow 30t = 10 \Rightarrow t = 1/3$ h $= 20$ min
+> >
+> > **Paso 4:** Posición: $x = 90 \times (1/3) = 30$ km
+> >
+> > **Respuesta:** 20 minutos de persecución, alcance a 30 km del punto de partida policial
+
+### ✏️ Ejercicio 2 — Persecución con Aceleración
+
+> [!example] 📋 Planteamiento
+>
+> Un auto deportivo (en reposo) persigue a un auto que pasa a su lado a 20 m/s constante. El deportivo acelera a 4 m/s². ¿Cuándo y dónde alcanzará al auto en movimiento?
+>
+> **Datos:** Objetivo: $v = 20$ m/s, $x_0 = 0$; Deportivo: $v_0 = 0$, $a = 4$ m/s², $x_0 = 0$
+>
+> > [!success]- ✅ Solución
+> >
+> > **Paso 1:** Ecuaciones: Objetivo $x_2 = 20t$, Deportivo $x_1 = \frac{1}{2}(4)t^2 = 2t^2$
+> >
+> > **Paso 2:** Condición de alcance: $2t^2 = 20t \Rightarrow 2t(t - 10) = 0$
+> >
+> > **Paso 3:** Soluciones: $t = 0$ (inicio) y $t = 10$ s (alcance)
+> >
+> > **Paso 4:** Posición: $x = 20 \times 10 = 200$ m
+> >
+> > **Respuesta:** 10 segundos, a 200 m del punto de partida. El deportivo viaja a 40 m/s en el alcance
+
+### ✏️ Ejercicio 3 — Problema de Alcance con Retardo
+
+> [!example] 📋 Planteamiento
+>
+> Un bus sale de la estación a 60 km/h. Diez minutos después sale un auto a 90 km/h desde la misma estación. ¿Cuándo alcanzará el auto al bus y a qué distancia de la estación?
+>
+> **Datos:** Bus: $v_1 = 60$ km/h, sale en $t = 0$; Auto: $v_2 = 90$ km/h, sale en $\tau = 1/6$ h
+>
+> > [!success]- ✅ Solución
+> >
+> > **Paso 1:** Fórmula de alcance con retardo: $T = \frac{v_2 \cdot \tau}{v_2 - v_1} = \frac{90 \times (1/6)}{90 - 60} = \frac{15}{30} = 0.5$ h $= 30$ min
+> >
+> > **Paso 2:** Posición desde la estación: $x = v_1 \cdot T = 60 \times 0.5 = 30$ km
+> >
+> > **Paso 3:** Verificación con auto: $x_2 = 90 \times (0.5 - 1/6) = 90 \times (1/3) = 30$ km ✓
+> >
+> > **Respuesta:** 30 minutos (desde que salió el bus), a 30 km de la estación
+
+### ✏️ Ejercicio 4 — Persecución Circular
+
+> [!example] 📋 Planteamiento
+>
+> En una pista circular de 400 m, un corredor más rápido (8 m/s) persigue a uno más lento (6 m/s) que tiene 100 m de ventaja inicial. ¿Cuánto tarda el rápido en alcanzar al lento por primera vez?
+>
+> **Datos:** $v_{rápido} = 8$ m/s, $v_{lento} = 6$ m/s, ventaja $d = 100$ m, pista circular (no afecta al primer alcance)
+>
+> > [!success]- ✅ Solución
+> >
+> > **Paso 1:** Velocidad relativa: $v_{rel} = 8 - 6 = 2$ m/s
+> >
+> > **Paso 2:** Tiempo de alcance: $t = d / v_{rel} = 100 / 2 = 50$ s
+> >
+> > **Paso 3:** Posición: $x = 8 \times 50 = 400$ m (una vuelta completa)
+> >
+> > **Respuesta:** 50 segundos, el rápido alcanza al lento tras dar una vuelta completa
 
 ---
 
-## 🔬 Aplicaciones en el Mundo Real
+## 🎯 Metas de Aprendizaje
 
-> [!abstract] 🌍 **Aplicaciones Prácticas**
-> 
-> ### 🛡️ Militar y Defensa
-> 
-> - **Interceptores:** Misiles anti-misil
-> - **Persecución aérea:** Cazas interceptando bombarderos
-> - **Naval:** Destructores persiguiendo submarinos
-> 
-> ### 🏃‍♂️ Deportes
-> 
-> - **Atletismo:** Corredores alcanzando en pista
-> - **Ciclismo:** Pelotón persiguiendo escapados
-> - **Automovilismo:** Adelantamientos en circuitos
-> 
-> ### 👮‍♂️ Seguridad Pública
-> 
-> - **Persecuciones policiales:** Cálculo de tiempos de alcance
-> - **Rescates:** Equipos de emergencia
-> - **Vigilancia:** Seguimiento de objetivos
+> [!note] 📋 Nivel Básico
+>
+> - [ ] Defino persecución y explico la condición de alcance $x_1(t) = x_2(t)$.
+> - [ ] Distinguo persecución (ventaja espacial) de alcance (ventaja temporal).
+> - [ ] Identifico cuándo una persecución es imposible ($v_{perseguidor} \leq v_{objetivo}$).
+
+> [!note] 📋 Nivel Intermedio
+>
+> - [ ] Resuelvo persecuciones con velocidades constantes y retardo temporal.
+> - [ ] Aplico la fórmula cuadrática para persecuciones con aceleración.
+> - [ ] Calculo tiempo y posición de alcance en problemas clásicos.
+
+> [!note] 📋 Nivel Avanzado
+>
+> - [ ] Resuelvo persecuciones circulares y interceptivas.
+> - [ ] Analizo casos donde ambos móviles aceleran con aceleraciones diferentes.
 
 ---
 
-## 🔗 Referencias
+## 📚 Referencias
 
-> [!quote] 📚 **Notas Relacionadas**
-> 
-> - [[Problemas de Encuentro]] - Casos donde no hay ventaja inicial
-> - [[Cinemática Traslacional]] - Ecuaciones fundamentales
-> - [[Cinemática Traslacional#📈 Tipos de Movimiento Traslacional]] - Para casos con aceleración
-> - Análisis Gráfico del Movimiento - Representación visual
+> [!quote] 📖 Fuentes Consultadas
+>
+> - J. Serway, R. Jewett, *Física para Ciencias e Ingeniería*, cap. 2 «Movimiento en una dimensión».
+> - Apuntes del curso FISG1001 «Física Mecánica», ESPOL.
+> - Diagramas de la materia (`Unidad 0 - Guias y Ejercicios/Diagramas/`).
 
 ---
-#persecución #alcance #cinemática #movimiento-relativo #velocidad-superior #interceptación #análisis-temporal
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fisica-u1
+
+> [!note] 🧠 Repasa con el plugin Spaced Repetition
+>
+> - ¿Qué es una persecución?::Un móvil persigue a otro con ventaja inicial; se resuelve igualando posiciones: $x_1(t) = x_2(t)$.
+> - ¿Cuál es la condición de imposibilidad?::Si $v_{perseguidor} \leq v_{objetivo}$ permanentemente, nunca hay alcance.
+> - ¿Cuál es la diferencia entre persecución y alcance?::Persecución: ventaja espacial inicial; alcance: ventaja temporal (sale después).
+> - ¿Cómo se resuelve persecución con aceleración?::Igualando ecuaciones cuadráticas y verificando que el discriminante sea $\geq 0$.
+> - ¿Cuál es la fórmula de alcance con retardo $\tau$?::$t = \frac{d + v_2\tau}{v_1 - v_2}$ (desde que sale el perseguidor).
+
+---
+
+## 🔗 Conexiones
+
+> [!quote] 🔗 Notas Relacionadas
+>
+> - [[Cinemática Traslacional]] — ecuaciones fundamentales de movimiento.
+> - [[Problemas de Encuentro]] — casos sin ventaja inicial, móviles que se acercan.
+> - [[Problemas de Tiempo-Distancia]] — viajes por tramos y velocidad media.
+
+---
+
+## 🔗 Seguir estudiando
+
+> [!info] 📚 Seguir estudiando
+>
+> - [[Problemas de Encuentro]] — dos móviles que se acercan desde extremos opuestos.
+> - [[Problemas de Gráficos (x-t, v-t, a-t)]] — análisis gráfico del movimiento.
+> - [[Unidad 0 - Guias y Ejercicios/Diagramas/Problemas_de_Persecución_04.svg]] — gráfico x-t de persecución para repasar visualmente.
+> - Repaso: vuelve a las definiciones formales antes de los ejercicios.
+
+---
+
+**Tags:** #FISG1001 #unidad1 #cinematica #persecucion #alcance
