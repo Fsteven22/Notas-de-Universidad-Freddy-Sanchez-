@@ -60,7 +60,7 @@ tags: [CCPG1042, unidad1, software, diseno, diseno-software]
 > | **Instrucciones** | Programas que se ejecutan | Clases Java del sistema |
 > | **Datos** | Estructuras que manipulan | Modelos, archivos, BD |
 > | **Documentación** | Describe operación y uso | Diagramas UML + README |
->
+
 > [!info] 📖 El deck de cátedra: qué es diseño de software (01b, pp. 4-13)
 > *"Diseño de software es un proceso que define la arquitectura, co…"* — el deck abre así y de ahí sale el **modelo general de proceso de diseño** que aparece en la p. 5.
 >
@@ -120,7 +120,7 @@ tags: [CCPG1042, unidad1, software, diseno, diseno-software]
 > | **Desgaste con el uso** | Se **desgasta físicamente** (fricción, fatiga de materiales) | **No se desgasta** — una función que funcionaba hace 5 años funciona igual hoy si nadie la tocó |
 > | **Deterioro** | Sigue una curva de fallas conocida ("curva de bañera": fallas tempranas por defectos de fábrica, vida útil estable, fallas por desgaste al final) | **Se deteriora por los cambios**: cada modificación mal planeada introduce nuevos defectos y aumenta la complejidad — a esto se le llama *entropía del software* |
 > | **Reparación** | Reemplazar la pieza dañada restaura el sistema | "Reparar" un defecto a veces introduce otro — el software no tiene piezas físicas intercambiables, solo lógica interconectada |
->
+
 > [!tip] 🎯 Caso límite: la "curva de bañera" del software
 >
 > En hardware, la tasa de fallas grafica una curva en forma de "U" o bañera: alta al inicio (defectos de fabricación), baja y estable en medio (vida útil), alta al final (desgaste). El software **no sigue esta curva** — idealmente, su tasa de fallas debería mantenerse baja y constante si nadie lo toca. En la práctica, cada vez que se modifica (un parche, una nueva función) la tasa de fallas **sube temporalmente** antes de volver a estabilizarse, y con cada cambio mal diseñado, el nivel base de fallas tiende a subir un poco más que la vez anterior. Esa acumulación progresiva de deterioro por cambios sin control es exactamente lo que el diseño cuidadoso busca frenar.
@@ -157,7 +157,7 @@ tags: [CCPG1042, unidad1, software, diseno, diseno-software]
 > 4. **Validación** (¿cumple?) → pruebas unitarias + proyecto final.
 >
 > **Regla de oro:** si no puedes dibujarlo en UML, aún no lo entiendes lo suficiente para codificarlo.
->
+
 > [!warning] ⚠️ Por Qué Diseñar Temprano Sale Más Barato
 >
 > Existe un principio ampliamente documentado en ingeniería de software (curva de costo de Boehm): **el costo de corregir un defecto crece exponencialmente** mientras más tarde se detecta en el ciclo de vida del proyecto.
@@ -170,7 +170,7 @@ tags: [CCPG1042, unidad1, software, diseno, diseno-software]
 > | Después de entregado al cliente | 100x o más |
 >
 > Un error de arquitectura detectado en un diagrama cuesta una conversación de 10 minutos; el mismo error detectado en producción puede costar semanas de reescritura.
->
+
 > [!note] 📋 Las Cuatro Vistas del Diseño de Software
 >
 > El diseño de software no es una sola actividad — Pressman lo descompone en cuatro niveles, que se profundizarán en unidades posteriores de este curso:
@@ -243,7 +243,7 @@ tags: [CCPG1042, unidad1, software, diseno, diseno-software]
 >
 > - 30 min de modelo (diagrama de clases borrador) antes de cada módulo nuevo.
 > - Si el diagrama tiene más de 7 clases sin agrupar, falta arquitectura (ver nota 02 y Unidad 2).
->
+
 > [!danger] ❌ Error 2: Confundir "Documentar" con "Diseñar" (viola **diseño como herramienta previa**)
 >
 > **Síntomas:** se hace el diagrama UML *después* de terminar el código, solo para "cumplir con la entrega" — el diagrama no refleja decisiones reales, solo describe lo que ya se hizo por accidente.
@@ -251,7 +251,7 @@ tags: [CCPG1042, unidad1, software, diseno, diseno-software]
 > - ❌ **EL ERROR ESTÁ AQUÍ:** el UML nace del código, no de decisiones — ningún diagrama influyó en nada.
 >
 > **Solución:** el diagrama debe preceder al código y ser una herramienta de pensamiento, no un formalismo posterior. Si cambia el código, el diagrama también debe actualizarse — ambos documentan la misma verdad.
->
+
 > [!danger] ❌ Error 3: Sobre-diseñar un Proyecto Pequeño (viola **proporcionalidad del diseño**)
 >
 > **Síntomas:** se invierten días en diagramas UML exhaustivos y patrones de diseño complejos para un script de una sola clase que se usará una vez.
@@ -311,7 +311,7 @@ tags: [CCPG1042, unidad1, software, diseno, diseno-software]
 > > - **3.** En la etapa de **diseño**, después de los requerimientos y antes de la construcción.
 > > - **4.** (a) Software embebido. (b) Software de aplicación.
 > > - **5.** El software no sufre fricción ni fatiga de materiales; su calidad empeora cuando se le hacen modificaciones sin control, acumulando complejidad y defectos (entropía del software).
->
+
 > [!example] 📋 Nivel 2 — Intermedio
 >
 > **6.** Explica con tus palabras la "curva de costo de Boehm" y por qué justifica diseñar antes de codificar.
@@ -331,7 +331,7 @@ tags: [CCPG1042, unidad1, software, diseno, diseno-software]
 > > - **8.** Respuesta libre guiada por el ejemplo del tema — proceso: metodología usada (ágil/cascada); métodos: técnica de diseño o prueba aplicada; herramientas: UML, Git, IDE usados.
 > > - **9.** Porque los cambios en una base de código compartida por múltiples variantes se propagan a todas ellas — sin una arquitectura clara que aísle lo específico de cada industria, un cambio para un cliente puede romper el producto para otro.
 > > - **10.** Según el diagrama: una sola persona lo usa y es desechable (no se mantiene por semanas) → código directo es aceptable, no requiere diseño formal.
->
+
 > [!example] 📋 Nivel 3 — Avanzado
 >
 > **11.** Argumenta por qué la "crisis del software" de los años 60 llevó a tratar el desarrollo como ingeniería y no como oficio artesanal. ¿Qué problema concreto resolvía ese cambio de enfoque?
@@ -373,13 +373,13 @@ tags: [CCPG1042, unidad1, software, diseno, diseno-software]
 > - [ ] Defino software usando sus tres caras (instrucciones, datos, documentación).
 > - [ ] Explico al menos dos diferencias entre software y hardware.
 > - [ ] Ubico la etapa de diseño dentro del proceso general de desarrollo.
->
+
 > [!note] 🎯 Nivel Intermedio
 >
 > - [ ] Explico la curva de costo de Boehm y su implicación práctica para diseñar temprano.
 > - [ ] Distingo las tres capas de la definición IEEE de ingeniería de software (proceso, métodos, herramientas).
 > - [ ] Clasifico un software dado según su tipo de aplicación y explico por qué eso afecta cuánto diseño necesita.
->
+
 > [!note] 🎯 Nivel Avanzado
 >
 > - [ ] Diagnostico cuándo un proyecto real necesita más o menos diseño formal, usando el diagrama de decisión.
