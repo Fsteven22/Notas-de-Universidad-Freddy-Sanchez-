@@ -184,7 +184,7 @@ tags: [CCPG1042, unidad1, software, diseno, diseno-software]
 
 ---
 
-## 📐 Ingeniería de Software: Definición Formal
+## 📐 Definiciones Formales: Ingeniería de Software
 
 > [!note] 📋 Definición (IEEE)
 >
@@ -417,11 +417,13 @@ tags: [CCPG1042, unidad1, software, diseno, diseno-software]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Software en 3 caras (Pressman)?::Instrucciones + datos + documentación.
-> - ¿Hardware vs software (desgaste)?::Hardware se desgasta físicamente; software no se desgasta, se deteriora por cambios.
-> - ¿Curva de Boehm en 1 línea?::Corregir cuesta 1x en diseño y 100x+ en producción.
-> - ¿4 vistas del diseño?::Datos, arquitectónico, interfaces y componente.
-> - ¿3 capas IEEE?::Proceso (cómo organizas), métodos (técnicas) y herramientas (UML, Git, IDEs).
+> - ¿Software en 3 caras (Pressman)?::Instrucciones + datos + documentación. <!--SR:!2027-02-15,1,250-->
+> - ¿Hardware vs software (desgaste)?::Hardware se desgasta físicamente; software no se desgasta, se deteriora por cambios. <!--SR:!2027-02-15,1,250-->
+> - ¿Curva de Boehm en 1 línea?::Corregir cuesta 1x en diseño y 100x+ en producción. <!--SR:!2027-02-15,1,250-->
+> - ¿4 vistas del diseño?::Datos, arquitectónico, interfaces y componente. <!--SR:!2027-02-15,1,250-->
+> - ¿3 capas IEEE?::Proceso (cómo organizas), métodos (técnicas) y herramientas (UML, Git, IDEs). <!--SR:!2027-02-15,1,250-->
+
+---
 
 ## 🚀 Próximos Pasos
 
@@ -449,6 +451,18 @@ tags: [CCPG1042, unidad1, software, diseno, diseno-software]
 > - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
 > - Siguiente: [[02 - Principios de diseño, cohesión y acoplamiento]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Diseño de Software|tipo:referencia|Mapa de contenido de la materia]]
+> - [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Syllabus y organización de la materia]]
+> - [[02 - Principios de diseño, cohesión y acoplamiento|tipo:ver_también|Siguiente tema: principios, cohesión y acoplamiento]]
+
+---
 
 ## 📚 Referencias
 

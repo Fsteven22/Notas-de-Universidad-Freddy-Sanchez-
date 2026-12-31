@@ -17,6 +17,20 @@ dg-publish: false
 > El hermano de este contrato es `FORMATO-SBD.md`; las reglas son las mismas (R1–R14) con dos
 > diferencias: el esqueleto de secciones es el de Diseño, y hay dos reglas extra (**R15** y
 > **R16**) por los decks y las capturas de esta materia.
+>
+> **Herencia MAESTRO v4 (R1–R33):** este contrato hereda de `FORMATO-MAESTRO.md`; las 16 reglas
+> locales describen las especificidades de Diseño y el maestro aporta el resto de reglas
+> (perfiles, capturas en PNG, tablas, enlaces tipados, assets Mermaid, flashcards con metadata SR,
+> etc.). Cuando una regla local y el maestro coincidan, manda el maestro y el validador unificado
+> es `qa_formato_maestro.py`.
+
+```yaml
+extends: FORMATO-MAESTRO.md
+modulos: [M-TEORIA, M-CODIGO, M-MERMAID]
+perfil_default: clase
+codigo_catedra: CCPG1042
+flashcards_tag: diseno
+```
 
 ## Las 16 reglas
 
@@ -53,6 +67,11 @@ Las 17 notas de clase comparten este esqueleto (**12 secciones**):
 ```
 
 Las secciones temáticas (`🧵`) son variables: puede haber una o varias.
+
+Además, por herencia del MAESTRO v4 (R3 de `qa_formato_maestro.py`), la nota debe incluir las
+secciones canónicas **`Definiciones Formales`** y **`Conexiones`** con su emoji y su `---`
+correspondiente (en la nota 01 quedaron como `## 📐 Definiciones Formales: Ingeniería de Software`
+y `## 🔗 Conexiones`).
 
 **Perfiles.** El validador distingue las notas por su ruta:
 

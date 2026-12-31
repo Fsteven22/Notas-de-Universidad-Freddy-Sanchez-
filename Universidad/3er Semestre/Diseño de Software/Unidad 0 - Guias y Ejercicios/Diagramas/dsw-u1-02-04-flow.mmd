@@ -1,9 +1,14 @@
+%% version: "1.0.0"
+%% author: "steven.sanchez@espol.edu.ec"
+%% date: "2026-12-30"
+%% description: "Diagrama de decisión para calibrar cuánto diseño necesita un proyecto"
+%% generator: "mmdc_ligero.py"
 flowchart TB
-    A["Nuevo modulo o proyecto"] --> B{"Mas de 1 persona<br/>lo va a tocar?"}
-    B -->|"Si"| C["Diseña arquitectura<br/>y interfaces antes de codear"]
-    B -->|"No, soy solo yo"| D{"Se va a mantener<br/>mas de unas semanas?"}
-    D -->|"Si"| C
-    D -->|"No, script desechable"| E["Codigo directo<br/>es aceptable"]
-    C --> F{"Mas de 7 clases<br/>sin agrupar?"}
-    F -->|"Si"| G["Falta arquitectura:<br/>define subsistemas"]
+    A["Nuevo módulo o proyecto"] --> B{"Más de 1 persona<br/>lo va a tocar?"}
+    B -->|"Sí"| C["Diseña arquitectura<br/>y interfaces antes de codear"]
+    B -->|"No, soy solo yo"| D{"Se va a mantener<br/>más de unas semanas?"}
+    D -->|"Sí"| C
+    D -->|"No, script desechable"| E["Código directo<br/>es aceptable"]
+    C --> F{"Más de 7 clases<br/>sin agrupar?"}
+    F -->|"Sí"| G["Falta arquitectura:<br/>define subsistemas"]
     F -->|"No"| H["Boceto UML<br/>y sigue adelante"]
