@@ -1,0 +1,12 @@
+%% version: "1.0.0"
+%% author: "steven.sanchez@espol.edu.ec"
+%% date: "2027-02-15"
+%% description: "Clasificación de sistemas de ecuaciones lineales 2×2 según su solución"
+%% generator: "mmdc_ligero.py"
+%% tags: [flowchart, algebra-lineal, u1, sel]
+flowchart TD
+    A["Sistema de ecuaciones 2×2"] --> B{"¿Tiene solución?"}
+    B -->|"No"| C["Incompatible<br/>Rectas paralelas"]
+    B -->|"Sí"| D{"¿Una o infinitas?"}
+    D -->|"Una"| E["Compatible determinado<br/>Rectas secantes"]
+    D -->|"Infinitas"| F["Compatible indeterminado<br/>Rectas coincidentes"]
