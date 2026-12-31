@@ -1,0 +1,13 @@
+%% version: "1.0.0"
+%% author: "steven.sanchez@espol.edu.ec"
+%% date: "2027-02-15"
+%% description: "Pasos del método de eliminación para resolver un sistema lineal 2×2"
+%% generator: "mmdc_ligero.py"
+%% tags: [flowchart, algebra-lineal, u1, eliminacion]
+flowchart LR
+    A["Escribir el sistema 2×2"] --> B["Elegir la variable a eliminar"]
+    B --> C["Multiplicar una o ambas ecuaciones"]
+    C --> D["Sumar o restar para eliminar"]
+    D --> E["Resolver la incógnita restante"]
+    E --> F["Sustituir en la otra ecuación"]
+    F --> G["Verificar en ambas ecuaciones"]
