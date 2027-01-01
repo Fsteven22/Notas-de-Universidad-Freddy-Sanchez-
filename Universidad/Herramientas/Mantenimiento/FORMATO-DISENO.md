@@ -129,7 +129,7 @@ dsw-uX-YY-NN-<tipo>.svg
 
 - La fuente `.mmd` lleva la cabecera obligatoria R18 (`version`, `author`, `date`, `description`, `generator`) con una línea `%%` por campo.
 - Render y verificación: `mmdc_ligero.py` → `verifica_mmd.py` (R25, R28).
-- `dsw-bienv-map` (mapa del syllabus) es un asset de portada heredado y no sigue el patrón de nota; se regulariza cuando se edite la portada.
+- El mapa del syllabus de la portada se regularizó como `dsw-u0-00-01-graph` (unidad 0, sin nota de clase asociada); sus referencias viven en `Bienvenida y Syllabus Diseño de Software.md` y `Índice de Contenido.md`.
 
 ### D6 · Flashcards SR de la materia (moldea R11 y R21)
 

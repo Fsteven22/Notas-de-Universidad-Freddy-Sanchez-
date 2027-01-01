@@ -33,7 +33,7 @@ tags: [unidad0, indice, recursos]
 
 > [!note] 💛 El syllabus completo está como nota
 >
-> ![[Unidad 0 - Guias y Ejercicios/Diagramas/dsw-bienv-map.svg]]
+> ![[Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u0-00-01-graph.svg]]
 > Ver [[Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus]] — objetivos, evaluación y contenido.
 
 ---
