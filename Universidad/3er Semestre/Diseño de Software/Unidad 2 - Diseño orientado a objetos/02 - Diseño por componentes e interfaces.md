@@ -75,7 +75,7 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 > | **Delegación** | Repartir a ayudantes internos | Validador → Reglas individuales |
 > | **Composición** | Armar de piezas pequeñas | `Pedido` contiene `Líneas` + `Descuento` |
 >
-> ```java
+> ```java title="TiendaFacade.java" lang="java"
 > // ✅ FACHADA: el cliente ve 1 método, el subsistema sigue complejo
 > class TiendaFacade {
 >     Resultado comprar(Carrito c, Pago p) {
@@ -112,7 +112,7 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 >
 > **Síntomas:** una interfaz de 25 métodos donde todo cambio la rompe y nadie se atreve a versionarla:
 >
-> ```java
+> ```java title="ISistema.java" lang="java"
 > interface ISistema { // ❌ EL ERROR ESTÁ AQUÍ: 25 métodos, 4 roles mezclados
 >     void generarReporte(); void pagarFactura(); void enviarCorreo();
 >     // ... 22 métodos más de reportes, pagos y envíos
@@ -128,7 +128,7 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 >
 > **Síntomas:** la interfaz expone códigos de error de la BD interna:
 >
-> ```java
+> ```java title="Pagos.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: el cliente ve entrañas de Oracle
 > interface Pagos {
 >     void cobrar(double m) throws SQLExceptionORA00001; // filtra el motor
@@ -141,7 +141,7 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 >
 > **Síntomas:** la fachada acumula lógica de negocio en vez de orquestar:
 >
-> ```java
+> ```java title="TiendaFacade.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: la fachada calcula, valida y persiste
 > class TiendaFacade {
 >     Resultado comprar(Carrito c, Pago p) {
@@ -323,11 +323,11 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Componente en 3 verbos?::Provee + requiere + oculta — accedido solo por interfaces.
-> - ¿Interfaces cómo?::Pequeñas, estables, explícitas y sustituibles.
-> - ¿Fachada cuándo?::Para el subsistema que duele; si no duele, directo.
-> - ¿Cambio de contrato?::Se versiona, nunca en silencio.
-> - ¿Por qué solo por interfaces?::Para ocultar implementación y poder sustituir.
+> - ¿Componente en 3 verbos?::Provee + requiere + oculta — accedido solo por interfaces. <!--SR:!2027-02-15,1,250-->
+> - ¿Interfaces cómo?::Pequeñas, estables, explícitas y sustituibles. <!--SR:!2027-02-15,1,250-->
+> - ¿Fachada cuándo?::Para el subsistema que duele; si no duele, directo. <!--SR:!2027-02-15,1,250-->
+> - ¿Cambio de contrato?::Se versiona, nunca en silencio. <!--SR:!2027-02-15,1,250-->
+> - ¿Por qué solo por interfaces?::Para ocultar implementación y poder sustituir. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -335,10 +335,10 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
-> - Anterior: [[01 - Diseño arquitectónico y estilos]]
-> - Siguiente: [[03 - UML clases, objetos y relaciones]]
-> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+> - Mapa de contenido: [[../Diseño de Software|tipo:referencia|Diseño de Software]]
+> - Anterior: [[01 - Diseño arquitectónico y estilos|tipo:prerequisito]]
+> - Siguiente: [[03 - UML clases, objetos y relaciones|tipo:ver_también]]
+> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Bienvenida y Syllabus Diseño de Software]]
 
 ---
 
@@ -526,7 +526,7 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Implementacion/dsw-04b-p20-realizacion.png]]
 >
-> **Se lee así:** Lámina de 04b, p. 20: la interface `Impresion` con sus dos métodos (`ImprimirRecibo()` y `EstadoCuenta()`) al lado de la clase `CuentaBancaria implements Impresion`, con los cuerpos todavía como «TODO implement here».
+> **Se lee así:** Lámina de 04b, p. 20: la interface `Impresion` con sus dos métodos (`ImprimirRecibo()` y `EstadoCuenta()`) al lado de la clase `CuentaBancaria implements Impresion`, con los cuerpos todavía como «pendiente de implementar».
 >
 > **Por qué importa:** La interface declara el contrato y la clase lo desarrolla: por eso en el diagrama la interface no tiene compartimentos que mostrar.
 >

@@ -68,7 +68,7 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 >
 > **Ejemplo completo en C (imperativo):** cada línea cambia el estado:
 >
-> ```c
+> ```c title="SumaImperativa.c" lang="c"
 > // El CÓMO está explícito: tú controlas el recorrido y el acumulador
 > int suma(int *a, int n) {
 >     int total = 0;
@@ -310,7 +310,7 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 >
 > **Síntomas:** la misma guarda copiada en cada método:
 >
-> ```java
+> ```java title="SeguridadRegada.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: scattering — la regla vive en 20 lugares
 > void aprobarPost(Post p, Usuario u) {
 >     if (!u.esAdmin()) throw new SeguridadException(); // copiado aquí...
@@ -487,11 +487,11 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Paradigma en 1 línea?::Estilo de programación: qué estructuras usar y cuándo, independiente del lenguaje.
-> - ¿Imperativo vs declarativo?::Imperativo dice cómo (pasos); declarativo dice qué (resultado).
-> - ¿AOP resuelve qué?::Lo transversal (seguridad, logs) regado: pointcut + advice en un aspecto.
-> - ¿Componente vs objeto?::Componente: unidad desplegable con interfaces; se reusa sin codear.
-> - ¿Dijkstra y las pruebas?::Probar muestra presencia de bugs, no ausencia; el software es ciencia (falsable).
+> - ¿Paradigma en 1 línea?::Estilo de programación: qué estructuras usar y cuándo, independiente del lenguaje. <!--SR:!2027-02-15,1,250-->
+> - ¿Imperativo vs declarativo?::Imperativo dice cómo (pasos); declarativo dice qué (resultado). <!--SR:!2027-02-15,1,250-->
+> - ¿AOP resuelve qué?::Lo transversal (seguridad, logs) regado: pointcut + advice en un aspecto. <!--SR:!2027-02-15,1,250-->
+> - ¿Componente vs objeto?::Componente: unidad desplegable con interfaces; se reusa sin codear. <!--SR:!2027-02-15,1,250-->
+> - ¿Dijkstra y las pruebas?::Probar muestra presencia de bugs, no ausencia; el software es ciencia (falsable). <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -518,10 +518,10 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
-> - Anterior: [[02 - Principios de diseño, cohesión y acoplamiento]]
-> - Siguiente: [[04 - Principios SOLID]]
-> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+> - Mapa de contenido: [[../Diseño de Software|tipo:referencia|Diseño de Software]]
+> - Anterior: [[02 - Principios de diseño, cohesión y acoplamiento|tipo:prerequisito]]
+> - Siguiente: [[04 - Principios SOLID|tipo:ver_también]]
+> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Bienvenida y Syllabus Diseño de Software]]
 
 ---
 

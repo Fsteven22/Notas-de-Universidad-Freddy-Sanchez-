@@ -308,7 +308,7 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 >
 > **Síntomas:** el diagrama mezcla persistencia con dominio:
 >
-> ```java
+> ```java title="TablaUsuario.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: clases que son tablas, no conceptos
 > class TablaUsuario { /* ... */ }
 > class ConexionBD { /* ... */ }
@@ -324,7 +324,7 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 >
 > **Síntomas:** herencia usada solo para reusar 1 método:
 >
-> ```java
+> ```java title="Curso.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: un Curso NO ES una Lista
 > class Curso extends Lista { /* ... */ }
 > class Estudiante extends Usuario { /* ... */ } // solo si hay sustitución real
@@ -531,17 +531,17 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Multiplicidad dónde?::Siempre en ambos extremos de la relación.
-> - ¿Herencia cuándo?::Solo con "es-un" real; lo demás es asociación o composición.
-> - ¿Cómo validas un diagrama?::Narrando escenarios ("Ana se inscribe").
-> - ¿Rombo vs flechas?::Rombo en ER; en clases, flechas tipadas.
-> - ¿Caja UML qué es?::Una clase (nombre + atributos + operaciones).
-> - ¿Atributo completo?::`visibilidad nombre : Tipo`; la operación añade `(params) : retorno`.
-> - ¿Cuándo clase-entre?::Cuando la relación tiene atributos o ciclo de vida propio (ej. `Prestamo` entre Copia y Socio).
-> - ¿Cómo se marca una clase abstracta?::Nombre en cursiva (o etiqueta `{abstract}` en papel); no se instancia, solo hereda.
-> - ¿Qué significa visibilidad `#`?::Protegida: visible para la clase y sus herederos.
-> - ¿Cómo se identifican las clases de un enunciado?::Subraya los sustantivos y descarta: redundantes, vagos, eventos, atributos, metalenguaje y fuera de alcance (Stevens ch. 5).
-> - ¿Qué lleva una tarjeta CRC y cómo se valida?::Responsabilidades (quién hace qué) y colaboradores (con quién); se valida narrando el escenario y viendo si cada paso tiene tarjeta que responda.
+> - ¿Multiplicidad dónde?::Siempre en ambos extremos de la relación. <!--SR:!2027-02-15,1,250-->
+> - ¿Herencia cuándo?::Solo con "es-un" real; lo demás es asociación o composición. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo validas un diagrama?::Narrando escenarios ("Ana se inscribe"). <!--SR:!2027-02-15,1,250-->
+> - ¿Rombo vs flechas?::Rombo en ER; en clases, flechas tipadas. <!--SR:!2027-02-15,1,250-->
+> - ¿Caja UML qué es?::Una clase (nombre + atributos + operaciones). <!--SR:!2027-02-15,1,250-->
+> - ¿Atributo completo?::`visibilidad nombre : Tipo`; la operación añade `(params) : retorno`. <!--SR:!2027-02-15,1,250-->
+> - ¿Cuándo clase-entre?::Cuando la relación tiene atributos o ciclo de vida propio (ej. `Prestamo` entre Copia y Socio). <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se marca una clase abstracta?::Nombre en cursiva (o etiqueta `{abstract}` en papel); no se instancia, solo hereda. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué significa visibilidad `#`?::Protegida: visible para la clase y sus herederos. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se identifican las clases de un enunciado?::Subraya los sustantivos y descarta: redundantes, vagos, eventos, atributos, metalenguaje y fuera de alcance (Stevens ch. 5). <!--SR:!2027-02-15,1,250-->
+> - ¿Qué lleva una tarjeta CRC y cómo se valida?::Responsabilidades (quién hace qué) y colaboradores (con quién); se valida narrando el escenario y viendo si cada paso tiene tarjeta que responda. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -549,10 +549,10 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
-> - Anterior: [[02 - Diseño por componentes e interfaces]]
-> - Siguiente: [[04 - UML casos de uso, secuencia y actividad]]
-> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+> - Mapa de contenido: [[../Diseño de Software|tipo:referencia|Diseño de Software]]
+> - Anterior: [[02 - Diseño por componentes e interfaces|tipo:prerequisito]]
+> - Siguiente: [[04 - UML casos de uso, secuencia y actividad|tipo:ver_también]]
+> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Bienvenida y Syllabus Diseño de Software]]
 
 ---
 

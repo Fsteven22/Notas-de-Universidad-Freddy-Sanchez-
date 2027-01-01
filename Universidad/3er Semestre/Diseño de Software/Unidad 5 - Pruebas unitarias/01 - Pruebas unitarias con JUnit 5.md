@@ -56,7 +56,7 @@ tags: [CCPG1042, unidad5, junit, pruebas, testing, diseno-software]
 >
 > Todo test tiene 3 fases: **prepara** (Arrange), **ejecuta** (Act), **verifica** (Assert). La forma oficial Jupiter, según la guía de JUnit (docs.junit.org):
 >
-> ```java
+> ```java title="CalculadoraTests.java" lang="java"
 > import static org.junit.jupiter.api.Assertions.assertEquals;
 > import example.util.Calculator;
 > import org.junit.jupiter.api.Test;
@@ -83,7 +83,7 @@ tags: [CCPG1042, unidad5, junit, pruebas, testing, diseno-software]
 >
 > **Ciclo de vida** (para preparar y limpiar entre tests):
 >
-> ```java
+> ```java title="PedidoTests.java" lang="java"
 > class PedidoTests {
 >     @BeforeEach
 >     void setUp() { /* se ejecuta ANTES de cada @Test: arma objetos frescos */ }
@@ -142,7 +142,7 @@ tags: [CCPG1042, unidad5, junit, pruebas, testing, diseno-software]
 >
 > **Síntomas:** pasan solos, fallan en grupo; o fallan sin internet porque pegan a la BD real:
 >
-> ```java
+> ```java title="PedidoTests.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: orden implícito + dependencia real
 > class PedidoTests {
 >     static int contador; // ❌ estado compartido entre tests
@@ -344,11 +344,11 @@ tags: [CCPG1042, unidad5, junit, pruebas, testing, diseno-software]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿AAA?::Arrange + Act + Assert — siempre en ese orden.
-> - ¿JUnit 5 básico?::`@Test` + aserciones + ciclo de vida; dobles para lo externo.
-> - ¿Tests cómo?::Rápidos, independientes y con nombre que cuente la historia.
-> - ¿La suite cuándo corre?::Antes de cada commit — semáforo del equipo.
-> - ¿Dobles para qué?::Para aislar lo externo (BD, red, tiempo).
+> - ¿AAA?::Arrange + Act + Assert — siempre en ese orden. <!--SR:!2027-02-15,1,250-->
+> - ¿JUnit 5 básico?::`@Test` + aserciones + ciclo de vida; dobles para lo externo. <!--SR:!2027-02-15,1,250-->
+> - ¿Tests cómo?::Rápidos, independientes y con nombre que cuente la historia. <!--SR:!2027-02-15,1,250-->
+> - ¿La suite cuándo corre?::Antes de cada commit — semáforo del equipo. <!--SR:!2027-02-15,1,250-->
+> - ¿Dobles para qué?::Para aislar lo externo (BD, red, tiempo). <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -356,9 +356,9 @@ tags: [CCPG1042, unidad5, junit, pruebas, testing, diseno-software]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
-> - Siguiente: [[02 - Control de versiones con Git]]
-> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+> - Mapa de contenido: [[../Diseño de Software|tipo:referencia|Diseño de Software]]
+> - Siguiente: [[02 - Control de versiones con Git|tipo:ver_también]]
+> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Bienvenida y Syllabus Diseño de Software]]
 
 ---
 

@@ -418,11 +418,11 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Lo más caro de revertir?::La arquitectura (piezas + comunicación + restricciones).
-> - ¿Dos niveles del diseño?::Arquitectural (qué piezas) y detallado (qué clases) — no se codifica sin ambos.
-> - ¿4 partes de todo estilo?::Componentes + conectores + restricciones + semántica.
-> - ¿Estilo para tu proyecto?::Monolito modular en capas + ADR de 5 líneas por decisión.
-> - ¿MVC en 3 capas?::Modelo (datos) + Vista (UI) + Controlador (flujo).
+> - ¿Lo más caro de revertir?::La arquitectura (piezas + comunicación + restricciones). <!--SR:!2027-02-15,1,250-->
+> - ¿Dos niveles del diseño?::Arquitectural (qué piezas) y detallado (qué clases) — no se codifica sin ambos. <!--SR:!2027-02-15,1,250-->
+> - ¿4 partes de todo estilo?::Componentes + conectores + restricciones + semántica. <!--SR:!2027-02-15,1,250-->
+> - ¿Estilo para tu proyecto?::Monolito modular en capas + ADR de 5 líneas por decisión. <!--SR:!2027-02-15,1,250-->
+> - ¿MVC en 3 capas?::Modelo (datos) + Vista (UI) + Controlador (flujo). <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -430,9 +430,9 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
-> - Siguiente: [[02 - Diseño por componentes e interfaces]]
-> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+> - Mapa de contenido: [[../Diseño de Software|tipo:referencia|Diseño de Software]]
+> - Siguiente: [[02 - Diseño por componentes e interfaces|tipo:ver_también]]
+> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Bienvenida y Syllabus Diseño de Software]]
 
 ---
 

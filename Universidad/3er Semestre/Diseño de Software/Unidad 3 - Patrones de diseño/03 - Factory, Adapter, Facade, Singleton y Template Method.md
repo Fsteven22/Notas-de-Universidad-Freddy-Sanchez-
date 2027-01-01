@@ -61,7 +61,7 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 
 > [!note] 📋 Definición — Los Tres con Código
 >
-> ```java
+> ```java title="Documento.java" lang="java"
 > // ✅ FACTORY: el cliente no hace 'new' de concretas
 > interface Documento { void abrir(); }
 > class Creador {
@@ -93,7 +93,7 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 
 > [!example] 🧪 Uno Peligroso y Uno Elegante
 >
-> ```java
+> ```java title="Config.java" lang="java"
 > // ⚠️ SINGLETON: útil para configuración; peligroso como global mutable
 > class Config {
 >     private static Config unica = new Config();
@@ -156,7 +156,7 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 >
 > **Síntomas:** la misma cadena en 40 archivos, tests imposibles de aislar:
 >
-> ```java
+> ```java title="UsoSingletonGlobal.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: global mutable disfrazado de patrón
 > double total = Config.get().getX().hacer();
 > ```
@@ -356,11 +356,11 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Factory?::Centraliza la creación de objetos.
-> - ¿Adapter?::Compatibiliza interfaces — si es temporal, con fecha de muerte.
-> - ¿Facade?::Simplifica un subsistema tras una cara única.
-> - ¿Singleton?::Casi nunca — solo sin estado compartido.
-> - ¿Template Method?::Fija el esqueleto y deja huecos a las subclases.
+> - ¿Factory?::Centraliza la creación de objetos. <!--SR:!2027-02-15,1,250-->
+> - ¿Adapter?::Compatibiliza interfaces — si es temporal, con fecha de muerte. <!--SR:!2027-02-15,1,250-->
+> - ¿Facade?::Simplifica un subsistema tras una cara única. <!--SR:!2027-02-15,1,250-->
+> - ¿Singleton?::Casi nunca — solo sin estado compartido. <!--SR:!2027-02-15,1,250-->
+> - ¿Template Method?::Fija el esqueleto y deja huecos a las subclases. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -393,10 +393,10 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
-> - Anterior: [[02 - Strategy, Decorator y Observer]]
-> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
-> - Capturas de la clase: [[Unidad 0 - Guias y Ejercicios/Material de clase/Patrones creacionales|Patrones creacionales — capturas de clase]]
+> - Mapa de contenido: [[../Diseño de Software|tipo:referencia|Diseño de Software]]
+> - Anterior: [[02 - Strategy, Decorator y Observer|tipo:prerequisito]]
+> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Bienvenida y Syllabus Diseño de Software]]
+> - Capturas de la clase: [[Unidad 0 - Guias y Ejercicios/Material de clase/Patrones creacionales|tipo:ejemplo|Patrones creacionales — capturas de clase]]
 
 ---
 

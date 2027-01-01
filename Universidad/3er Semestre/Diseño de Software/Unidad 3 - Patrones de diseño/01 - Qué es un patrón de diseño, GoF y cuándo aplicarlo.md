@@ -78,7 +78,7 @@ tags: [CCPG1042, unidad3, patrones, principios, diseno-software]
 >
 > **Principio 2 — Diseña a interfaces, no a implementaciones:** el cliente conoce el contrato, nunca la clase concreta.
 >
-> ```java
+> ```java title="Calculadora.java" lang="java"
 > // ❌ SIN PATRÓN: el cambio rompe todo (if por cada tipo)
 > class Calculadora {
 >     double enviar(String tipo, double monto) {
@@ -140,7 +140,7 @@ tags: [CCPG1042, unidad3, patrones, principios, diseno-software]
 >
 > **Síntomas:** Singleton para cada clase, Factory de Factories; el proyecto simple parece framework:
 >
-> ```java
+> ```java title="SumadorUnico.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: patrón sin variación que lo pida
 > interface SumadorUnico { int sumar(int a, int b); } // 1 sola implementación posible
 > class SumadorConcreto implements SumadorUnico {
@@ -343,11 +343,11 @@ tags: [CCPG1042, unidad3, patrones, principios, diseno-software]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Patrón en 4 partes?::Nombre + problema + solución + consecuencias.
-> - ¿Origen de "patrón"?::Alexander 1977 (arquitectura) → GoF 1994 (software).
-> - ¿2 principios que explican casi todo?::Encapsula lo que varía + diseña a interfaces.
-> - ¿Sin variación real?::No hay patrón (YAGNI).
-> - ¿El nombre compartido para qué sirve?::Es documentación entre desarrolladores.
+> - ¿Patrón en 4 partes?::Nombre + problema + solución + consecuencias. <!--SR:!2027-02-15,1,250-->
+> - ¿Origen de "patrón"?::Alexander 1977 (arquitectura) → GoF 1994 (software). <!--SR:!2027-02-15,1,250-->
+> - ¿2 principios que explican casi todo?::Encapsula lo que varía + diseña a interfaces. <!--SR:!2027-02-15,1,250-->
+> - ¿Sin variación real?::No hay patrón (YAGNI). <!--SR:!2027-02-15,1,250-->
+> - ¿El nombre compartido para qué sirve?::Es documentación entre desarrolladores. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -355,9 +355,9 @@ tags: [CCPG1042, unidad3, patrones, principios, diseno-software]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
-> - Siguiente: [[02 - Strategy, Decorator y Observer]]
-> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+> - Mapa de contenido: [[../Diseño de Software|tipo:referencia|Diseño de Software]]
+> - Siguiente: [[02 - Strategy, Decorator y Observer|tipo:ver_también]]
+> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Bienvenida y Syllabus Diseño de Software]]
 
 ---
 

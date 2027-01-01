@@ -402,11 +402,11 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Ramas cómo?::Una rama por función, cortas y sincronizadas a diario.
-> - ¿Commits cómo?::Atómicos, con PR y review; main siempre verde.
-> - ¿`.gitignore` cuándo?::Desde el día 1.
-> - ¿Secretos dónde?::En variables de entorno, nunca en el repo.
-> - ¿Rebase o merge?::Rebase en local, merge al integrar.
+> - ¿Ramas cómo?::Una rama por función, cortas y sincronizadas a diario. <!--SR:!2027-02-15,1,250-->
+> - ¿Commits cómo?::Atómicos, con PR y review; main siempre verde. <!--SR:!2027-02-15,1,250-->
+> - ¿`.gitignore` cuándo?::Desde el día 1. <!--SR:!2027-02-15,1,250-->
+> - ¿Secretos dónde?::En variables de entorno, nunca en el repo. <!--SR:!2027-02-15,1,250-->
+> - ¿Rebase o merge?::Rebase en local, merge al integrar. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -414,10 +414,10 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
-> - Anterior: [[01 - Pruebas unitarias con JUnit 5]]
-> - Siguiente: [[03 - Entrega continua y DevOps]]
-> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+> - Mapa de contenido: [[../Diseño de Software|tipo:referencia|Diseño de Software]]
+> - Anterior: [[01 - Pruebas unitarias con JUnit 5|tipo:prerequisito]]
+> - Siguiente: [[03 - Entrega continua y DevOps|tipo:ver_también]]
+> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Bienvenida y Syllabus Diseño de Software]]
 
 ---
 

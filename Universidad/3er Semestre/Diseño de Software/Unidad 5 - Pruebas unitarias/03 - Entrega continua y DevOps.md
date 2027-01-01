@@ -296,10 +296,10 @@ tags: [CCPG1042, unidad5, devops, entrega-continua, diseno-software]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿CI vs entrega vs despliegue?::Integra+prueba por push / deja artefacto listo / suelta (manual o auto).
-> - ¿Orden del pipeline?::Tests → build → CI → entrega → despliegue, sin saltos.
-> - ¿Despliegue cómo?::Como código versionado, nunca oral.
-> - ¿Entrega deja qué?::Un artefacto listo para soltar.
+> - ¿CI vs entrega vs despliegue?::Integra+prueba por push / deja artefacto listo / suelta (manual o auto). <!--SR:!2027-02-15,1,250-->
+> - ¿Orden del pipeline?::Tests → build → CI → entrega → despliegue, sin saltos. <!--SR:!2027-02-15,1,250-->
+> - ¿Despliegue cómo?::Como código versionado, nunca oral. <!--SR:!2027-02-15,1,250-->
+> - ¿Entrega deja qué?::Un artefacto listo para soltar. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -307,9 +307,9 @@ tags: [CCPG1042, unidad5, devops, entrega-continua, diseno-software]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
-> - Anterior: [[02 - Control de versiones con Git]]
-> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+> - Mapa de contenido: [[../Diseño de Software|tipo:referencia|Diseño de Software]]
+> - Anterior: [[02 - Control de versiones con Git|tipo:prerequisito]]
+> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Bienvenida y Syllabus Diseño de Software]]
 
 ---
 

@@ -112,7 +112,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 
 > [!example]- 💻 Código — SRP antes y después
 >
-> ```java
+> ```java title="Factura.java" lang="java"
 > // ❌ SRP ROTO — tres actores pueden pedir cambios sobre la misma clase
 > class Factura {
 >     double calcularTotal() { /* regla de contabilidad */ return 0; }
@@ -182,7 +182,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 
 > [!example]- 💻 Código — OCP con descuentos
 >
-> ```java
+> ```java title="DescuentoOCP.java" lang="java"
 > // ❌ OCP ROTO — cada tipo de cliente nuevo obliga a editar este método
 > double aplicar(String tipo, double precio) {
 >     if (tipo.equals("ESTUDIANTE")) return precio * 0.80;
@@ -263,7 +263,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 
 > [!example]- 💻 Código — LSP con Rectángulo y Cuadrado
 >
-> ```java
+> ```java title="Rectangulo.java" lang="java"
 > // ❌ LSP ROTO
 > class Rectangulo {
 >     protected int ancho, alto;
@@ -332,7 +332,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 
 > [!example]- 💻 Código — ISP con trabajadores y robots
 >
-> ```java
+> ```java title="Trabajador.java" lang="java"
 > // ❌ ISP ROTO — Robot no come ni duerme
 > interface Trabajador {
 >     void trabajar();
@@ -444,7 +444,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 
 > [!example]- 💻 Código — DIP con inyección por constructor y prueba con un falso
 >
-> ```java
+> ```java title="PedidoService.java" lang="java"
 > // ❌ DIP ROTO — PedidoService conoce y crea la clase concreta
 > class PedidoService {
 >     private final PagoConTarjeta pago = new PagoConTarjeta();
@@ -474,7 +474,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 
 > [!note] 🎨 Código Integrado y Chequeos de 10 Segundos
 >
-> ```java
+> ```java title="Reporte.java" lang="java"
 > // ❌ SRP+OCP rotos: una clase, tres misiones, if por variante
 > class Reporte {
 >     String generar(String tipo) {
@@ -640,7 +640,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 >
 > **Síntomas:** nombras los principios en el informe, pero el código tiene "Managers dioses" y `new` por doquier.
 >
-> ```java
+> ```java title="GestorTodo.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: SOLID solo existe en el informe, no en el código
 > class GestorTodo { // SRP roto: matricula + cobra + reporta
 >     void matricular() { /* ... */ }
@@ -662,7 +662,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 >
 > **Síntomas:** una interfaz con una única implementación "por si acaso":
 >
-> ```java
+> ```java title="Sumador.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: abstracción sin segunda variante que la justifique
 > interface Sumador { int sumar(int a, int b); }
 > class SumadorUnico implements Sumador {
@@ -677,7 +677,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 >
 > **Síntomas:** cientos de clases diminutas donde seguir un flujo exige abrir 10 archivos:
 >
-> ```java
+> ```java title="ValidadorNombre.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: partir por métodos, no por razones de cambio
 > class ValidadorNombre { boolean ok(String n) { /* ... */ return true; } }
 > class ValidadorEdad { boolean ok(int e) { /* ... */ return true; } }
@@ -692,7 +692,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 >
 > **Síntomas:** la subclase hereda métodos que no tienen sentido para ella:
 >
-> ```java
+> ```java title="Pila.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: Pila NO ES un ArrayList (expone get(i), remove(i)...)
 > class Pila extends ArrayList<String> {
 >     void push(String s) { add(s); }
@@ -706,7 +706,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 >
 > **Síntomas:** la interfaz vive en el paquete de la BD y el negocio sigue atado a infraestructura:
 >
-> ```java
+> ```java title="Repositorio.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: el negocio importa al paquete de la BD
 > package bd;
 > interface Repositorio { void guardar(Pedido p); } // vive en infraestructura
@@ -886,19 +886,19 @@ tags: [CCPG1042, unidad1, solid, principios]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition (Control02: miércoles 23:59)
 >
-> - ¿Meta de SOLID en 3 puntos (Parte III)?::Estructuras de nivel medio que toleren el cambio, fáciles de entender y reutilizables en componentes.
-> - ¿Quién armó el acrónimo y cuándo?::Martin reunió los principios desde los 80 (USENET); Feathers propuso el orden S.O.L.I.D. hacia 2004.
-> - ¿SRP en versión final + confusión típica?::Un módulo responde a un solo actor; NO significa una función por clase.
-> - ¿Caso clásico Factura (Sabalete)?::calculaTotal + imprimeFactura + guardarArchivo = 3 razones; se parte en FacturaImpresion y FacturaPersistencia.
-> - ¿Employee: 3 métodos y sus actores?::calculatePay (CFO), reportHours (COO), save (CTO); compartir regularHours causó cifras millonarias erradas.
-> - ¿2 síntomas de violar SRP?::Duplicación accidental y merges por actores distintos en el mismo archivo.
-> - ¿OCP en 1 frase + experimento?::Abierto a extensión, cerrado a modificación; reporte web→impresora con cero líneas viejas tocadas.
-> - ¿Regla de protección entre componentes?::Si A se protege de B, B depende de A; el Interactor (reglas de negocio) es lo más protegido.
-> - ¿Square/Rectangle por qué viola LSP?::Alto y ancho del cuadrado mutan juntos; el assert de área falla y el cliente necesita ifs.
-> - ¿Moraleja de los taxis Acme?::Una interfaz no sustituible (dest vs destination) contamina la arquitectura con casos especiales.
-> - ¿ISP en Java vs Python?::En Java, importar OPS te ata a op2/op3 (recompilas por cambios ajenos); en dinámicos no hay dependencia fuente, pero el principio vale a nivel arquitectura.
-> - ¿DIP: qué se tolera y qué no?::Se tolera lo concreto estable (String); se evita lo concreto volátil con 4 prácticas (interfaces, no heredar, no sobrescribir, no nombrar).
-> - ¿Línea curva del Abstract Factory?::Separa abstracto de concreto; dependencias hacia lo abstracto, control en sentido contrario = inversión.
+> - ¿Meta de SOLID en 3 puntos (Parte III)?::Estructuras de nivel medio que toleren el cambio, fáciles de entender y reutilizables en componentes. <!--SR:!2027-02-15,1,250-->
+> - ¿Quién armó el acrónimo y cuándo?::Martin reunió los principios desde los 80 (USENET); Feathers propuso el orden S.O.L.I.D. hacia 2004. <!--SR:!2027-02-15,1,250-->
+> - ¿SRP en versión final + confusión típica?::Un módulo responde a un solo actor; NO significa una función por clase. <!--SR:!2027-02-15,1,250-->
+> - ¿Caso clásico Factura (Sabalete)?::calculaTotal + imprimeFactura + guardarArchivo = 3 razones; se parte en FacturaImpresion y FacturaPersistencia. <!--SR:!2027-02-15,1,250-->
+> - ¿Employee: 3 métodos y sus actores?::calculatePay (CFO), reportHours (COO), save (CTO); compartir regularHours causó cifras millonarias erradas. <!--SR:!2027-02-15,1,250-->
+> - ¿2 síntomas de violar SRP?::Duplicación accidental y merges por actores distintos en el mismo archivo. <!--SR:!2027-02-15,1,250-->
+> - ¿OCP en 1 frase + experimento?::Abierto a extensión, cerrado a modificación; reporte web→impresora con cero líneas viejas tocadas. <!--SR:!2027-02-15,1,250-->
+> - ¿Regla de protección entre componentes?::Si A se protege de B, B depende de A; el Interactor (reglas de negocio) es lo más protegido. <!--SR:!2027-02-15,1,250-->
+> - ¿Square/Rectangle por qué viola LSP?::Alto y ancho del cuadrado mutan juntos; el assert de área falla y el cliente necesita ifs. <!--SR:!2027-02-15,1,250-->
+> - ¿Moraleja de los taxis Acme?::Una interfaz no sustituible (dest vs destination) contamina la arquitectura con casos especiales. <!--SR:!2027-02-15,1,250-->
+> - ¿ISP en Java vs Python?::En Java, importar OPS te ata a op2/op3 (recompilas por cambios ajenos); en dinámicos no hay dependencia fuente, pero el principio vale a nivel arquitectura. <!--SR:!2027-02-15,1,250-->
+> - ¿DIP: qué se tolera y qué no?::Se tolera lo concreto estable (String); se evita lo concreto volátil con 4 prácticas (interfaces, no heredar, no sobrescribir, no nombrar). <!--SR:!2027-02-15,1,250-->
+> - ¿Línea curva del Abstract Factory?::Separa abstracto de concreto; dependencias hacia lo abstracto, control en sentido contrario = inversión. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -924,10 +924,10 @@ tags: [CCPG1042, unidad1, solid, principios]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
-> - Anterior: [[03 - Paradigmas de programación y diseño]]
-> - Relacionado: [[02 - Principios de diseño, cohesión y acoplamiento]]
-> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+> - Mapa de contenido: [[../Diseño de Software|tipo:referencia|Diseño de Software]]
+> - Anterior: [[03 - Paradigmas de programación y diseño|tipo:prerequisito]]
+> - Relacionado: [[02 - Principios de diseño, cohesión y acoplamiento|tipo:ver_también]]
+> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Bienvenida y Syllabus Diseño de Software]]
 
 ---
 

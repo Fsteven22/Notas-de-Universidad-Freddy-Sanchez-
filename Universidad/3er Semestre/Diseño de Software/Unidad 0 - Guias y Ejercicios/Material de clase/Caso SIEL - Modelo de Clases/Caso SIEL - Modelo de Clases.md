@@ -83,15 +83,13 @@ tags: [CCPG1042, unidad2, siel, modelo-de-clases]
 
 > [!example] 🗂️ Tarjeta CRC de ejemplo — *Candidatura*
 >
-> | Candidatura — Tarjeta CRC |
-> |---|
-> | **Responsabilidades** |
-> | · Conocer su dignidad y su organización |
-> | · Conocer a sus candidatos |
-> | · Saber si fue aprobada o rechazada |
-> | · Informar su total de votos |
-> | **Colaboradores** |
-> | · Dignidad · OrganizacionPolitica · Candidato · Acta |
+> | Aspecto — Candidatura | Detalle |
+> |:---|:---|
+> | **Responsabilidad 1** | Conocer su dignidad y su organización |
+> | **Responsabilidad 2** | Conocer a sus candidatos |
+> | **Responsabilidad 3** | Saber si fue aprobada o rechazada |
+> | **Responsabilidad 4** | Informar su total de votos |
+> | **Colaboradores** | Dignidad · OrganizacionPolitica · Candidato · Acta |
 
 > [!tip] Validar con un escenario
 >

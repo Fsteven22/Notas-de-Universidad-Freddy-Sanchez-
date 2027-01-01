@@ -85,13 +85,13 @@ tags: [CCPG1042, diseno-software, mapa-de-contenido]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Syllabus completo: [[Bienvenida y Syllabus Diseño de Software]]
-> - Base POO: [[Programación Orientada a Objetos]] (prerrequisito)
+> - Syllabus completo: [[Bienvenida y Syllabus Diseño de Software|tipo:referencia]]
+> - Base POO: [[Programación Orientada a Objetos|tipo:prerequisito]] (prerrequisito)
 
 ---
 
 > [!note] 📋 Seguir estudiando
 >
-> - [[Índice de Contenido]]
+> - [[Índice de Contenido|tipo:referencia]]
 
 **Tags:** #diseno-software #ESPOL #CCPG1042

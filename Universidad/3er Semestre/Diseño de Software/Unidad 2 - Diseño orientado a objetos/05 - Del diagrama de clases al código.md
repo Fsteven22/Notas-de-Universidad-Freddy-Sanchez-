@@ -96,7 +96,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 
 > [!example] 🔧 Asociación en Java
 >
-> ```java
+> ```java title="Cliente.java" lang="java"
 > class Cliente {
 >     private String nombre;
 >     private CuentaBancaria cuenta;          // asociación: guarda la referencia
@@ -156,7 +156,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 
 > [!example] 🔧 Clase de asociación en Java
 >
-> ```java
+> ```java title="Transaccion.java" lang="java"
 > class Transaccion {                      // la clase de asociación
 >     private Cliente cliente;
 >     private CuentaBancaria cuenta;
@@ -208,7 +208,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 
 > [!example] 🔧 Las dos formas
 >
-> ```java
+> ```java title="Cliente.java" lang="java"
 > // Unidireccional: Cliente -> CuentaBancaria
 > class Cliente {
 >     private CuentaBancaria cuenta;
@@ -251,7 +251,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 
 > [!example] 🔧 Ejemplo
 >
-> ```java
+> ```java title="Empleado.java" lang="java"
 > class Empleado {
 >     private String nombre;
 >     private Empresa empresa;        // relación 1: trabaja para
@@ -285,7 +285,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 
 > [!example] 🔧 Generalización en Java
 >
-> ```java
+> ```java title="Figura.java" lang="java"
 > abstract class Figura {                 // <- el nombre en cursiva del diagrama
 >     protected String color;
 > // ---
@@ -326,7 +326,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Implementacion/dsw-04b-p20-realizacion.png]]
 >
-> **Se lee así:** Lámina de 04b, p. 20: la interface `Impresion` con sus dos métodos (`ImprimirRecibo()` y `EstadoCuenta()`) al lado de la clase `CuentaBancaria implements Impresion`, con los cuerpos todavía como «TODO implement here».
+> **Se lee así:** Lámina de 04b, p. 20: la interface `Impresion` con sus dos métodos (`ImprimirRecibo()` y `EstadoCuenta()`) al lado de la clase `CuentaBancaria implements Impresion`, con los cuerpos todavía como «pendiente de implementar».
 >
 > **Por qué importa:** La interface declara el contrato y la clase lo desarrolla: por eso en el diagrama la interface no tiene compartimentos que mostrar.
 >
@@ -334,7 +334,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 
 > [!example] 🔧 Realización en Java
 >
-> ```java
+> ```java title="Impresion.java" lang="java"
 > interface Impresion {
 >     void ImprimirRecibo();
 >     String EstadoCuenta();
@@ -380,7 +380,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 
 > [!example] 🔧 Dependencia en Java
 >
-> ```java
+> ```java title="Reporte.java" lang="java"
 > import java.time.LocalDate;      // <- dependencia: ClassA usa los servicios de ClassB
 > // ---
 > class Reporte {
@@ -427,7 +427,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 
 > [!example] 🔧 La diferencia en el código
 >
-> ```java
+> ```java title="Pedido.java" lang="java"
 > // COMPOSICIÓN: el todo crea el parte y lo destruye con él
 > class Pedido {
 >     private List<LineaPedido> lineas = new ArrayList<>();
@@ -475,7 +475,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 
 > [!example] 🔧 Una secuencia y su código
 >
-> ```java
+> ```java title="Sistema.java" lang="java"
 > // lifeline: Estudiante -> Sistema -> Pago
 > class Sistema {
 >     void registrar(Estudiante e, double monto) {
@@ -677,15 +677,15 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Asociación en código?::Un atributo que guarda la referencia al otro objeto (con getter/setter si es privada).
-> - ¿Multiplicidad `*`?::El atributo es una colección (`List<...>`), no una referencia simple.
-> - ¿Composición en código?::El todo **crea** a los partes (`new` dentro) y muere con ellos: rombo negro.
-> - ¿Agregación en código?::El todo **recibe** partes que ya existían: rombo blanco.
-> - ¿Clase de asociación?::Clase propia para los datos de la relación; se instancia al ejecutar la relación.
-> - ¿Generalización?::`extends`; el nombre en cursiva del diagrama = `abstract class`.
-> - ¿Realización?::`implements`; la interface es solo contrato (`ImprimirRecibo()`, `EstadoCuenta()`).
-> - ¿Dependencia?::Uso temporal: parámetro o `import`. Si la guardas en un atributo, es asociación.
-> - ¿Secuencia → código?::Cada lifeline es una instancia, cada mensaje una llamada a método, cada `opt`/`alt` una condición.
+> - ¿Asociación en código?::Un atributo que guarda la referencia al otro objeto (con getter/setter si es privada). <!--SR:!2027-02-15,1,250-->
+> - ¿Multiplicidad `*`?::El atributo es una colección (`List<...>`), no una referencia simple. <!--SR:!2027-02-15,1,250-->
+> - ¿Composición en código?::El todo **crea** a los partes (`new` dentro) y muere con ellos: rombo negro. <!--SR:!2027-02-15,1,250-->
+> - ¿Agregación en código?::El todo **recibe** partes que ya existían: rombo blanco. <!--SR:!2027-02-15,1,250-->
+> - ¿Clase de asociación?::Clase propia para los datos de la relación; se instancia al ejecutar la relación. <!--SR:!2027-02-15,1,250-->
+> - ¿Generalización?::`extends`; el nombre en cursiva del diagrama = `abstract class`. <!--SR:!2027-02-15,1,250-->
+> - ¿Realización?::`implements`; la interface es solo contrato (`ImprimirRecibo()`, `EstadoCuenta()`). <!--SR:!2027-02-15,1,250-->
+> - ¿Dependencia?::Uso temporal: parámetro o `import`. Si la guardas en un atributo, es asociación. <!--SR:!2027-02-15,1,250-->
+> - ¿Secuencia → código?::Cada lifeline es una instancia, cada mensaje una llamada a método, cada `opt`/`alt` una condición. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -693,9 +693,9 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
-> - Anterior: [[04 - UML casos de uso, secuencia y actividad]]
-> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+> - Mapa de contenido: [[../Diseño de Software|tipo:referencia|Diseño de Software]]
+> - Anterior: [[04 - UML casos de uso, secuencia y actividad|tipo:prerequisito]]
+> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Bienvenida y Syllabus Diseño de Software]]
 
 ---
 

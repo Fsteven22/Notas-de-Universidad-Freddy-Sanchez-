@@ -342,11 +342,11 @@ tags: [CCPG1042, unidad4, refactoring, smells, diseno-software]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Refactorizar qué es?::Reestructurar sin cambiar comportamiento, con tests en verde.
-> - ¿3 momentos para hacerlo?::Regla de tres + preparatorio + limpieza.
-> - ¿Ciclo de trabajo?::5 minutos por paso.
-> - ¿12 smells organizados cómo?::En 3 familias, cada uno con su técnica de cura.
-> - ¿Qué smell ataco?::Solo el del código que voy a tocar.
+> - ¿Refactorizar qué es?::Reestructurar sin cambiar comportamiento, con tests en verde. <!--SR:!2027-02-15,1,250-->
+> - ¿3 momentos para hacerlo?::Regla de tres + preparatorio + limpieza. <!--SR:!2027-02-15,1,250-->
+> - ¿Ciclo de trabajo?::5 minutos por paso. <!--SR:!2027-02-15,1,250-->
+> - ¿12 smells organizados cómo?::En 3 familias, cada uno con su técnica de cura. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué smell ataco?::Solo el del código que voy a tocar. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -354,9 +354,9 @@ tags: [CCPG1042, unidad4, refactoring, smells, diseno-software]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
-> - Siguiente: [[02 - Catálogo esencial de Fowler, Extract Move Rename]]
-> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+> - Mapa de contenido: [[../Diseño de Software|tipo:referencia|Diseño de Software]]
+> - Siguiente: [[02 - Catálogo esencial de Fowler, Extract Move Rename|tipo:ver_también]]
+> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Bienvenida y Syllabus Diseño de Software]]
 
 ---
 

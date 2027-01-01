@@ -58,7 +58,7 @@ tags: [CCPG1042, unidad3, strategy, decorator, observer, diseno-software]
 >
 > Una familia de algoritmos encapsulada tras una interfaz común, intercambiable en tiempo de ejecución. El cliente programa contra la interfaz, nunca contra la variante.
 >
-> ```java
+> ```java title="EstrategiaPago.java" lang="java"
 > // ✅ STRATEGY: cada algoritmo encapsulado + intercambiable
 > interface EstrategiaPago { void pagar(double monto); }
 > // ---
@@ -90,7 +90,7 @@ tags: [CCPG1042, unidad3, strategy, decorator, observer, diseno-software]
 >
 > Envuelve un objeto con decoradores que agregan comportamiento, manteniendo la misma interfaz. Alternativa a la explosión de subclases.
 >
-> ```java
+> ```java title="Bebida.java" lang="java"
 > // ✅ DECORATOR: agrega responsabilidad envolviendo
 > interface Bebida { double costo(); }
 > class Café implements Bebida {
@@ -121,7 +121,7 @@ tags: [CCPG1042, unidad3, strategy, decorator, observer, diseno-software]
 >
 > Un sujeto mantiene una lista de observadores y los notifica ante cambios, sin conocer sus clases concretas. Base del patrón Modelo-Vista y de los eventos en UI.
 >
-> ```java
+> ```java title="Observador.java" lang="java"
 > // ✅ OBSERVER: sujeto notifica a interfaz, no a clases concretas
 > interface Observador { void actualizar(String evento); }
 > // ---
@@ -176,7 +176,7 @@ tags: [CCPG1042, unidad3, strategy, decorator, observer, diseno-software]
 >
 > **Síntomas:** interfaz + 1 implementación; complejidad sin beneficio:
 >
-> ```java
+> ```java title="FormatoUnico.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: Strategy con una sola estrategia posible
 > interface FormatoUnico { String aplicar(String s); }
 > class Mayusculas implements FormatoUnico {
@@ -380,11 +380,11 @@ tags: [CCPG1042, unidad3, strategy, decorator, observer, diseno-software]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Strategy?::Algoritmos intercambiables tras una interfaz — desde la 2da variante.
-> - ¿Decorator?::Responsabilidades apilables sin herencia explosiva.
-> - ¿Observer?::Publica/suscribe, con desuscripción pareja.
-> - ¿Diagrama de decisión para qué?::Para no aplicar el patrón equivocado.
-> - ¿Strategy con 1 solo algoritmo?::Directo, sin patrón (YAGNI).
+> - ¿Strategy?::Algoritmos intercambiables tras una interfaz — desde la 2da variante. <!--SR:!2027-02-15,1,250-->
+> - ¿Decorator?::Responsabilidades apilables sin herencia explosiva. <!--SR:!2027-02-15,1,250-->
+> - ¿Observer?::Publica/suscribe, con desuscripción pareja. <!--SR:!2027-02-15,1,250-->
+> - ¿Diagrama de decisión para qué?::Para no aplicar el patrón equivocado. <!--SR:!2027-02-15,1,250-->
+> - ¿Strategy con 1 solo algoritmo?::Directo, sin patrón (YAGNI). <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -392,10 +392,10 @@ tags: [CCPG1042, unidad3, strategy, decorator, observer, diseno-software]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
-> - Anterior: [[01 - Qué es un patrón de diseño, GoF y cuándo aplicarlo]]
-> - Siguiente: [[03 - Factory, Adapter, Facade, Singleton y Template Method]]
-> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+> - Mapa de contenido: [[../Diseño de Software|tipo:referencia|Diseño de Software]]
+> - Anterior: [[01 - Qué es un patrón de diseño, GoF y cuándo aplicarlo|tipo:prerequisito]]
+> - Siguiente: [[03 - Factory, Adapter, Facade, Singleton y Template Method|tipo:ver_también]]
+> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Bienvenida y Syllabus Diseño de Software]]
 
 ---
 

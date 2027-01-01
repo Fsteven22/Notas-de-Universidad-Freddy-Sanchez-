@@ -521,7 +521,7 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Casos de uso qué son?::Menú de objetivos del actor: 5–9 por sistema, nada a nivel botón.
+> - ¿Casos de uso qué son?::Menú de objetivos del actor: 5–9 por sistema, nada a nivel botón. <!--SR:!2027-02-15,1,250-->
 - ¿Actor y frontera?::Actor = rol externo (no persona). Frontera = el rectángulo: dentro lo que construyes, fuera los actores.
 - ¿Caso vs escenario?::El caso es la familia de caminos completos hacia un valor observable; el escenario es UN camino concreto (el feliz, cada A1/A2).
 > - ¿Secuencia qué muestra?::Quién llama a quién en orden — 1 escenario por diagrama, `alt`/`loop` marcados.
@@ -533,7 +533,7 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 > - ¿Pre vs postcondición?::Pre: estado requerido antes. Post: estado garantizado después — estados, no acciones.
 > - ¿Los 6 campos de la descripción?::Actor, precondiciones, postcondición, escenario principal, flujos alternativos (con paso de origen).
 > - ¿El escenario qué es?::Una instancia CONCRETA del caso: un recorrido con datos reales, sin ramificaciones (cada acta es un escenario).
-> - ¿Generalización entre actores?::"Es-un" con triángulo hueco: el hijo hace TODO lo del padre y algo más — también aplica entre casos de uso.
+> - ¿Generalización entre actores?::"Es-un" con triángulo hueco: el hijo hereda todo lo del padre y algo más — también aplica entre casos de uso.
 > - ¿Nombre válido de caso de uso (test)?::Verbo + objeto con valor del actor: `Registrar acta de escrutinio`; NO `Sumar votos en la tabla ACTAS` (interno).
 
 ---
@@ -542,10 +542,10 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
-> - Anterior: [[03 - UML clases, objetos y relaciones]]
-> - Siguiente: [[05 - Del diagrama de clases al código]]
-> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+> - Mapa de contenido: [[../Diseño de Software|tipo:referencia|Diseño de Software]]
+> - Anterior: [[03 - UML clases, objetos y relaciones|tipo:prerequisito]]
+> - Siguiente: [[05 - Del diagrama de clases al código|tipo:ver_también]]
+> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Bienvenida y Syllabus Diseño de Software]]
 
 ---
 

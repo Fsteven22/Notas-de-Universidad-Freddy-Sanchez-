@@ -65,7 +65,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 
 > [!example]- 💻 Código — Cohesión Funcional vs. Lógica
 >
-> ```java
+> ```java title="Utilidades.java" lang="java"
 > // ❌ COHESIÓN LÓGICA — agrupa "cosas parecidas", no una misión
 > class Utilidades {
 >     double calcularIVA(double precio) { ... }
@@ -111,7 +111,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 
 > [!example]- 💻 Código — Acoplamiento de Control vs. Datos
 >
-> ```java
+> ```java title="Reportes.java" lang="java"
 > // ❌ ACOPLAMIENTO DE CONTROL + BAJA COHESIÓN
 > class Reportes {
 >     void generar(boolean aDobleCara, boolean urgente, boolean resumen) {
@@ -196,7 +196,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 
 > [!example]- 💻 Código — Ocultamiento en una Pila (Stack)
 >
-> ```java
+> ```java title="Pila.java" lang="java"
 > public class Pila<T> {
 >     private List<T> datos = new ArrayList<>(); // detalle oculto
 > // ---
@@ -241,7 +241,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 >
 > **Síntomas:** una sola clase acumula misiones sin relación:
 >
-> ```java
+> ```java title="Utilidades.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: 3 misiones, 0 cohesión
 > class Utilidades {
 >     boolean validarEmail(String s) { /* ... */ return true; }
@@ -256,7 +256,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 >
 > **Síntomas:** la clase expone su estado interno completo y la lógica vive fuera:
 >
-> ```java
+> ```java title="Cuenta.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: todo público vía getters, la clase no decide nada
 > class Cuenta {
 >     private double saldo;
@@ -273,7 +273,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 >
 > **Síntomas:** una sola clase conoce y controla casi todo:
 >
-> ```java
+> ```java title="Sistema.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: baja cohesión (hace de todo) + alto acoplamiento (todos dependen de ella)
 > class Sistema {
 >     void login() { /* ... */ }
@@ -432,11 +432,11 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Cohesión en 1 línea?::Qué tan enfocada está una clase: una misión, alta cohesión.
-> - ¿Acoplamiento en 1 línea?::Qué tanto depende una clase de otras: mientras menos, mejor.
-> - ¿Ocultamiento de información?::Esconder lo interno tras una interfaz; la clase decide, el cliente pide.
-> - ¿Abstracción vs encapsulamiento?::Abstracción: qué hace (interfaz). Encapsulamiento: cómo lo esconde (privado).
-> - ¿Señal de baja cohesión + alto acoplamiento?::Clase Dios de la que todos dependen y que hace de todo.
+> - ¿Cohesión en 1 línea?::Qué tan enfocada está una clase: una misión, alta cohesión. <!--SR:!2027-02-15,1,250-->
+> - ¿Acoplamiento en 1 línea?::Qué tanto depende una clase de otras: mientras menos, mejor. <!--SR:!2027-02-15,1,250-->
+> - ¿Ocultamiento de información?::Esconder lo interno tras una interfaz; la clase decide, el cliente pide. <!--SR:!2027-02-15,1,250-->
+> - ¿Abstracción vs encapsulamiento?::Abstracción: qué hace (interfaz). Encapsulamiento: cómo lo esconde (privado). <!--SR:!2027-02-15,1,250-->
+> - ¿Señal de baja cohesión + alto acoplamiento?::Clase Dios de la que todos dependen y que hace de todo. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -463,9 +463,9 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
-> - Anterior: [[01 - Naturaleza del software y el diseño]]
-> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+> - Mapa de contenido: [[../Diseño de Software|tipo:referencia|Diseño de Software]]
+> - Anterior: [[01 - Naturaleza del software y el diseño|tipo:prerequisito]]
+> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Bienvenida y Syllabus Diseño de Software]]
 
 ---
 

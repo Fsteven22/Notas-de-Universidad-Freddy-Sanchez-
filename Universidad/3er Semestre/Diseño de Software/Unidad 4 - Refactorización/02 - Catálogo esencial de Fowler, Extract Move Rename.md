@@ -62,7 +62,7 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 > 3. Lo que el fragmento necesita de afuera entra por parámetros; lo que produce sale por retorno (si hay 2+ salidas, algo anda mal: revisa Split Phase).
 > 4. Compila, corre tests, commit.
 >
-> ```java
+> ```java title="MostrarFactura.java" lang="java"
 > // ❌ ANTES: dos misiones mezcladas (imprimir + calcular)
 > void mostrarFactura(Pedido p) {
 >     System.out.println("Cliente: " + p.cliente());
@@ -100,7 +100,7 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 >
 > Si un método de `Factura` usa 4 campos de `Cliente` y 1 propio, vive en la casa equivocada. Mecánica: copia el método a `Cliente`, ajusta referencias, deja el original delegando una temporada y luego elimínalo.
 >
-> ```java
+> ```java title="Factura.java" lang="java"
 > // ❌ ANTES: envidia (usa casi todo de Cliente)
 > class Factura {
 >     double descuentoCliente(Cliente c) {
@@ -173,7 +173,7 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 >
 > **Síntomas:** "solo moví código" pero 3 tests fallan y no sabes en qué paso:
 >
-> ```java
+> ```java title="RefactorSinTests.java" lang="java"
 > // ❌ EL ERROR ESTÁ AQUÍ: extrajo sin red — ¿qué paso rompió qué?
 > void procesar(Pedido p) { /* 40 líneas movidas de golpe, 0 tests verdes antes */ }
 > ```
@@ -370,10 +370,10 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Extract / Move / Rename?::Divide + ubica + aclara (Inline/Split simplifican).
-> - ¿Orden y ritmo?::Orden canónico + 1 técnica por commit + tests verdes siempre.
-> - ¿El catálogo vive dónde?::En tu IDE — aprende sus atajos.
-> - ¿1 técnica por commit por qué?::Commits atómicos, revisables y reversibles.
+> - ¿Extract / Move / Rename?::Divide + ubica + aclara (Inline/Split simplifican). <!--SR:!2027-02-15,1,250-->
+> - ¿Orden y ritmo?::Orden canónico + 1 técnica por commit + tests verdes siempre. <!--SR:!2027-02-15,1,250-->
+> - ¿El catálogo vive dónde?::En tu IDE — aprende sus atajos. <!--SR:!2027-02-15,1,250-->
+> - ¿1 técnica por commit por qué?::Commits atómicos, revisables y reversibles. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -381,9 +381,9 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
-> - Anterior: [[01 - Qué y cuándo refactorizar, smells]]
-> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+> - Mapa de contenido: [[../Diseño de Software|tipo:referencia|Diseño de Software]]
+> - Anterior: [[01 - Qué y cuándo refactorizar, smells|tipo:prerequisito]]
+> - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|tipo:referencia|Bienvenida y Syllabus Diseño de Software]]
 
 ---
 
