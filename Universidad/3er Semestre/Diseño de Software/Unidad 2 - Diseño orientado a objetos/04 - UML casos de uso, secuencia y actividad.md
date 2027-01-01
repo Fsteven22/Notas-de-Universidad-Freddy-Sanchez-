@@ -167,6 +167,13 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/UML/dsw-04a-p33-elementos-secuencia.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Lifeline:** objeto sobre su línea de vida.
+> 2. **Activation:** barra vertical del objeto activo.
+> 3. **Mensaje:** flecha entre líneas de vida.
+> 4. **Destroy:** X al final de la línea de vida.
+>
 > **Se lee así:** Lámina de 04a, p. 33: un diagrama de secuencia con sus cuatro elementos rotulados —los objetos sobre su línea de vida (life-line), la activation (el objeto activo, la barra vertical), el mensaje (la flecha) y la X de destroy al final de la línea.
 >
 > **Por qué importa:** Nombra las cuatro piezas de la notación de secuencia, que es lo que el docente pide recordar en la lámina final del deck.
@@ -185,6 +192,12 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/UML/dsw-04a-p39-alt.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Tabla del frame `alt`:** columnas sender/receiver y columna Guard.
+> 2. **Trazas condicionadas:** `[condición!]`, `[condición?]` y `[else]`.
+> 3. **Regla:** fragmento alternativo múltiple; solo se ejecuta la traza cuya condición sea verdadera.
+>
 > **Se lee así:** Lámina de 04a, p. 39: la tabla de operadores del frame `alt` con las columnas sender/receiver y la columna Guard, donde cada traza lleva su condición entre corchetes (`[condición!]`, `[condición?]`, `[else]`), y al pie la frase «fragmento alternativo múltiple: solo se ejecuta el que cuya condición sea verdadera».
 >
 > **Por qué importa:** Deja explícito que las trazas de un `alt` son excluyentes: es la diferencia entre un `if/else` y un bloque que puede disparar dos ramas.
@@ -194,6 +207,12 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 > [!note] 🖼️ captura 04a-p40 — Los Tres Diagramas (Stevens caps. 7-11)
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/UML/dsw-04a-p40-opt.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Frame `opt`:** mensaje principal y mensaje condicional entre corchetes.
+> 2. **Regla:** el fragmento se ejecuta solo si la condición es verdadera.
+> 3. **Equivalencia:** un `alt` con una sola traza.
 >
 > **Se lee así:** Lámina de 04a, p. 40: el frame `opt` dibujado con el mensaje principal y, debajo, un segundo mensaje entre corchetes con la condición; la lámina resume que «opt es opcional, el fragmento se ejecuta solo si la condición es verdadera» y que equivale a un `alt` con una sola traza.
 >
@@ -211,6 +230,12 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/UML/dsw-04a-p43-restricciones-tiempo.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Secuencia de la biblioteca:** mensajes con anotaciones de restricción de tiempo.
+> 2. **Anotación 1:** `{C-A < 5 sec}` junto al mensaje.
+> 3. **Anotación 2:** `{borrowed - borrowed < 1 sec}` sobre la respuesta.
+>
 > **Se lee así:** Lámina de 04a, p. 43: la secuencia de la biblioteca con anotaciones de restricción de tiempo sobre los mensajes —una curly `{C-A < 5 sec}` junto al mensaje y otra `{borrowed - borrowed < 1 sec}` sobre la respuesta.
 >
 > **Por qué importa:** El tiempo es una restricción que se anota en el propio mensaje, no un comentario aparte: por eso se la lleva al código y a las pruebas.
@@ -221,6 +246,13 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/UML/dsw-04a-p44-tipos-interaccion.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Llamada síncrona:** el emisor pierde el control hasta que el receptor termina.
+> 2. **Retorno:** no es un mensaje nuevo; es la respuesta de uno anterior.
+> 3. **Flat y asíncrona:** flat no espera respuesta; asíncrona deja activo al emisor.
+> 4. **Advertencia:** algunas versiones de UML usan el mismo símbolo para flat y asíncrona.
+>
 > **Se lee así:** Lámina de 04a, p. 44: una tabla de tipos de interacción con su símbolo y su significado —llamada síncrona (el emisor pierde el control hasta que el receptor termina), retorno (no es un mensaje nuevo sino la respuesta de uno anterior), flat (el mensaje no espera respuesta) y asíncrona (el emisor sigue activo)— con la advertencia de que algunas versiones de UML usan el mismo símbolo para flat y asíncrona.
 >
 > **Por qué importa:** Distingue «el receptor contesta» de «el emisor sigue trabajando»: es lo que separa un `Future.get()` de un `ExecutorService.submit()` en el código.
@@ -230,6 +262,12 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 > **El ejemplo canónico del deck** (p. 42): el diagrama de secuencia de la biblioteca, para comparar con el tuyo.
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/UML/dsw-04a-p42-biblioteca.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Lifelines:** `Member`, `BookBorrower` y el libro.
+> 2. **Mensajes numerados:** `1: okToBorrow` y `2: borrow`.
+> 3. **Respuesta:** `2.1: borrowed`.
 >
 > **Se lee así:** Lámina de 04a, p. 42: la secuencia de la biblioteca con las lifeline de `Member`, `BookBorrower` y el libro, y los mensajes numerados `1: okToBorrow`, `2: borrow` y la respuesta `2.1: borrowed`.
 >

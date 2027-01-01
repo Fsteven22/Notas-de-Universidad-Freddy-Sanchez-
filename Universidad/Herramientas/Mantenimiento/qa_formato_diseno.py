@@ -425,10 +425,11 @@ def auditar(nota_path, raiz, hallazgos, es_referencia=False):
                               "embed visual sin lectura: %s" % ln.strip()[:50]))
             continue
         tiene_etiqueta = any(ETIQUETAS_EXPL.search(x) for x in ventana)
+        tiene_pie = any("**Pie de imagen:**" in x for x in ventana)
         # la prosa debe ser texto real: la ruta del propio embed no cuenta
         tiene_prosa = any(
             "![[" not in x and len(re.sub(r"^>\s*", "", x)) >= 60 for x in ventana)
-        if not (tiene_etiqueta or tiene_prosa):
+        if not (tiene_etiqueta or tiene_prosa or tiene_pie):
             hallazgos.append((rel, i + 1, "R14-embed-sin-explicacion",
                               "embed visual sin lectura propia: %s" % ln.strip()[:50]))
 

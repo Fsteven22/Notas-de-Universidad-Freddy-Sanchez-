@@ -14,6 +14,12 @@ tags: [unidad0, indice, recursos]
 >
 > ![[Unidad 0 - Guias y Ejercicios/Archivos/Material/dsw-syllabus-p1.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Breve descripción:** paradigmas, patrones y técnicas de modelado para un producto mantenible y extensible.
+> 2. **Datos de la asignatura:** obligatoria, 3.8 ECTS.
+> 3. **Cuatro objetivos:** diseño OO, patrones en diagramas UML, refactorización y control de versiones + pruebas unitarias.
+>
 > **Se lee así:** la primera página del syllabus EUR-ACE de CCPG1042 abre con la **breve descripción**
 > del curso (paradigmas, patrones y técnicas de modelado para llegar a un producto mantenible y
 > extensible), el tipo de asignatura (**obligatoria**, 3.8 ECTS) y los **cuatro objetivos**: diseñar

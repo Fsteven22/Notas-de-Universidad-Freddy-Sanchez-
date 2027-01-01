@@ -762,7 +762,7 @@ class ValidadorMaestro:
                     if tgt.lower().rsplit(".", 1)[-1] in ("png", "jpg", "jpeg", "webp"):
                         # R14: un callout 📖 de deck se satisface con al menos una etiqueta de lectura.
                         titulo_callout = ""
-                        for k in range(i, max(-1, i - 60), -1):
+                        for k in range(i, -1, -1):
                             if not lineas[k].lstrip().startswith(">"):
                                 break
                             mh = RE_CALL_HDR.match(lineas[k])

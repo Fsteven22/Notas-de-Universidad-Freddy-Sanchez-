@@ -16,6 +16,12 @@ tags: [CCPG1042, patrones-creacionales, material-de-clase, diseno-software]
 >
 > ![[../Archivos/Patrones/dsw-patrones-p1.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Encabezado:** CCPG1042 · Diseño de Software, «Patrones creacionales — Capturas de la clase», Unidad 3.
+> 2. **Fecha:** 04/11/2026.
+> 3. **Descripción:** documento con 17 capturas tomadas en clase, en el orden real y una por página.
+>
 > **Se lee así:** la portada identifica el documento — **CCPG1042 · Diseño de Software**, «Patrones
 > creacionales — Capturas de la clase», Unidad 3, fechado el **04/11/2026** — y explica qué es:
 > un documento generado a partir de **17 capturas de pantalla** tomadas en clase, donde **el orden
@@ -31,6 +37,12 @@ tags: [CCPG1042, patrones-creacionales, material-de-clase, diseno-software]
 > [!note] 🗂️ Índice de capturas
 >
 > ![[../Archivos/Patrones/dsw-patrones-p2.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Columnas del índice:** número de captura, archivo de origen y página del PDF.
+> 2. **Primera fila:** captura 1 desde `Patrones creacionales.png`, en la página 3.
+> 3. **Última fila:** captura 17 desde `Patrones creacionales-16.png`, en la página 19.
 >
 > **Se lee así:** la segunda página es el **índice**: tres columnas — número de captura, archivo de
 > origen y página del PDF. La primera fila (captura 1) sale de `Patrones creacionales.png` y cae en

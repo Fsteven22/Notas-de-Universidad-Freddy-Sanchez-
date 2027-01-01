@@ -193,6 +193,12 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/UML/dsw-04a-p22-clase-asociacion.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Regla:** la clase de asociación adjunta atributos a una asociación en lugar de las clases que asocia.
+> 2. **Ejemplo `Student` — is taking → `Module`:** la línea de asociación se convierte en una clase de asociación.
+> 3. **Atributo:** `mark : int` dentro de la clase de asociación.
+>
 > **Se lee así:** Lámina de 04a, p. 22: las dos frases de la regla («se usa para adjuntar atributos a una asociación en lugar de las clases que asocia» y «la línea de asociación de clase debe tener el mismo nombre») sobre un ejemplo `Student` — is taking → `Module`, donde la línea se convierte en una clase de asociación con el atributo `mark : int`.
 >
 > **Por qué importa:** Los atributos de una relación no se cuelgan de una de las dos clases: nacen en una clase que queda pegada a la línea de asociación.
@@ -235,6 +241,13 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/UML/dsw-04a-p11-clase-uml.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Clase `Book`:** compartimento de nombre.
+> 2. **Atributos:** `#title : String` y `#available : Boolean = true`.
+> 3. **Operaciones:** `<<constructor>> create()`, `+copiesOnShelf() : Int` y `+borrow(c : Copy)`.
+> 4. **Adornos exemplificados:** visibilidad `+ - # ~`, cursiva para clase abstracta, tipo, valor inicial y firma de la operación.
+>
 > **Se lee así:** Lámina de 04a, p. 11: un diagrama de la clase `Book` con sus tres compartimentos (nombre, atributos `#title : String` y `#available : Boolean = true`, y operaciones `<<constructor>> create()`, `+copiesOnShelf() : Int`, `+borrow(c : Copy)`), con anotaciones que explican cada adorno: la visibilidad `+ - # ~`, el nombre en cursiva si la clase es abstracta, el tipo del atributo, el valor inicial y la firma de la operación.
 >
 > **Por qué importa:** Cada elemento de la caja significa algo; dibujar la caja sin conocer los adornos es perder la mitad de la información.
@@ -243,6 +256,12 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/UML/dsw-04a-p12-visibilidad.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **`+` público:** cualquier cliente de la clase puede acceder a los miembros públicos.
+> 2. **`#` protegido:** la clase o cualquier subclase puede acceder a los miembros protegidos.
+> 3. **`-` privado:** solo los miembros de la misma clase.
+>
 > **Se lee así:** Lámina de 04a, p. 12: tres viñetas con los signos `+`, `#` y `-` y su definición textual —`+` público: cualquier cliente de la clase puede acceder a los miembros públicos; `#` protegido: los miembros de la clase o cualquier subclase pueden acceder a los protegidos; `-` privado: solo los miembros de la misma clase.
 >
 > **Por qué importa:** Fija el alcance real de cada visibilidad: `#` es para toda la jerarquía, no «privado con permiso».
@@ -250,6 +269,12 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 > **Ejemplo:** En `Acta`, `-votos : List<Integer>` es privado, `#padron : Padron` lo usan `Acta` y sus subclases, y `+registrar() : Comprobante` es público.
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/UML/dsw-04a-p18-notacion-relaciones.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Cinco trazos:** bidireccional/binaria, unidireccional, composición, asociación con nombre y flecha unidireccional simple.
+> 2. **Adornos en los extremos:** nombre del rol, características y multiplicidad.
+> 3. **Uso:** elegir el trazo y anotar los extremos antes de dibujar la relación.
 >
 > **Se lee así:** Lámina de 04a, p. 18: un catálogo de la notación de relaciones en UML con los cinco trazos del manual de referencia (bidireccional/binaria, unidireccional, composición, asociación con nombre y flecha unidireccional simple), y en cada extremo se pueden anotar el nombre del rol, las características y la multiplicidad.
 >

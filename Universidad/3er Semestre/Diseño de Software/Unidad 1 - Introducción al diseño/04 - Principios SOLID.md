@@ -70,6 +70,12 @@ tags: [CCPG1042, unidad1, solid, principios]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Principios/dsw-04p-p10.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Título de la lámina:** diapositiva «Bad Coding…».
+> 2. **Texto citado:** definición de código espagueti y de las relaciones enredadas entre piezas.
+> 3. **Idea:** punto de partida del problema que SOLID viene a resolver.
+>
 > **Se lee así:** La diapositiva "Bad Coding…" describe el código espagueti: "In spaghetti code, the relations between the pieces of code are so tangled that it is nearly impossible to add or change something without unpredictably breaking something somewhere else". Es el punto de partida del deck: el problema que SOLID viene a resolver.
 >
 > **Por qué importa:** enuncia por qué existen los principios: no es purismo de estilo, es que las relaciones enredadas hacen que cualquier cambio rompa algo en otro lugar sin que se pueda anticipar.
@@ -147,6 +153,12 @@ tags: [CCPG1042, unidad1, solid, principios]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Principios/dsw-04p-p15.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Clase `Employee`:** atributos `employeeld`, `name`, `address` y `dateOfJoining` con getters y setters.
+> 2. **Responsabilidades de negocio:** `isPromotionDueThisYear()` (promoción) y `calcIncomeTaxForCurrentYear()` (impuesto).
+> 3. **Pregunta del deck:** «¿Se viola el principio SRT? ¿Cuántas responsabilidades tiene esta clase?».
+>
 > **Se lee así:** La diapositiva muestra una clase `Employee` con `employeeld`, `name`, `address` y `dateOfJoining`, con getters y setters para todos los atributos privados, y dos responsabilidades de negocio: `isPromotionDueThisYear()` (lógica de promoción) y `calcIncomeTaxForCurrentYear()` (lógica de impuesto). Debajo, la pregunta del deck: "¿Se viola el principio SRT? ¿Cuántas responsabilidades tiene esta clase?".
 >
 > **Por qué importa:** el deck no afirma la violación, la plantea como pregunta de examen: el trabajo del estudiante es contar las responsabilidades, no memorizar la definición.
@@ -156,6 +168,12 @@ tags: [CCPG1042, unidad1, solid, principios]
 > [!note] 🖼️ captura 04p-p17 — Los 5 Principios, Uno por Uno
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Principios/dsw-04p-p17.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Solución SRP:** la clase `Employee` conserva sus datos (`employeeld`, `name`, `address`, `dateOfJoining`).
+> 2. **Delegación:** `Employee` usa los servicios de otras clases en lugar de implementar las demás responsabilidades.
+> 3. **Contraste:** una clase informa; las otras calculan y persisten.
 >
 > **Se lee así:** La diapositiva "Implementación con SRP" conserva la clase `Employee` con sus datos (`employeeld`, `name`, `address`, `dateOfJoining`), y según el texto del deck esa clase mantiene su responsabilidad de manejar la información del empleado y usa los servicios de las demás clases en lugar de implementar ella misma las otras responsabilidades.
 >
@@ -220,6 +238,12 @@ tags: [CCPG1042, unidad1, solid, principios]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Principios/dsw-04p-p21.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Contraejemplo OCP:** clase `Circle` con su radio y clase `AreaCalculator` con un método por forma.
+> 2. **Métodos:** `calculateRectangleArea(Rectangle)` y `calculateCircleArea(Circle)`.
+> 3. **Pregunta del deck:** «¿Se cumple el OCP?».
+>
 > **Se lee así:** La diapositiva muestra el diseño que NO cumple OCP: una clase `Circle` con su radio y un `AreaCalculator` con un método por forma (`calculateRectangleArea(Rectangle)` y `calculateCircleArea(Circle)`). La pregunta del deck, en la esquina superior, es "¿Se cumple el OCP?".
 >
 > **Por qué importa:** el problema es visible en la firma: cada variante nueva obliga a agregar un método al calculador, o sea a editar el código que ya funcionaba.
@@ -229,6 +253,12 @@ tags: [CCPG1042, unidad1, solid, principios]
 > [!note] 🖼️ captura 04p-p22 — Los 5 Principios, Uno por Uno
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Principios/dsw-04p-p22.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Interfaz `Shape`:** contrato `calculateArea()`.
+> 2. **Implementaciones:** `Rectangle` con `length` y `width`; `Circle` con `radius`.
+> 3. **Efecto:** cada forma conoce su cálculo y se pueden agregar nuevas sin modificar el cliente.
 >
 > **Se lee así:** La diapositiva "Cumpliendo OCP" muestra la corrección: una interfaz `Shape` con `calculateArea()`, y las clases `Rectangle` (con `length` y `width`) y `Circle` (con `radius`) implementándola. Cada forma conoce su propio cálculo y todas responden al mismo contrato.
 >
@@ -305,6 +335,12 @@ tags: [CCPG1042, unidad1, solid, principios]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Principios/dsw-04p-p26.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Interfaz `IDuck`:** declara `void Swim();`.
+> 2. **Implementaciones:** `Duck` nada; `ElectricDuck` solo nada si está encendido.
+> 3. **Contraejemplo LSP:** la interfaz promete nadar, pero una implementación no cumple la promesa.
+>
 > **Se lee así:** La diapositiva muestra el código del contraejemplo: `interface IDuck { void Swim(); }`, `class Duck implements IDuck` que nada, y `class ElectricDuck implements IDuck` cuyo `Swim()` hace `if (!IsTurnedOn) return;` y solo nada si está encendido. Es la interfaz la que promete "nadar", pero una implementación puede no hacerlo.
 >
 > **Por qué importa:** el problema no está en `ElectricDuck`, está en la promesa de `IDuck`: el cliente que recibe un `IDuck` no tiene forma de saber que le puede tocar un pato apagado.
@@ -367,6 +403,12 @@ tags: [CCPG1042, unidad1, solid, principios]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Principios/dsw-04p-p33.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Interfaz `Messenger`:** métodos `askForCard`, `tellInvalidCard`, `askForPin`, `tellInvalidPin`, `askForAccount`, `tellNotEnoughMoneyInAccount`, `tellAmountDeposited` y `tellBalance`.
+> 2. **Escenario:** una App de depósitos solo necesita `tellAmountDeposited` y `tellBalance`.
+> 3. **Pregunta del deck:** «¿Problema?»: la interfaz gorda obliga a implementar lo que no se usa.
+>
 > **Se lee así:** La diapositiva plantea el caso: existe una interfaz `Messenger` que permite mostrar una variedad de mensajes cuando un usuario interactúa con un cajero automático, con métodos como `askForCard`, `tellInvalidCard`, `askForPin`, `tellInvalidPin`, `askForAccount`, `tellNotEnoughMoneyInAccount`, `tellAmountDeposited` y `tellBalance`. Se quiere crear una App que muestre mensajes cuando se efectúe un Depósito, y la diapositiva pregunta "¿Problema?".
 >
 > **Por qué importa:** la App de depósitos solo necesita `tellAmountDeposited` y `tellBalance`, pero al depender de `Messenger` queda atada a la tarjeta, al PIN y a los retiros.
@@ -376,6 +418,12 @@ tags: [CCPG1042, unidad1, solid, principios]
 > [!note] 🖼️ captura 04p-p34 — Los 5 Principios, Uno por Uno
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Principios/dsw-04p-p34.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Interfaces divididas:** `LoginMessenger` (tarjeta y PIN) y `WithdrawalMessenger` (saldo y comisión).
+> 2. **Métodos de `LoginMessenger`:** `askForCard`, `tellInvalidCard`, `askForPin`, `tellInvalidPin`.
+> 3. **Implementación:** `EnglishMessenger` implementa ambas interfaces.
 >
 > **Se lee así:** La diapositiva propone la solución: "Dividamos la interfaz, así una clase no es forzada a implementar lo que no necesita". El código divide `Messenger` en `LoginMessenger` (con `askForCard`, `tellInvalidCard`, `askForPin`, `tellInvalidPin`) y `WithdrawalMessenger` (con `tellNotEnoughMoneyInAccount` y `askForFeeConfirmation`), y una clase `EnglishMessenger` implementa ambas.
 >
@@ -422,6 +470,12 @@ tags: [CCPG1042, unidad1, solid, principios]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Principios/dsw-04p-p40.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Clase `House`:** campos `private Door _door` y `private Window _window`.
+> 2. **Constructor:** crea directamente `new Door()` y `new Window()`.
+> 3. **Violación DIP:** el módulo de alto nivel decide qué piezas concretas usar.
+>
 > **Se lee así:** La diapositiva "Incumpliendo DIP" muestra la clase `House` con los campos `private Door _door` y `private Window _window`, y un constructor que hace `_door = new Door();` y `_window = new Window();`. La casa es el módulo de alto nivel y decide, ella misma, qué piezas concretas usar.
 >
 > **Por qué importa:** el problema es que la creación de los detalles quedó dentro de la clase de alto nivel: no hay forma de entregarle otra puerta sin reescribirla.
@@ -431,6 +485,12 @@ tags: [CCPG1042, unidad1, solid, principios]
 > [!note] 🖼️ captura 04p-p43 — Los 5 Principios, Uno por Uno
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Principios/dsw-04p-p43.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Título:** «SOLID».
+> 2. **Frase de cierre:** «Software Development is not a Jenga game».
+> 3. **Intención:** cada cambio debe quedarse en su pieza sin derribar las demás.
 >
 > **Se lee así:** La diapositiva cierra el deck con el título "SOLID" y una sola frase: "Software Development is not a Jenga game". No hay código ni texto adicional: es la frase con la que el docente resume todo el bloque.
 >

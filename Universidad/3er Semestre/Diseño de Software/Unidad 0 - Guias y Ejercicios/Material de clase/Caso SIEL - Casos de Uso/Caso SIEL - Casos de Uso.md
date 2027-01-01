@@ -49,6 +49,13 @@ tags: [CCPG1042, unidad2, siel, casos-de-uso]
 >
 > ![[Casos de uso SIEL-1.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **«include»:** flecha del caso base al incluido (`Registrar acta` → `Validar acta`).
+> 2. **«extend»:** flecha del caso que extiende al base, con punto de extensión explícito.
+> 3. **Generalización:** relación «es un» entre actores o entre casos de uso.
+> 4. **Advertencia de Stevens:** no abusar de las relaciones; un diagrama lleno de flechas se vuelve confuso.
+>
 > **Se lee así:** la lámina enfrenta las tres relaciones del diagrama de casos de uso y fija la dirección de cada flecha: `«include»` es obligatorio y común a varios casos, y su flecha va del caso base al incluido (`Registrar acta` → `Validar acta`); `«extend»` es opcional o condicional, y su flecha va del que extiende al base, con un punto de extensión explícito ("inconsistencia detectada"); la generalización es el "es un" (el Observador hace todo lo del Ciudadano y algo más) y también aplica entre casos de uso. Cierra con la advertencia de Stevens: no abuses de estas relaciones, un diagrama lleno de flechas se vuelve confuso.
 >
 > **Por qué importa:** invertir una flecha es el error más caro del parcial, porque hace que el diagrama diga justo lo contrario de lo que hace el sistema; y un `extend` sin punto de extensión escrito no se puede revisar ni implementar.
@@ -56,6 +63,12 @@ tags: [CCPG1042, unidad2, siel, casos-de-uso]
 > **Ejemplo:** `Registrar acta ──«include»──▶ Validar acta` y `Enviar acta a revisión ──«extend»──▶ Registrar acta`, con el punto de extensión "inconsistencia detectada".
 >
 > ![[Casos de uso SIEL-2.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Formato del caso:** actor, precondición, flujo principal de 5 pasos, dos flujos alternativos (`4a`, `3a`) y postcondición.
+> 2. **Escenarios a la derecha:** dos recorridos con datos en la JRV 12 de Tarqui.
+> 3. **Resultados:** uno registra el acta y el otro la envía a revisión por superar el padrón.
 >
 > **Se lee así:** la lámina llena el formato en papel de Stevens cap. 7 con el caso `Registrar acta de escrutinio`: actor (Presidente de JRV), precondición (la JRV está abierta y el presidente se autenticó), flujo principal de 5 pasos, dos flujos alternativos (`4a`: los votos superan a los electores del padrón → el acta se envía a revisión; `3a`: el presidente cancela → no se guarda nada) y postcondición (el acta queda registrada o en revisión). A la derecha van los dos escenarios con datos: en la JRV 12 de Tarqui el presidente registra 180 para A, 95 para B, 10 nulos y 5 blancos contra un padrón de 320 → acta registrada; y con 340 votos contra 320 → acta enviada a revisión.
 >
@@ -65,6 +78,12 @@ tags: [CCPG1042, unidad2, siel, casos-de-uso]
 >
 > ![[Casos de uso SIEL-3.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Actor:** rol externo al sistema, humano u otro sistema, no una persona concreta.
+> 2. **Caso de uso:** tarea con resultado de valor, nombrada con verbo + objeto.
+> 3. **Frontera del sistema:** rectángulo que separa lo que hace el sistema de su entorno.
+>
 > **Se lee así:** define los tres elementos del diagrama con el ejemplo del SIEL: el actor es un rol externo al sistema, no una persona concreta, y puede ser un humano u otro sistema (`Ciudadano`, `Presidente de JRV`, el `«sistema»` Registro Civil); el caso de uso es una tarea que entrega un resultado de valor a un actor y se nombra con verbo + objeto (`Registrar acta de escrutinio`, `Consultar resultados`, `Importar padrón`); la frontera del sistema es el rectángulo que separa lo que el sistema hace de su entorno.
 >
 > **Por qué importa:** los tres errores de partida salen de aquí: poner a la persona concreta en vez del rol, bajar el nombre del caso a un paso interno o meter al sistema externo dentro de la frontera; cada uno rompe el significado del diagrama entero.
@@ -72,6 +91,12 @@ tags: [CCPG1042, unidad2, siel, casos-de-uso]
 > **Ejemplo:** el Registro Civil entra como actor externo con el estereotipo `«sistema»`, no como una clase dentro del rectángulo del SIEL.
 >
 > ![[Casos de uso SIEL-4.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Usos:** capturar requisitos en lenguaje del usuario, planificar iteraciones y derivar pruebas de los escenarios.
+> 2. **Riesgos:** diseño funcional, exceso de detalle en cada flujo y confundir casos con diseño interno.
+> 3. **Contraste canónico:** «Sumar votos en la tabla ACTAS» (no) frente a «Registrar acta de escrutinio» (sí).
 >
 > **Se lee así:** la lámina separa en dos columnas los usos y los riesgos de los casos de uso. Usos: capturar requisitos en el lenguaje del usuario, planificar iteraciones por casos de uso y derivar pruebas a partir de escenarios. Riesgos: diseño funcional (descomponer el sistema en funciones), demasiado detalle en cada flujo y confundirlos con diseño interno. Debajo está el contraste canónico: no "Sumar votos en la tabla ACTAS", sí "Registrar acta de escrutinio".
 >
@@ -81,6 +106,12 @@ tags: [CCPG1042, unidad2, siel, casos-de-uso]
 >
 > ![[Casos de uso SIEL-5.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Ocho candidatos numerados:** de `Presidente de JRV` a `Delegado de una organización política`.
+> 2. **Filtro de tres preguntas:** ¿es un rol?, ¿es externo al sistema?, ¿interactúa con él?
+> 3. **Tarea:** escribir en el chat qué números no son actores y qué criterio falla en cada uno.
+>
 > **Se lee así:** la actividad de filtro, con ocho candidatos a actor del SIEL numerados: `Presidente de JRV`; `María Pérez, presidenta de la JRV 12`; `Ciudadano`; `Base de datos del SIEL`; `Sistema del Registro Civil`; `Funcionario electoral`; `Acta de escrutinio`; `Delegado de una organización política`. Pide escribir en el chat los números que NO son actores y, para cada uno, el criterio que falla: ¿es un rol?, ¿es externo al sistema?, ¿interactúa con él?
 >
 > **Por qué importa:** es el filtro que separa "actor" de "todo lo demás" y el que se pregunta en el examen; aplicarlo con esos tres criterios evita diagramas con veinte óvalos y cinco actores de sobra.
@@ -89,6 +120,12 @@ tags: [CCPG1042, unidad2, siel, casos-de-uso]
 >
 > ![[Casos de uso SIEL-6.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Listar (3 min):** actores y al menos 6 casos con verbo + objeto.
+> 2. **Dibujar el diagrama:** frontera y al menos un `«include»`, un `«extend»` y una generalización justificados.
+> 3. **Describir y ejemplificar (7 + 3 min):** un caso con dos alternativos y dos escenarios concretos con datos.
+>
 > **Se lee así:** la consigna del trabajo grupal, con su tiempo: 3 min para listar actores y al menos 6 casos de uso, cada uno con verbo + objeto; después dibujar el diagrama con frontera incluyendo al menos un `«include»`, un `«extend»` y una generalización, cada uno justificado; 7 min para describir un caso de uso (actor, precondición, flujo principal y dos alternativos); y 3 min para escribir dos escenarios concretos de ese caso, con datos. El entregable es la captura del diagrama más la descripción, y avisa que el escenario se reutiliza en la Actividad 4.
 >
 > **Por qué importa:** fija el entregable y el orden: sin la justificación de cada relación el diagrama está a medias, y los escenarios que escriban son los que después se convierten en pruebas de aceptación.
@@ -96,6 +133,12 @@ tags: [CCPG1042, unidad2, siel, casos-de-uso]
 > **Ejemplo:** el `«include»` sería `Registrar acta ──«include»──▶ Validar acta` y la generalización `Observador ──▷ Ciudadano`, con la razón escrita al lado.
 >
 > ![[Casos de uso SIEL-7.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Territorio y candidaturas:** provincias, cantones y parroquias; inscripción de candidaturas con candidato principal y viceprefecto.
+> 2. **Proceso electoral:** calificación del funcionario, importación del padrón, registro del acta en cada JRV y validación contra el padrón.
+> 3. **Consulta y observación:** consulta ciudadana de lugar de votación y resultados; descarga de actas escaneadas para observadores.
 >
 > **Se lee así:** el enunciado completo del caso, rotulado como ficticio y con fines didácticos: el país se divide en provincias → cantones → parroquias; las organizaciones políticas inscriben candidaturas para la alcaldía de un cantón o la prefectura de una provincia, con candidato principal y, en prefectura, un viceprefecto; un funcionario electoral califica cada candidatura (aprueba o rechaza); el padrón electoral se importa desde el sistema del Registro Civil; el día de la elección el presidente de cada JRV registra el acta de escrutinio con los votos de cada candidatura, los nulos y los blancos, el sistema la valida contra el padrón de la junta y, si encuentra inconsistencias, la envía a revisión; cualquier ciudadano consulta su lugar de votación y los resultados, y un observador acreditado, además, descarga las actas escaneadas.
 >

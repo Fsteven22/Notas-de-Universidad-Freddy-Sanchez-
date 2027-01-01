@@ -63,6 +63,12 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Implementacion/dsw-04b-p5-tabla-relaciones.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Esquema «Relaciones en DC»:** siete relaciones agrupadas por familias.
+> 2. **Familias:** asociación simple y directa, agregación, composición, herencia/generalización, realización y dependencia.
+> 3. **Símbolo junto al nombre:** cada relación con su notación.
+>
 > **Se lee así:** Lámina de 04b, p. 5: un esquema-resumen titulado «Relaciones en DC» que reagrupa las siete relaciones del deck en familias —asociación simple y asociación directa, agregación, composición, herencia/generalización, realización y dependencia— cada una con su símbolo junto al nombre.
 >
 > **Por qué importa:** Ordena las relaciones por familias (asociaciones, parte/todo, jerarquía, contrato y uso), que es justo la forma en que se memorizan para el examen.
@@ -87,6 +93,12 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 > En el diagrama se dibuja como una línea con multiplicidad; en el código es un **atributo**.
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Implementacion/dsw-04b-p9-codigo-asociacion.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Clase `Cliente`:** `id`, `direccion` y `ArrayList<CuentaBancaria> cuentas`.
+> 2. **Clase `CuentaBancaria`:** `nro_cuenta`, `saldo` y sus getters/setters.
+> 3. **Traducción:** la línea del diagrama se materializa como atributo con colección para la multiplicidad `*`.
 >
 > **Se lee así:** Lámina de 04b, p. 9: dos clases Java lado a lado —`Cliente` con `id`, `direccion` y un `ArrayList<CuentaBancaria> cuentas`, y `CuentaBancaria` con `nro_cuenta`, `saldo` y sus getters/setters— mostrando que la línea del diagrama se materializa como un atributo.
 >
@@ -148,6 +160,12 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Implementacion/dsw-04b-p4-relaciones.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Siete casos numerados:** dependencia, asociación, asociación dirigida, agregación, composición, generalización y realización.
+> 2. **Notaciones:** línea punteada, línea, flecha abierta, rombo blanco, rombo negro, triángulo hueco y punteada con triángulo hueco.
+> 3. **Idea de la lámina:** «Las clases deben estar relacionadas con otras».
+>
 > **Se lee así:** Lámina de 04b, p. 4: la frase «Las clases deben estar relacionadas con otras» sobre los siete casos numerados del deck, cada uno con su notación —dependencia (línea punteada), asociación (línea), asociación dirigida (flecha abierta), agregación (rombo blanco), composición (rombo negro), generalización (triángulo hueco) y realización (punteada con triángulo hueco).
 >
 > **Por qué importa:** Es la lámina que define las siete relaciones que esta nota traduce a código: el símbolo del diagrama es la partida para saber qué palabra reservada toca.
@@ -199,6 +217,12 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 > [!note] 🖼️ captura 04b-p11 — 3. Bidireccionalidad: quién conoce a quién
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Implementacion/dsw-04b-p11-bidireccionalidad.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Diagrama bidireccional:** `Cliente` y `CtaCte` unidos por flechas en ambos sentidos.
+> 2. **Rol:** `+dueño` sobre el lado de la cuenta.
+> 3. **Código:** cada clase guarda referencia a la otra (`public Cliente dueño;` dentro de `CtaCte`).
 >
 > **Se lee así:** Lámina de 04b, p. 11: el caso «Bidireccional con multiplicidad 0..1» dibujado con `Cliente` y `CtaCte` unidos por una línea con flecha en ambos sentidos, el nombre de rol `+dueño` sobre el lado de la cuenta, y el código donde cada clase guarda la referencia al otro (`public Cliente dueño;` dentro de `CtaCte`).
 >
@@ -277,6 +301,12 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Implementacion/dsw-04b-p18-generalizacion.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Clase abstracta:** `public abstract class CuentaBancaria implements Impresion`.
+> 2. **Subclase:** `public final class Ahorros extends CuentaBancaria` con `nro_cuenta`, `interes_anual` y `saldo`.
+> 3. **Recordatorio:** en el diagrama el nombre de la clase abstracta va en cursiva.
+>
 > **Se lee así:** Lámina de 04b, p. 18: el código de la jerarquía del deck —`public abstract class CuentaBancaria implements Impresion` y `public final class Ahorros extends CuentaBancaria` con sus atributos (`nro_cuenta`, `interes_anual`, `saldo`) y métodos— más el recordatorio de que en el diagrama de clases el nombre de la clase abstracta va en cursiva.
 >
 > **Por qué importa:** El nombre en cursiva del diagrama es el que te dice que la clase va `abstract`; sin leerlo, la herencia se implementa como una clase concreta que se puede instanciar.
@@ -326,6 +356,12 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Implementacion/dsw-04b-p20-realizacion.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Interface `Impresion`:** métodos `ImprimirRecibo()` y `EstadoCuenta()`.
+> 2. **Clase `CuentaBancaria implements Impresion`:** desarrolla los métodos del contrato.
+> 3. **Cuerpos:** todavía «pendiente de implementar».
+>
 > **Se lee así:** Lámina de 04b, p. 20: la interface `Impresion` con sus dos métodos (`ImprimirRecibo()` y `EstadoCuenta()`) al lado de la clase `CuentaBancaria implements Impresion`, con los cuerpos todavía como «pendiente de implementar».
 >
 > **Por qué importa:** La interface declara el contrato y la clase lo desarrolla: por eso en el diagrama la interface no tiene compartimentos que mostrar.
@@ -372,6 +408,12 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Implementacion/dsw-04b-p22-dependencia.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Dependencia:** `import authentication.MetodoAutenticacion;`.
+> 2. **Clase `Login`:** campos `private string user` y `private string pass`.
+> 3. **Método:** `ValidarCredenciales(MetodoAutenticacion metodo)` recibe el tipo como parámetro.
+>
 > **Se lee así:** Lámina de 04b, p. 22: el ejemplo de dependencia con `import authentication.MetodoAutenticacion;` y la clase `Login` que declara `private string user`, `private string pass` y un método `ValidarCredenciales(MetodoAutenticacion metodo)` que recibe el tipo como parámetro.
 >
 > **Por qué importa:** La dependencia se ve en el `import` y en el parámetro: el objeto usado no queda guardado en ningún atributo.
@@ -409,6 +451,12 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Implementacion/dsw-04b-p23-composicion.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Clase `Automovil`:** atributos `Estereo estereo` y `Motor motor`.
+> 2. **Constructor:** crea `estereo = new Estereo();` y `motor = new Motor();`.
+> 3. **Diagrama:** relación de composición con rombo negro.
+>
 > **Se lee así:** Lámina de 04b, p. 23: el ejemplo `Automovil` con los atributos `Estereo estereo` y `Motor motor`, y un constructor que hace `estereo = new Estereo();` y `motor = new Motor();` —las dos piezas creadas dentro del propio todo— sobre el diagrama con rombo negro.
 >
 > **Por qué importa:** El `new` dentro del constructor es la señal inequívoca de composición: el todo es dueño y el parte nace con él.
@@ -418,6 +466,12 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 > [!note] 🖼️ captura 04b-p24 — 8. Composición y agregación: quién manda
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Implementacion/dsw-04b-p24-agregacion.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Clase `Automovil`:** constructor vacío.
+> 2. **Método `ensamblar(Estereo e, Motor m)`:** recibe las piezas ya hechas y las guarda.
+> 3. **Diagrama:** agregación con rombo blanco.
 >
 > **Se lee así:** Lámina de 04b, p. 24: el mismo `Automovil` pero con un constructor vacío y un método `ensamblar(Estereo e, Motor m)` que recibe las piezas ya hechas y las guarda; el diagrama marca la relación como agregación, con rombo blanco.
 >

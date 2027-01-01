@@ -68,6 +68,12 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 > [!note] 🖼️ captura 01b-p16 — Dos Niveles: Arquitectural vs Detallado (Deck 01b)
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Diseno-Basico/dsw-01b-p16.png]]
+>
+> **Se lee así:** Lámina 01b, p. 16: presenta los dos niveles del diseño de software —arquitectural (alto nivel) y detallado (bajo nivel)— como pasos separados.
+>
+> **Por qué importa:** El examen pide separar ambos niveles antes de codificar; mezclarlos produce diseños incompletos.
+>
+> **Ejemplo:** En el proyecto de reservas se decide primero la arquitectura en capas y después las clases y sus contratos.
 
 > [!note] 💡 Qué decide el diseño arquitectural (deck, p. 17)
 >
@@ -76,6 +82,12 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 > [!note] 🖼️ captura 01b-p17 — Dos Niveles: Arquitectural vs Detallado (Deck 01b)
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Diseno-Basico/dsw-01b-p17.png]]
+>
+> **Se lee así:** Lámina 01b, p. 17: el diseño arquitectural fija la plataforma tecnológica, el despliegue físico, la estructura de componentes, la intercomunicación, los atributos no funcionales y la concurrencia.
+>
+> **Por qué importa:** Es la lista de decisiones de alto nivel que el docente evalúa como casilleros del nivel arquitectural.
+>
+> **Ejemplo:** Elegir Java con Spring Boot, tres contenedores y HTTP define el nivel arquitectural antes de escribir clases.
 
 > [!note] 💡 Qué se refina en el diseño detallado (deck, p. 19)
 >
@@ -117,11 +129,15 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Diseno-Basico/dsw-01b-p23.png]]
 >
+> **Se lee así:** Láminas 01b, pp. 22-23: la arquitectura centrada en datos muestra un repositorio central al que los componentes leen, agregan, eliminan o actualizan; el deck advierte que puede volverse cuello de botella.
+>
 > **2 · Arquitectura de flujo de datos** — un dato de entrada se transforma en un dato de salida a través de una serie de componentes de manipulación.
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Diseno-Basico/dsw-01b-p25.png]]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Diseno-Basico/dsw-01b-p26.png]]
+>
+> **Se lee así:** Láminas 01b, pp. 25-26: la arquitectura de flujo de datos transforma un dato de entrada en un dato de salida a través de componentes de manipulación.
 >
 > **3 · Arquitectura en capas** — varias capas, cada una con operaciones que se acercan progresivamente al conjunto de datos.
 >
@@ -129,9 +145,13 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Diseno-Basico/dsw-01b-p29.png]]
 >
+> **Se lee así:** Láminas 01b, pp. 28-29: la arquitectura en capas organiza operaciones que se acercan progresivamente al conjunto de datos.
+>
 > **4 · Arquitectura de llamada y retorno** — estructura de programa modificable y escalable, donde un componente llama a otro y recibe el control de vuelta.
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Diseno-Basico/dsw-01b-p30.png]]
+>
+> **Se lee así:** Lámina 01b, p. 30: la arquitectura de llamada y retorno muestra un componente que llama a otro y recibe de vuelta el control.
 >
 > **5 · Arquitectura orientada a objetos** — los componentes encapsulan datos y operaciones para manipularlos; cada componente tiene responsibilities.
 >
@@ -177,6 +197,12 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 > [!note] 🖼️ captura 04p-p45 — Estilos Arquitectónicos (Pressman cap. 10 + Deck 01b)
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Principios/dsw-04p-p45.png]]
+>
+> **Se lee así:** Lámina 04p, p. 45: el deck sitúa MVC en 1988 y propone un diseño de tres capas que desacople interfaz, navegación y comportamiento de la aplicación.
+>
+> **Por qué importa:** Es el punto de partida del bloque MVC y la razón por la que la interfaz no debe contener la lógica de negocio.
+>
+> **Ejemplo:** Cambiar el formulario de consulta en el portal de notas no toca el modelo que calcula los resultados.
 
 > [!note] 💡 Las tres capas según el deck (p. 46)
 >
@@ -185,10 +211,22 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 > [!note] 🖼️ captura 04p-p47 — Estilos Arquitectónicos (Pressman cap. 10 + Deck 01b)
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Principios/dsw-04p-p47.png]]
+>
+> **Se lee así:** Lámina 04p, p. 47: complementa la explicación de MVC con el papel de modelo, vista y controlador dentro de una aplicación.
+>
+> **Por qué importa:** Fija qué hace cada componente antes de pasar a la secuencia concreta de una petición.
+>
+> **Ejemplo:** La vista de resultados solo presenta lo que el controlador le entrega desde el modelo.
 
 > [!note] 🖼️ captura 04p-p48 — Estilos Arquitectónicos (Pressman cap. 10 + Deck 01b)
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Principios/dsw-04p-p48.png]]
+>
+> **Se lee así:** Lámina 04p, p. 48: la figura detalla el flujo de una petición: el controlador recibe los datos, selecciona la vista, interactúa con el modelo y la vista se actualiza.
+>
+> **Por qué importa:** Traduce MVC en una secuencia concreta de colaboración entre los tres componentes.
+>
+> **Ejemplo:** Al consultar resultados, el controlador pide los datos al modelo y muestra la respuesta en la vista.
 
 > [!note] 💡 La figura al detalle (p. 48)
 >

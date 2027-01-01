@@ -51,6 +51,12 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Pruebas/dsw-01b-p35.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Título:** «Control de versiones de software».
+> 2. **Contenido:** portada del bloque, sin diagrama ni texto de contenido.
+> 3. **Uso:** lámina de apertura del material de clase.
+>
 > **Se lee así:** es la **portada** de la lámina: el título «Control de versiones de software» y
 > nada más. No hay diagrama ni texto de contenido; es la lámina que abre el bloque del material
 > de clase.
@@ -91,6 +97,12 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 > haces commits chicos y el PR vuelve a main verde con la validación incluida.
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Pruebas/dsw-01b-p39.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Cuatro zonas:** directorio local, staging, repositorio local y repositorio público.
+> 2. **Comandos:** `git status`, `git add`, `git rm`, `git commit`, `git push` y `git pull`.
+> 3. **Staging y repositorio local:** staging registra los cambios; el repositorio local permite reorganizar y agrupar commits.
 >
 > **Se lee así:** la lámina dibuja el recorrido de un cambio por **cuatro zonas**: **directorio
 > local**, **staging**, **repositorio local** y **repositorio público**, cada una con su
@@ -154,6 +166,12 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Pruebas/dsw-01b-p42.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Lista de compras:** versión 0 vacía y versiones 1, 2 y 3 con hamburguesa, verduras y cerveza.
+> 2. **Repositorio:** historial de commits de la lista.
+> 3. **Error:** al intentar hacer commit no tiene la versión reciente; hay que hacer `pull` antes de commit.
+>
 > **Se lee así:** la lámina es el **ejemplo de la lista de compras**, que arranca vacía en la
 > **versión 0** y va creciendo por commits: primero una **hamburguesa**, después **verduras** y
 > **cerveza**, hasta las **versiones 1, 2 y 3** de la lista. En el **repositorio** se ve el
@@ -172,6 +190,12 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Pruebas/dsw-01b-p43.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Título:** «Resolver un conflicto».
+> 2. **Contenido:** lámina de una sola línea, sin código ni pasos.
+> 3. **Función:** anuncia la sección del procedimiento para resolver conflictos.
+>
 > **Se lee así:** es una lámina de una sola línea: el título **«Resolver un conflicto»**. No
 > muestra código ni pasos: es el encabezado que anuncia la parte de la lámina donde se explica
 > cómo salir de un conflicto.
@@ -187,6 +211,12 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 > [!note] 🖼️ captura 01b-p44 — ️ Diagrama de Decisión: ¿Directo, Rama o PR
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Pruebas/dsw-01b-p44.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Título:** «Conflicto solucionado».
+> 2. **Relación:** contraparte de la lámina 43.
+> 3. **Cierre:** muestra el final del procedimiento de resolución de conflictos.
 >
 > **Se lee así:** la lámina repite el título del paso anterior con el resultado: **«Conflicto
 > solucionado»**. Es la contraparte de la lámina 43: donde esa anunciaba el problema, esta
@@ -435,6 +465,12 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Pruebas/dsw-01b-p35.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Título:** «Control de versiones de software».
+> 2. **Contenido:** portada del bloque, sin diagrama ni texto de contenido.
+> 3. **Uso:** lámina de apertura del material de clase.
+>
 > **Se lee así:** es la **portada** de la lámina, con el título «Control de versiones de
 > software» y ningún otro contenido. Abre el bloque de láminas del material de clase.
 >
@@ -445,6 +481,12 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 > p. 35 al referenciar el material de la unidad.
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Pruebas/dsw-01b-p39.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Cuatro zonas:** directorio local, staging, repositorio local y repositorio público.
+> 2. **Comandos:** `git status`, `git add`, `git rm`, `git commit`, `git push` y `git pull`.
+> 3. **Staging y repositorio local:** staging registra los cambios; el repositorio local permite reorganizar y agrupar commits.
 >
 > **Se lee así:** la lámina dibuja el recorrido de un cambio por **directorio local**, **staging**,
 > **repositorio local** y **repositorio público**, con la descripción de cada zona. Debajo
@@ -457,6 +499,12 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 > hunks de `Pedido.java` entran al staging antes del commit.
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Pruebas/dsw-01b-p42.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Lista de compras:** versión 0 vacía y versiones 1, 2 y 3 con hamburguesa, verduras y cerveza.
+> 2. **Repositorio:** historial de commits de la lista.
+> 3. **Error:** al intentar hacer commit no tiene la versión reciente; hay que hacer `pull` antes de commit.
 >
 > **Se lee así:** es el **ejemplo de la lista de compras**: parte vacía en la **versión 0** y
 > crece por commits —**hamburguesa**, después **verduras** y **cerveza**— hasta las **versiones
@@ -471,6 +519,12 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Pruebas/dsw-01b-p43.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Título:** «Resolver un conflicto».
+> 2. **Contenido:** lámina de una sola línea, sin código ni pasos.
+> 3. **Función:** anuncia la sección del procedimiento para resolver conflictos.
+>
 > **Se lee así:** es una lámina de una sola línea con el título **«Resolver un conflicto»**. No
 > muestra código ni pasos: anuncia la parte del material dedicada a salir de un conflicto.
 >
@@ -482,6 +536,12 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 > resuelve con `git pull --rebase` y combinando las dos versiones a mano.
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Archivos/Pruebas/dsw-01b-p44.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Título:** «Conflicto solucionado».
+> 2. **Relación:** contraparte de la lámina 43.
+> 3. **Cierre:** muestra el final del procedimiento de resolución de conflictos.
 >
 > **Se lee así:** la lámina cierra la secuencia con el resultado: **«Conflicto solucionado»**. Es
 > la contraparte directa de la lámina anterior, donde se anunciaba el problema.
