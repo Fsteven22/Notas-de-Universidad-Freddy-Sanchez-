@@ -1,8 +1,6 @@
 flowchart TB
-    A["Nuevo sistema"] --> B{"¿Equipos<br/>independientes?"}
-    B -->|"Sí, varios"| C["Microservicios<br/>o servicios"]
-    B -->|"No, equipo chico"| D{"¿Dato central<br/>compartido?"}
-    D -->|"Sí"| E["Centrada en datos<br/>+ caché"]
-    D -->|"No"| F{"¿Flujo por<br/>etapas?"}
-    F -->|"Sí"| G["Flujo de datos<br/>(tuberías)"]
-    F -->|"No"| H["Monolito modular<br/>en capas"]
+    A["Necesito usar<br/>un subsistema"] --> B{"¿Cuántos pasos<br/>le toma al cliente?"}
+    B -->|"Uno ideal"| C["Fachada:<br/>un método orquesta"]
+    B -->|"Ya es uno"| D{"¿La lógica cabe<br/>en una clase?"}
+    D -->|"No"| E["Delegación/<br/>composición"]
+    D -->|"Sí"| F["Directo,<br/>sin ceremonia"]

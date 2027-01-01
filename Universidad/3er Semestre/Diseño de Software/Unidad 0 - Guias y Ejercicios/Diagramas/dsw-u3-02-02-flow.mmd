@@ -1,9 +1,5 @@
 flowchart TB
-    A["Problema de diseño"] --> B{"¿Lo has visto<br/>antes?"}
-    B -->|"No, es único"| C["Diseño directo<br/>sin patrón"]
-    B -->|"Sí, recurrente"| D{"¿Qué varía?"}
-    D -->|"Algoritmo intercambiable"| E["Strategy"]
-    D -->|"Responsabilidades apilables"| F["Decorator"]
-    D -->|"Varios deben enterarse"| G["Observer"]
-    D -->|"Creación acoplada"| H["Factory"]
-    D -->|"Incompatibilidad"| I["Adapter"]
+    A["Necesito flexibilidad"] --> B{"¿Qué varía?"}
+    B -->|"Algoritmo completo"| C["Strategy:<br/>una clase por variante"]
+    B -->|"Capas opcionales"| D["Decorator:<br/>envuelve y suma"]
+    B -->|"Quién se entera"| E["Observer:<br/>publica y suscribe"]

@@ -36,6 +36,8 @@ tags: [unidad0, indice, recursos]
 > ![[Unidad 0 - Guias y Ejercicios/Diagramas/dsw-bienv-map.svg]]
 > Ver [[Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus]] — objetivos, evaluación y contenido.
 
+---
+
 ## 📚 Guías y material de clase
 
 > [!tip] 🚪 Entradas por unidad/módulo
@@ -56,6 +58,8 @@ tags: [unidad0, indice, recursos]
 > [[Recursos Visuales|Recursos Visuales]] — capturas y diagramas del material de clase (casos de uso y modelo de clases de SIEL).
 > - [[Unidad 0 - Guias y Ejercicios/Material de clase/Patrones creacionales|Patrones creacionales — capturas de clase]] — las capturas de pizarra de patrones creacionales, reunidas en un PDF con portada, índice y paginación
 
+---
+
 ## 📥 Pendiente de cargar
 
 > [!warning] 📬 Material que falta
@@ -73,6 +77,8 @@ tags: [unidad0, indice, recursos]
 >
 > - [[Diseño de Software|🗺️ Mapa de contenido de la materia]]
 > - [[Bienvenida y Syllabus Diseño de Software|👋 Bienvenida y Syllabus]]
+
+---
 
 ## 📋 Material de la unidad (enlaces directos)
 

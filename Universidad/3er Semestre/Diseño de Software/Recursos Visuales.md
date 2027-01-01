@@ -16,7 +16,7 @@ tags: [recursos-visuales, diseno-de-software]
 > [!info] 🎬 Videos de la unidad
 >
 > | Video | Enlace | Autor y duración | Para qué sirve |
-> | --- | --- | --- | --- |
+> |:---|:---|:---|:---|
 > | ¿Qué son los paradigmas de programación? | [Link](https://www.youtube.com/watch?v=hcuvB58hwlE) | EDteam, 14:05 | el mapa de paradigmas: imperativo, funcional, OO. |
 > | ¿Qué es la programación orientada a objetos? La mejor explicación en español | [Link](https://www.youtube.com/watch?v=DlphYPc_HKk) | EDteam, 19:57 | de dónde sale el paradigma OO. |
 > | Programación Orientada a Objetos: Abstracción, Encapsulamiento, Herencia, Polimorfismo | [Link](https://www.youtube.com/watch?v=SI7O81GMG2A) | BitBoss, 9:42 | los cuatro pilares, uno por uno. |
@@ -26,12 +26,14 @@ tags: [recursos-visuales, diseno-de-software]
 > | Los Principios SOLID explicados con ejemplos, 100% práctico | [Link](https://www.youtube.com/watch?v=lUPvI-Kv9UI) | The Coder Cave, 24:24 | cada principio con código. |
 > | Curso de PRINCIPIOS SOLID desde cero | [Link](https://www.youtube.com/watch?v=ASBC5drF-QU) | MoureDev by Brais Moure, 1:59:02 | clase larga para repasar con calma. |
 
+---
+
 ## 🧱 Unidad 2 — Diseño orientado a objetos (UML)
 
 > [!info] 🎬 Videos de la unidad
 >
 > | Video | Enlace | Autor y duración | Para qué sirve |
-> | --- | --- | --- | --- |
+> |:---|:---|:---|:---|
 > | UML Tutorial: Diagrama de Clases desde cero | [Link](https://www.youtube.com/watch?v=Z0yLerU0g-Q) | Lucid Software Español, 11:41 | notación, atributos y relaciones. |
 > | Diagrama de Casos de Uso y Diagrama de Clases | [Link](https://www.youtube.com/watch?v=VywUfi0MofE) | HiroSan, 29:07 | los dos diagramas de la unidad en una sola clase. |
 > | Casos de Uso y UML desde cero, con include, extend y ejemplos | [Link](https://www.youtube.com/watch?v=fJa3cshrFWs) | Nicolas Battaglia, 22:44 | para el caso SIEL. |
@@ -41,31 +43,37 @@ tags: [recursos-visuales, diseno-de-software]
 > | ¿Qué es Clean Architecture? | [Link](https://www.youtube.com/watch?v=EI4nOsec2Ao) | hdeleon.net, 17:32 | lectura asignada del Control 01 (caps. 3, 4 y 6). |
 > | Esto es Clean Architecture en 20 minutos | [Link](https://www.youtube.com/watch?v=07JAkHUoSKE) | Gentleman Programming, 20:08 | para la lectura del Control 01. |
 
+---
+
 ## 🏭 Unidad 3 — Patrones de diseño
 
 > [!info] 🎬 Videos de la unidad
 >
 > | Video | Enlace | Autor y duración | Para qué sirve |
-> | --- | --- | --- | --- |
+> |:---|:---|:---|:---|
 > | ¿Qué son los patrones de diseño en programación? | [Link](https://www.youtube.com/watch?v=-McoJKgvp28) | Programación en español, 17:56 | qué es un patrón y cuándo aplicarlo. |
 > | Los 6 patrones de diseño más utilizados | [Link](https://www.youtube.com/watch?v=JI_THVXPToQ) | HolaMundo, 8:59 | antes de la unidad, para tener el catálogo en la cabeza. |
+
+---
 
 ## 🧹 Unidad 4 — Refactorización
 
 > [!info] 🎬 Videos de la unidad
 >
 > | Video | Enlace | Autor y duración | Para qué sirve |
-> | --- | --- | --- | --- |
+> |:---|:---|:---|:---|
 > | Refactoring: definición y ejemplos | [Link](https://www.youtube.com/watch?v=-iuf9jYoClQ) | Programación Orientada a Objetos UNLP, 33:25 | la definición y el " smells". |
 > | ¿Qué es refactoring y cómo hacerlo paso a paso? | [Link](https://www.youtube.com/watch?v=Y8h_Zmedwn4) | OpenWebinars, 3:06 | el ciclo rojo-verde-refactor. |
 > | Refactoring | [Link](https://www.youtube.com/watch?v=omCFoofZUGY) | DesarrolloWeb.com, 2:13:33 | clase larga con muchos ejemplos. |
+
+---
 
 ## ✅ Unidad 5 — Pruebas unitarias
 
 > [!info] 🎬 Videos de la unidad
 >
 > | Video | Enlace | Autor y duración | Para qué sirve |
-> | --- | --- | --- | --- |
+> |:---|:---|:---|:---|
 > | PRUEBAS UNITARIAS en JAVA (JUNIT 5) - Tutorial Completo Fácil | [Link](https://www.youtube.com/watch?v=74sClDEYSQ4) | Programando en JAVA, 12:01 | el camino completo para escribir un test. |
 > | MOCKITO y PRUEBAS UNITARIAS en JAVA (JUNIT 5) - Tutorial Fácil | [Link](https://www.youtube.com/watch?v=j9k3epjUgr8) | Programando en JAVA, 8:54 | cuando el test necesita aislar dependencias. |
 > | Cómo configurar y crear tests de JUnit 5 en Eclipse | [Link](https://www.youtube.com/watch?v=wkXL3emg-NU) | makigas, 5:22 | la configuración en el IDE. |
@@ -74,6 +82,8 @@ tags: [recursos-visuales, diseno-de-software]
 > | TDD Tutorial en español de Test Driven Development: qué es, cómo funciona, es útil | [Link](https://www.youtube.com/watch?v=5uPl25BG52M) | carlos, 13:13 | el método paso a paso. |
 > | La Realidad del Test-Driven Development | [Link](https://www.youtube.com/watch?v=eZzF0BDAfOg) | midulive, 6:22 | qué tan realista es en la práctica. |
 > | TDD: ¿el santo grial de la programación? Diferencias con Test-First | [Link](https://www.youtube.com/watch?v=Zzz7y8lEnpE) | CodelyTV, 22:56 | las variantes y cuándo usar cada una. |
+
+---
 
 ## 🔗 Enlaces del Aula Virtual
 
@@ -94,7 +104,7 @@ tags: [recursos-visuales, diseno-de-software]
 > [!info] Recursos de Git
 >
 > | Recurso | Enlace | Notas |
-> | :--- | :--- | :--- |
+> |:---|:---|:---|
 > | Video YouTube — Git | [Link](https://www.youtube.com/watch?v=4XpnKHJAok8&t=1m30s) | Intro rápida, punto de partida minuto 1:30. |
 > | Guía de Gestión de Código | [Link](https://www.enmilocalfunciona.io/git-como-gestionar-y-cuidar-nuestro-codigo/) | Buenas prácticas para trabajar en equipo. |
 > | Resolución de Conflictos | [Link](https://www.youtube.com/watch?v=H34vxQeQkgg) | Tutorial del docente sobre PRs en GitHub. |
@@ -104,7 +114,7 @@ tags: [recursos-visuales, diseno-de-software]
 > [!info] Tutoriales de UML (Lucid Software)
 >
 > | Diagrama | Enlace | Notas |
-> | :--- | :--- | :--- |
+> |:---|:---|:---|
 > | Casos de Uso | [Link](https://youtu.be/zid-MVo7M-E?si=unHer8KeeRceRwNp) | Actores, sistema y relaciones. |
 > | Clases | [Link](https://youtu.be/UI6lqHOVHic?si=MpjBL3RrsRuQkGw0) | Atributos, métodos y asociaciones. |
 > | Secuencia | [Link](https://youtu.be/pCK6prSq8aw?si=H-Meu1NZVeJl-_gE) | Paso a paso para armar el diagrama. |
@@ -114,9 +124,11 @@ tags: [recursos-visuales, diseno-de-software]
 > [!info] Catálogos de Referencia
 >
 > | Recurso | Enlace | Notas |
-> | :--- | :--- | :--- |
+> |:---|:---|:---|
 > | Refactoring Guru | [Link](https://refactoring.guru/design-patterns) | Referencia principal con ejemplos multilinguaje. |
 > | SourceMaking | [Link](https://sourcemaking.com/design_patterns) | Patrones y técnicas de refactorización. |
+
+---
 
 ## 🔗 Ver también
 

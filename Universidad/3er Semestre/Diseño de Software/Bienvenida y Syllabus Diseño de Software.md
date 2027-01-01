@@ -10,7 +10,7 @@ tags: [CCPG1042, syllabus, bienvenida, diseno-software]
 > [!info] 👋 Sobre esta materia
 >
 > | Dato | Detalle |
-> |---|---|
+> |:---|:---|
 > | **Materia** | Diseño de Software |
 > | **Código** | CCPG1042 |
 > | **Semestre** | 3ro · PAO 2026-2 |
@@ -35,7 +35,7 @@ tags: [CCPG1042, syllabus, bienvenida, diseno-software]
 > [!success] ✅ Resultados de aprendizaje
 >
 > | # | Capacidad |
-> |---|---|
+> |:---|:---|
 > | 1 | Diseñar software OO robusto, mantenible y escalable |
 > | 2 | Aplicar patrones de diseño en diagramas UML para resolver problemas |
 > | 3 | Refactorizar código para simplificar mantenimientos futuros |
@@ -57,7 +57,7 @@ tags: [CCPG1042, syllabus, bienvenida, diseno-software]
 > **Plan semanal oficial (S1-S14):**
 >
 > | Sem | Tema | Sem | Tema |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | 1 | Políticas + Intro | 8 | Repaso patrones |
 > | 2 | Paradigmas | 9 | Patrones comportamiento |
 > | 3 | SOLID | 10 | JUnit5 |
@@ -81,7 +81,7 @@ tags: [CCPG1042, syllabus, bienvenida, diseno-software]
 > **Ejemplo:** el bloque **U3 Patrones (7h)** es el que prepara el parcial de patrones de diseño, el mismo tema que la Unidad 3 del repositorio.
 >
 > | Unidad | Tema | Horas |
-> |---|---|---|
+> |:---|:---|:---|
 > | **1** | Introducción al diseño | 5h |
 > | **2** | Diseño orientado a objetos | 7h |
 > | **3** | Patrones de diseño | 7h |

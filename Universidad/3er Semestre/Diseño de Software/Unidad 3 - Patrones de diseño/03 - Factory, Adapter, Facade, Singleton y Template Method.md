@@ -24,7 +24,7 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 > - **Template Method** → Receta base con pasos fijos y 1 paso "a tu gusto".
 >
 > | Patrón | Familia | 1 línea |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Factory Method** | Creacional | Delega la creación a subclases/método |
 > | **Adapter** | Estructural | Traduce una interfaz a otra |
 > | **Facade** | Estructural | Cara simple ante subsistema complejo |
@@ -33,7 +33,7 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 
 > [!note] 🗺️ Diagrama — Introducción
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-04-01-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-03-01-graph.svg]]
 >
 > **Se lee así:** el diagrama parte de una **necesidad** y hace una sola pregunta, **¿cuál?**, con
 > cuatro salidas: **crear sin acoplar → Factory**, **compatibilizar → Adapter**, **simplificar
@@ -84,7 +84,7 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 > ```
 >
 > | Patrón | Cuándo | Precio |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Factory** | Creación con lógica o variantes | El `if` vive en 1 solo lugar |
 > | **Adapter** | Reutilizar clase incompatible | Capa extra de traducción |
 > | **Facade** | Subsistema intimidante | Puede ocultar demasiado |
@@ -124,7 +124,7 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 
 > [!note] 🗺️ Diagrama — ️ Diagrama de Decisión: ¿Qué Patrón de Creación/Estructura
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-04-02-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-03-02-flow.svg]]
 >
 > **Se lee así:** el diagrama abre con **necesidad** y una pregunta de tres vías: **¿crear,
 > compatibilizar o simplificar?** Cada respuesta lleva a su patrón: **crear con lógica →
@@ -302,7 +302,7 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-04-03-mind.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-03-03-mind.svg]]
 >
 > **Se lee así:** es un mapa mental con raíz **Esenciales II** y cinco ramas, una por patrón.
 > **Factory** lleva **crear sin acoplar**; **Adapter** lleva **compatibilizar**; **Facade**
@@ -324,7 +324,7 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 > [!success] 🔍 Comparación Final
 >
 > | Aspecto | `new` Regado | Patrones II |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Creación** | ❌ Acoplada | Centralizada |
 > | **Compatibilidad** | Reescriben | Adaptan |
 > | **Temporalidad** | Para siempre | Con fecha de muerte |
@@ -345,7 +345,7 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 > **Próximo tema Unidad 4:**
 >
 > | Tema | Qué verás | Por qué importa |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Refactorización** | Smells + catálogo Fowler | Limpias todo lo anterior sin romperlo |
 
 ---
@@ -361,6 +361,8 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 > - ¿Facade?::Simplifica un subsistema tras una cara única.
 > - ¿Singleton?::Casi nunca — solo sin estado compartido.
 > - ¿Template Method?::Fija el esqueleto y deja huecos a las subclases.
+
+---
 
 ## 📄 Capturas de la clase
 
@@ -385,6 +387,8 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 > para que la derivación de cada patrón te suene en el orden en que la viste, no como una lista
 > suelta de definiciones.
 
+---
+
 ## 🔗 Seguir estudiando
 
 > [!info] 📚 Seguir estudiando
@@ -393,6 +397,8 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 > - Anterior: [[02 - Strategy, Decorator y Observer]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
 > - Capturas de la clase: [[Unidad 0 - Guias y Ejercicios/Material de clase/Patrones creacionales|Patrones creacionales — capturas de clase]]
+
+---
 
 ## 📚 Referencias
 

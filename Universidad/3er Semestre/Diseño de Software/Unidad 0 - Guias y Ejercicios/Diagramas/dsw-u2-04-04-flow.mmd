@@ -1,7 +1,8 @@
-flowchart LR
-    A["Actor"] --> B("Inscribirse a curso")
-    B ==>|"include: siempre"| V("Validar identidad")
-    D("Aplicar descuento") -.->|"extend: opcional"| B
-    style B fill:#e1ffe1
-    style V fill:#e8f4fd
-    style D fill:#fff4e1
+flowchart TB
+    A["Quiero mostrar<br/>algo del sistema"] --> B{"¿Estructura<br/>o tiempo?"}
+    B -->|"Estructura"| C["Diagrama<br/>de clases"]
+    B -->|"Tiempo"| D{"¿Vista de usuario<br/>o de objetos?"}
+    D -->|"Usuario"| E["Casos de uso<br/>(objetivos)"]
+    D -->|"Objetos"| F{"¿Hay ramas o<br/>paralelo?"}
+    F -->|"Sí"| G["Actividad"]
+    F -->|"No, lineal"| H["Secuencia"]

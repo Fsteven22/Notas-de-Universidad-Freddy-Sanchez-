@@ -1,12 +1,19 @@
 #!/usr/bin/env python3
-"""qa_formato_diseno.py — auditoria del contrato FORMATO-DISENO.
+"""qa_formato_diseno.py — auditoria complementaria de FORMATO-DISENO.
+
+Validador historico del esqueleto local de Diseno de Software. El contrato
+vigente es `Herramientas/Mantenimiento/FORMATO-DISENO.md` v2.0.0, que hereda
+de FORMATO-MAESTRO.md v4 (R1-R33) y declara las molduras locales D1-D9.
+El validador canonico es `qa_formato_maestro.py --materia DISENO`; este
+script se conserva como apoyo para la comprobacion del esqueleto de 14
+secciones fijas y de las lecturas basicas de la materia.
 
 Verifica que una nota de Diseno de Software siga el formato que las 17
-notas de clase de la materia ya comparten (Introduccion → Diagrama de
-Decision → Problemas Comunes → Mejores Practicas → Ejercicios → Resumen
-Ejecutivo → Metas → Resumen Visual → Proximos Pasos → Repaso SR → Seguir
-estudiando → Referencias). El contrato escrito vive en
-`Herramientas/Mantenimiento/FORMATO-DISENO.md` (reglas R1..R16).
+notas de clase de la materia comparten (Introduccion → Definiciones
+Formales → tematicas → Diagrama de Decision → Problemas Comunes → Mejores
+Practicas → Ejercicios → Resumen Ejecutivo → Metas → Resumen Visual →
+Proximos Pasos → Repaso SR → Conexiones → Seguir estudiando →
+Referencias).
 
 Severidades: H (error duro) y W (desviacion de formato).
   R1  frontmatter con dg-publish + tags                    W

@@ -1,12 +1,8 @@
 flowchart TB
-    A["Problema recurrente"] --> B{"¿Existe patrón?"}
-    B --> C["❌ Invento propio"]
-    B --> D["✅ Adapto patrón"]
-    C --> C1["Prueba y error"]
-    C --> C2["Deuda oculta"]
-    C --> C3["Nadie lo entiende"]
-    D --> D1["Solución probada"]
-    D --> D2["Nombre compartido"]
-    D --> D3["Consecuencias conocidas"]
-    style C fill:#ffe1e1 !important
-    style D fill:#e1ffe1 !important
+    A["Dolor de diseño"] --> B{"¿Cuál?"}
+    B --> S["Algoritmos<br/>cambian → Strategy"]
+    B --> D["Responsabilidades<br/>se acumulan → Decorator"]
+    B --> O["Muchos deben<br/>enterarse → Observer"]
+    style S fill:#e1f5ff !important
+    style D fill:#fff4e1 !important
+    style O fill:#e1ffe1 !important

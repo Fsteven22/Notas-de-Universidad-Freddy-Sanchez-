@@ -22,14 +22,14 @@ tags: [CCPG1042, unidad3, strategy, decorator, observer, diseno-software]
 > - **Observer** → Grupo de WhatsApp: uno publica, todos los suscritos se enteran.
 >
 > | Patrón | Problema que mata | Idea en 1 línea |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Strategy** | `if/else` por cada variante | Encapsula cada algoritmo en su clase |
 > | **Decorator** | Herencia explosiva | Envuelve y suma comportamiento |
 > | **Observer** | Acoplamiento N-a-N manual | Sujeto notifica, observadores reaccionan |
 
 > [!note] 🗺️ Diagrama — Introducción
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-03-01-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-02-01-graph.svg]]
 >
 > **Se lee así:** el diagrama parte de un **dolor de diseño** y abre una pregunta única:
 > **¿cuál?**. De ella salen tres ramas, cada una con el patrón al que lleva: **algoritmos
@@ -143,7 +143,7 @@ tags: [CCPG1042, unidad3, strategy, decorator, observer, diseno-software]
 
 > [!note] 🗺️ Diagrama — ️ Diagrama de Decisión: ¿Cuál de los Tres
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-03-02-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-02-02-flow.svg]]
 >
 > **Se lee así:** es un diagrama que arranca en **necesito flexibilidad** y pregunta **¿qué
 > varía?**. Según la respuesta se toma un camino distinto: **algoritmo completo → Strategy**
@@ -326,7 +326,7 @@ tags: [CCPG1042, unidad3, strategy, decorator, observer, diseno-software]
 
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-03-03-mind.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-02-03-mind.svg]]
 >
 > **Se lee así:** es un mapa mental con raíz **Esenciales I** y tres ramas, una por patrón. Cada
 > rama tiene un par de etiquetas: **Strategy** lleva **algoritmos** y **sin `if`**; **Decorator**
@@ -348,7 +348,7 @@ tags: [CCPG1042, unidad3, strategy, decorator, observer, diseno-software]
 > [!success] 🔍 Comparación Final
 >
 > | Aspecto | Sin Patrón | Con Patrón I |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Variantes** | ❌ if grows | ✅ clases nuevas |
 > | **Avisos** | Llamadas manuales | Publica/suscribe |
 > | **Decisión** | Adivinada | Con diagrama propio |
@@ -369,7 +369,7 @@ tags: [CCPG1042, unidad3, strategy, decorator, observer, diseno-software]
 > **Próximo tema:**
 >
 > | Tema | Qué verás | Por qué importa |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Patrones esenciales II** | Factory, Adapter, Facade, Singleton, Template Method | Creación, compatibilidad y esqueletos |
 
 ---
@@ -386,6 +386,8 @@ tags: [CCPG1042, unidad3, strategy, decorator, observer, diseno-software]
 > - ¿Diagrama de decisión para qué?::Para no aplicar el patrón equivocado.
 > - ¿Strategy con 1 solo algoritmo?::Directo, sin patrón (YAGNI).
 
+---
+
 ## 🔗 Seguir estudiando
 
 > [!info] 📚 Seguir estudiando
@@ -394,6 +396,8 @@ tags: [CCPG1042, unidad3, strategy, decorator, observer, diseno-software]
 > - Anterior: [[01 - Qué es un patrón de diseño, GoF y cuándo aplicarlo]]
 > - Siguiente: [[03 - Factory, Adapter, Facade, Singleton y Template Method]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+
+---
 
 ## 📚 Referencias
 

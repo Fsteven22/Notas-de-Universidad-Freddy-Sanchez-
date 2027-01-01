@@ -23,7 +23,7 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 > - **Commit** → Foto firmada del avance con mensaje que explica el porqué.
 >
 > | Razón | ZIPs por Chat | Git |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Historial** | Se pierde | Cada cambio trazable |
 > | **Paralelo** | Se pisan | Ramas por persona/función |
 > | **Errores** | Reescribir a mano | `revert` de 1 commit |
@@ -31,7 +31,7 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 
 > [!note] 🗺️ Diagrama — Introducción
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-03-01-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-02-01-graph.svg]]
 >
 > **Se lee así:** el diagrama parte de un **cambio en rama** y pregunta **¿flujo?**. La rama ❌
 > es **push directo a main**, con las consecuencias **rompe a todos**, **sin revisión** y
@@ -77,7 +77,7 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 > 4. **Review con checklist:** ¿compila? ¿tests verdes? ¿respeta capas? (ver Unidad 2).
 > 5. **Merge y borra la rama:** main siempre verde y desplegable.
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-03-02-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-02-02-graph.svg]]
 >
 > **Se lee así:** el diagrama es un ciclo cerrado que arranca en **main verde** y avanza por
 > **rama feat**, **commits chicos**, **Pull Request** y **Review + tests**, para volver al punto
@@ -109,7 +109,7 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 > **Comandos que cubren el 90% del curso:**
 >
 > | Necesito | Comando |
-> |---|---|
+> |:---|:---|
 > | Ver estado | `git status` |
 > | Guardar avance | `git add -p` + `git commit -m "verbo + qué"` |
 > | Traer cambios | `git pull --rebase` |
@@ -135,7 +135,7 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 
 > [!note] 🗺️ Diagrama — ️ Diagrama de Decisión: ¿Directo, Rama o PR
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-03-03-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-02-03-flow.svg]]
 >
 > **Se lee así:** el diagrama abre con **voy a cambiar código** y pregunta **¿toca main
 > directo?**. Si estás en **solo mi rama**, la salida es **commit directo en tu rama**. Si es
@@ -353,7 +353,7 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-03-04-mind.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-02-04-mind.svg]]
 >
 > **Se lee así:** es un mapa mental con raíz **Git en equipo** y tres ramas. **Flujo** recoge
 > **rama por función**, **PR + review** y **main verde**. **Higiene** recoge **commits
@@ -370,7 +370,7 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 > [!success] 🔍 Comparación Final
 >
 > | Aspecto | ZIPs | Git con Flujo |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Trazabilidad** | ❌ Nula | Cada cambio firmado |
 > | **Colaborar** | Turnos | Paralelo + review |
 > | **Decisión** | Adivinada | Con diagrama propio |
@@ -391,7 +391,7 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 > **Próximo tema:**
 >
 > | Tema | Qué verás | Por qué importa |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Entrega continua y DevOps** | Pipeline CI/CD | Donde tu Git se vuelve entrega |
 
 ---
@@ -408,6 +408,8 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 > - ¿Secretos dónde?::En variables de entorno, nunca en el repo.
 > - ¿Rebase o merge?::Rebase en local, merge al integrar.
 
+---
+
 ## 🔗 Seguir estudiando
 
 > [!info] 📚 Seguir estudiando
@@ -416,6 +418,8 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 > - Anterior: [[01 - Pruebas unitarias con JUnit 5]]
 > - Siguiente: [[03 - Entrega continua y DevOps]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+
+---
 
 ## 📚 Referencias
 

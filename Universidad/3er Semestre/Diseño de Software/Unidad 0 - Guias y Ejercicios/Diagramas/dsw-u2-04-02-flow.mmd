@@ -1,6 +1,7 @@
-flowchart TB
-    A["Dos clases<br/>relacionadas"] --> B{"¿Una es parte<br/>de la otra?"}
-    B -->|"No, solo se usan"| C["Asociación<br/>simple"]
-    B -->|"Sí"| D{"¿Sobrevive<br/>sin el todo?"}
-    D -->|"Sí"| E["Agregación<br/>rombo blanco"]
-    D -->|"No"| F["Composición<br/>rombo negro"]
+flowchart LR
+    A["Actor"] --> B("Inscribirse a curso")
+    B ==>|"include: siempre"| V("Validar identidad")
+    D("Aplicar descuento") -.->|"extend: opcional"| B
+    style B fill:#e1ffe1
+    style V fill:#e8f4fd
+    style D fill:#fff4e1

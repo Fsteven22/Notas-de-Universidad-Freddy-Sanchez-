@@ -1,19 +1,12 @@
-%% version: "1.0.0"
-%% author: "steven.sanchez@espol.edu.ec"
-%% date: "2026-12-30"
-%% description: "Árbol de decisión: diseñar antes de codificar frente al código directo"
-%% generator: "mmdc_ligero.py"
 flowchart TB
-    A["Requerimientos"] --> B{"¿Diseñas?"}
-    B --> C["❌ Código directo"]
-    B --> D["✅ Modelo de diseño"]
-    C --> C1["Todo conectado"]
-    C --> C2["Cambios caros"]
-    C --> C3["Deuda técnica"]
-    C --> C4["Proyecto frágil"]
-    D --> D1["Arquitectura clara"]
-    D --> D2["Componentes + UML"]
-    D --> D3["Cambios baratos"]
-    D --> D4["Producto mantenible"]
+    A["Clase Dios<br/>hace todo"] --> B{"Diseno sano?"}
+    B --> C["Baja cohesion<br/>Alto acoplamiento"]
+    B --> D["Alta cohesion<br/>Bajo acoplamiento"]
+    C --> C1["Cambia todo junto"]
+    C --> C2["Nadie la reutiliza"]
+    C --> C3["Refactor doloroso"]
+    D --> D1["Una mision por modulo"]
+    D --> D2["Interfaces minimas"]
+    D --> D3["Evoluciona sin miedo"]
     style C fill:#ffe1e1 !important
     style D fill:#e1ffe1 !important

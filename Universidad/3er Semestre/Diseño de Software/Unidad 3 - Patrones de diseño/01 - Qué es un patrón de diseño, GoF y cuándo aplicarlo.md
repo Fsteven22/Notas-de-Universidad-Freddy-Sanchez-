@@ -22,7 +22,7 @@ tags: [CCPG1042, unidad3, patrones, principios, diseno-software]
 > - **Adaptar, no copiar** → Ajustas tiempos a tu cocina, como ajustas el patrón a tu dominio.
 >
 > | Razón | Reinventar | Usar Patrones |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Calidad** | Descubres los errores en producción | Errores ya descubiertos por otros |
 > | **Comunicación** | Explicas 5 clases una por una | Nombra el patrón y listo |
 > | **Flexibilidad** | Cambios rompen todo | Lo que varía está encapsulado |
@@ -30,7 +30,7 @@ tags: [CCPG1042, unidad3, patrones, principios, diseno-software]
 
 > [!note] 🗺️ Diagrama — Introducción
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-02-01-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-01-01-graph.svg]]
 >
 > **Se lee así:** el diagrama es un árbol de decisión con una sola bifurcación. Arriba está
 > **problema recurrente** y la pregunta **¿existe patrón?**. Si la respuesta es no, la rama ❌
@@ -65,7 +65,7 @@ tags: [CCPG1042, unidad3, patrones, principios, diseno-software]
 > 4. **Consecuencias:** qué ganas y qué precio pagas (complejidad, clases extra).
 >
 > | Familia | Responde a | Ejemplos de este curso |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Creacionales** | ¿Quién crea los objetos? | Factory, Singleton |
 > | **Estructurales** | ¿Cómo se componen? | Adapter, Decorator, Facade, Composite |
 > | **Comportamiento** | ¿Cómo interactúan? | Strategy, Observer, Template Method |
@@ -107,7 +107,7 @@ tags: [CCPG1042, unidad3, patrones, principios, diseno-software]
 
 > [!note] 🗺️ Diagrama — ️ Diagrama de Decisión: ¿Necesito un Patrón
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-02-02-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-01-02-flow.svg]]
 >
 > **Se lee así:** es un flujo de dos preguntas encadenadas. La primera es **¿lo has visto antes?**:
 > si la respuesta es **no, es único**, el diagrama va a **diseño directo sin patrón**; si es
@@ -289,7 +289,7 @@ tags: [CCPG1042, unidad3, patrones, principios, diseno-software]
 
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-02-03-mind.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u3-01-03-mind.svg]]
 >
 > **Se lee así:** es un mapa mental con una raíz, **Patrones**, y tres ramas. **Anatomía**
 > desglosa lo que trae todo patrón: **nombre**, **contexto** y **consecuencias**. **Familias**
@@ -311,7 +311,7 @@ tags: [CCPG1042, unidad3, patrones, principios, diseno-software]
 > [!success] 🔍 Comparación Final
 >
 > | Aspecto | Improvisar | Patrón Adaptado |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Riesgo** | ❌ Desconocido | ✅ Documentado |
 > | **Equipo** | Explicación larga | 1 nombre basta |
 > | **Decisión** | Adivinada | Con diagrama propio |
@@ -332,7 +332,7 @@ tags: [CCPG1042, unidad3, patrones, principios, diseno-software]
 > **Próximo tema:**
 >
 > | Tema | Qué verás | Por qué importa |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Patrones esenciales I** | Strategy, Decorator, Observer con Java | Los 3 que más verás en exámenes y proyecto |
 
 ---
@@ -349,6 +349,8 @@ tags: [CCPG1042, unidad3, patrones, principios, diseno-software]
 > - ¿Sin variación real?::No hay patrón (YAGNI).
 > - ¿El nombre compartido para qué sirve?::Es documentación entre desarrolladores.
 
+---
+
 ## 🔗 Seguir estudiando
 
 > [!info] 📚 Seguir estudiando
@@ -356,6 +358,8 @@ tags: [CCPG1042, unidad3, patrones, principios, diseno-software]
 > - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
 > - Siguiente: [[02 - Strategy, Decorator y Observer]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+
+---
 
 ## 📚 Referencias
 

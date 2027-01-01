@@ -1,5 +1,8 @@
 flowchart TB
-    A["Necesito flexibilidad"] --> B{"¿Qué varía?"}
-    B -->|"Algoritmo completo"| C["Strategy:<br/>una clase por variante"]
-    B -->|"Capas opcionales"| D["Decorator:<br/>envuelve y suma"]
-    B -->|"Quién se entera"| E["Observer:<br/>publica y suscribe"]
+    A["Necesidad"] --> B{"¿Crear,<br/>compatibilizar<br/>o simplificar?"}
+    B -->|"Crear con lógica"| C["Factory:<br/>un solo lugar crea"]
+    B -->|"Compatibilizar"| D["Adapter:<br/>traduce interfaces"]
+    B -->|"Simplificar uso"| E["Facade:<br/>cara simple"]
+    B -->|"Una sola instancia"| F{"¿Sin estado<br/>mutable?"}
+    F -->|"Sí"| G["Singleton<br/>aceptable"]
+    F -->|"No"| H["Inyección<br/>en su lugar"]

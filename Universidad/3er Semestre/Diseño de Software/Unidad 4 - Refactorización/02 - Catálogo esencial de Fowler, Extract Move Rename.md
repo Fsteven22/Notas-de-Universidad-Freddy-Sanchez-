@@ -23,7 +23,7 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 > - **Tests** → El inventario que confirma que nada se perdió en el traslado.
 >
 > | Técnica | Qué hace | Smell que cura |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Extract Function/Variable/Class** | Divide lo grande en piezas con nombre | Función larga, duplicado |
 > | **Move Function/Field** | Lleva el código a su dueño | Envidia de funcionalidad |
 > | **Rename** | Nombres que explican | Nombre misterioso |
@@ -32,7 +32,7 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 
 > [!note] 🗺️ Diagrama — Introducción
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u4-03-01-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u4-02-01-graph.svg]]
 >
 > **Se lee así:** el diagrama entra por **smell detectado** y hace una pregunta, **¿cuál
 > técnica?**, con cuatro salidas, una por tipo de smell: **grande → Extract**, **mal ubicado →
@@ -86,7 +86,7 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 > **Extract Variable y Extract Class** siguen la misma idea en otras escalas:
 >
 > | Técnica | Cuándo | Ejemplo |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Extract Variable** | Expresión que exige comentario para entenderse | `double factor = 1 - descuento;` en vez de la fórmula inline |
 > | **Extract Class** | La clase tiene 2 misiones (falla el test de la frase) | `Pedido` + `DirecciónEnvio` separadas |
 
@@ -134,7 +134,7 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 > **Split Phase** ataca funciones que mezclan etapas (calcular + formatear + imprimir): divide en funciones por etapa y conecta con una estructura intermedia. **Split Loop** es su primo para bucles que hacen 2 tareas: dos bucles claros valen más que uno "eficiente" ilegible.
 >
 > | Técnica | Señal para usarla | Resultado |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Rename** | Tardas en explicar qué hace | Nombre = documentación |
 > | **Split Phase** | Mezcla cálculo con salida | Etapas testeables por separado |
 > | **Replace Temp with Query** | Variable temporal solo para 1 cálculo | Método que calcula al pedir |
@@ -146,7 +146,7 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 
 > [!note] 🗺️ Diagrama — ️ Diagrama de Decisión: ¿Qué Técnica Aplico
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u4-03-02-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u4-02-02-flow.svg]]
 >
 > **Se lee así:** el diagrama es una versión más detallada: **smell detectado** →
 > **¿qué tipo?** → **grande/mezclado → Extract** (con sus tres variantes: *function*, *variable*,
@@ -320,7 +320,7 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u4-03-03-mind.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u4-02-03-mind.svg]]
 >
 > **Se lee así:** es un mapa mental con raíz **Catálogo** y cuatro ramas. **Extract** se abre en
 > **Function**, **Variable** y **Class**; **Move** en **Function** y **Field**; **Rename/Split**
@@ -338,7 +338,7 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 > [!success] 🔍 Comparación Final
 >
 > | Aspecto | Improvisar | Catálogo Fowler |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Seguridad** | ❌ Suerte | ✅ Pasos + tests |
 > | **Reversión** | 1 commit | ✅ Atómico |
 > | **Decisión** | Adivinada | Con diagrama propio |
@@ -359,7 +359,7 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 > **Próximo tema Unidad 5:**
 >
 > | Tema | Qué verás | Por qué importa |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Pruebas unitarias** | Tests que sostienen todo lo anterior | Sin tests no hay refactor seguro |
 
 ---
@@ -375,6 +375,8 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 > - ¿El catálogo vive dónde?::En tu IDE — aprende sus atajos.
 > - ¿1 técnica por commit por qué?::Commits atómicos, revisables y reversibles.
 
+---
+
 ## 🔗 Seguir estudiando
 
 > [!info] 📚 Seguir estudiando
@@ -382,6 +384,8 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 > - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
 > - Anterior: [[01 - Qué y cuándo refactorizar, smells]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+
+---
 
 ## 📚 Referencias
 

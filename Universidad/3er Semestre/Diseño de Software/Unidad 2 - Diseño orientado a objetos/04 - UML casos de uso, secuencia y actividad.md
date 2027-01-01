@@ -23,14 +23,14 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 > - **Actividad** → Diagrama de flujo de la cocina (decisiones y paralelos).
 >
 > | Diagrama | Pregunta que responde | Cuándo dibujarlo |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Casos de uso** | ¿Qué quiere lograr cada actor? | Al inicio, con el cliente |
 > | **Secuencia** | ¿Quién llama a quién y en qué orden? | Antes de codear un flujo clave |
 > | **Actividad** | ¿Qué decisiones y caminos hay? | Procesos con ramas/paralelo |
 
 > [!note] 🗺️ Diagrama — Introducción
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-05-01-seq.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-04-01-seq.svg]]
 >
 > **Se lee así:** Un diagrama de secuencia con tres lifeline —Estudiante, Sistema y BD— y cuatro mensajes en orden vertical: `inscribirse(curso)` del estudiante al sistema, `verificar cupo` del sistema a la base de datos, el retorno punteado `cupo OK` y, al final, el retorno `matrícula confirmada` al estudiante.
 >
@@ -55,7 +55,7 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 > - **Generalización** entre actores (y también entre casos) = "es-un" con triángulo hueco: `Observador ──▷ Ciudadano` — hace todo lo del ciudadano y algo más. Evita el actor vacío que "no sabe qué hacer".
 >
 > | Bien | Mal | Por qué |
-> |---|---|---|
+> |:---|:---|:---|
 > | `Inscribirse a curso` | `Ingresar carnet` | El segundo es un paso, no un objetivo |
 > | `Generar reporte` | `Conectarse a BD` | El segundo es interno, invisible al actor |
 >
@@ -65,7 +65,7 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 
 > [!note] 🗺️ Diagrama — Los Tres Diagramas (Stevens caps. 7-11)
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-04-04-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-04-02-flow.svg]]
 >
 > **Se lee así:** Un mini-diagrama de casos de uso: el actor «Actor» se une al caso «Inscribirse a curso»; de ese caso sale una flecha gruesa rotulada «include: siempre» hacia «Validar identidad», y hacia el caso base entra una flecha punteada rotulada «extend: opcional» desde «Aplicar descuento».
 >
@@ -82,7 +82,7 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 > [!example] 💡 Plantilla resuelta: `Inscribirse a curso`
 >
 > | Campo | Contenido |
-> |---|---|
+> |:---|:---|
 > | **Actor principal** | Estudiante |
 > | **Precondiciones** | Estudiante autenticado; matrícula activa |
 > | **Postcondición de éxito** | Existe una matrícula; el cupo del curso quedó en −1 |
@@ -102,7 +102,7 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 > [!example] 🏛️ Ejemplo de la clase: `Registrar acta de escrutinio` (SIEL)
 >
 > | Campo | Contenido |
-> |---|---|
+> |:---|:---|
 > | **Actor principal** | Presidente de JRV |
 > | **Precondiciones** | La JRV está abierta y el presidente autenticado |
 > | **Escenario principal** | 1. Presidente selecciona su JRV. 2. Sistema muestra candidaturas por dignidad. 3. Presidente ingresa votos por candidatura, nulos y blancos. 4. Sistema valida el acta contra el padrón de la junta. 5. Sistema registra el acta y emite comprobante. |
@@ -120,7 +120,7 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 > El docente usa el sistema **AcademicChoice** (inscripción de materias y paralelos) como ejercicio de papel. El formato que pide es exactamente el de tu Control03:
 >
 > | Campo | Qué pide el deck |
-> |---|---|
+> |:---|:---|
 > | **Actores** | principales **y** secundarios |
 > | **Precondiciones** | estado exigido antes |
 > | **Flujo de eventos** | principal + alternativos, numerados |
@@ -176,7 +176,7 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 > **Frames: `alt`, `opt`, `loop`** (pp. 38-41). El deck explica por qué existen: lo que dibujas al principio es una **instancia** del diagrama de interacción, *una posible* secuencia de mensajes. Pero un caso de uso puede incluir muchos escenarios → hace falta mostrar **comportamiento condicional** y **posibles iteraciones**. Un diagrama de interacción **genérico** muestra todas las secuencias posibles.
 >
 > | Frame | Qué ejecuta | Equivalencia / regla |
-> |---|---|---|
+> |:---|:---|:---|
 > | **`alt`** | fragmento alternativo múltiple | **solo se ejecuta el que cuya condición (guard) sea verdadera** |
 > | **`opt`** | fragmento opcional | se ejecuta solo si la condición se cumple: **equivale a un `alt` con una sola traza** |
 > | **`loop`** | fragmento que puede ejecutarse **múltiples veces** | la **guard indica la base de las iteraciones** |
@@ -256,7 +256,7 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 > [!info] 🎭 Actores del SIEL
 >
 > | Actor | Tipo | Casos que le piden al sistema |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Ciudadano** | humano | Consultar lugar de votación, Consultar resultados |
 > | **Observador acreditado** | humano (es-un ciudadano) | Descargar actas escaneadas (+ todo lo del ciudadano) |
 > | **Presidente de JRV** | humano | Registrar acta de escrutinio |
@@ -266,7 +266,7 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 
 > [!note] 🗺️ Diagrama — ️ Ejemplo de la Clase: el SIEL (Sistema de Elecciones Seccionales)
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-04-05-use.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-04-03-use.svg]]
 >
 > **Se lee así:** El diagrama de casos del SIEL: «Ciudadano» se une a «Consultar resultados» y «Consultar su lugar de votación», y «Observador acreditado» apunta a «Ciudadano» con una flecha punteada rotulada «es-un / generalización», además de su caso propio «Descargar actas escaneadas». «Presidente de JRV» llama siempre a «Validar acta contra padrón» (`include`) y «Enviar acta a revisión» entra con flecha punteada `extend` en el paso 4 cuando hay inconsistencia; «Funcionario electoral», «Organización política» y «Registro Civil «sistema»» cierran con sus casos.
 >
@@ -281,7 +281,7 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 > **Riesgos:** caer en diseño funcional (partir en funciones); detallar demasiado cada flujo; confundirlos con el diseño interno.
 >
 > | No (nivel interno) | Sí (nivel objetivo) |
-> |---|---|
+> |:---|:---|
 > | `Sumar votos en la tabla ACTAS` | `Registrar acta de escrutinio` |
 >
 > **Advertencia de Stevens:** no abuses de las flechas — un diagrama lleno de líneas cruzadas se confunde antes que un dibujo simple.
@@ -292,7 +292,7 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 
 > [!note] 🗺️ Diagrama — ️ Diagrama de Decisión: ¿Qué Diagrama Dibujo
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-05-02-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-04-04-flow.svg]]
 >
 > **Se lee así:** Un flowchart que arranca en «Quiero mostrar algo del sistema» y pregunta «¿Estructura o tiempo?». Si es estructura, la respuesta es «Diagrama de clases»; si es tiempo, pregunta «¿Vista de usuario o de objetos?» y, en el caso de objetos, decide con «¿Hay ramas o paralelo?» entre «Actividad» (si los hay) y «Secuencia» (si el flujo es lineal).
 >
@@ -477,7 +477,7 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-05-03-mind.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-04-05-mind.svg]]
 >
 > **Se lee así:** Mapa mental con raíz «UML Dinámica» y tres ramas: «Casos de uso» (Actor + objetivo, include/extend), «Secuencia» (Tiempo vertical, alt/loop) y «Actividad» (Ramas, Paralelo).
 >
@@ -488,7 +488,7 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 > [!success] 🔍 Comparación Final
 >
 > | Aspecto | Solo Clases | Clases + Comportamiento |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Flujos** | ❌ Imaginados | ✅ Dibujados y revisables |
 > | **Bugs de orden** | Aparecen en QA | Se ven en el diagrama |
 > | **Decisión** | Adivinada | Con diagrama propio |
@@ -509,7 +509,7 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 > **Próximo tema Unidad 3:**
 >
 > | Tema | Qué verás | Por qué importa |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Del diagrama al código** | Traducir cada relación a Java | El diagrama se vuelve software que corre |
 > | **Patrones de diseño** | Soluciones probadas con Shalloway | Dejas de reinventar la rueda |
 
@@ -536,6 +536,8 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 > - ¿Generalización entre actores?::"Es-un" con triángulo hueco: el hijo hace TODO lo del padre y algo más — también aplica entre casos de uso.
 > - ¿Nombre válido de caso de uso (test)?::Verbo + objeto con valor del actor: `Registrar acta de escrutinio`; NO `Sumar votos en la tabla ACTAS` (interno).
 
+---
+
 ## 🔗 Seguir estudiando
 
 > [!info] 📚 Seguir estudiando
@@ -544,6 +546,8 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 > - Anterior: [[03 - UML clases, objetos y relaciones]]
 > - Siguiente: [[05 - Del diagrama de clases al código]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+
+---
 
 ## 📚 Referencias
 

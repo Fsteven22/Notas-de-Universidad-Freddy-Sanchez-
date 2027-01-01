@@ -22,7 +22,7 @@ tags: [CCPG1042, unidad5, devops, entrega-continua, diseno-software]
 > - **Tu proyecto** → Compilar + tests + empaquetar automático en cada PR.
 >
 > | Razón | Deploy Manual | Pipeline |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Frecuencia** | Mensual con miedo | Semanal sin drama |
 > | **Errores** | "En mi máquina sí" | Mismo entorno siempre |
 > | **Reversión** | Horas | 1 click / 1 comando |
@@ -30,7 +30,7 @@ tags: [CCPG1042, unidad5, devops, entrega-continua, diseno-software]
 
 > [!note] 🗺️ Diagrama — Introducción
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-04-01-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-03-01-graph.svg]]
 >
 > **Se lee así:** el diagrama es una tubería de cinco etapas encadenadas: **Commit**, **Build**,
 > **Tests JUnit**, **Paquete** y **Despliegue**. De la etapa **Tests JUnit** sale una flecha
@@ -62,7 +62,7 @@ tags: [CCPG1042, unidad5, devops, entrega-continua, diseno-software]
 > 4. **Observación:** logs y health-check básicos tras desplegar.
 >
 > | Práctica | Qué es | Herramienta típica |
-> |---|---|---|
+> |:---|:---|:---|
 > | **CI** | Integrar y probar a cada push | GitHub Actions / Jenkins |
 > | **CD** | Desplegar automático o a 1 click | Scripts / plataformas |
 > | **IaC** | Infra como código versionado | Archivos de config en Git |
@@ -75,7 +75,7 @@ tags: [CCPG1042, unidad5, devops, entrega-continua, diseno-software]
 
 > [!note] 🗺️ Diagrama — ️ Diagrama de Decisión: ¿Qué Automatizo Primero
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-04-02-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-03-02-flow.svg]]
 >
 > **Se lee así:** el diagrama es una cascada de tres preguntas. Primero **¿tests automatizados?**:
 > si la respuesta es **no**, dice **primero U5-01: sin tests no hay CI**. Si es **sí**, pregunta
@@ -244,7 +244,7 @@ tags: [CCPG1042, unidad5, devops, entrega-continua, diseno-software]
 
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-04-03-mind.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-03-03-mind.svg]]
 >
 > **Se lee así:** es un mapa mental con raíz **DevOps** y tres ramas. **CI** significa **build +
 > tests**, **CD** significa **deploy 1 click** y la rama **Base** dice **Git + main verde**. Las
@@ -261,7 +261,7 @@ tags: [CCPG1042, unidad5, devops, entrega-continua, diseno-software]
 > [!success] 🔍 Comparación Final
 >
 > | Aspecto | Manual | Pipeline |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Riesgo** | ❌ Alto | ✅ Bajo y reversible |
 > | **Frecuencia** | Rara | Continua |
 > | **Decisión** | Adivinada | Con diagrama propio |
@@ -282,7 +282,7 @@ tags: [CCPG1042, unidad5, devops, entrega-continua, diseno-software]
 > **Próximo tema:**
 >
 > | Tema | Qué verás | Por qué importa |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Cierre de la materia** | Patrones (S8), smells (S11) y repaso de U1–U5 | Los tres parciales se evalúan con los apuntes de este vault |
 >
 > **Cierre de U5:** U5-01 pruebas JUnit + U5-02 Git + U5-03 DevOps = validar, colaborar y
@@ -301,6 +301,8 @@ tags: [CCPG1042, unidad5, devops, entrega-continua, diseno-software]
 > - ¿Despliegue cómo?::Como código versionado, nunca oral.
 > - ¿Entrega deja qué?::Un artefacto listo para soltar.
 
+---
+
 ## 🔗 Seguir estudiando
 
 > [!info] 📚 Seguir estudiando
@@ -308,6 +310,8 @@ tags: [CCPG1042, unidad5, devops, entrega-continua, diseno-software]
 > - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
 > - Anterior: [[02 - Control de versiones con Git]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+
+---
 
 ## 📚 Referencias
 

@@ -22,7 +22,7 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 > - **Contrato** → Voltaje + forma prometidos; si cambian, avisan (versionan).
 >
 > | Razón | Sin Interfaces | Con Interfaces |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Paralelo** | Esperan a que el otro termine | Programan contra el contrato |
 > | **Cambio interno** | Rompe a todos | Invisible si respeta contrato |
 > | **Pruebas** | Necesitan todo real | Mocks del contrato (Unidad 5) |
@@ -30,7 +30,7 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 
 > [!note] 🗺️ Diagrama — Introducción
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-03-01-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-02-01-graph.svg]]
 >
 > **Se lee así:** Es un árbol con raíz «Cliente» y un rombo «¿Contrato?». La rama roja «✘ Código directo» baja a dos consecuencias: «Bloqueado» y «Cambio rompe todo»; la rama verde «✔ Interfaz» baja a otras dos: «Paralelo real» y «Cambio invisible».
 >
@@ -50,7 +50,7 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 > - **Requiere:** qué necesita para funcionar (fuente de `datos` válida).
 > - **Oculta:** qué nadie debe tocar (caché interna, queries crudas).
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-03-02-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-02-02-graph.svg]]
 >
 > **Se lee así:** Una caja central «Componente» con dos flechas: hacia la derecha sale «✔ Provee: qué ofrece» y hacia la caja entra «✔ Requiere: qué necesita». Es un diagrama de tres nodos, sin nada más dentro.
 >
@@ -70,7 +70,7 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 > [!example] 🧪 Tres Formas Sanas
 >
 > | Patrón | Idea | Cuándo |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Fachada** | Una cara simple ante un subsistema complejo | `TiendaFacade.comprar()` orquesta pagos+stock+envío |
 > | **Delegación** | Repartir a ayudantes internos | Validador → Reglas individuales |
 > | **Composición** | Armar de piezas pequeñas | `Pedido` contiene `Líneas` + `Descuento` |
@@ -92,7 +92,7 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 
 > [!note] 🗺️ Diagrama — ️ Diagrama de Decisión: ¿Fachada, Delegación o Directo
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-03-03-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-02-03-flow.svg]]
 >
 > **Se lee así:** Un flowchart que arranca en «Necesito usar un subsistema» y pregunta «¿Cuántos pasos le toma al cliente?». Si el ideal fuera un solo paso, la rama lleva a «Fachada: un método orquesta»; si ya es uno, la segunda pregunta («¿La lógica cabe en una clase?») deriva a «Delegación/composición» o a «Directo, sin ceremonia».
 >
@@ -280,7 +280,7 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-03-04-mind.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-02-04-mind.svg]]
 >
 > **Se lee así:** Mapa mental con raíz «Componentes» y tres ramas: «Contrato» (Provee, Requiere, Oculta), «Principios» (Pequeña, Estable, Sustituible) y «Patrones» (Fachada, Delegación). No incluye «Composición», que sí aparece explicada en la sección de patrones.
 >
@@ -291,7 +291,7 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 > [!success] 🔍 Comparación Final
 >
 > | Aspecto | Sin Contrato | Con Contrato |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Paralelo** | ❌ Bloqueado | ✅ Por interfaces |
 > | **Cambio** | Rompe clientes | Versionado |
 > | **Tests** | Requieren sistema | Mocks aislados |
@@ -312,7 +312,7 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 > **Próximo tema:**
 >
 > | Tema | Qué verás | Por qué importa |
-> |---|---|---|
+> |:---|:---|:---|
 > | **UML: clases y objetos** | Atributos, operaciones, relaciones | El idioma para dibujar todo lo anterior |
 
 ---
@@ -329,6 +329,8 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 > - ¿Cambio de contrato?::Se versiona, nunca en silencio.
 > - ¿Por qué solo por interfaces?::Para ocultar implementación y poder sustituir.
 
+---
+
 ## 🔗 Seguir estudiando
 
 > [!info] 📚 Seguir estudiando
@@ -337,6 +339,8 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 > - Anterior: [[01 - Diseño arquitectónico y estilos]]
 > - Siguiente: [[03 - UML clases, objetos y relaciones]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+
+---
 
 ## 📚 Referencias
 

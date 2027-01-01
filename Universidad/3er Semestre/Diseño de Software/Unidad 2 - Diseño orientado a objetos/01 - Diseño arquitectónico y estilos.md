@@ -22,7 +22,7 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 > - **Estilo** → El "plano tipo": capas, cliente-servidor, microservicios, monolito.
 >
 > | Razón | Sin Arquitectura | Con Arquitectura |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Escalar** | Reescribir medio sistema | Agregar nodos/módulos |
 > | **Equipo** | Todos tocan todo | Fronteras claras por equipo |
 > | **Atributos** | Rendimiento por accidente | Decisiones que garantizan calidad |
@@ -30,7 +30,7 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 
 > [!note] 🗺️ Diagrama — Introducción
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-02-01-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-01-01-graph.svg]]
 >
 > **Se lee así:** Es un árbol de decisión con una raíz «Requerimientos + atributos» que llega a un rombo «¿Estilo decidido?». La rama «❌ Improvisar» se abre en tres consecuencias («Todo conectado», «Cuello de botella sorpresa», «Reescritura») y la rama «✅ Decidir estilo» en tres resultados («Capas / servicios», «Interfaces entre piezas», «Evolución planificada»).
 >
@@ -49,7 +49,7 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 > 2. **Detallado:** refina la arquitectura hasta que está lista para construir: componentes → clases, interfaces implementadas, relaciones especificadas, patrones identificados y aplicados.
 >
 > | Nivel | Pregunta | Entregable |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Arquitectural** | ¿Qué piezas y cómo se hablan? | Diagrama de componentes + despliegue |
 > | **Detallado** | ¿Qué clases e interfaces exactas? | Diagrama de clases + contratos |
 >
@@ -92,7 +92,7 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 > Todo estilo tiene 4 partes: **componentes** que hacen el trabajo + **conectores** (comunicación/coordinación) + **restricciones** de integración + **modelos semánticos** para entender propiedades.
 >
 > | Estilo | Idea | Úsalo cuando | Cuidado |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | **Capas** | UI → lógica → datos, cada capa solo habla con la de abajo | Proyecto de curso clásico, CRUD | No saltarse capas ("atajos") |
 > | **Centrada en datos** | Repositorio central que todos consultan/actualizan | Dato compartido intenso | Cuello de botella en el repositorio |
 > | **Flujo de datos** | Entrada → etapas de transformación → salida | Compiladores, ETL | Acoplar etapas al dato |
@@ -151,14 +151,14 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 > Patrón arquitectónico (desde 1988) que separa la app en 3 capas, cada una con una sola responsabilidad:
 >
 > | Capa | Responsabilidad | Ejemplo |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Modelo** | Objetos de contenido + acceso a datos + funcionalidad específica | `EmployeeRepository`, reglas de nómina |
 > | **Vista** | Presentación al usuario final | Pantalla de rol de pagos, PDF |
 > | **Controlador** | Recibe la petición, pide al Modelo y actualiza la Vista | `PayrollController` |
 >
 > **Flujo de una petición web:** usuario → **Controlador** (selecciona vista + pide datos) → **Modelo** (lee BD, calcula) → **Vista** (formatea) → browser. El Controlador coordina; Modelo y Vista no se hablan directo.
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-02-02-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-01-02-flow.svg]]
 >
 > **Conexión SOLID:** MVC es SRP a nivel arquitectura — si cambia la UI solo toca la Vista; si cambia la regla, solo el Modelo. Una Vista con lógica de negocio es el mismo pecado que `Employee` generando PDFs (ver caso [[../Unidad 0 - Guias y Ejercicios/Material de clase/Main.java]] en U1-04).
 >
@@ -218,7 +218,7 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 
 > [!note] 🗺️ Diagrama — ️ Diagrama de Decisión: ¿Qué Estilo Elijo
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-02-03-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-01-03-flow.svg]]
 
 > [!tip] 💡 Lectura del diagrama
 >
@@ -374,7 +374,7 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-02-04-mind.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-01-04-mind.svg]]
 >
 > **Se lee así:** Es un mapa mental con la raíz «Arquitectura» y cuatro ramas: «Niveles» (Arquitectural, Detallado), «Estilos» (Capas, Datos y flujo, Servicios), «Vistas» (Componentes, Despliegue) y «Reglas» (Sin atajos, ADR escrito).
 >
@@ -386,7 +386,7 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 > [!success] 🔍 Comparación Final
 >
 > | Aspecto | Improvisada | Decidida |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Escalar** | ❌ Reescribir | ✅ Agregar piezas |
 > | **Equipo** | Colisiones | Fronteras claras |
 > | **Decisiones** | En una cabeza | En ADRs |
@@ -407,7 +407,7 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 > **Próximo tema:**
 >
 > | Tema | Qué verás | Por qué importa |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Diseño por componentes** | Interfaces, contratos, reutilización | Baja la arquitectura a piezas construibles |
 
 ---
@@ -424,6 +424,8 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 > - ¿Estilo para tu proyecto?::Monolito modular en capas + ADR de 5 líneas por decisión.
 > - ¿MVC en 3 capas?::Modelo (datos) + Vista (UI) + Controlador (flujo).
 
+---
+
 ## 🔗 Seguir estudiando
 
 > [!info] 📚 Seguir estudiando
@@ -431,6 +433,8 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 > - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
 > - Siguiente: [[02 - Diseño por componentes e interfaces]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+
+---
 
 ## 📚 Referencias
 

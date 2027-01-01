@@ -24,7 +24,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > - **D** → Pides "un elevador", no "el Hidráulico-3000" (dependes de abstracciones).
 >
 > | Principio | 1 línea | Huele mal cuando... |
-> |---|---|---|
+> |:---|:---|:---|
 > | **S**RP | Una razón para cambiar | La clase hace 3 cosas |
 > | **O**CP | Abierto a extender, cerrado a modificar | Cada variante edita la misma clase |
 > | **L**SP | La derivada sustituye a la base | Un `override` rompe el contrato |
@@ -33,7 +33,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 
 > [!note] 🗺️ Diagrama — Introducción
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-05-01-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-04-01-graph.svg]]
 >
 > **Se lee así:** El diagrama parte de "Clase con problemas" y pregunta "¿SOLID?". La respuesta se desglosa en cinco comprobaciones: *S: una misión*, *O: extiende sin editar*, *L: sustituye sin romper*, *I: interfaces justas* y *D: abstracciones*. No hay un nodo final: son cinco criterios de diagnóstico, no una secuencia.
 >
@@ -50,7 +50,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > SOLID no aparece de la nada: es la **versión concreta, para objetos**, de las dos reglas de [[02 - Principios de diseño, cohesión y acoplamiento]] y vive dentro del paradigma estudiado en [[03 - Paradigmas de programación y diseño]].
 >
 > | Principio | Se apoya en... | Idea de fondo |
-> |---|---|---|
+> |:---|:---|:---|
 > | **SRP** | Alta cohesión funcional | Cada clase, una misión |
 > | **OCP** | Ocultamiento de información | Esconde detrás de una interfaz lo que cambia |
 > | **LSP** | Contratos y polimorfismo | Herencia solo si respeta el comportamiento prometido |
@@ -83,7 +83,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > [!note] 📊 Tabla — SOLID en el Contexto de la Unidad
 >
 > | Mal | Qué significa en el deck |
-> |---|---|
+> |:---|:---|
 > | **Rigidez** | Un cambio afecta muchas partes |
 > | **Fragilidad** | Fallos en lugares donde no debería |
 > | **Inmovilidad** | No se puede reusar el código fuera de su contexto |
@@ -109,6 +109,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > - **Malentendido común:** SRP **no** significa "una clase con un solo método". Significa un solo motivo de cambio.
 > - **Caso clásico (freeCodeCamp/Sabalete 2022):** `Factura` con `calculaTotal()` + `imprimeFactura()` + `guardarArchivo()` = 3 razones para cambiar (cálculo, formato, persistencia). Remedio: `FacturaImpresion` + `FacturaPersistencia` separadas. Si ves impresión o guardado dentro de lógica de negocio, es SRP roto.
 >
+
 > [!example]- 💻 Código — SRP antes y después
 >
 > ```java
@@ -178,6 +179,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > - **Violación típica:** `switch`/`if` en cascada en la lógica de negocio.
 > - **Matiz importante:** el sistema nunca queda 100 % cerrado. Eliges **frente a qué tipo de cambio** quieres protegerte (el que ya viste ocurrir o es muy probable) y dejas el resto simple.
 >
+
 > [!example]- 💻 Código — OCP con descuentos
 >
 > ```java
@@ -246,7 +248,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > - **Reglas del contrato:**
 >
 > | Elemento | Qué puede hacer la subclase | Violación |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Precondiciones** | Pedir lo mismo o **menos** | Exigir **más** que la base |
 > | **Postcondiciones** | Prometer lo mismo o **más** | Prometer **menos** que la base |
 > | **Invariantes** | Mantenerlas | Romperlas |
@@ -258,6 +260,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > - **Violación típica:** `override` que lanza `UnsupportedOperationException`, métodos que hacen `instanceof` para saber con qué subclase tratan.
 > - **Idea clave:** que la relación "es un" exista en el mundo real no basta; debe existir en el **comportamiento**.
 >
+
 > [!example]- 💻 Código — LSP con Rectángulo y Cuadrado
 >
 > ```java
@@ -326,6 +329,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > - **Violación típica:** la "interfaz única para todo el sistema" o interfaces que crecen cada vez que alguien necesita "un método más".
 > - **Beneficio:** cambiar un método que no te importa deja de obligarte a recompilar y retestear.
 >
+
 > [!example]- 💻 Código — ISP con trabajadores y robots
 >
 > ```java
@@ -397,7 +401,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 
 > [!note] 🗺️ Diagrama — Los 5 Principios, Uno por Uno
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-05-02-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-04-02-graph.svg]]
 >
 > **Se lee así:** El diagrama tiene dos subgráficas. En "Sin DIP", `PedidoService (alto nivel)` apunta directo a `PagoConTarjeta (bajo nivel)`: la dependencia va del negocio hacia lo concreto. En "Con DIP", `PedidoService (alto nivel)` apunta a `interface Pago`, y tanto `PagoConTarjeta` como `PagoPayPal` apuntan a esa misma interfaz con la etiqueta "implementa".
 >
@@ -492,7 +496,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > ```
 >
 > | Principio | Chequeo de 10 segundos |
-> |---|---|
+> |:---|:---|
 > | **SRP** | Describe la clase sin usar "y" |
 > | **OCP** | Nueva variante = archivo nuevo, cero ediciones |
 > | **LSP** | Prueba la derivada donde va la base: ¿todo sigue verde? |
@@ -505,7 +509,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 
 > [!tip] 🔄 Los Cinco no Son Independientes
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-05-03-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-04-03-graph.svg]]
 >
 > **Se lee así:** El diagrama coloca a OCP en el centro y muestra las flechas que llegan a él: desde SRP ("clases enfocadas"), desde ISP ("interfaces justas"), desde DIP ("depender de abstracciones") y desde LSP ("implementaciones confiables"). Además hay una flecha de LSP a DIP, porque LSP es lo que garantiza que la abstracción de DIP no mienta.
 >
@@ -523,7 +527,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 
 > [!note] 🗺️ Diagrama — ️ Diagrama de Decisión: ¿Qué Principio Estoy Violando
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-05-04-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-04-04-flow.svg]]
 >
 > **Se lee así:** Es un embudo de cuatro preguntas que van descartando un principio a la vez. Primero "¿Cambia por más de una razón o actor?": si es "Sí", es SRP y se divide por responsabilidad. Si es "No", "¿Agregar una variante obliga a editar if/switch?": si es "Sí", es OCP y se extrae una interfaz con una clase por variante. Si tampoco, "¿Una subclase no puede usarse donde va la base?": si es "Sí", es LSP y se revisa el contrato o se evita la herencia. Y si tampoco, "¿Hay métodos vacíos o UnsupportedOperation?": si es "Sí", es ISP y se divide la interfaz por rol; si es "No", "¿Hay new Concreta() en la lógica de negocio?": si es "Sí", es DIP y se recibe interfaz por constructor; si es "No", el diseño está sano.
 >
@@ -534,7 +538,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > [!note] 👃 Olores de Código → Principio
 >
 > | Olor | Principio probable | Arreglo típico |
-> |---|---|---|
+> |:---|:---|:---|
 > | Clase de 800 líneas, nombre `Manager` | SRP | Dividir por responsabilidad |
 > | `switch` o `if/else` sobre un tipo | OCP | Polimorfismo / Strategy |
 > | `instanceof` o *casts* frecuentes | LSP | Revisar jerarquía o usar composición |
@@ -569,24 +573,28 @@ tags: [CCPG1042, unidad1, solid, principios]
 > - **Soluciones:** separar datos (`EmployeeData` sin métodos) de funciones en 3 clases que no se conocen; o **Facade** (`EmployeeFacade` que instancia y delega); o conservar el método clave en `Employee` y usarla como fachada.
 > - **Proyección:** SRP reaparece como Principio de Cierre Común (componentes) y como Eje de Cambio (fronteras arquitectónicas).
 >
+
 > [!example] 💡 Reporte financiero web→impresora (OCP, cap. 8)
 >
 > - **Experimento mental:** resumen financiero en web (rojo = negativos) que ahora debe salir en impresora B/N paginada (paréntesis = negativos). Buena arquitectura: **cero líneas viejas modificadas**.
 > - **Cómo:** SRP separa cálculo de presentación; DIP organiza dependencias en una dirección: si el componente A debe protegerse de cambios en B, **B depende de A**. El **Interactor** (reglas de negocio, máximo nivel) queda protegido de Base de Datos, Controlador, Presentadores y Vistas.
 > - **Conclusión OCP:** particionar en componentes y ordenarlos en jerarquía que proteja lo de alto nivel. Ojo con dependencias transitivas (violan el "no dependas de lo que no usas": anticipo del ISP).
 >
+
 > [!example] 💡 License/Billing, Square y taxis Acme (LSP, cap. 9)
 >
 > - **Caso bueno:** `License.calcFee()` usada por `Billing` con `PersonalLicense` y `BusinessLicense` intercambiables: la app no depende de cuál subtipo recibe.
 > - **Square/Rectangle (violación canónica):** `Square` no es subtipo válido de `Rectangle` porque alto y ancho mutan juntos; `r.setW(5); r.setH(2); assert(area==10)` falla si `r` es un cuadrado. Defenderse con `if` en el cliente = prueba de que no son sustituibles.
 > - **Taxis Acme (LSP arquitectónico):** todas las compañías deben respetar el mismo REST (`destination`); Acme manda `dest` y el sistema se contamina con `if (uri.startsWith("acme.com"))` + tabla de configuración por URI. Moraleja: una violación de sustituibilidad ensucia la arquitectura con mecanismos extra.
 >
+
 > [!example] 💡 OPS/User1-3 y framework con base de datos (ISP, cap. 10)
 >
 > - **Caso base:** `User1` solo usa `op1` de `OPS`, pero en Java su código depende también de `op2`/`op3` → un cambio ajeno lo obliga a recompilar y redesplegar. Remedio: segregar en interfaces (`U1Ops`...).
 > - **Lenguajes dinámicos (Ruby, Python):** sin declaraciones `import`, no hay dependencia de código fuente que fuerce recompilación — por eso acoplan menos. Pero ISP sigue valiendo a nivel arquitectura.
 > - **Caso arquitectónico:** sistema S incluye framework F atado a base de datos D con funciones que nadie usa; un cambio o una falla en lo no usado tumba F y S. Lección: depender de algo con lastre innecesario trae problemas inesperados (puente con el Principio de Reutilización Común, cap. 13).
 >
+
 > [!example] 💡 String estable, 4 prácticas y la línea curva (DIP, cap. 11)
 >
 > - **Matiz clave:** no toda dependencia concreta es mala. `String` es concreta pero estable y controlada: se tolera. El enemigo es lo concreto **volátil** (lo que desarrollas y cambia siempre).
@@ -649,6 +657,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > - 1 principio por semana de práctica: SRP esta semana en tu proyecto.
 > - El *code review* pregunta "¿qué principio protege este cambio?".
 >
+
 > [!danger] ❌ Error 2: Sobreingeniería, interfaz para todo (viola **simplicidad/YAGNI**)
 >
 > **Síntomas:** una interfaz con una única implementación "por si acaso":
@@ -663,6 +672,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 >
 > **Solución:** aplica el principio cuando hay **evidencia de variación** (ya cambió o cambiará seguro). Regla práctica: abstrae a la segunda variante, no a la primera.
 >
+
 > [!danger] ❌ Error 3: Interpretar SRP como "un método por clase" (viola **SRP real: razones de cambio**)
 >
 > **Síntomas:** cientos de clases diminutas donde seguir un flujo exige abrir 10 archivos:
@@ -677,6 +687,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 >
 > **Solución:** SRP se mide por **razones de cambio**, no por número de métodos. Una clase con 10 métodos cohesivos que cambian juntos cumple SRP.
 >
+
 > [!danger] ❌ Error 4: Herencia solo para reutilizar código (viola **LSP**)
 >
 > **Síntomas:** la subclase hereda métodos que no tienen sentido para ella:
@@ -690,6 +701,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 >
 > **Solución:** prefiere **composición** sobre herencia. Si no puedes decir "toda `B` se comporta como una `A` en todos los contextos", no heredes (LSP).
 >
+
 > [!danger] ❌ Error 5: DIP sin dueño de la abstracción (viola **DIP**)
 >
 > **Síntomas:** la interfaz vive en el paquete de la BD y el negocio sigue atado a infraestructura:
@@ -749,6 +761,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > > - **4.** Violación de ISP (la interfaz es demasiado grande) o de LSP (la subclase no cumple lo que prometía la base).
 > > - **5.** Viola DIP: depende de una clase concreta. Debe recibir una interfaz `Pago` por constructor.
 >
+
 > [!example] 📋 Nivel 2 — Intermedio
 >
 > **6.** Explica por qué `Cuadrado extends Rectangulo` viola LSP aunque "un cuadrado es un rectángulo" en geometría.
@@ -775,6 +788,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > > - **10b.** Síntoma 1: duplicación accidental. El cambio pedido por el CFO (contabilidad) corrompe silenciosamente los reportes de la COO (RRHH): código de actores distintos en proximidad, acoplados por algoritmo compartido.
 > > - **10c.** Porque `String` es estable: cambia rara vez y bajo control estricto, así que nadie teme sus cambios. Criterio: se tolera lo concreto **estable** (plataforma, SO); se evita lo concreto **volátil** (módulos en desarrollo activo con cambios frecuentes).
 >
+
 > [!example] 📋 Nivel 3 — Avanzado
 >
 > **11.** Argumenta por qué OCP depende de que se cumplan SRP, LSP y DIP.
@@ -823,6 +837,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > - [ ] Reconozco una violación típica de cada principio en un fragmento de código.
 > - [ ] Aplico el chequeo de 10 segundos a una clase dada.
 >
+
 > [!note] 🎯 Nivel Intermedio
 >
 > - [ ] Refactorizo código con `if/switch` hacia polimorfismo (OCP).
@@ -830,6 +845,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > - [ ] Explico por qué `Cuadrado extends Rectangulo` viola LSP.
 > - [ ] Relaciono cada caso del libro (Employee, reporte financiero, Square, Acme, OPS, Factory) con su principio.
 >
+
 > [!note] 🎯 Nivel Avanzado
 >
 > - [ ] Diseño un módulo con DIP e inyección por constructor, probable con falsos.
@@ -842,7 +858,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-05-05-mind.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-04-05-mind.svg]]
 >
 > **Se lee así:** El mapa mental recorre los cinco principios con su eslogan: *SRP* → una misión, un actor; *OCP* → extiende sin editar, polimorfismo; *LSP* → sustituye sin romper, contrato; *ISP* → interfaces por rol, sin métodos vacíos; *DIP* → abstracciones, inyección por constructor. Cierra con *errores comunes*: decoración, sobreingeniería y herencia por reutilización.
 >
@@ -853,7 +869,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > [!success] 🔍 Comparación Final
 >
 > | Aspecto | Sin SOLID | Con SOLID |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Cambio** | ❌ En cascada | ✅ Local |
 > | **Tests** | Pegados a BD, red y concreciones | Mocks fáciles |
 > | **Extensión** | Editar código existente | Agregar código nuevo |
@@ -884,6 +900,8 @@ tags: [CCPG1042, unidad1, solid, principios]
 > - ¿DIP: qué se tolera y qué no?::Se tolera lo concreto estable (String); se evita lo concreto volátil con 4 prácticas (interfaces, no heredar, no sobrescribir, no nombrar).
 > - ¿Línea curva del Abstract Factory?::Separa abstracto de concreto; dependencias hacia lo abstracto, control en sentido contrario = inversión.
 
+---
+
 ## 🚀 Próximos Pasos
 
 > [!quote] 🌟 Continuando
@@ -897,7 +915,7 @@ tags: [CCPG1042, unidad1, solid, principios]
 > **Próximo tema Unidad 2:**
 >
 > | Tema | Qué verás | Por qué importa |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Diseño arquitectónico** | Estilos y vistas (S1 del deck) | Donde SOLID se vuelve sistema |
 
 ---
@@ -910,6 +928,8 @@ tags: [CCPG1042, unidad1, solid, principios]
 > - Anterior: [[03 - Paradigmas de programación y diseño]]
 > - Relacionado: [[02 - Principios de diseño, cohesión y acoplamiento]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+
+---
 
 ## 📚 Referencias
 

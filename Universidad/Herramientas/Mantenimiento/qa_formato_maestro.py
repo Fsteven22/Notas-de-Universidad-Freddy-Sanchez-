@@ -57,6 +57,14 @@ RE_HTML_PELIGROSO = re.compile(r"<\s*(svg|img|iframe|script|style)\b", re.I)
 RE_PLACEHOLDER = re.compile(r"\b(?:TODO|FIXME|TBD|XXX)\b")
 RE_LOREM = re.compile(r"lorem\s+ipsum", re.I)
 RE_MOJIBAKE = ("Ã¡", "Ã©", "Ã", "Ã³", "Ãº", "Ã±", "Â", "â€", "ðŸ")
+RE_FENCE_OPEN = re.compile(r"^\s*(?:>\s*)*```([A-Za-z0-9_+#.-]+)(.*)$")
+RE_CALLOUT_TOP = re.compile(r"^\s*>\s*\[!")
+
+CODE_LANGS = {
+    "java", "python", "py", "cpp", "c++", "c", "csharp", "cs", "kotlin",
+    "javascript", "js", "typescript", "ts", "sql", "go", "rust", "php",
+    "ruby", "swift", "bash", "sh", "shell", "yaml", "yml", "json",
+}
 
 AJENO = ("_texto/", "contenido extra/", "herramientas/", "site/", "reportes/", "svg-pipeline/")
 
@@ -82,6 +90,11 @@ ETIQUETAS_R14 = re.compile(
 PIE_IMAGEN = re.compile(r"\*\*Pie de imagen:\*\*")
 
 # ─── Utilidades ───
+
+def sin_callout(linea: str) -> str:
+    """Devuelve la línea sin los prefijos de blockquote de callout ('> ')."""
+    return re.sub(r"^\s*(?:>\s*)+", "", linea)
+
 
 def existe(path_str: str) -> bool:
     base = os.path.normpath(path_str)
@@ -458,6 +471,22 @@ class ValidadorMaestro:
                     self.add(archivo, idx + 1, "R7-separador-antes", f"embed: {rest[:44]}", "W")
                 previa = tipo
 
+    # ─── R7b: callouts top-level pegados en el mismo blockquote ───
+    def validar_callouts_pegados(self, lineas: List[str], archivo: str):
+        i, n = 0, len(lineas)
+        while i < n:
+            if not lineas[i].lstrip().startswith(">"):
+                i += 1
+                continue
+            inicio = i
+            while i < n and lineas[i].lstrip().startswith(">"):
+                i += 1
+            headers = [k for k in range(inicio, i) if RE_CALLOUT_TOP.match(lineas[k])]
+            for k in headers[1:]:
+                self.add(archivo, k + 1, "R7-callout-pegado",
+                         "dos callouts top-level en el mismo blockquote: separa con una línea en blanco real (sin '>')",
+                         "W")
+
     # ─── R8: `> >` solo en callout anidado ───
     def validar_r8(self, lineas: List[str], archivo: str):
         anidado = lineas_callout_anidado(lineas)
@@ -636,30 +665,70 @@ class ValidadorMaestro:
 
     # ─── R17: Tablas semánticas ───
     def validar_r17(self, lineas: List[str], archivo: str):
-        i = 0
-        while i < len(lineas):
-            if RE_TABLE.match(lineas[i]):
-                if i + 1 < len(lineas) and RE_TABLE_SEP.match(lineas[i + 1]):
-                    celdas = [c.strip() for c in lineas[i].split("|") if c.strip()]
+        limpias = [sin_callout(ln) for ln in lineas]
+        en_fence = False
+        i, n = 0, len(lineas)
+        while i < n:
+            s = limpias[i]
+            if s.lstrip().startswith("```"):
+                en_fence = not en_fence
+                i += 1
+                continue
+            if en_fence:
+                i += 1
+                continue
+            if RE_TABLE.match(s) and not RE_TABLE_SEP.match(s):
+                if i + 1 < n and RE_TABLE_SEP.match(limpias[i + 1]):
+                    celdas = [c.strip() for c in s.split("|") if c.strip()]
                     if len(celdas) < 2:
                         self.add(archivo, i + 1, "R17-columnas", "tabla con menos de 2 columnas", "W")
-                    sep = lineas[i + 1].strip()
+                    sep = limpias[i + 1].strip()
                     partes = [p.strip() for p in sep.split("|") if p.strip()]
                     for p in partes:
                         if not (p.startswith(":") or p.endswith(":")):
                             self.add(archivo, i + 2, "R17-alineacion", f"columna sin alineación explícita: '{p}'", "W")
                             break
-                    # filas de datos
+                    # filas de datos (hasta la próxima línea que no sea fila de tabla)
                     j = i + 2
                     filas = 0
-                    while j < len(lineas) and RE_TABLE.match(lineas[j]):
+                    while j < n and RE_TABLE.match(limpias[j]) and not RE_TABLE_SEP.match(limpias[j]):
                         filas += 1
                         j += 1
                     if filas < 1:
                         self.add(archivo, i + 1, "R17-filas", "tabla sin filas de datos", "W")
-                elif i + 1 < len(lineas) and "|" in lineas[i + 1]:
+                    i = j
+                    continue
+                elif i + 1 < n and "|" in limpias[i + 1]:
                     self.add(archivo, i + 2, "R17-separador", "separador de tabla inválido o sin alineación", "W")
+                    i += 2
+                    continue
             i += 1
+
+    # ─── R19: Snippets con metadata (M-CODIGO) ───
+    def validar_r19(self, lineas: List[str], archivo: str):
+        norm_lang = {"py": "python", "js": "javascript", "ts": "typescript",
+                     "c++": "cpp", "cs": "csharp", "sh": "bash", "shell": "bash",
+                     "yml": "yaml"}
+        for i, ln in enumerate(lineas):
+            m = RE_FENCE_OPEN.match(ln)
+            if not m:
+                continue
+            lang = m.group(1).lower()
+            if lang not in CODE_LANGS:
+                continue
+            attrs_txt = m.group(2)
+            attrs = {}
+            for am in re.finditer(r"""([A-Za-z_][\w-]*)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s]+))""", attrs_txt):
+                attrs[am.group(1).lower()] = (am.group(2) or am.group(3) or am.group(4) or "").strip()
+            if not attrs.get("title"):
+                self.add(archivo, i + 1, "R19-snippet-sin-title",
+                         f"fence '{lang}' sin title=\"...\" (R19)", "W")
+            if "lang" in attrs:
+                la = norm_lang.get(attrs["lang"].lower(), attrs["lang"].lower())
+                lf = norm_lang.get(lang, lang)
+                if la != lf:
+                    self.add(archivo, i + 1, "R19-lang-incoherente",
+                             f"fence '{lang}' con lang='{attrs['lang']}'", "W")
 
     # ─── R20: Pie de imagen ───
     def validar_r20(self, lineas: List[str], archivo: str):
@@ -670,7 +739,7 @@ class ValidadorMaestro:
                     continue
                 # Buscar Pie de imagen en las líneas siguientes dentro del callout
                 pie_idx = None
-                for k in range(i + 1, min(len(lineas), i + 7)):
+                for k in range(i + 1, min(len(lineas), i + 12)):
                     s = lineas[k].strip()
                     if not s.startswith(">"):
                         break
@@ -680,7 +749,7 @@ class ValidadorMaestro:
                 if pie_idx is not None:
                     # Verificar lista numerada 1. o 1= en las siguientes líneas
                     formato_ok = False
-                    for k in range(pie_idx, min(len(lineas), pie_idx + 8)):
+                    for k in range(pie_idx, min(len(lineas), pie_idx + 9)):
                         s = lineas[k].strip()
                         if not s.startswith(">"):
                             break
@@ -690,8 +759,26 @@ class ValidadorMaestro:
                     if not formato_ok:
                         self.add(archivo, pie_idx + 1, "R20-formato", "Pie de imagen sin lista numerada (1. ... / 1=...)", "W")
                 else:
-                    if tgt.lower().endswith(".png") and any(k in m.group(1).lower() for k in ("annot", "step", "caption")):
-                        self.add(archivo, i + 1, "R20-falta", "PNG con posible overlay sin Pie de imagen", "W")
+                    if tgt.lower().rsplit(".", 1)[-1] in ("png", "jpg", "jpeg", "webp"):
+                        # R14: un callout 📖 de deck se satisface con al menos una etiqueta de lectura.
+                        titulo_callout = ""
+                        for k in range(i, max(-1, i - 60), -1):
+                            if not lineas[k].lstrip().startswith(">"):
+                                break
+                            mh = RE_CALL_HDR.match(lineas[k])
+                            if mh:
+                                titulo_callout = mh.group("titulo")
+                                break
+                        es_deck = ("\U0001F4D6" in titulo_callout or
+                                   any(w in titulo_callout.lower() for w in ("deck", "lámina", "lamina", "diapositiva", "slide")))
+                        if es_deck:
+                            ventana = "\n".join(lineas[i + 1: min(len(lineas), i + 12)])
+                            if not ETIQUETAS_R14.search(ventana):
+                                self.add(archivo, i + 1, "R20-falta",
+                                         "captura de deck sin etiqueta de lectura (R14/R20)", "W")
+                        else:
+                            self.add(archivo, i + 1, "R20-falta",
+                                     "captura PNG sin **Pie de imagen:** (R20: lista numerada inmediata)", "W")
 
     # ─── R22: Enlaces tipados ───
     def validar_r22(self, lineas: List[str], archivo: str):
@@ -703,6 +790,21 @@ class ValidadorMaestro:
                     if tipo_norm not in TIPOS_ENLACE_VALIDOS:
                         self.add(archivo, i + 1, "R22-tipo-invalido",
                                  f"tipo de enlace inválido: '{tipo}' (válidos: {', '.join(sorted(TIPOS_ENLACE_VALIDOS))})", "W")
+        # En Conexiones y Seguir estudiando, todo wikilink debe ir tipado.
+        en_seccion = False
+        for i, ln in enumerate(lineas):
+            if ln.startswith("## "):
+                t = ln[3:].strip().lower()
+                en_seccion = ("conexiones" in t) or ("seguir estudiando" in t)
+                continue
+            if not en_seccion:
+                continue
+            for m in RE_WIKILINK.finditer(ln):
+                crudo = m.group(1)
+                if re.search(r"\|tipo:", crudo):
+                    continue
+                self.add(archivo, i + 1, "R22-sin-tipo",
+                         f"enlace sin tipo en Conexiones/Seguir estudiando: [[{crudo[:40]}]]", "W")
 
     # ─── R25–R28: assets SVG (procedencia, excepción matemática, naming, robustez) ───
     def validar_assets(self, lineas: List[str], archivo: str, dir_nota: str, raiz: Optional[str]):
@@ -733,6 +835,15 @@ class ValidadorMaestro:
         # R27 naming
         if not RE_ASSET_NOMBRE.match(svg_name):
             self.add(archivo, linea, "R27-naming", f"{svg_name}: fuera del patrón <materia>-uX-YY-NN-tipo.svg", "W")
+        else:
+            m_nom = re.match(r"^[a-z0-9]+-u(\d+)-(\d{2})-(\d{2})-", svg_name)
+            mu = re.search(r"Unidad (\d+)", archivo)
+            mn = re.search(r"^(\d+) - ", os.path.basename(archivo))
+            if m_nom and mu and mn:
+                if int(m_nom.group(1)) != int(mu.group(1)) or int(m_nom.group(2)) != int(mn.group(1)):
+                    self.add(archivo, linea, "R27-naming-nota",
+                             f"{svg_name}: u{m_nom.group(1)}-{m_nom.group(2)} no coincide con Unidad {mu.group(1)} / nota {mn.group(1)}",
+                             "W")
 
         if os.path.isfile(mmd_path):
             # R18/R25: cabecera per-line %% y campos
@@ -873,8 +984,9 @@ class ValidadorMaestro:
     # ─── R32: módulos ───
     def validar_modulos(self, lineas: List[str], archivo: str, dir_nota: str, raiz: Optional[str]):
         for i, ln in enumerate(lineas):
-            if ln.lstrip().startswith("```") and any(
-                    k in ln.lower() for k in ("python", "java", "cpp", "c++", "javascript", "typescript", "sql")):
+            limpia = sin_callout(ln)
+            if limpia.lstrip().startswith("```") and any(
+                    k in limpia.lower() for k in ("python", "java", "cpp", "c++", "javascript", "typescript", "sql")):
                 if "M-CODIGO" not in self.modulos_activos:
                     self.add(archivo, 0, "MOD-CODIGO", "código detectado pero M-CODIGO no activo en contrato", "W")
                     break
@@ -972,6 +1084,7 @@ class ValidadorMaestro:
         self.validar_r5(bloques, rel)
         self.validar_r6(bloques, rel)
         self.validar_r7(bloques, rel)
+        self.validar_callouts_pegados(lineas, rel)
         self.validar_r8(lineas, rel)
         self.validar_r10(lineas, bloques, rel)
         self.validar_r11_r21(lineas, bloques, rel)
@@ -981,6 +1094,7 @@ class ValidadorMaestro:
         self.validar_r15(lineas, rel)
         self.validar_r17(lineas, rel)
         self.validar_r18(lineas, rel)
+        self.validar_r19(lineas, rel)
         self.validar_r20(lineas, rel)
         self.validar_r22(lineas, rel)
         self.validar_assets(lineas, rel, dir_nota, raiz)

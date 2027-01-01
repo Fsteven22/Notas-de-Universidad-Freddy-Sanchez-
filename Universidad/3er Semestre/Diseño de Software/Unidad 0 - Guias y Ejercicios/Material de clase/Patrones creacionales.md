@@ -55,7 +55,7 @@ tags: [CCPG1042, patrones-creacionales, material-de-clase, diseno-software]
 > final: el que no lleva sufijo (`Patrones creacionales.png`) es la **primera** captura.
 >
 > | # | Archivo de origen | Página |
-> |---|---|---|
+> |:---|:---|:---|
 > | 1 | `Patrones creacionales.png` | 3 |
 > | 2 | `Patrones creacionales-1.png` | 4 |
 > | 3 | `Patrones creacionales-2.png` | 5 |

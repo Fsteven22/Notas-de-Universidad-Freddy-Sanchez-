@@ -20,7 +20,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > - **Mal diseño** → El mesero entra a la cocina a sazonar y el cocinero cobra mesas.
 >
 > | Razón | Todo Mezclado | Cohesivo y Desacoplado |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Cambiar algo** | Tocas 5 clases | Tocas 1 |
 > | **Reutilizar** | Imposible sin arrastrar todo | Tomas el módulo y sirve |
 > | **Probar** | Necesitas todo el sistema | Prueba unitaria aislada (Unidad 5) |
@@ -28,7 +28,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 
 > [!note] 🗺️ Diagrama — Introducción
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-03-01-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-02-01-graph.svg]]
 >
 > **Se lee así:** El diagrama arranca en "Clase Dios hace todo" y pregunta "¿Diseño sano?". La rama mala es "Baja cohesión / Alto acoplamiento", cuyas consecuencias son que cambia todo junto, nadie la reutiliza y el refactor es doloroso. La rama buena es "Alta cohesión / Bajo acoplamiento", que produce una misión por módulo, interfaces mínimas y que el sistema evoluciona sin miedo.
 >
@@ -42,7 +42,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 
 > [!note] 📊 Escala de Cohesión (de peor a mejor)
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-03-02-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-02-02-graph.svg]]
 >
 > **Se lee así:** Es una escalera de siete peldaños que va de peor a mejor: *Coincidente* → *Lógica* → *Temporal* → *Procedimental* → *Comunicacional* → *Secuencial* → *Funcional*. Cada peldaño se apoya en el anterior, así que la mejora es gradual: de "juntas por accidente" a "todo contribuye a una sola tarea".
 >
@@ -51,7 +51,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > **Ejemplo:** en el proyecto de ESPOL, una clase `Utilidades` con 40 métodos varios es cohesión lógica; `CalculadoraIVA`, que solo calcula IVA, es cohesión funcional, el último peldaño.
 >
 > | Nivel | Qué significa | Ejemplo |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Funcional** ✅ | Todo contribuye a UNA tarea | `CalculadoraIVA`: solo calcula IVA |
 > | **Secuencial** | Salida de una parte = entrada de otra | Leer → validar → guardar |
 > | **Comunicacional** | Operan sobre los mismos datos | CRUD de `Estudiante` |
@@ -62,6 +62,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 >
 > **Test de 10 segundos:** describe tu clase en 1 frase sin usar "y". Si necesitas "y", divídela.
 >
+
 > [!example]- 💻 Código — Cohesión Funcional vs. Lógica
 >
 > ```java
@@ -87,6 +88,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 >
 > Si cambia la lógica de validación de emails, en la versión cohesiva solo tocas `ValidadorEmail`. En `Utilidades`, ese cambio obliga a revisar una clase con responsabilidades que no tienen nada que ver entre sí.
 >
+
 > [!tip] 🎯 Caso límite: no todo necesita ser puramente funcional
 >
 > En la práctica, la cohesión **secuencial** y **comunicacional** suelen ser aceptables. El problema real empieza en **procedimental** hacia abajo, donde las partes agrupadas ya no comparten ni datos ni un flujo natural, solo "convivencia forzada".
@@ -98,7 +100,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > [!note] 📊 Escala de Acoplamiento (de mejor a peor)
 >
 > | Nivel | Qué pasa | Ejemplo Java |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Datos** ✅ | Solo parámetros simples | `calcular(precio, tasa)` |
 > | **Sello (stamp)** | Pasa estructura completa, usa una parte | `procesar(estudiante)` usando solo su id |
 > | **Control** | Una llama decide con banderas | `imprimir(reporte, aDobleCara)` |
@@ -106,6 +108,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > | **Común** | Comparten estado global mutable | `public static Config x` tocada por 6 clases |
 > | **Contenido** ❌ | Una modifica el interior de otra | Acceso directo a campos privados ajenos |
 >
+
 > [!example]- 💻 Código — Acoplamiento de Control vs. Datos
 >
 > ```java
@@ -125,6 +128,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > }
 > ```
 >
+
 > [!note] ✅ Datos — Acoplamiento ideal
 >
 > Solo parámetros simples (primitivos, strings, records inmutables). La función no conoce estructura ni ciclo de vida del dato.
@@ -133,6 +137,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > - **Regla:** si pasas un objeto, usa solo lo que necesitas (Ley de Demeter).
 > - **Anti-patrón:** pasar un `DTO` entero cuando solo necesitas un campo.
 >
+
 > [!note] 🟡 Sello (Stamp) — Acoplamiento medio
 >
 > Pasa una estructura completa pero usa solo una parte de ella.
@@ -141,6 +146,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > - **Mejora:** extrae el dato necesario antes de llamar, o usa un parámetro específico.
 > - **Señal de alerta:** si tu test debe construir un objeto complejo solo por un campo, es acoplamiento de sello.
 >
+
 > [!warning] 🎚️ Control — Acoplamiento a evitar
 >
 > Una función decide qué hace otra mediante banderas/booleanos.
@@ -149,6 +155,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > - **Solución:** polimorfismo (`ReportePDF` vs `ReporteHTML`) o patrón Strategy.
 > - **Test:** 3+ booleanos en una firma son 3 clases esperando nacer.
 >
+
 > [!warning] 🔌 Externo — Acoplamiento frágil
 >
 > Depende de algo fuera del sistema: formato de archivo, protocolo, variable de entorno hardcodeada.
@@ -156,6 +163,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > - **Ejemplo:** leer `APP_CONFIG` directamente desde `System.getenv()` en la lógica de negocio.
 > - **Solución:** aislar detrás de una interfaz (`ConfigProvider`) e inyectar la dependencia.
 >
+
 > [!danger] 🌐 Común — Acoplamiento peligroso
 >
 > Comparten estado global mutable.
@@ -164,6 +172,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > - **Solución:** inyección de dependencias (constructor/setter) + inmutabilidad.
 > - **Regla de oro:** nada de `static` mutable en el dominio.
 >
+
 > [!danger] 🚫 Contenido — Acoplamiento prohibido
 >
 > Una clase accede directamente a campos privados de otra (reflexión, `friend` en C++, paquetes abiertos en Java).
@@ -184,6 +193,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 >
 > Si para usar tu clase debo leer su código fuente, tu abstracción falló.
 >
+
 > [!example]- 💻 Código — Ocultamiento en una Pila (Stack)
 >
 > ```java
@@ -198,10 +208,11 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 >
 > Quien usa `Pila<T>` solo conoce `push`, `pop` y `estaVacia` — no sabe si por dentro usa un `ArrayList`, un arreglo nativo o una lista enlazada. Si cambias la implementación interna, ningún código externo se entera ni se rompe.
 >
+
 > [!note] 📋 Cómo se relacionan los tres conceptos
 >
 > | Concepto | Qué resuelve | Mecanismo |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Alta cohesión** | Que un módulo tenga una sola razón para cambiar | Agrupar por responsabilidad, no por conveniencia |
 > | **Bajo acoplamiento** | Que un cambio no obligue a cambiar otros módulos | Pasar datos simples, no estructuras ni control |
 > | **Ocultamiento de información** | Que los detalles internos no se filtren hacia afuera | Exponer solo interfaz, esconder implementación |
@@ -214,7 +225,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 
 > [!note] 🗺️ Diagrama — ️ Diagrama de Decisión: ¿Qué Ajustar en mi Diseño
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-03-03-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-02-03-flow.svg]]
 >
 > **Se lee así:** El diagrama revisa un módulo existente y le hace tres preguntas encadenadas. Primera: "¿Puedes describirlo en 1 frase sin 'y'?" — si no puedes, es problema de cohesión y hay que dividir por responsabilidad. Segunda: "¿Sus métodos reciben 3+ booleanos o el objeto completo de otro módulo?" — si es así, es problema de acoplamiento y la salida es pasar datos simples o usar Strategy. Tercera: "¿Puedes usarlo sin leer su código fuente?" — si no, es problema de abstracción y hay que revisar que la interfaz baste; si sí, el diseño está sano.
 >
@@ -257,6 +268,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 >
 > **Solución:** expón comportamiento (`retirar(monto)` con validación adentro), no acceso crudo. Si el código que llama a tus getters hace lógica que debería vivir dentro de la clase, muévela adentro.
 >
+
 > [!danger] ❌ Error 3: La "Clase Dios" (viola **cohesión + acoplamiento a la vez**)
 >
 > **Síntomas:** una sola clase conoce y controla casi todo:
@@ -311,6 +323,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > > - **4.** Acoplamiento de contenido (el prohibido).
 > > - **5.** Respuesta libre — una función que solo recibe parámetros simples, sin estructuras completas ni banderas.
 >
+
 > [!example] 📋 Nivel 2 — Intermedio
 >
 > **6.** Refactoriza (en prosa) una clase `GestorPedidos` que valida, calcula descuento, genera factura y notifica — divídela por cohesión funcional.
@@ -331,6 +344,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > > - **9.** Respuesta libre — ej. una clase `Fecha` que expone `siguienteDia()` sin revelar si guarda día/mes/año o un timestamp.
 > > - **10.** Porque agrupar por pasos mezcla código que cambia por razones distintas; agrupar por "qué cambiará" aísla cada futuro cambio en un solo módulo.
 >
+
 > [!example] 📋 Nivel 3 — Avanzado
 >
 > **11.** Argumenta por qué el Principio de Responsabilidad Única (SRP) es una reformulación de "alta cohesión funcional".
@@ -373,12 +387,14 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > - [ ] Ubico un módulo dado en la escala de cohesión.
 > - [ ] Identifico acoplamiento de datos vs. de control en un ejemplo de código.
 >
+
 > [!note] 🎯 Nivel Intermedio
 >
 > - [ ] Aplico el "test de 10 segundos" para diagnosticar baja cohesión.
 > - [ ] Explico por qué getters/setters para todo rompe el ocultamiento de información.
 > - [ ] Refactorizo (en prosa) una clase con múltiples responsabilidades.
 >
+
 > [!note] 🎯 Nivel Avanzado
 >
 > - [ ] Relaciono cohesión/acoplamiento con SRP y otros principios SOLID.
@@ -391,7 +407,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-03-04-mind.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-02-04-mind.svg]]
 >
 > **Se lee así:** El mapa mental organiza la unidad en cuatro ramas. *Cohesión*: funcional ideal, secuencial y comunicacional ok, procedimental/lógica/temporal mal. *Acoplamiento*: datos ideal, sello medio, control evitar, externo frágil, común peligroso, contenido prohibido. *Mecanismos*: abstracción y ocultamiento de información. *Errores comunes*: clase `Utilidades`, getters y setters para todo, clase Dios.
 >
@@ -402,7 +418,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > [!success] 🔍 Comparación Final
 >
 > | Aspecto | Pegado | Independiente |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Cambio** | ❌ En cascada | ✅ Local |
 > | **Test** | Requiere sistema completo | Unitario aislado |
 > | **Ocultamiento** | Expone todo por dentro | Solo interfaz pública |
@@ -422,6 +438,8 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > - ¿Abstracción vs encapsulamiento?::Abstracción: qué hace (interfaz). Encapsulamiento: cómo lo esconde (privado).
 > - ¿Señal de baja cohesión + alto acoplamiento?::Clase Dios de la que todos dependen y que hace de todo.
 
+---
+
 ## 🚀 Próximos Pasos
 
 > [!quote] 🌟 Continuando
@@ -436,7 +454,7 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > **Próximo tema Unidad 2:**
 >
 > | Tema | Qué verás | Por qué importa |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Diseño arquitectónico y por componentes** | Estilos, despliegue, interfaces | Donde estos principios se vuelven sistema |
 
 ---
@@ -448,6 +466,8 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
 > - Anterior: [[01 - Naturaleza del software y el diseño]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+
+---
 
 ## 📚 Referencias
 

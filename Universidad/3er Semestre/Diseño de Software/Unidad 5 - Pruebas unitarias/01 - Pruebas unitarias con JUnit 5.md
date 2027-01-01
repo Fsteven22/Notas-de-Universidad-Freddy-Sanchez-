@@ -22,7 +22,7 @@ tags: [CCPG1042, unidad5, junit, pruebas, testing, diseno-software]
 > - **JUnit 5 (Jupiter)** → La estación de pruebas estándar en Java: anotas, afirmas y corres.
 >
 > | Razón | Solo Prueba Manual | Unitarias JUnit |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Regresión** | Re-pruebas todo a mano | 1 comando corre cientos |
 > | **Refactor** | Miedo a tocar | Red de seguridad |
 > | **Documentación** | README que miente | Tests que muestran uso real |
@@ -30,7 +30,7 @@ tags: [CCPG1042, unidad5, junit, pruebas, testing, diseno-software]
 
 > [!note] 🗺️ Diagrama — Introducción
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-02-01-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-01-01-graph.svg]]
 >
 > **Se lee así:** el diagrama parte de un **cambio en código** y pregunta **¿tests?**. La rama ❌
 > es **sin red**, y sus tres consecuencias son **probar todo a mano**, que **se escapa el bug** y
@@ -74,7 +74,7 @@ tags: [CCPG1042, unidad5, junit, pruebas, testing, diseno-software]
 > **Aserciones que cubren el 90% de tus tests:**
 >
 > | Aserción | Verifica | Ejemplo |
-> |---|---|---|
+> |:---|:---|:---|
 > | `assertEquals(esp, real)` | Igualdad | `assertEquals(2, calc.add(1, 1))` |
 > | `assertTrue(cond)` | Condición cierta | `assertTrue(cuenta.saldo() >= 0)` |
 > | `assertNotNull(obj)` | No nulo | `assertNotNull(repo.buscar(id))` |
@@ -115,7 +115,7 @@ tags: [CCPG1042, unidad5, junit, pruebas, testing, diseno-software]
 
 > [!note] 🗺️ Diagrama — ️ Diagrama de Decisión: ¿Qué Tipo de Prueba Escribo
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-02-02-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-01-02-flow.svg]]
 >
 > **Se lee así:** el diagrama arranca en **quiero verificar algo** y pregunta **¿una unidad
 > aislada?**. Si la respuesta es **sí**, se llega a **unitaria JUnit**, descrita como **rápida +
@@ -293,7 +293,7 @@ tags: [CCPG1042, unidad5, junit, pruebas, testing, diseno-software]
 
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-02-03-mind.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u5-01-03-mind.svg]]
 >
 > **Se lee así:** es un mapa mental con raíz **Unitarias** y tres ramas. **Estructura** es el
 > **Arrange**, **Act**, **Assert**. **JUnit 5** muestra lo que te da la herramienta: **@Test**,
@@ -312,7 +312,7 @@ tags: [CCPG1042, unidad5, junit, pruebas, testing, diseno-software]
 > [!success] 🔍 Comparación Final
 >
 > | Aspecto | Probar a Mano | Suite JUnit |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Regresión** | ❌ Eterna | ✅ Segundos |
 > | **Refactor** | Miedo | Red de seguridad |
 > | **Decisión** | Adivinada | Con diagrama propio |
@@ -333,7 +333,7 @@ tags: [CCPG1042, unidad5, junit, pruebas, testing, diseno-software]
 > **Próximo tema:**
 >
 > | Tema | Qué verás | Por qué importa |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Control de versiones con Git** | Ramas, commits, colaboración | Donde viven tus tests y tu equipo |
 
 ---
@@ -350,6 +350,8 @@ tags: [CCPG1042, unidad5, junit, pruebas, testing, diseno-software]
 > - ¿La suite cuándo corre?::Antes de cada commit — semáforo del equipo.
 > - ¿Dobles para qué?::Para aislar lo externo (BD, red, tiempo).
 
+---
+
 ## 🔗 Seguir estudiando
 
 > [!info] 📚 Seguir estudiando
@@ -357,6 +359,8 @@ tags: [CCPG1042, unidad5, junit, pruebas, testing, diseno-software]
 > - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
 > - Siguiente: [[02 - Control de versiones con Git]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+
+---
 
 ## 📚 Referencias
 

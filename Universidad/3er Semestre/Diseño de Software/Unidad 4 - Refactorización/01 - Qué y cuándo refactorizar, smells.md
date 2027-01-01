@@ -22,7 +22,7 @@ tags: [CCPG1042, unidad4, refactoring, smells, diseno-software]
 > - **Condición** → Ordenas sin tirar herramientas (los tests confirman que nada se rompió).
 >
 > | Razón | Nunca Refactorizar | Refactorizar Continuo |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Velocidad futura** | Cada cambio más lento | Ritmo sostenible |
 > | **Bugs** | Miedo a tocar (más bugs) | Tests + pasos pequeños |
 > | **Lectura** | Solo el autor entiende | Cualquiera se ubica |
@@ -30,7 +30,7 @@ tags: [CCPG1042, unidad4, refactoring, smells, diseno-software]
 
 > [!note] 🗺️ Diagrama — Introducción
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u4-02-01-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u4-01-01-graph.svg]]
 >
 > **Se lee así:** el diagrama entra por **código con smells** y hace la pregunta **¿refactorizo?**.
 > La rama ❌ es **parche encima**, y su cuenta final es: **funciona hoy**, **deuda crece**,
@@ -59,7 +59,7 @@ tags: [CCPG1042, unidad4, refactoring, smells, diseno-software]
 > **Los 3 momentos que manda Fowler:**
 >
 > | Momento | Qué significa | Ejemplo en tu proyecto |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Regla de tres** | A la 3ra vez que haces algo similar, generaliza | Tercer `if` de tarifa → Strategy |
 > | **Refactor preparatorio** | Limpia antes de agregar la función | Extrae método para entender dónde enganchar |
 > | **Refactor de limpieza** | Ordena lo que acabas de ensuciar | Terminada la feature: renombra y simplifica |
@@ -83,7 +83,7 @@ tags: [CCPG1042, unidad4, refactoring, smells, diseno-software]
 
 > [!note] 🗺️ Diagrama — ️ Diagrama de Decisión: ¿Refactorizo Ahora
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u4-02-02-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u4-01-02-flow.svg]]
 >
 > **Se lee así:** el diagrama es un flujo que arranca en **veo un smell** y decide por pasos.
 > Primero pregunta **¿tengo tests verdes?**: si la respuesta es **no**, la instrucción es
@@ -115,7 +115,7 @@ tags: [CCPG1042, unidad4, refactoring, smells, diseno-software]
 > **Nombres y duplicación (los más baratos de arreglar):**
 >
 > | Smell | Síntoma | Técnica que lo cura |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Nombre misterioso** | `x1`, `procesar2()`, `data` | Rename Variable/Function |
 > | **Código duplicado** | Mismo bloque en 2+ lugares | Extract Function + Pull Up |
 > | **Función larga** | +20 líneas, hace 3 cosas | Extract Function por misión |
@@ -124,7 +124,7 @@ tags: [CCPG1042, unidad4, refactoring, smells, diseno-software]
 > **Datos y estado (los que más duelen en equipo):**
 >
 > | Smell | Síntoma | Técnica que lo cura |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Dato global mutable** | `static` tocado por todos | Encapsulate Variable |
 > | **Obsesión primitiva** | `String telefono`, `int tipo` por doquier | Replace Primitive with Object |
 > | **Grupo de datos** | `calle, ciudad, zip` siempre juntos | Extract Class / Parameter Object |
@@ -133,7 +133,7 @@ tags: [CCPG1042, unidad4, refactoring, smells, diseno-software]
 > **Acoplamiento y dispersión (los arquitectónicos):**
 >
 > | Smell | Síntoma | Técnica que lo cura |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Envidia de funcionalidad** | Método que usa más datos ajenos que propios | Move Function a la clase dueña |
 > | **Cambio divergente** | 1 clase cambia por 5 motivos distintos | Split Phase / Extract Class |
 > | **Cirugía shotgun** | 1 cambio toca 8 archivos | Move Function + Inline |
@@ -292,7 +292,7 @@ tags: [CCPG1042, unidad4, refactoring, smells, diseno-software]
 
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u4-02-03-mind.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u4-01-03-mind.svg]]
 >
 > **Se lee así:** es un mapa mental con raíz **Refactor** y tres ramas. **Cuándo** lista los tres
 > momentos de Fowler: **regla de tres**, **preparatorio** y **limpieza**. **Smells** agrupa lo
@@ -310,7 +310,7 @@ tags: [CCPG1042, unidad4, refactoring, smells, diseno-software]
 > [!success] 🔍 Comparación Final
 >
 > | Aspecto | Parche Encima | Refactor Continuo |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Riesgo** | ❌ Crece en silencio | ✅ Tests por paso |
 > | **Decisión** | Adivinada | Con diagrama propio |
 > | **Alcance** | Todo lo feo | Solo tu camino |
@@ -331,7 +331,7 @@ tags: [CCPG1042, unidad4, refactoring, smells, diseno-software]
 > **Próximo tema:**
 >
 > | Tema | Qué verás | Por qué importa |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Catálogo Fowler** | Extract, Move, Rename paso a paso | Las manos del refactor |
 
 ---
@@ -348,6 +348,8 @@ tags: [CCPG1042, unidad4, refactoring, smells, diseno-software]
 > - ¿12 smells organizados cómo?::En 3 familias, cada uno con su técnica de cura.
 > - ¿Qué smell ataco?::Solo el del código que voy a tocar.
 
+---
+
 ## 🔗 Seguir estudiando
 
 > [!info] 📚 Seguir estudiando
@@ -355,6 +357,8 @@ tags: [CCPG1042, unidad4, refactoring, smells, diseno-software]
 > - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
 > - Siguiente: [[02 - Catálogo esencial de Fowler, Extract Move Rename]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+
+---
 
 ## 📚 Referencias
 

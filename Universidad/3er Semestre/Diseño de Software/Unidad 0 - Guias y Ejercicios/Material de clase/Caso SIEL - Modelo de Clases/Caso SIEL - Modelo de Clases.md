@@ -30,6 +30,8 @@ tags: [CCPG1042, unidad2, siel, modelo-de-clases]
 >
 > **Ejemplo:** "votos nulos" se descarta por ser atributo y "día de la elección" por ser evento, aunque ambos aparezcan citados en el enunciado.
 
+---
+
 ## 🔍 Identificar clases por sustantivos (Stevens cap. 5)
 
 > [!note] 📖 Identificar clases por sustantivos (Stevens cap. 5)
@@ -45,7 +47,7 @@ tags: [CCPG1042, unidad2, siel, modelo-de-clases]
 > [!tip] 🧹 Filtro de descarte (Stevens cap. 5)
 >
 > | Se descarta si es… | Ejemplo en el SIEL | Por qué |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Redundante** | "elector" y "ciudadano" | Nombran lo mismo: queda uno |
 > | **Vago** | "información", "datos" | No tiene límites claros |
 > | **Evento u operación** | "día de la elección", "revisión" | Es algo que ocurre, no algo que perdura |
@@ -66,6 +68,8 @@ tags: [CCPG1042, unidad2, siel, modelo-de-clases]
 > **Por qué importa:** es la lámina que ordena las siguientes: de ella se deduce que el bloque va de "sustantivos → clases → relaciones" y que cada tema se apoya en una fuente concreta. Ojo con el archivo: aunque esta portadilla es la que corresponde a la sección "Portada — qué cubre" de arriba, el archivo que ahí se ve (`Modelo de clases.png`) guarda en realidad la lámina del filtro de sustantivos.
 >
 > **Ejemplo:** el "minuto 60 a 107" es el tramo del video de clase que corresponde a este material de modelado de clases.
+
+---
 
 ## ✅ Un buen modelo y las tarjetas CRC
 
@@ -104,6 +108,8 @@ tags: [CCPG1042, unidad2, siel, modelo-de-clases]
 >
 > **Ejemplo:** al narrar "el funcionario califica una candidatura", `Candidatura` sabe si fue aprobada o rechazada y `Acta` aparece como colaboradora de los votos.
 
+---
+
 ## 📦 Una clase: nombre, atributos y operaciones (Pressman Ap. 1)
 
 > [!note] 💻 Código — Una clase: nombre, atributos y operaciones (Pressman Ap. 1)
@@ -126,7 +132,7 @@ tags: [CCPG1042, unidad2, siel, modelo-de-clases]
 > [!note] 🔍 Visibilidad
 >
 > | Símbolo | Significa |
-> |---|---|
+> |:---|:---|
 > | `+` | Pública: cualquiera la usa |
 > | `-` | Privada: solo la propia clase |
 > | `#` | Protegida: la clase y sus subclases |
@@ -146,6 +152,8 @@ tags: [CCPG1042, unidad2, siel, modelo-de-clases]
 >
 > **Ejemplo:** `totalVotos()` es pública porque cualquiera consulta el total, mientras que `codigo` y `estado` son privados para que solo la propia clase los cambie.
 
+---
+
 ## 🔗 Asociaciones: nombre, multiplicidad y roles (Stevens cap. 5)
 
 > [!note] 💻 Código — Asociaciones: nombre, multiplicidad y roles (Stevens cap. 5)
@@ -158,7 +166,7 @@ tags: [CCPG1042, unidad2, siel, modelo-de-clases]
 > [!note] 🔢 Glosario de multiplicidades
 >
 > | Multiplicidad | Significa |
-> |---|---|
+> |:---|:---|
 > | `1` | exactamente uno |
 > | `0..1` | cero o uno |
 > | `0..*` (o `*`) | cero o más |
@@ -183,12 +191,14 @@ tags: [CCPG1042, unidad2, siel, modelo-de-clases]
 >
 > **Ejemplo:** con `1` en el lado de la organización y `0..*` en el lado de las candidaturas, queda claro que una candidatura sin auspiciante no puede existir.
 
+---
+
 ## 🧷 Agregación, composición, dependencia y notas (Pressman Ap. 1)
 
 > [!info] 🧷 Notación de relación en el diagrama
 >
 > | Relación | Notación | Lectura en SIEL |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Agregación** | Rombo **vacío** en el todo (`Candidatura 1..2 ─◇─ Candidato`) | La parte existe sola: el candidato sigue existiendo si la candidatura se rechaza |
 > | **Composición** | Rombo **lleno** en el todo (`Acta 1..* ─◆─ ConteoVotos`) | La parte muere con el todo: si se elimina el acta, sus conteos desaparecen |
 > | **Dependencia** | Línea **punteada** con flecha y estereotipo (`ValidadorActa ⤳ "use" Padron`) | Una clase usa a otra de forma temporal |
@@ -203,6 +213,8 @@ tags: [CCPG1042, unidad2, siel, modelo-de-clases]
 > **Por qué importa:** el rombo lleno y el rombo vacío se parecen pero significan cosas opuestas —ciclo de vida—; distinguirlos mal es el error que más cuesta en el diagrama de clases, porque después el código crea objetos huérfanos.
 >
 > **Ejemplo:** `Acta 1..* ─◆─ ConteoVotos` es composición: borrada el acta, se borran sus conteos; `Candidatura 1..2 ─◇─ Candidato` es agregación: rechazado el candidato, la candidatura sigue en pie.
+
+---
 
 ## 🎲 Actividad 3 (individual · 7 min): Caza los sustantivos del SIEL
 
@@ -236,6 +248,8 @@ tags: [CCPG1042, unidad2, siel, modelo-de-clases]
 > **Por qué importa:** es la práctica del filtro de la lámina anterior sobre el enunciado completo del SIEL, y a la vez el formato de pregunta que el docente replica en el examen; el motivo del descarte importa tanto como la respuesta.
 >
 > **Ejemplo:** `VotosNulos` es la opción de P1 que se descarta por ser un atributo, y `DiaDeLaEleccion` la de P2 por ser un evento.
+
+---
 
 ## 🌿 Generalización: la relación "es un" (Stevens cap. 5 · Pressman Ap. 1)
 

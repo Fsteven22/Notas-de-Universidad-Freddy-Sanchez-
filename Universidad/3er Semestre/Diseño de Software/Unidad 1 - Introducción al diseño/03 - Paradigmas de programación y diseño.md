@@ -22,14 +22,14 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 > - **Mezclarlos** → Spanglish técnico bien usado acelera; mal usado confunde a todos.
 >
 > | Razón | Un Solo Paradigma | Varios Paradigmas |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Ajuste** | Forzado, descabellado a veces | El mejor para cada subsistema |
 > | **Mantenimiento** | Todo con el mismo martillo | Cada parte en su estilo natural |
 > | **Equipo** | Todos piensan igual (punto ciego) | Vocabulario más rico de diseños |
 
 > [!note] 🗺️ Diagrama — Introducción
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-04-01-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-03-01-graph.svg]]
 >
 > **Se lee así:** El diagrama parte de un *Problema* y pregunta "¿Un paradigma alcanza?". La rama ❌ "Solo el que sé" produce diseños forzados y descabellados y deuda de diseño; la rama ✅ "El que mejor ajusta" produce subsistemas mixtos y un sistema mantenible.
 >
@@ -48,7 +48,7 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 > Martin agrega el marco profundo: cada gran paradigma **quita** una capacidad e impone disciplina (descubiertos 1958-1968, probablemente los únicos):
 >
 > | Paradigma | Quita | Disciplina | Origen |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | **Estructurado** | `goto` (salto libre) | Transferencia directa controlada | Dijkstra 1968 |
 > | **Orientado a objetos** | Punteros a función | Transferencia indirecta controlada | Dahl y Nygaard 1966 |
 > | **Funcional** | Asignación | Variables inmutables | Church 1936 → LISP 1958 |
@@ -62,7 +62,7 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 > [!note] 📋 Las Dos Familias Grandes
 >
 > | Familia | Idea | Lenguajes | Ejemplos |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | **Imperativo** | Escribes instrucciones que **cambian el estado** + algoritmos paso a paso | Fortran, C | Estructurado, OO |
 > | **Declarativo** | Especificas el **resultado esperado**, no el cómo; sin orden de ejecución fijo | LISP, Prolog, Haskell | Funcional, lógico |
 >
@@ -103,7 +103,7 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 >
 > La POO modulariza en métodos, clases y paquetes — pero algunos *concerns* cruzan esos límites (ej. **seguridad**: el paquete Foro existe para mostrar posts, pero igual debe validar que solo moderadores aprueben o borren). **AOP** mueve cada concern transversal a su propio paquete y deja a los objetos con una sola responsabilidad clara.
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-04-02-graph.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-03-02-graph.svg]]
 >
 > **Se lee así:** El diagrama contrasta dos estados del paquete Foro. En la subgráfica "sin AOP: seguridad regada", el *Paquete Foro (posts)* se conecta a `if(esModerador)... en cada método`, o sea la validación vive repetida dentro del propio paquete. En la subgráfica con AOP, el *Paquete Foro (limpio)* se conecta al *Aspecto Seguridad (un solo lugar)*, que es el nodo final.
 >
@@ -112,7 +112,7 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 > **Ejemplo:** en el foro de un curso de ESPOL, sin aspecto cada método de moderación repite su propio `if`; con el aspecto, la regla vive en un solo paquete.
 >
 > | Concepto AOP | Qué Es | Ejemplo (clase Account) |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Join point** | Punto identificable de ejecución (método, asignación) | Ejecución de `credit()`, acceso a `_balance` |
 > | **Pointcut** | Selector de join points + su contexto | "La ejecución de `credit()` en Account" |
 > | **Advice** | Código que corre ahí: *antes, después o alrededor* (el *around* puede modificar o saltarse la ejecución) | Log antes de `credit()` |
@@ -201,7 +201,7 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 > 4. **Desarrollo e integración:** componentes y COTS integrados crean el sistema.
 >
 > | Tipo de Componente | Ejemplo |
-> |---|---|
+> |:---|:---|
 > | **Servicios web** | Estándares, invocación remota |
 > | **Colecciones de objetos** | Paquetes para frameworks (.NET, JEE) |
 > | **Sistemas stand-alone** | Configurables para un ambiente particular |
@@ -278,7 +278,7 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 
 > [!note] 🗺️ Diagrama — ️ Diagrama de Decisión: ¿Qué Paradigma Uso
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-04-03-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-03-03-flow.svg]]
 >
 > **Se lee así:** El diagrama parte de "Nuevo módulo" y pregunta "¿Hay un concern transversal?". Si la respuesta es "Sí: seguridad, log, etc.", la salida es aislarlo en un aspecto (AOP). Si es "No", pregunta "¿Existe componente que lo resuelva?" — si es "Sí", se reutiliza e integra (componentes); si es "No", pregunta "¿El problema es transformar datos?" — si es "Sí", estilo funcional + inmutable; si es "No", OO con contratos y patrones.
 >
@@ -305,6 +305,7 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 > - Pregunta "¿qué varía aquí?" antes de elegir (ver diagrama de decisión).
 > - Mezcla declarada: funcional adentro (lógica pura), OO afuera (estructura).
 >
+
 > [!danger] ❌ Error 2: Seguridad (y Logs) Regados por Todo el Código (viola **separación de concerns/AOP**)
 >
 > **Síntomas:** la misma guarda copiada en cada método:
@@ -321,6 +322,7 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 >
 > **Solución:** muévelo a un aspecto con pointcut + advice; los módulos quedan con una sola responsabilidad.
 >
+
 > [!danger] ❌ Error 3: Reescribir lo que ya Existe como Componente (viola **reuso antes que construcción**)
 >
 > **Síntomas:** reinventar autenticación, paginación o reportes pudiendo integrar un COTS o servicio.
@@ -375,6 +377,7 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 > > - **4.** Unidad independiente/desplegable accedida solo por interfaces. Tipos: servicios web (remotos), colecciones de objetos (.NET/JEE), stand-alone configurables.
 > > - **5.** Estructurado quita `goto` (Dijkstra 1968); OO quita punteros a función (Dahl/Nygaard 1966); funcional quita asignación (Church 1936).
 >
+
 > [!example] 📋 Nivel 2 — Intermedio
 >
 > **6.** Explica tangling vs scattering con un ejemplo propio de un proyecto universitario.
@@ -395,6 +398,7 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 > > - **9.** Porque combina dos modelos mentales (qué vs cómo) sin frontera clara: se pierde legibilidad y cada parte asume garantías que la otra no da.
 > > - **10.** Inmutable: historial de commits (event sourcing real — nada se reescribe). Mutable: working directory y staging, protegidos por convenciones de ramas/PRs.
 >
+
 > [!example] 📋 Nivel 3 — Avanzado
 >
 > **11.** Argumenta con Martin por qué probablemente no veremos un cuarto paradigma "negativo" como los tres grandes.
@@ -438,12 +442,14 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 > - [ ] Defino componente y nombro sus 3 tipos.
 > - [ ] Digo qué quita cada paradigma de Martin con autor y año.
 >
+
 > [!note] 🎯 Nivel Intermedio
 >
 > - [ ] Diferencio tangling de scattering con ejemplo propio.
 > - [ ] Defino join point, pointcut, advice y weaving con Account/credit().
 > - [ ] Aplico las 4 etapas de componentes a un caso de reuso.
 >
+
 > [!note] 🎯 Nivel Avanzado
 >
 > - [ ] Diseño la migración de un monolito acoplado a aspectos.
@@ -456,7 +462,7 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-04-04-mind.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u1-03-04-mind.svg]]
 >
 > **Se lee así:** El mapa mental recorre *Paradigmas* → *Estilos* (imperativo, declarativo), *AOP* (concerns, weaving), *Componentes* (interfaces, COTS) y *Martin* (quita algo, prueba, inmutable). Cada rama nombra las palabras clave que el Control 01 puede pedir.
 >
@@ -467,7 +473,7 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 > [!success] 🔍 Comparación Final
 >
 > | Aspecto | Un Paradigma | El Adecuado + Aislado |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Ajuste** | ❌ Forzado | ✅ Natural |
 > | **Transversal** | Regado (scattering) | Aspecto único |
 > | **Reuso** | Reescribir | Integrar COTS |
@@ -487,6 +493,8 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 > - ¿Componente vs objeto?::Componente: unidad desplegable con interfaces; se reusa sin codear.
 > - ¿Dijkstra y las pruebas?::Probar muestra presencia de bugs, no ausencia; el software es ciencia (falsable).
 
+---
+
 ## 🚀 Próximos Pasos
 
 > [!quote] 🌟 Continuando
@@ -500,7 +508,7 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 > **Próximo tema:**
 >
 > | Tema | Qué verás | Por qué importa |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Principios SOLID** | 5 reglas OO (S3 del docente) | El examen de diseño bien hecho |
 > | **Repasa** | [[../Diseño de Software|Diseño de Software]] (repaso general U1) | Control lunes 23:59 en papel |
 
@@ -514,6 +522,8 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 > - Anterior: [[02 - Principios de diseño, cohesión y acoplamiento]]
 > - Siguiente: [[04 - Principios SOLID]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+
+---
 
 ## 📚 Referencias
 

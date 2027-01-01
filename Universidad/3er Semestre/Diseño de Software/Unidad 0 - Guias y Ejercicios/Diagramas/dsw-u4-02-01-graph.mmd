@@ -1,12 +1,11 @@
 flowchart TB
-    A["Código con smells"] --> B{"¿Refactorizo?"}
-    B --> C["❌ Parche encima"]
-    B --> D["✅ Pasos pequeños + tests"]
-    C --> C1["Funciona hoy"]
-    C --> C2["Deuda crece"]
-    C --> C3["Reescritura"]
-    D --> D1["Mismo comportamiento"]
-    D --> D2["Diseño más simple"]
-    D --> D3["Cambios baratos"]
-    style C fill:#ffe1e1 !important
-    style D fill:#e1ffe1 !important
+    A["Smell detectado"] --> B{"¿Cuál técnica?"}
+    B --> E["Grande → Extract"]
+    B --> M["Mal ubicado → Move"]
+    B --> R["Confuso → Rename"]
+    B --> I["Inútil → Inline"]
+    E --> T["Tests verdes"]
+    M --> T
+    R --> T
+    I --> T
+    style T fill:#e1ffe1 !important

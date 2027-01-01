@@ -21,23 +21,27 @@ tags: [CCPG1042, unidad2, siel, casos-de-uso]
 >
 > **Ejemplo:** si necesitas la notación de `«include»`/`«extend»` o el ejemplo de *AcademicChoice*, abre `04a Lenguaje unificado de modelado`; si necesitas el modelo de actores del SIEL, quédate en estas capturas.
 
+---
+
 ## 📚 Dónde quedó el contenido
 
 > [!info] 📖 Dónde quedó el contenido
 >
 > Todo lo transcrito ya está integrado en [[04 - UML casos de uso, secuencia y actividad]]:
 >
-> - El caso SIEL como sección trabajada con su diagrama (`dsw-u2-04-05-use`)
+> - El caso SIEL como sección trabajada con su diagrama (`dsw-u2-04-03-use`)
 > - Descripción textual de `Registrar acta de escrutinio` con 2 escenarios concretos
 > - Generalización de actores (`Observador ──▷ Ciudadano`) y punto de extensión del `<<extend>>`
 > - Usos y riesgos de los casos de uso (test "Registrar acta" ✓ vs "Sumar votos" ✗)
 > - Las 2 actividades de la pizarra = ejercicios 18 y 19
 >
-> **Se lee así:** el callout es un mapa de destinos: cada viñeta dice en qué sección de [[04 - UML casos de uso, secuencia y actividad]] quedó el material de la pizarra (el diagrama `dsw-u2-04-05-use`, la descripción de `Registrar acta de escrutinio`, la generalización `Observador ──▷ Ciudadano`, los usos y riesgos de los casos de uso y las dos actividades que son los ejercicios 18 y 19).
+> **Se lee así:** el callout es un mapa de destinos: cada viñeta dice en qué sección de [[04 - UML casos de uso, secuencia y actividad]] quedó el material de la pizarra (el diagrama `dsw-u2-04-03-use`, la descripción de `Registrar acta de escrutinio`, la generalización `Observador ──▷ Ciudadano`, los usos y riesgos de los casos de uso y las dos actividades que son los ejercicios 18 y 19).
 >
 > **Por qué importa:** evita duplicar contenido y deja claro que estas capturas son el original, no la versión que hay que estudiar para el parcial.
 >
 > **Ejemplo:** si necesitas la descripción textual con sus dos escenarios, la tienes en la sección de `Registrar acta de escrutinio` de la nota 04, no aquí.
+
+---
 
 ## 🗂️ Originales
 

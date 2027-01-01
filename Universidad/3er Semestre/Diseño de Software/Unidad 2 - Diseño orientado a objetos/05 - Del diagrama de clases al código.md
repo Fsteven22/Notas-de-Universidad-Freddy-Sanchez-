@@ -14,7 +14,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 > **Analogía del mundo real:** el diagrama es el plano del edificio y el código son los ladrillos. El plano no se puede pintar: cada línea tiene que acabar en una llamada a método.
 >
 > | Lo que ves en el diagrama | Lo que escribes en el código |
-> |---|---|
+> |:---|:---|
 > | **Asociación** | un atributo que apunta al otro objeto |
 > | **Agregación / Composición** | quién crea y quién destruye al otro |
 > | **Generalización** | `extends` + clase abstracta |
@@ -24,7 +24,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 
 > [!note] 🗺️ Diagrama — Introducción
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-06-01-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-05-01-flow.svg]]
 >
 > **Se lee así:** Un flowchart con un nodo de entrada «Relación en el diagrama de clases» que abre un rombo «¿Qué relación?» con siete salidas —Asociación (atributo de referencia + getter/setter), Clase de asociación (clase propia con sus atributos), Agregación (referencia al todo, el parte sobrevive), Composición (el todo CREA el parte y lo destruye), Generalización (`extends`, clase abstracta), Realización (`implements`, interface) y Dependencia (import/parámetro sin estado guardado)— y las siete convergen en una caja final «Código fuente».
 >
@@ -44,7 +44,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 > "Las clases deben estar relacionadas con otras". El deck agrupa las relaciones en diagramas de clases así:
 >
 > | # | Relación | En el diagrama | En el código |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | 1 | **Asociación simple / directa** | línea entre clases | atributo de referencia |
 > | 2 | **Agregación** | rombo **blanco** | referencia al todo, el parte sobrevive |
 > | 3 | **Composición** | rombo **negro** | el todo crea y destruye al parte |
@@ -303,7 +303,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 > [!note] El mapeo completo
 >
 > | En el diagrama | En el código |
-> |---|---|
+> |:---|:---|
 > | nombre en **cursiva** | `abstract class` |
 > | operación en *cursiva* | `abstract` (sin cuerpo) |
 > | triángulo hueco | `extends` |
@@ -460,7 +460,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 > El deck cierra con "traducir un diagrama de secuencia en código fuente y viceversa". El mapeo es directo:
 >
 > | En el diagrama de secuencia | En el código |
-> |---|---|
+> |:---|:---|
 > | **lifeline** de un objeto | una instancia (un atributo) |
 > | **activation** | la pila de llamadas: el objeto está ejecutando un método |
 > | **mensaje** | una llamada a método (y su retorno, si la flecha es punteada) |
@@ -493,7 +493,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 
 > [!note] 🗺️ Diagrama — Diagrama de Decisión: ¿Qué Relación Pongo?
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-06-03-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-05-02-flow.svg]]
 >
 > **Se lee así:** el diagrama es una ** cascada de preguntas** que arranca en «Dos clases se
 > relacionan» y va bajando por seis decisiones hasta llegar al código Java. La primera pregunta
@@ -643,7 +643,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-06-02-mind.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-05-03-mind.svg]]
 >
 > **Se lee así:** Mapa mental con raíz «Del diagrama al código» y siete ramas —una por relación—: Asociación (atributo de referencia, getter y setter, multiplicidad a colección), Clase de asociación (clase propia, atributos de la relación, se instancia al ejecutar la relación), Agregación (referencia al todo, el parte sobrevive), Composición (el todo crea el parte, el todo lo destruye), Generalización (`extends`, clase abstracta en cursiva), Realización (`implements`, interface con contrato) y Dependencia (import o parámetro, sin estado guardado).
 >
@@ -666,7 +666,7 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 > **Próximo tema Unidad 3:**
 >
 > | Tema | Qué verás | Por qué importa |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Patrones de diseño** | Soluciones probadas con Shalloway | Dejas de reinventar la rueda |
 
 ---
@@ -687,6 +687,8 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 > - ¿Dependencia?::Uso temporal: parámetro o `import`. Si la guardas en un atributo, es asociación.
 > - ¿Secuencia → código?::Cada lifeline es una instancia, cada mensaje una llamada a método, cada `opt`/`alt` una condición.
 
+---
+
 ## 🔗 Seguir estudiando
 
 > [!info] 📚 Seguir estudiando
@@ -694,6 +696,8 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 > - Mapa de contenido: [[../Diseño de Software|Diseño de Software]]
 > - Anterior: [[04 - UML casos de uso, secuencia y actividad]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+
+---
 
 ## 📚 Referencias
 

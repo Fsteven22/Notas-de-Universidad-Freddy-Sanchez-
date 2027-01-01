@@ -22,14 +22,14 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 > - **Clase vs objeto** → Plano de casa vs casa construida.
 >
 > | Razón | Dibujo Libre | UML 2.0 |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Lectura** | Adivinar símbolos | Notación estándar |
 > | **Equipo** | Cada quien su estilo | Un solo idioma |
 > | **Evaluación** | Diagrama ambiguo | Diagrama calificable |
 
 > [!note] 🗺️ Diagrama — Introducción
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-04-01-class.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-03-01-class.svg]]
 >
 > **Se lee así:** Un diagrama de clases con dos cajas: `Estudiante` (atributo `- String carnet` y operación `+ inscribirse(curso)`) y `Curso` (atributo `- int cupo` y operación `+ matricular(e)`), unidas por una asociación rotulada «se inscribe» con multiplicidad `*` del lado del estudiante y `1..*` del lado del curso.
 >
@@ -46,7 +46,7 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 > [!note] 📋 Definición — Anatomía de la Caja
 >
 > | Compartimento | Contenido | Ejemplo |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Arriba** | Nombre (sustantivo del dominio) | Estudiante |
 > | **Medio** | Atributos (`-` privado, `+` público, `#` protegido) | `- carnet` |
 > | **Abajo** | Operaciones | `+ inscribirse` |
@@ -56,7 +56,7 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 > **Clase abstracta:** su nombre va en *cursiva* (en papel, o etiqueta `{abstract}` si la cursiva no sale legible); **no se instancia** — solo existe como pariente que reparte atributos y operaciones a sus herederos, y sus operaciones pueden figurar vacías `{abstract}` de igual forma (Stevens ch. 5).
 >
 > | Relación | Símbolo | Significado | Ejemplo |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | **Asociación** | línea + multiplicidad | Usa / conoce a | Estudiante `*` — `*` Curso |
 > | **Agregación** | rombo blanco | Tiene, pero sobrevive sin él | Equipo ◇— Jugador |
 > | **Composición** | rombo negro | Dueño: si muere, mueren partes | Casa ◆— Habitación |
@@ -99,7 +99,7 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 > [!note] 📊 Tabla — El deck de cátedra (04a) en detalle
 >
 > | Símbolo | Significado en el deck | Quién lo alcanza |
-> |---|---|---|
+> |:---|:---|:---|
 > | `+` | público: cualquier cliente de la clase puede acceder a los miembros públicos | cualquiera |
 > | `#` | protegido: los miembros de la clase **o cualquier subclase** pueden acceder a los protegidos | la clase y su jerarquía |
 > | `-` | privado: solo los miembros de la **misma clase** | la propia clase |
@@ -143,7 +143,7 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 > [!example] 🧠 Cómo se combinan (caso SIEL)
 >
 > | Fuente | Qué aporta | Qué hacer con los eventos |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Deck (p. 14)** | 4 familias: tangible, rol, evento, interacción | Un evento **sí puede ser clase** si tiene identidad y estado propio (`Solicitud`, `Acta`) |
 > | **Clase (Stevens)** | Filtro de descarte: redundante, vago, evento, atributo, metalenguaje, fuera de alcance | Un evento **sin estado propio** es operación, no clase (`DiaDeLaEleccion`) |
 
@@ -266,7 +266,7 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 > **1 · Identificar clases por sustantivos** (Stevens ch. 5): subraya los sustantivos → descarta los malos → quedan las clases.
 >
 > | Se descarta si es… | Ejemplo en el SIEL | Por qué |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Redundante** | "elector" y "ciudadano" | Nombran lo mismo |
 > | **Vago** | "información", "datos" | Sin límites claros |
 > | **Evento u operación** | "día de la elección" | Ocurre, no perdura |
@@ -288,7 +288,7 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 
 > [!note] 🗺️ Diagrama — ️ Diagrama de Decisión: ¿Qué Relación Uso
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-04-02-flow.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-03-02-flow.svg]]
 >
 > **Se lee así:** Una cascada de dos preguntas: «Dos clases relacionadas» → «¿Una es parte de la otra?». Si la respuesta es «No, solo se usan», sale a «Asociación simple»; si es «Sí», la segunda pregunta («¿Sobrevive sin el todo?») separa «Agregación — rombo blanco» de «Composición — rombo negro».
 >
@@ -487,7 +487,7 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
-> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-04-03-mind.svg]]
+> ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dsw-u2-03-03-mind.svg]]
 >
 > **Se lee así:** Mapa mental con raíz «UML Clases» y tres ramas: «Caja» (Atributos, Operaciones), «Relaciones» (Asociación, Agregación, Composición, Herencia) y «Reglas» (Multiplicidad, Sustantivos).
 >
@@ -498,7 +498,7 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 > [!success] 🔍 Comparación Final
 >
 > | Aspecto | Dibujo Libre | UML Clases |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Ambigüedad** | ❌ Alta | ✅ Notación única |
 > | **Verificación** | Imposible | Escenarios |
 > | **Herencia** | Por pereza | Solo "es-un" |
@@ -519,7 +519,7 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 > **Próximo tema:**
 >
 > | Tema | Qué verás | Por qué importa |
-> |---|---|---|
+> |:---|:---|:---|
 > | **UML comportamiento** | Casos de uso, secuencia, actividad | Muestran la película, no solo la foto |
 > | **Del diagrama al código** | Traducir cada relación a Java | El modelo se vuelve software que corre |
 
@@ -543,6 +543,8 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 > - ¿Cómo se identifican las clases de un enunciado?::Subraya los sustantivos y descarta: redundantes, vagos, eventos, atributos, metalenguaje y fuera de alcance (Stevens ch. 5).
 > - ¿Qué lleva una tarjeta CRC y cómo se valida?::Responsabilidades (quién hace qué) y colaboradores (con quién); se valida narrando el escenario y viendo si cada paso tiene tarjeta que responda.
 
+---
+
 ## 🔗 Seguir estudiando
 
 > [!info] 📚 Seguir estudiando
@@ -551,6 +553,8 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 > - Anterior: [[02 - Diseño por componentes e interfaces]]
 > - Siguiente: [[04 - UML casos de uso, secuencia y actividad]]
 > - Syllabus: [[../Bienvenida y Syllabus Diseño de Software|Bienvenida y Syllabus Diseño de Software]]
+
+---
 
 ## 📚 Referencias
 
