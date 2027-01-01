@@ -38,6 +38,21 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 
 ---
 
+## 📐 Definiciones Formales: Cohesión y Acoplamiento
+
+> [!note] 📋 Definiciones clave
+>
+> | Término | Definición formal |
+> |:---|:---|
+> | **Independencia funcional** | Criterio de buen diseño que se alcanza cuando cada módulo tiene alta cohesión y bajo acoplamiento. |
+> | **Cohesión** | Grado en que los elementos de un módulo colaboran a una sola misión o responsabilidad. |
+> | **Acoplamiento** | Grado de dependencia entre módulos; es bajo cuando se comunican con el mínimo de datos y sin pasar control. |
+> | **Ocultamiento de información** | Principio de Parnas: cada módulo esconde las decisiones que pueden cambiar detrás de una interfaz estable. |
+> | **Abstracción** | Concentrarse en lo esencial de una pieza y omitir los detalles de su implementación. |
+> | **Acoplamiento de control** | Dependencia en la que un módulo le pasa a otro instrucciones sobre cómo debe trabajar; se considera indeseable. |
+
+---
+
 ## 🧵 Cohesión: Una Misión por Módulo
 
 > [!note] 📊 Escala de Cohesión (de peor a mejor)
@@ -456,6 +471,17 @@ tags: [CCPG1042, unidad1, cohesion, acoplamiento, principios]
 > | Tema | Qué verás | Por qué importa |
 > |:---|:---|:---|
 > | **Diseño arquitectónico y por componentes** | Estilos, despliegue, interfaces | Donde estos principios se vuelven sistema |
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Unidad 1 - Introducción al diseño/04 - Principios SOLID|tipo:ampliación|SOLID operacionaliza la cohesión y el acoplamiento]]
+> - [[../Unidad 2 - Diseño orientado a objetos/02 - Diseño por componentes e interfaces|tipo:ver_también|Interfaces como frontera para bajo acoplamiento]]
+> - [[../Unidad 4 - Refactorización/01 - Qué y cuándo refactorizar, smells|tipo:ver_también|Los smells señalan dónde falla cohesión o acoplamiento]]
+> - [[../Unidad 0 - Guias y Ejercicios/Material de clase/Caso SIEL - Modelo de Clases/Caso SIEL - Modelo de Clases|tipo:ejemplo|Caso SIEL: clases y responsabilidades con cohesión]]
 
 ---
 

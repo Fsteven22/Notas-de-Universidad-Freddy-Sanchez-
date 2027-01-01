@@ -39,6 +39,23 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 
 ---
 
+## 📐 Definiciones Formales: UML Clases y Relaciones
+
+> [!note] 📋 Definiciones clave
+>
+> | Término | Definición formal |
+> |:---|:---|
+> | **UML 2.0** | Estándar de notación para modelar sistemas orientados a objetos: clases, objetos, relaciones y comportamiento. |
+> | **Clase** | Abstracción con nombre, atributos y operaciones; un objeto es una instancia concreta de ella. |
+> | **Asociación** | Relación estructural entre clases, con multiplicidad en cada extremo y nombre o rol opcional. |
+> | **Agregación** | Relación todo-parte débil: el todo usa partes que pueden existir fuera de él; se dibuja con rombo blanco. |
+> | **Composición** | Relación todo-parte fuerte: el todo crea y destruye sus partes; se dibuja con rombo negro. |
+> | **Generalización** | Relación «es un» entre clases en la que la subclase hereda de la superclase; se dibuja con triángulo hueco. |
+> | **Clase de asociación** | Clase que adjunta atributos a una asociación en lugar de repartirlos entre las clases asociadas. |
+> | **Multiplicidad** | Número de objetos que pueden participar en una relación en un momento dado, por ejemplo 1, 0..* o 1..*. |
+
+---
+
 ## 🧵 La Caja y sus Relaciones (Stevens caps. 5-6)
 
 ### 🎭 Leer un Diagrama en 1 Minuto
@@ -567,6 +584,18 @@ tags: [CCPG1042, unidad2, uml, clases, diseno-software]
 > - ¿Qué significa visibilidad `#`?::Protegida: visible para la clase y sus herederos. <!--SR:!2027-02-15,1,250-->
 > - ¿Cómo se identifican las clases de un enunciado?::Subraya los sustantivos y descarta: redundantes, vagos, eventos, atributos, metalenguaje y fuera de alcance (Stevens ch. 5). <!--SR:!2027-02-15,1,250-->
 > - ¿Qué lleva una tarjeta CRC y cómo se valida?::Responsabilidades (quién hace qué) y colaboradores (con quién); se valida narrando el escenario y viendo si cada paso tiene tarjeta que responda. <!--SR:!2027-02-15,1,250-->
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Unidad 2 - Diseño orientado a objetos/02 - Diseño por componentes e interfaces|tipo:prerequisito|Interfaces y componentes se modelan con esta notación]]
+> - [[../Unidad 2 - Diseño orientado a objetos/04 - UML casos de uso, secuencia y actividad|tipo:ver_también|Diagramas de comportamiento complementan la estructura]]
+> - [[../Unidad 2 - Diseño orientado a objetos/05 - Del diagrama de clases al código|tipo:ampliación|Traducción de cada relación a Java]]
+> - [[../Unidad 0 - Guias y Ejercicios/Material de clase/Caso SIEL - Modelo de Clases/Caso SIEL - Modelo de Clases|tipo:ejemplo|Caso SIEL: modelo de clases y tarjetas CRC]]
+> - [[../Unidad 3 - Patrones de diseño/02 - Strategy, Decorator y Observer|tipo:ver_también|Estructura UML de patrones de diseño]]
 
 ---
 

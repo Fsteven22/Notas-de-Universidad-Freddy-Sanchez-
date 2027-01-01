@@ -49,6 +49,22 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 
 ---
 
+## 📐 Definiciones Formales: Catálogo de Refactorizaciones de Fowler
+
+> [!note] 📋 Definiciones clave
+>
+> | Término | Definición formal |
+> |:---|:---|
+> | **Extract Function** | Refactorización que extrae un fragmento en un método con nombre expresivo. |
+> | **Extract Variable** | Refactorización que da nombre a una expresión compleja para hacerla legible. |
+> | **Extract Class** | Refactorización que separa responsabilidades de una clase en una clase nueva. |
+> | **Move Function/Field** | Refactorización que mueve un método o campo a la clase dueña de los datos. |
+> | **Rename** | Refactorización que cambia un nombre para expresar mejor su intención. |
+> | **Inline** | Refactorización que elimina una indirección que no aporta valor. |
+> | **Split Phase / Split Loop** | Refactorización que separa etapas o recorridos mezclados en dos bloques con responsabilidad clara. |
+
+---
+
 ## 🧵 Extract: Divide y Nombra (Fowler caps. 6-8)
 
 ### 🎭 La Técnica del 80%
@@ -374,6 +390,18 @@ tags: [CCPG1042, unidad4, catalogo, fowler, refactoring]
 > - ¿Orden y ritmo?::Orden canónico + 1 técnica por commit + tests verdes siempre. <!--SR:!2027-02-15,1,250-->
 > - ¿El catálogo vive dónde?::En tu IDE — aprende sus atajos. <!--SR:!2027-02-15,1,250-->
 > - ¿1 técnica por commit por qué?::Commits atómicos, revisables y reversibles. <!--SR:!2027-02-15,1,250-->
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Unidad 4 - Refactorización/01 - Qué y cuándo refactorizar, smells|tipo:prerequisito|Los smells que justifican cada técnica]]
+> - [[../Unidad 5 - Pruebas unitarias/01 - Pruebas unitarias con JUnit 5|tipo:prerequisito|Tests verdes después de cada paso mecánico]]
+> - [[../Unidad 1 - Introducción al diseño/04 - Principios SOLID|tipo:ver_también|Extract y Move suelen reparar violaciones de SRP y DIP]]
+> - [[../Unidad 3 - Patrones de diseño/01 - Qué es un patrón de diseño, GoF y cuándo aplicarlo|tipo:ver_también|Refactorizar antes de introducir un patrón]]
+> - [[../Unidad 2 - Diseño orientado a objetos/05 - Del diagrama de clases al código|tipo:ejemplo|Código Java donde se aplican las técnicas]]
 
 ---
 

@@ -48,6 +48,22 @@ tags: [CCPG1042, unidad4, refactoring, smells, diseno-software]
 
 ---
 
+## 📐 Definiciones Formales: Refactorización y Smells
+
+> [!note] 📋 Definiciones clave
+>
+> | Término | Definición formal |
+> |:---|:---|
+> | **Refactorización** | Reestructurar código existente sin cambiar su comportamiento observable, para hacerlo más simple de mantener. |
+> | **Smell (code smell)** | Síntoma en el código que sugiere un problema de diseño y señala un posible refactor. |
+> | **Deuda técnica** | Costo futuro acumulado por atajos o decisiones de diseño pobres tomadas hoy. |
+> | **Suite de pruebas** | Conjunto de tests que verifica que la refactorización no rompe el comportamiento. |
+> | **Duplicación de código** | Smell en el que el mismo fragmento aparece repetido en varios lugares y obliga a cambios en paralelo. |
+> | **Cambio divergente** | Smell en el que un mismo concepto obliga a modificar varios lugares del código. |
+> | **Envidia de funcionalidad** | Smell en el que un método usa más datos de otra clase que de la propia. |
+
+---
+
 ## 🧵 Definición y Cuándo Hacerlo (Fowler caps. 1-4)
 
 ### 🎭 Las Dos Reglas de Oro + Los 3 Momentos
@@ -347,6 +363,18 @@ tags: [CCPG1042, unidad4, refactoring, smells, diseno-software]
 > - ¿Ciclo de trabajo?::5 minutos por paso. <!--SR:!2027-02-15,1,250-->
 > - ¿12 smells organizados cómo?::En 3 familias, cada uno con su técnica de cura. <!--SR:!2027-02-15,1,250-->
 > - ¿Qué smell ataco?::Solo el del código que voy a tocar. <!--SR:!2027-02-15,1,250-->
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Unidad 1 - Introducción al diseño/04 - Principios SOLID|tipo:prerequisito|SOLID orienta qué se considera buen diseño al refactorizar]]
+> - [[../Unidad 4 - Refactorización/02 - Catálogo esencial de Fowler, Extract Move Rename|tipo:ampliación|Las técnicas concretas que curan cada smell]]
+> - [[../Unidad 5 - Pruebas unitarias/01 - Pruebas unitarias con JUnit 5|tipo:prerequisito|La suite verde es la red de seguridad del refactor]]
+> - [[../Unidad 1 - Introducción al diseño/02 - Principios de diseño, cohesión y acoplamiento|tipo:ver_también|Cohesión y acoplamiento como criterio de diseño sano]]
+> - [[../Unidad 2 - Diseño orientado a objetos/05 - Del diagrama de clases al código|tipo:ver_también|Refactorizar también alinea código y diagrama]]
 
 ---
 

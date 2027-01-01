@@ -46,6 +46,21 @@ tags: [CCPG1042, unidad5, devops, entrega-continua, diseno-software]
 
 ---
 
+## 📐 Definiciones Formales: Entrega Continua y DevOps
+
+> [!note] 📋 Definiciones clave
+>
+> | Término | Definición formal |
+> |:---|:---|
+> | **Integración continua (CI)** | Práctica de integrar y probar automáticamente cada cambio al enviarlo al repositorio. |
+> | **Entrega continua (CD)** | Práctica que mantiene el software siempre en estado desplegable mediante un pipeline automatizado. |
+> | **Despliegue continuo** | Extensión de CD que lleva cada cambio validado a producción sin intervención manual. |
+> | **Pipeline** | Cadena automatizada de etapas: commit, build, pruebas, empaque y despliegue. |
+> | **DevOps** | Cultura y conjunto de prácticas que unen desarrollo y operaciones para entregar en ciclos cortos. |
+> | **Entorno reproducible** | Configuración que se comporta igual en todas las etapas y evita el «funciona en mi máquina». |
+
+---
+
 ## 🧵 Pipeline Mínimo de Curso
 
 ### 🎭 CI + CD en 4 Etapas
@@ -300,6 +315,17 @@ tags: [CCPG1042, unidad5, devops, entrega-continua, diseno-software]
 > - ¿Orden del pipeline?::Tests → build → CI → entrega → despliegue, sin saltos. <!--SR:!2027-02-15,1,250-->
 > - ¿Despliegue cómo?::Como código versionado, nunca oral. <!--SR:!2027-02-15,1,250-->
 > - ¿Entrega deja qué?::Un artefacto listo para soltar. <!--SR:!2027-02-15,1,250-->
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Unidad 5 - Pruebas unitarias/01 - Pruebas unitarias con JUnit 5|tipo:prerequisito|La suite automatizada es una etapa obligatoria del pipeline]]
+> - [[../Unidad 5 - Pruebas unitarias/02 - Control de versiones con Git|tipo:prerequisito|Cada push dispara la integración continua]]
+> - [[../Unidad 2 - Diseño orientado a objetos/01 - Diseño arquitectónico y estilos|tipo:ver_también|La arquitectura elegida condiciona el despliegue]]
+> - [[../Unidad 4 - Refactorización/01 - Qué y cuándo refactorizar, smells|tipo:ver_también|Entrega frecuente reduce el riesgo de refactorizar]]
 
 ---
 

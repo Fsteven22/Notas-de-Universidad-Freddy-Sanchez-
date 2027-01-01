@@ -53,6 +53,22 @@ tags: [CCPG1042, unidad3, patrones, principios, diseno-software]
 
 ---
 
+## 📐 Definiciones Formales: Patrones de Diseño y GoF
+
+> [!note] 📋 Definiciones clave
+>
+> | Término | Definición formal |
+> |:---|:---|
+> | **Patrón de diseño** | Solución probada a un problema recurrente de diseño, con nombre, contexto y consecuencias. |
+> | **GoF (Gang of Four)** | Grupo formado por Gamma, Helm, Johnson y Vlissides, autores del catálogo de 23 patrones de 1994. |
+> | **Patrón creacional** | Patrón que resuelve la creación de objetos y oculta la clase concreta instanciada. |
+> | **Patrón estructural** | Patrón que resuelve cómo componer clases y objetos para formar estructuras mayores. |
+> | **Patrón de comportamiento** | Patrón que asigna responsabilidades y organiza la comunicación entre objetos. |
+> | **Consecuencias del patrón** | Ventajas y costos de aplicarlo, incluidos los trade-offs que el diseñador debe evaluar. |
+> | **Cuándo no aplicar un patrón** | Cuando no hay problema recurrente o el patrón añade complejidad sin beneficio demostrable. |
+
+---
+
 ## 🧵 Anatomía de un Patrón y sus Familias
 
 ### 🎭 Nombre, Problema, Solución, Consecuencias
@@ -348,6 +364,18 @@ tags: [CCPG1042, unidad3, patrones, principios, diseno-software]
 > - ¿2 principios que explican casi todo?::Encapsula lo que varía + diseña a interfaces. <!--SR:!2027-02-15,1,250-->
 > - ¿Sin variación real?::No hay patrón (YAGNI). <!--SR:!2027-02-15,1,250-->
 > - ¿El nombre compartido para qué sirve?::Es documentación entre desarrolladores. <!--SR:!2027-02-15,1,250-->
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Unidad 1 - Introducción al diseño/04 - Principios SOLID|tipo:prerequisito|Los patrones aplican y preservan los principios SOLID]]
+> - [[../Unidad 2 - Diseño orientado a objetos/03 - UML clases, objetos y relaciones|tipo:prerequisito|Notación para dibujar la estructura de un patrón]]
+> - [[../Unidad 3 - Patrones de diseño/02 - Strategy, Decorator y Observer|tipo:ampliación|Tres patrones del catálogo explicados en detalle]]
+> - [[../Unidad 3 - Patrones de diseño/03 - Factory, Adapter, Facade, Singleton y Template Method|tipo:ampliación|Patrones creacionales y estructurales del curso]]
+> - [[../Unidad 4 - Refactorización/01 - Qué y cuándo refactorizar, smells|tipo:ver_también|Los smells indican cuándo un patrón puede ayudar]]
 
 ---
 

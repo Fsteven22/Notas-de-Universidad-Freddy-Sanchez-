@@ -71,6 +71,22 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 
 ---
 
+## 📐 Definiciones Formales: Control de Versiones con Git
+
+> [!note] 📋 Definiciones clave
+>
+> | Término | Definición formal |
+> |:---|:---|
+> | **Control de versiones (SCM)** | Práctica que registra cada cambio con autor, fecha y motivo, y permite ramas y versiones recuperables. |
+> | **Repositorio** | Conjunto de commits y objetos que almacena la historia completa del proyecto. |
+> | **Commit** | Instantánea firmada de un cambio con un mensaje que explica el porqué. |
+> | **Rama (branch)** | Línea independiente de desarrollo que permite experimentar sin romper la principal. |
+> | **Staging (índice)** | Zona intermedia donde se preparan los cambios que entrarán en el próximo commit. |
+> | **Pull request** | Solicitud de integración de una rama que abre revisión y discusión antes del merge. |
+> | **Conflicto de merge** | Situación en la que dos cambios incompatibles tocan las mismas líneas y deben resolverse a mano. |
+
+---
+
 ## 🧵 Flujo Mínimo de Equipo (Pressman cap. 22 + tus enlaces)
 
 ### 🎭 Rama, Commit, Push, PR
@@ -437,6 +453,17 @@ tags: [CCPG1042, unidad5, git, versiones, colaboracion, diseno-software]
 > - ¿`.gitignore` cuándo?::Desde el día 1. <!--SR:!2027-02-15,1,250-->
 > - ¿Secretos dónde?::En variables de entorno, nunca en el repo. <!--SR:!2027-02-15,1,250-->
 > - ¿Rebase o merge?::Rebase en local, merge al integrar. <!--SR:!2027-02-15,1,250-->
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Unidad 5 - Pruebas unitarias/01 - Pruebas unitarias con JUnit 5|tipo:prerequisito|Los tests verdes se verifican antes de integrar]]
+> - [[../Unidad 5 - Pruebas unitarias/03 - Entrega continua y DevOps|tipo:ampliación|Git dispara el pipeline de integración continua]]
+> - [[../Unidad 4 - Refactorización/02 - Catálogo esencial de Fowler, Extract Move Rename|tipo:ver_también|Commits pequeños acompañan refactorizaciones seguras]]
+> - [[../Unidad 1 - Introducción al diseño/02 - Principios de diseño, cohesión y acoplamiento|tipo:ver_también|Bajo acoplamiento también reduce conflictos de ramas]]
 
 ---
 

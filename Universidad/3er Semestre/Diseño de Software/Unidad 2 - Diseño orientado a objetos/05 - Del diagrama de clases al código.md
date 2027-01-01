@@ -38,6 +38,23 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 
 ---
 
+## 📐 Definiciones Formales: Del Diagrama de Clases al Código
+
+> [!note] 📋 Definiciones clave
+>
+> | Término | Definición formal |
+> |:---|:---|
+> | **Asociación en código** | Atributo de referencia a la clase asociada; si la multiplicidad es múltiple, una colección. |
+> | **Clase de asociación en código** | Clase propia con los atributos de la relación, enlazada por referencias a las clases asociadas. |
+> | **Generalización en código** | Herencia mediante extends; la superclase puede ser abstracta si no se instancia directamente. |
+> | **Realización en código** | Implementación de una interfaz mediante implements con los métodos del contrato. |
+> | **Dependencia en código** | Uso temporal de otra clase que se ve en un import o en un parámetro, sin guardarla como atributo. |
+> | **Composición en código** | Relación en la que el todo crea sus partes dentro del constructor y responde por su ciclo de vida. |
+> | **Agregación en código** | Relación en la que el todo recibe partes ya creadas y las guarda por referencia. |
+> | **Bidireccionalidad** | Dos clases se referencian mutuamente; ambas referencias deben mantenerse sincronizadas. |
+
+---
+
 ## 🧵 Las 7 relaciones del diagrama de clases
 
 > [!note] 📖 Tabla del deck (pp. 4-5)
@@ -740,6 +757,18 @@ tags: [CCPG1042, unidad2, uml, codigo, diseno-software]
 > - ¿Realización?::`implements`; la interface es solo contrato (`ImprimirRecibo()`, `EstadoCuenta()`). <!--SR:!2027-02-15,1,250-->
 > - ¿Dependencia?::Uso temporal: parámetro o `import`. Si la guardas en un atributo, es asociación. <!--SR:!2027-02-15,1,250-->
 > - ¿Secuencia → código?::Cada lifeline es una instancia, cada mensaje una llamada a método, cada `opt`/`alt` una condición. <!--SR:!2027-02-15,1,250-->
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Unidad 2 - Diseño orientado a objetos/03 - UML clases, objetos y relaciones|tipo:prerequisito|Notación UML de relaciones que aquí se traduce]]
+> - [[../Unidad 2 - Diseño orientado a objetos/04 - UML casos de uso, secuencia y actividad|tipo:prerequisito|Los mensajes de secuencia se convierten en llamadas]]
+> - [[../Unidad 1 - Introducción al diseño/04 - Principios SOLID|tipo:ampliación|Contratos e interfaces que respaldan la realización]]
+> - [[../Unidad 2 - Diseño orientado a objetos/02 - Diseño por componentes e interfaces|tipo:ver_también|Componentes e interfaces en la implementación]]
+> - [[../Unidad 5 - Pruebas unitarias/01 - Pruebas unitarias con JUnit 5|tipo:ver_también|El código traducido es la unidad bajo prueba]]
 
 ---
 

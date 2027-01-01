@@ -48,6 +48,22 @@ tags: [CCPG1042, unidad5, junit, pruebas, testing, diseno-software]
 
 ---
 
+## 📐 Definiciones Formales: Pruebas Unitarias y JUnit 5
+
+> [!note] 📋 Definiciones clave
+>
+> | Término | Definición formal |
+> |:---|:---|
+> | **Prueba unitaria** | Prueba que verifica una unidad mínima de código, como un método o una clase, de forma aislada. |
+> | **JUnit 5 (Jupiter)** | Framework estándar de pruebas unitarias para Java con anotaciones, aserciones y ciclo de vida. |
+> | **Asersión** | Comprobación automática de una condición esperada mediante métodos como assertEquals o assertThrows. |
+> | **Anotación @Test** | Marca un método como caso de prueba que JUnit ejecuta de forma independiente. |
+> | **Ciclo Given-When-Then** | Estructura de prueba: preparar datos y contexto, ejecutar la acción y verificar el resultado. |
+> | **Prueba de regresión** | Prueba que evita que un cambio vuelva a romper comportamiento ya corregido. |
+> | **Doble de prueba** | Objeto simulado que reemplaza una dependencia real para aislar la unidad bajo prueba. |
+
+---
+
 ## 🧵 Anatomía de un Test JUnit 5 (docs oficiales)
 
 ### 🎭 Arrange, Act, Assert
@@ -349,6 +365,19 @@ tags: [CCPG1042, unidad5, junit, pruebas, testing, diseno-software]
 > - ¿Tests cómo?::Rápidos, independientes y con nombre que cuente la historia. <!--SR:!2027-02-15,1,250-->
 > - ¿La suite cuándo corre?::Antes de cada commit — semáforo del equipo. <!--SR:!2027-02-15,1,250-->
 > - ¿Dobles para qué?::Para aislar lo externo (BD, red, tiempo). <!--SR:!2027-02-15,1,250-->
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Unidad 4 - Refactorización/01 - Qué y cuándo refactorizar, smells|tipo:prerequisito|Los tests son la red de seguridad de la refactorización]]
+> - [[../Unidad 4 - Refactorización/02 - Catálogo esencial de Fowler, Extract Move Rename|tipo:prerequisito|Cada técnica termina con la suite en verde]]
+> - [[../Unidad 2 - Diseño orientado a objetos/05 - Del diagrama de clases al código|tipo:ejemplo|La unidad bajo prueba es el código traducido]]
+> - [[../Unidad 5 - Pruebas unitarias/02 - Control de versiones con Git|tipo:ampliación|Los tests acompañan cada push y pull request]]
+> - [[../Unidad 5 - Pruebas unitarias/03 - Entrega continua y DevOps|tipo:ampliación|El pipeline ejecuta la suite automáticamente]]
+> - [[../Unidad 1 - Introducción al diseño/04 - Principios SOLID|tipo:ver_también|Contratos e interfaces verificables con mocks]]
 
 ---
 

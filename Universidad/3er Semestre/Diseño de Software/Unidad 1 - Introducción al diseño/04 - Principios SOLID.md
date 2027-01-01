@@ -43,6 +43,21 @@ tags: [CCPG1042, unidad1, solid, principios]
 
 ---
 
+## 📐 Definiciones Formales: Principios SOLID
+
+> [!note] 📋 Definiciones clave
+>
+> | Término | Definición formal |
+> |:---|:---|
+> | **SOLID** | Acrónimo de cinco principios de diseño orientado a objetos: SRP, OCP, LSP, ISP y DIP. |
+> | **SRP (Single Responsibility)** | Una clase debe tener una sola razón para cambiar, es decir, una sola responsabilidad. |
+> | **OCP (Open/Closed)** | El código debe estar abierto a extensión mediante piezas nuevas y cerrado a modificación. |
+> | **LSP (Liskov Substitution)** | Una subclase debe poder sustituir a su clase base sin romper el contrato prometido. |
+> | **ISP (Interface Segregation)** | Ningún cliente debe depender de métodos que no usa; conviene dividir interfaces por rol. |
+> | **DIP (Dependency Inversion)** | Los módulos de alto nivel y los de bajo nivel deben depender de abstracciones, no de concreciones. |
+
+---
+
 ## 🔗 SOLID en el Contexto de la Unidad
 
 > [!note] 📋 De Cohesión y Acoplamiento a SOLID
@@ -977,6 +992,18 @@ tags: [CCPG1042, unidad1, solid, principios]
 > | Tema | Qué verás | Por qué importa |
 > |:---|:---|:---|
 > | **Diseño arquitectónico** | Estilos y vistas (S1 del deck) | Donde SOLID se vuelve sistema |
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Unidad 1 - Introducción al diseño/02 - Principios de diseño, cohesión y acoplamiento|tipo:prerequisito|Cohesión y acoplamiento como base conceptual]]
+> - [[../Unidad 3 - Patrones de diseño/01 - Qué es un patrón de diseño, GoF y cuándo aplicarlo|tipo:ampliación|Los patrones son soluciones probadas que respetan SOLID]]
+> - [[../Unidad 3 - Patrones de diseño/02 - Strategy, Decorator y Observer|tipo:ejemplo|Strategy y Decorator como aplicación de OCP y DIP]]
+> - [[../Unidad 4 - Refactorización/02 - Catálogo esencial de Fowler, Extract Move Rename|tipo:ver_también|Refactorizaciones que reparan violaciones de SOLID]]
+> - [[../Unidad 5 - Pruebas unitarias/01 - Pruebas unitarias con JUnit 5|tipo:ver_también|Pruebas que protegen el contrato al refactorizar]]
 
 ---
 

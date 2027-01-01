@@ -39,6 +39,22 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 
 ---
 
+## 📐 Definiciones Formales: Paradigmas de Programación
+
+> [!note] 📋 Definiciones clave
+>
+> | Término | Definición formal |
+> |:---|:---|
+> | **Paradigma de programación** | Estilo que define cómo se estructura una solución: qué unidades se usan y cómo se combinan; no es un lenguaje. |
+> | **Paradigma imperativo** | El programa describe paso a paso cómo se modifica el estado para llegar al resultado. |
+> | **Paradigma declarativo** | El programa describe qué se quiere obtener y deja que el motor decida cómo calcularlo. |
+> | **Paradigma orientado a objetos** | Organiza el diseño alrededor de objetos que encapsulan datos y comportamiento y colaboran por mensajes. |
+> | **Orientación a aspectos (AOP)** | Separa los concerns transversales, como logging o seguridad, en aspectos que envuelven al código base. |
+> | **Orientación a componentes** | Construye el sistema ensamblando piezas con interfaces y contratos explícitos. |
+> | **Inmutabilidad** | Propiedad de los datos que no cambian después de creados; reduce efectos secundarios y facilita razonar. |
+
+---
+
 ## 🧵 Qué es un Paradigma (Deck 02b + Martin cap. 3)
 
 > [!note] 📋 Definición Operativa
@@ -511,6 +527,17 @@ tags: [CCPG1042, unidad1, paradigmas, diseno-software, poa, componentes]
 > |:---|:---|:---|
 > | **Principios SOLID** | 5 reglas OO (S3 del docente) | El examen de diseño bien hecho |
 > | **Repasa** | [[../Diseño de Software|Diseño de Software]] (repaso general U1) | Control lunes 23:59 en papel |
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Unidad 1 - Introducción al diseño/02 - Principios de diseño, cohesión y acoplamiento|tipo:prerequisito|Cohesión y acoplamiento guían la elección de paradigma]]
+> - [[../Unidad 2 - Diseño orientado a objetos/02 - Diseño por componentes e interfaces|tipo:ampliación|El paradigma de componentes aplicado al diseño]]
+> - [[../Unidad 3 - Patrones de diseño/02 - Strategy, Decorator y Observer|tipo:ver_también|Patrones de comportamiento que aprovechan polimorfismo y composición]]
+> - [[../Unidad 4 - Refactorización/01 - Qué y cuándo refactorizar, smells|tipo:ver_también|Reestructurar sin cambiar comportamiento observable]]
 
 ---
 

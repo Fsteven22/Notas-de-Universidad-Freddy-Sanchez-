@@ -40,6 +40,23 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 
 ---
 
+## 📐 Definiciones Formales: UML Casos de Uso, Secuencia y Actividad
+
+> [!note] 📋 Definiciones clave
+>
+> | Término | Definición formal |
+> |:---|:---|
+> | **Caso de uso** | Tarea que entrega un resultado de valor a un actor; se nombra con verbo + objeto. |
+> | **Actor** | Rol externo al sistema que interactúa con él; puede ser una persona o otro sistema. |
+> | **Escenario** | Recorrido concreto de un caso de uso con datos específicos. |
+> | **Inclusión («include»)** | Relación obligatoria y común entre casos: el caso base siempre ejecuta al incluido. |
+> | **Extensión («extend»)** | Relación opcional o condicional: el caso que extiende agrega comportamiento al base en un punto de extensión. |
+> | **Diagrama de secuencia** | Interacción temporal entre objetos mediante líneas de vida, mensajes y fragmentos. |
+> | **Frame alt / opt / loop** | Fragmentos combinados: alternativas excluyentes, ejecución opcional y repetición. |
+> | **Diagrama de actividad** | Flujo de trabajo con decisiones, paralelismo y responsabilidades. |
+
+---
+
 ## 🧵 Los Tres Diagramas (Stevens caps. 7-11)
 
 ### 🎭 1. Casos de Uso: el Menú del Sistema
@@ -573,6 +590,18 @@ tags: [CCPG1042, unidad2, uml, casos-de-uso, secuencia]
 > - ¿El escenario qué es?::Una instancia CONCRETA del caso: un recorrido con datos reales, sin ramificaciones (cada acta es un escenario).
 > - ¿Generalización entre actores?::"Es-un" con triángulo hueco: el hijo hereda todo lo del padre y algo más — también aplica entre casos de uso.
 > - ¿Nombre válido de caso de uso (test)?::Verbo + objeto con valor del actor: `Registrar acta de escrutinio`; NO `Sumar votos en la tabla ACTAS` (interno).
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Unidad 2 - Diseño orientado a objetos/03 - UML clases, objetos y relaciones|tipo:prerequisito|El diagrama de clases modela la estructura que estos flujos usan]]
+> - [[../Unidad 2 - Diseño orientado a objetos/05 - Del diagrama de clases al código|tipo:ver_también|Los mensajes de secuencia se traducen a llamadas a métodos]]
+> - [[../Unidad 0 - Guias y Ejercicios/Material de clase/Caso SIEL - Casos de Uso/Caso SIEL - Casos de Uso|tipo:ejemplo|Caso SIEL: capturas y descripción de casos de uso]]
+> - [[../Unidad 0 - Guias y Ejercicios/Material de clase/Caso SIEL - Modelo de Clases/Caso SIEL - Modelo de Clases|tipo:ver_también|Modelo de clases derivado del mismo enunciado]]
+> - [[../Unidad 5 - Pruebas unitarias/01 - Pruebas unitarias con JUnit 5|tipo:ampliación|Los escenarios se convierten en casos de prueba]]
 
 ---
 

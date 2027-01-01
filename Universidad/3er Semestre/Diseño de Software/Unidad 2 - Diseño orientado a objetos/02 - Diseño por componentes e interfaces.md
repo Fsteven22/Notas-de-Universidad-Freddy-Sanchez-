@@ -40,6 +40,21 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 
 ---
 
+## 📐 Definiciones Formales: Componentes e Interfaces
+
+> [!note] 📋 Definiciones clave
+>
+> | Término | Definición formal |
+> |:---|:---|
+> | **Componente** | Pieza construible y sustituible que expone una interfaz y esconde su implementación. |
+> | **Interfaz** | Contrato que define los servicios que un componente ofrece y lo que sus clientes pueden usar. |
+> | **Contrato** | Acuerdo explícito entre componente y cliente que permite cambiar la implementación sin romper a quien la usa. |
+> | **Fachada (Facade)** | Punto de entrada simple que oculta la complejidad de un subsistema. |
+> | **Ocultamiento de información** | Disposición que impide al cliente depender de detalles internos del componente. |
+> | **Acoplamiento por contrato** | Dependencia limitada a la interfaz pública, de modo que los cambios internos quedan aislados. |
+
+---
+
 ## 🧵 Anatomía del Componente (Pressman cap. 11)
 
 ### 🎭 Contrato, Provisión y Requerimiento
@@ -328,6 +343,18 @@ tags: [CCPG1042, unidad2, componentes, interfaces, diseno-software]
 > - ¿Fachada cuándo?::Para el subsistema que duele; si no duele, directo. <!--SR:!2027-02-15,1,250-->
 > - ¿Cambio de contrato?::Se versiona, nunca en silencio. <!--SR:!2027-02-15,1,250-->
 > - ¿Por qué solo por interfaces?::Para ocultar implementación y poder sustituir. <!--SR:!2027-02-15,1,250-->
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Unidad 2 - Diseño orientado a objetos/01 - Diseño arquitectónico y estilos|tipo:prerequisito|Los componentes son las piezas de la arquitectura]]
+> - [[../Unidad 1 - Introducción al diseño/04 - Principios SOLID|tipo:ampliación|DIP e ISP fundamentan el diseño por interfaces]]
+> - [[../Unidad 2 - Diseño orientado a objetos/03 - UML clases, objetos y relaciones|tipo:ver_también|Notación UML para interfaces y realizaciones]]
+> - [[../Unidad 3 - Patrones de diseño/03 - Factory, Adapter, Facade, Singleton y Template Method|tipo:ejemplo|Adapter y Facade conectan componentes incompatibles]]
+> - [[../Unidad 5 - Pruebas unitarias/01 - Pruebas unitarias con JUnit 5|tipo:ver_también|Los mocks de interfaz aíslan la unidad bajo prueba]]
 
 ---
 

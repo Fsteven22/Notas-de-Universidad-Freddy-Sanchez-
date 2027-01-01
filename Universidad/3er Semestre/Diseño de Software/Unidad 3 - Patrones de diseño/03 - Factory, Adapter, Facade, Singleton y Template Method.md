@@ -55,6 +55,21 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 
 ---
 
+## 📐 Definiciones Formales: Factory, Adapter, Facade, Singleton y Template Method
+
+> [!note] 📋 Definiciones clave
+>
+> | Término | Definición formal |
+> |:---|:---|
+> | **Factory Method** | Patrón creacional que delega la creación de objetos a un método que las subclases pueden especializar. |
+> | **Adapter** | Patrón estructural que traduce la interfaz de una clase a la que el cliente espera. |
+> | **Facade** | Patrón estructural que ofrece una interfaz simple y única ante un subsistema complejo. |
+> | **Singleton** | Patrón creacional que garantiza una sola instancia de una clase y un punto global de acceso. |
+> | **Template Method** | Patrón de comportamiento que define el esqueleto de un algoritmo y deja pasos variables a las subclases. |
+> | **Inyección de dependencias** | Técnica que entrega las dependencias desde fuera en lugar de crearlas dentro de la clase. |
+
+---
+
 ## 🧵 Factory, Adapter y Facade con Java
 
 ### 🎭 Crear, Traducir, Simplificar
@@ -386,6 +401,18 @@ tags: [CCPG1042, unidad3, factory, adapter, facade, singleton, diseno-software]
 > [[Unidad 0 - Guias y Ejercicios/Material de clase/Patrones creacionales|Patrones creacionales]]
 > para que la derivación de cada patrón te suene en el orden en que la viste, no como una lista
 > suelta de definiciones.
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Unidad 3 - Patrones de diseño/01 - Qué es un patrón de diseño, GoF y cuándo aplicarlo|tipo:prerequisito|Catálogo y familias de patrones]]
+> - [[../Unidad 3 - Patrones de diseño/02 - Strategy, Decorator y Observer|tipo:prerequisito|Patrones de comportamiento y estructura previos]]
+> - [[../Unidad 0 - Guias y Ejercicios/Material de clase/Patrones creacionales|tipo:ejemplo|Capturas de la clase de patrones creacionales]]
+> - [[../Unidad 2 - Diseño orientado a objetos/02 - Diseño por componentes e interfaces|tipo:ver_también|Facade y Adapter como fachadas de componentes]]
+> - [[../Unidad 4 - Refactorización/02 - Catálogo esencial de Fowler, Extract Move Rename|tipo:ver_también|Refactorizaciones que preparan la introducción de un patrón]]
 
 ---
 

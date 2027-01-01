@@ -41,6 +41,21 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 
 ---
 
+## 📐 Definiciones Formales: Arquitectura de Software
+
+> [!note] 📋 Definiciones clave
+>
+> | Término | Definición formal |
+> |:---|:---|
+> | **Arquitectura de software** | Estructura global del sistema: piezas que lo componen, cómo se comunican y qué restricciones cumplen. |
+> | **Diseño arquitectural** | Nivel de alto nivel que decide plataforma, despliegue físico, componentes, intercomunicación, atributos no funcionales y concurrencia. |
+> | **Diseño detallado** | Refinamiento de la arquitectura a clases, interfaces, relaciones, patrones y estrategias de implementación. |
+> | **Estilo arquitectónico** | Familia de soluciones con una estructura reutilizable, como capas, cliente-servidor, flujo de datos o microservicios. |
+> | **MVC** | Patrón arquitectónico que separa modelo (datos y lógica), vista (presentación) y controlador (flujo de peticiones). |
+> | **Atributo no funcional** | Requisito de calidad como desempeño, seguridad, robustez o escalabilidad que condiciona la arquitectura. |
+
+---
+
 ## 🧵 Dos Niveles: Arquitectural vs Detallado (Deck 01b)
 
 > [!note] 📋 Definición — Los Dos Niveles del Diseño
@@ -461,6 +476,17 @@ tags: [CCPG1042, unidad2, arquitectura, estilos, diseno-software]
 > - ¿4 partes de todo estilo?::Componentes + conectores + restricciones + semántica. <!--SR:!2027-02-15,1,250-->
 > - ¿Estilo para tu proyecto?::Monolito modular en capas + ADR de 5 líneas por decisión. <!--SR:!2027-02-15,1,250-->
 > - ¿MVC en 3 capas?::Modelo (datos) + Vista (UI) + Controlador (flujo). <!--SR:!2027-02-15,1,250-->
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Unidad 1 - Introducción al diseño/02 - Principios de diseño, cohesión y acoplamiento|tipo:prerequisito|Cohesión y acoplamiento explican por qué importa la arquitectura]]
+> - [[../Unidad 2 - Diseño orientado a objetos/02 - Diseño por componentes e interfaces|tipo:ampliación|El componente como pieza arquitectónica con contrato]]
+> - [[../Unidad 3 - Patrones de diseño/03 - Factory, Adapter, Facade, Singleton y Template Method|tipo:ver_también|Facade y Adapter conectan capas y subsistemas]]
+> - [[../Unidad 4 - Refactorización/01 - Qué y cuándo refactorizar, smells|tipo:ver_también|Refactorizar también abarca decisiones de estructura]]
 
 ---
 

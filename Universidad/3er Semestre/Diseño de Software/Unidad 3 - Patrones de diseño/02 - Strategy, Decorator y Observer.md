@@ -50,6 +50,21 @@ tags: [CCPG1042, unidad3, strategy, decorator, observer, diseno-software]
 
 ---
 
+## 📐 Definiciones Formales: Patrones Strategy, Decorator y Observer
+
+> [!note] 📋 Definiciones clave
+>
+> | Término | Definición formal |
+> |:---|:---|
+> | **Strategy** | Patrón de comportamiento que encapsula algoritmos intercambiables detrás de una interfaz común. |
+> | **Decorator** | Patrón estructural que envuelve un objeto para añadir comportamiento sin usar herencia. |
+> | **Observer** | Patrón de comportamiento en el que un sujeto notifica a sus observadores suscritos cuando cambia. |
+> | **Contexto (Strategy)** | Cliente que mantiene una referencia a la estrategia y delega en ella el algoritmo. |
+> | **Sujeto observable** | Objeto que mantiene la lista de observadores y les notifica sus cambios. |
+> | **Sustitución de algoritmo** | Cambiar la estrategia en tiempo de ejecución sin modificar el contexto. |
+
+---
+
 ## 🧵 Strategy: Intercambia el Cómo (Comportamiento)
 
 ### 🎭 Elimina el `if` de Variantes
@@ -385,6 +400,18 @@ tags: [CCPG1042, unidad3, strategy, decorator, observer, diseno-software]
 > - ¿Observer?::Publica/suscribe, con desuscripción pareja. <!--SR:!2027-02-15,1,250-->
 > - ¿Diagrama de decisión para qué?::Para no aplicar el patrón equivocado. <!--SR:!2027-02-15,1,250-->
 > - ¿Strategy con 1 solo algoritmo?::Directo, sin patrón (YAGNI). <!--SR:!2027-02-15,1,250-->
+
+---
+
+## 🔗 Conexiones
+
+> [!note] 🔗 Conexiones tipadas
+>
+> - [[../Unidad 3 - Patrones de diseño/01 - Qué es un patrón de diseño, GoF y cuándo aplicarlo|tipo:prerequisito|Anatomía y familias del catálogo GoF]]
+> - [[../Unidad 1 - Introducción al diseño/04 - Principios SOLID|tipo:ampliación|OCP y DIP se materializan en Strategy y Decorator]]
+> - [[../Unidad 3 - Patrones de diseño/03 - Factory, Adapter, Facade, Singleton y Template Method|tipo:ver_también|Factory crea las estrategias y adaptadores]]
+> - [[../Unidad 2 - Diseño orientado a objetos/05 - Del diagrama de clases al código|tipo:ejemplo|Traducción de la estructura del patrón a Java]]
+> - [[../Unidad 5 - Pruebas unitarias/01 - Pruebas unitarias con JUnit 5|tipo:ver_también|Cada estrategia y observador se prueba por separado]]
 
 ---
 
