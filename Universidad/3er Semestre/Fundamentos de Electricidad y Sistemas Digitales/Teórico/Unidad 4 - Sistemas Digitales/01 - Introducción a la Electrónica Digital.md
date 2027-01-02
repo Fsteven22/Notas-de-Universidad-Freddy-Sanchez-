@@ -34,7 +34,7 @@ dg-publish: true
 > [!success] 📊 Sistemas de numeración más usados en electrónica digital
 >
 > |Sistema|Base $r$|Dígitos válidos|Uso típico|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**Binario**|2|0, 1|Representación nativa de los circuitos digitales (H/L)|
 > |**Octal**|8|0–7|Notación compacta de grupos de 3 bits (menos común hoy)|
 > |**Decimal**|10|0–9|Sistema natural humano; punto de partida para conversión|
@@ -75,7 +75,7 @@ dg-publish: true
 > Se divide sucesivamente entre 2, registrando cada residuo:
 >
 > | División | Cociente | Residuo |
-> |---|---|---|
+> |:---|:---|:---|
 > | 173 ÷ 2 | 86 | 1 (LSB) |
 > | 86 ÷ 2 | 43 | 0 |
 > | 43 ÷ 2 | 21 | 1 |
@@ -97,7 +97,7 @@ dg-publish: true
 > **Parte fraccionaria** $(0.824)_{10}$: multiplicando sucesivamente por 2 y separando la parte entera en cada paso:
 >
 > | Operación | Resultado | Bit (parte entera) |
-> |---|---|---|
+> |:---|:---|:---|
 > | 0.824 × 2 | 1.648 | 1 |
 > | 0.648 × 2 | 1.296 | 1 |
 > | 0.296 × 2 | 0.592 | 0 |
@@ -127,7 +127,7 @@ dg-publish: true
 > Cada **dígito decimal** se representa de forma independiente con **1 nibble (4 bits)**, usando su equivalente binario puro (0000 a 1001); las combinaciones de 4 bits del 1010 al 1111 no se usan.
 >
 > | Dígito decimal | BCD |
-> |---|---|
+> |:---|:---|
 > | 0 | 0000 |
 > | 1 | 0001 |
 > | 2 | 0010 |
@@ -139,6 +139,8 @@ dg-publish: true
 > | 8 | 1000 |
 > | 9 | 1001 |
 >
+> > [!note] 📌 Nota clave
+> >
 > > 📌 A diferencia de la conversión binaria pura, en BCD **cada dígito se codifica por separado**: el número 24 no es "24 convertido a binario" (11000), sino "2" y "4" codificados cada uno en su propio nibble: `0010 0100`.
 
 ---
@@ -159,11 +161,13 @@ dg-publish: true
 > [!note] 📋 Las tres compuertas fundamentales
 >
 > |Compuerta|CI típico (familia 74xx)|Operación|Equivale a|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**AND**|7408|$F = A \cdot B$|Multiplicación — 1 solo si A **y** B son 1|
 > |**OR**|7432|$F = A + B$|Suma — 1 si A **o** B (o ambas) son 1|
 > |**NOT**|7404|$F = \overline{A}$|Negación — invierte el valor|
 >
+> > [!info] 🔗 Referencia
+> >
 > > 🔗 Las compuertas derivadas (**NAND, NOR, XOR, XNOR**) junto con sus tablas de verdad completas y los CI comerciales de la familia 74xx ya están documentadas en detalle en [[07 - Lógica fija y tablas de verdad]] (Unidad 3) — no se repiten aquí para evitar duplicidad.
 >
 
@@ -183,7 +187,7 @@ dg-publish: true
 > [!success] 📊 Lógica positiva vs. negativa
 >
 > |Convención|L (bajo)|H (alto)|Resistor asociado|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**Lógica positiva**|0|1|Pull-down|
 > |**Lógica negativa**|1|0|Pull-up|
 >
@@ -213,6 +217,8 @@ dg-publish: true
 >
 > $$F_{alarma} = V + P + G$$
 >
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Este es el mismo patrón que usarás una y otra vez: **sensor + resistor pull-down/pull-up → nivel H/L → interpretación lógica → compuerta.**
 
 ---
@@ -337,9 +343,9 @@ dg-publish: true
 
 > [!quote] 🔗 Conexiones
 >
-> - [[07 - Lógica fija y tablas de verdad]] — tablas de verdad completas de AND/OR/NAND/NOR/XOR/XNOR y CI comerciales de la familia 74xx (Unidad 3).
-> - [[06 - Aplicaciones de Integrados 555 - ADC - PWM]] — el ADC como aplicación directa de la conversión analógico→binario vista aquí (Unidad 3).
-> - [[01 - CI no programables]] — clasificación de CI digitales/analógicos/mixtos (Unidad 3).
+> - [[07 - Lógica fija y tablas de verdad|tipo:ver_también|07 - Lógica fija y tablas de verdad]] — tablas de verdad completas de AND/OR/NAND/NOR/XOR/XNOR y CI comerciales de la familia 74xx (Unidad 3).
+> - [[06 - Aplicaciones de Integrados 555 - ADC - PWM|tipo:ver_también|06 - Aplicaciones de Integrados 555 - ADC - PWM]] — el ADC como aplicación directa de la conversión analógico→binario vista aquí (Unidad 3).
+> - [[01 - CI no programables|tipo:ver_también|01 - CI no programables]] — clasificación de CI digitales/analógicos/mixtos (Unidad 3).
 > - Próxima nota (Unidad 4, punto 2): Solución de problemas con circuitos electrónicos digitales — profundiza en operaciones binarias, complemento a base 2, minterms/maxterms y las formas canónicas SOP/POS.
 
 ---
@@ -348,9 +354,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[02 - Minimización de Funciones Lógicas]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[02 - Minimización de Funciones Lógicas|tipo:ver_también|02 - Minimización de Funciones Lógicas]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #electronicaDigital #sistemasNumeracion #BCD #compuertasLogicas #logicaPositivaNegativa #EYAG1037 #FESD #ESPOL #unidad4

@@ -27,7 +27,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **Por qué importa:** Fija el reparto de responsabilidades entre las leyes: Ohm describe cada elemento y Kirchhoff describe el circuito completo. Evita esperar que KCL o KVL reemplacen a la Ley de Ohm, o viceversa.
 > 
 > |Ley|Postulado|Aplica a|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Ley de Ohm**|$V = I \cdot R$|Un elemento individual|
 > |**KCL**|$\sum I = 0$ en un nodo|Nodos del circuito|
 > |**KVL**|$\sum V = 0$ en una malla|Mallas del circuito|
@@ -63,13 +63,15 @@ tags: [EYAG1037, unidad1, electricidad]
 > Para un resistor lineal (obedece la Ley de Ohm), la curva V en función de I es una **línea recta** que pasa por el origen. La pendiente de dicha recta es la resistencia $R$.
 > 
 > |Comportamiento|Descripción|
-> |---|---|
+> |:---|:---|
 > |**Elemento lineal**|Cumple $V = IR$ para todo rango de operación|
 > |**Elemento no lineal**|No cumple $V = IR$ (diodos, transistores, termistores)|
 > |**Pendiente mayor**|Mayor resistencia → línea más inclinada|
 > 
 > ### ⚙️ Condiciones de validez
 > 
+> > [!warning] ⚠️ Precaución
+> >
 > > ⚠️ La Ley de Ohm aplica únicamente bajo las siguientes condiciones:
 > > 
 > > - El material tiene **comportamiento lineal** (resistencia constante).
@@ -80,18 +82,24 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > **Ejemplo 1 — Calcular corriente:**
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Un resistor de $R = 470\ \Omega$ tiene una diferencia de potencial de $V = 9.4\text{ V}$.
 > > 
 > > $$I = \frac{V}{R} = \frac{9.4}{470} = 0.02\text{ A} = 20\text{ mA}$$
 > 
 > **Ejemplo 2 — Calcular resistencia:**
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Por un conductor fluyen $I = 50\text{ mA}$ con una caída de $V = 2.5\text{ V}$.
 > > 
 > > $$R = \frac{V}{I} = \frac{2.5}{0.05} = 50\ \Omega$$
 > 
 > **Ejemplo 3 — Calcular voltaje:**
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Una corriente de $I = 3\text{ A}$ circula por $R = 15\ \Omega$.
 > > 
 > > $$V = I \cdot R = 3 \times 15 = 45\text{ V}$$
@@ -114,6 +122,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > Fue enunciada por **Gustav Robert Kirchhoff** en 1845.
 > 
+> > [!quote] 💬 Cita
+> >
 > > _"La suma algebraica de todas las corrientes que confluyen en un nodo es igual a cero."_
 > 
 > $$\boxed{\sum_{k=1}^{n} I_k = 0}$$
@@ -121,10 +131,12 @@ tags: [EYAG1037, unidad1, electricidad]
 > **Convención de signos:**
 > 
 > |Dirección|Signo asignado|
-> |---|---|
+> |:---|:---|
 > |Corriente que **entra** al nodo|+ (positivo)|
 > |Corriente que **sale** del nodo|− (negativo)|
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > También puede enunciarse como: $\sum I_{entrada} = \sum I_{salida}$
 > 
 > ### 📌 Identificación de nodos
@@ -137,12 +149,16 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > **Por qué importa:** Ver las flechas entrantes y salientes deja claro qué signo lleva cada término. Evita equivocar el signo de una corriente al plantear KCL en un nodo con varias ramas.
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > KCL en el nodo A: $I_1 + I_2 - I_3 - I_4 - I_5 = 0$
 > > 
 > > Equivalentemente: $I_1 + I_2 = I_3 + I_4 + I_5$
 > 
 > ### 🧮 Ejemplo resuelto
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > En un nodo se conoce que $I_1 = 5\text{ A}$ (entra), $I_2 = 3\text{ A}$ (entra), $I_3 = 2\text{ A}$ (sale) e $I_4 =\ ?$ (sale).
 > > 
 > > Aplicando KCL: $$I_1 + I_2 - I_3 - I_4 = 0$$ $$5 + 3 - 2 - I_4 = 0$$ $$I_4 = 6\text{ A}$$
@@ -169,6 +185,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > La **Segunda Ley de Kirchhoff (KVL)** se fundamenta en la conservación de energía: la energía ganada al recorrer fuentes debe ser igual a la energía cedida en los elementos pasivos.
 > 
+> > [!quote] 💬 Cita
+> >
 > > _"La suma algebraica de todos los voltajes a lo largo de una malla cerrada es igual a cero."_
 > 
 > $$\boxed{\sum_{k=1}^{n} V_k = 0}$$
@@ -176,7 +194,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > ### 📌 Definición de malla y lazo
 > 
 > |Término|Definición|
-> |---|---|
+> |:---|:---|
 > |**Lazo**|Cualquier trayectoria cerrada en el circuito|
 > |**Malla**|Lazo que no contiene ningún otro lazo en su interior (lazo independiente)|
 > 
@@ -185,7 +203,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > Se elige un sentido de recorrido (horario o antihorario) y se asigna signo según:
 > 
 > |Elemento|Condición|Signo|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Fuente de voltaje**|Se recorre de − a + (ganancia de energía)|+|
 > |**Fuente de voltaje**|Se recorre de + a − (pérdida de energía)|−|
 > |**Resistencia**|La corriente asumida va en el mismo sentido del recorrido|−|
@@ -197,12 +215,16 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > **Por qué importa:** Muestra la convención de signos en contexto: fuente positiva cuando se recorre de − a + y caídas negativas en las resistencias recorridas en el sentido de la corriente. Evita el error de mezclar signos al plantear KVL en una malla.
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > KVL: $+V_s - V_{R1} - V_{R2} - V_{R3} = 0$
 > > 
 > > $V_s = V_{R1} + V_{R2} + V_{R3}$
 > 
 > ### 🧮 Ejemplo resuelto — una malla
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Dado: $V_s = 18\text{ V}$, $R_1 = 2\ \Omega$, $R_2 = 4\ \Omega$, $R_3 = 3\ \Omega$ en serie. Encontrar $I$ y los voltajes.
 > > 
 > > Aplicando KVL (recorrido horario): $$+18 - 2I - 4I - 3I = 0$$ $$18 = 9I$$ $$I = 2\text{ A}$$
@@ -239,6 +261,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > **Ejemplo resuelto — dos mallas:**
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Dado: $V_{s1} = 12\text{ V}$, $V_{s2} = 6\text{ V}$, $R_1 = 2\ \Omega$, $R_2 = 4\ \Omega$ (compartida), $R_3 = 3\ \Omega$.
 > > 
 > > KVL Malla 1 (corriente $I_1$): $$+12 - 2I_1 - 4(I_1 - I_2) = 0 \implies 12 = 6I_1 - 4I_2 \quad (1)$$
@@ -272,7 +296,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **Reglas de llenado de $[R]$ — inspección directa:**
 > 
 > |Entrada|Regla|Signo|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Término propio** $R_{kk}$|Suma de **todas** las resistencias en la malla $k$|**Positivo**|
 > |**Término mutuo** $R_{kj}$|Resistencia(s) **compartida(s)** entre la malla $k$ y la malla $j$|**Negativo** (corrientes opuestas)|
 > 
@@ -283,6 +307,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > **Ejemplo — dos mallas:**
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Dado: $V_{s1} = 12\text{ V}$, $V_{s2} = 6\text{ V}$, $R_1 = 2\ \Omega$, $R_2 = 4\ \Omega$ (compartida), $R_3 = 3\ \Omega$.
 > > 
 > > Por inspección directa:
@@ -310,7 +336,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **Reglas de llenado de $[G]$ — inspección directa:**
 > 
 > |Entrada|Regla|Signo|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Término propio** $G_{kk}$|Suma de **todas** las conductancias conectadas al nodo $k$|**Positivo**|
 > |**Término mutuo** $G_{kj}$|Conductancia(s) **compartida(s)** entre el nodo $k$ y el nodo $j$|**Negativo**|
 > 
@@ -321,6 +347,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > **Ejemplo — dos nodos:**
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Dado: $I_{s1} = 3\text{ A}$ (entra al nodo 1), $I_{s2} = 1\text{ A}$ (entra al nodo 2), $R_1 = 2\ \Omega$, $R_2 = 4\ \Omega$, $R_3 = 8\ \Omega$ (entre nodo 1 y nodo 2).
 > > 
 > > Conductancias: $G_1 = 0.5\text{ S}$, $G_2 = 0.25\text{ S}$, $G_3 = 0.125\text{ S}$
@@ -335,6 +363,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > ### ⚡ Ventaja en exámenes
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Una vez memorizado el patrón, construir la matriz toma **menos de un minuto** por circuito. No se necesita recorrer mallas ni escribir KVL/KCL paso a paso — el sistema completo surge directamente de la topología del circuito.
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/05_-_Leyes_de_Ohm_y_Kirchhoff_06.svg]]
@@ -366,6 +396,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > **Ejemplo resuelto:**
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Dado: $I_s = 4\text{ A}$ (fuente de corriente), $R_1 = 6\ \Omega$, $R_2 = 3\ \Omega$. Nodo de referencia: tierra. Encontrar $V_1$.
 > > 
 > > KCL en el nodo $V_1$: $$I_s = \frac{V_1}{R_1} + \frac{V_1}{R_2}$$ $$4 = \frac{V_1}{6} + \frac{V_1}{3} = \frac{V_1}{6} + \frac{2V_1}{6} = \frac{3V_1}{6} = \frac{V_1}{2}$$ $$V_1 = 8\text{ V}$$
@@ -389,12 +421,14 @@ tags: [EYAG1037, unidad1, electricidad]
 > El signo de cada término depende de la **orientación** de la fuente respecto al sentido de recorrido:
 > 
 > |Orientación|Contribución|
-> |---|---|
+> |:---|:---|
 > |Polo $+$ apunta hacia adelante en el recorrido|$+V_k$|
 > |Polo $+$ apunta en contra del recorrido|$-V_k$|
 > 
 > **Criterio de evaluación analítica:**
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Dadas fuentes $V_1$, $V_2$, $V_3$ en serie, se evalúa la suma algebraica $V_3 + V_1 - V_2$:
 > > 
 > > - Si el resultado es **positivo** → la fuente equivalente tiene ese voltaje en el sentido asumido.
@@ -403,8 +437,12 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > **Ejemplo:**
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > $V_1 = 10\text{ V}$, $V_2 = 4\text{ V}$ (opuesta), $V_3 = 6\text{ V}$. $$V_{eq} = V_3 + V_1 - V_2 = 6 + 10 - 4 = +12\text{ V}$$ El circuito se reduce a una sola fuente de $12\text{ V}$.
 > 
+> > [!warning] ⚠️ Precaución
+> >
 > > ⚠️ Dos fuentes de voltaje **no pueden conectarse en paralelo** a menos que tengan exactamente el mismo voltaje; de lo contrario, violan KVL (se produciría corriente infinita).
 > 
 > ---
@@ -418,14 +456,18 @@ tags: [EYAG1037, unidad1, electricidad]
 > El signo de cada término depende de la **dirección** de la flecha de la fuente respecto a un nodo de referencia:
 > 
 > |Dirección|Contribución|
-> |---|---|
+> |:---|:---|
 > |Corriente que **entra** al nodo de referencia|$+I_k$|
 > |Corriente que **sale** del nodo de referencia|$-I_k$|
 > 
 > **Ejemplo:**
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > $I_1 = 6\text{ A}$ (entra), $I_2 = 2\text{ A}$ (sale), $I_3 = 4\text{ A}$ (entra). $$I_{eq} = I_1 - I_2 + I_3 = 6 - 2 + 4 = +8\text{ A}$$ El circuito se reduce a una sola fuente de $8\text{ A}$ entrando al nodo.
 > 
+> > [!warning] ⚠️ Precaución
+> >
 > > ⚠️ Dos fuentes de corriente **no pueden conectarse en serie** a menos que entreguen exactamente la misma corriente; de lo contrario, violan KCL.
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/05_-_Leyes_de_Ohm_y_Kirchhoff_07.svg]]
@@ -441,13 +483,15 @@ tags: [EYAG1037, unidad1, electricidad]
 > [!success]- 📊 ¿Cuándo usar cada método?
 > 
 > |Método|Base|Incógnitas|Ideal cuando…|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**Ley de Ohm directa**|$V = IR$|$V$, $I$ o $R$|Circuito con un solo elemento o rama|
 > |**Mallas (KVL)**|$\sum V = 0$|Corrientes de malla|Hay pocas mallas y muchos nodos|
 > |**Nodos (KCL)**|$\sum I = 0$|Tensiones de nodo|Hay pocos nodos y muchas mallas|
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/05_-_Leyes_de_Ohm_y_Kirchhoff_08.svg]]
 > 
+> > [!tip] 💡 Clave
+> >
 > > 💡 Ambos métodos producen el mismo resultado. La elección depende de la estructura del circuito y la cantidad de incógnitas que genera cada enfoque.
 
 ---
@@ -463,7 +507,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **Resumen de fórmulas esenciales:**
 > 
 > |Cantidad|Fórmula|Unidad|
-> |---|---|---|
+> |:---|:---|:---|
 > |Voltaje|$V = I \cdot R$|Voltio (V)|
 > |Corriente|$I = V / R$|Amperio (A)|
 > |Resistencia|$R = V / I$|Ohmio (Ω)|
@@ -500,6 +544,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > [5] A. Hermosa Donante, _Electrónica Aplicada_, 1.ª ed. Mexico: Alfaomega Grupo Editor, 2013, pp. 30–75. ISBN-13: 9786077074045.
 
+---
+
 ## ✅ Metas de Aprendizaje
 > [!note] Nivel Basico
 >
@@ -528,9 +574,9 @@ tags: [EYAG1037, unidad1, electricidad]
 
 > [!quote] 🔗 Conexiones
 >
-> - Previo: [[04 - Circuitos en Serie Paralelo y Mixtos]] — donde aplicas KVL/KCL
-> - Siguiente: [[06 - Teoremas de Analisis de Circuitos]] — atajos que derivan de estas leyes
-> - Adelante: [[03 - Transistor BJT]] — donde estas leyes se usan en polarizacion
+> - Previo: [[04 - Circuitos en Serie Paralelo y Mixtos|tipo:prerequisito|04 - Circuitos en Serie Paralelo y Mixtos]] — donde aplicas KVL/KCL
+> - Siguiente: [[06 - Teoremas de Analisis de Circuitos|tipo:ver_también|06 - Teoremas de Analisis de Circuitos]] — atajos que derivan de estas leyes
+> - Adelante: [[03 - Transistor BJT|tipo:ver_también|03 - Transistor BJT]] — donde estas leyes se usan en polarizacion
 
 ---
 
@@ -538,9 +584,9 @@ tags: [EYAG1037, unidad1, electricidad]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[06 - Teoremas de Analisis de Circuitos]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[06 - Teoremas de Analisis de Circuitos|tipo:ver_también|06 - Teoremas de Analisis de Circuitos]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #ohm #kirchhoff #KCL #KVL #nodos #mallas #análisis #corriente #voltaje #resistencia #matrices #conductancia #fuentes #EYAG1037 #FESD #ESPOL #unidad1

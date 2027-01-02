@@ -36,7 +36,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📦 ¿Qué necesitamos?
 > 
 > |Material|Especificación|
-> |---|---|
+> |:---|:---|
 > |Fuente DC|GW INSTEK GPS-4303|
 > |Multímetro|FLUKE 179|
 > |Generador de Funciones|Meterman / GW INSTEK|
@@ -87,7 +87,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > - Completar la Tabla 1:
 > 
 > |Punta Roja|Punta Negra|Lectura multímetro|
-> |---|---|---|
+> |:---|:---|:---|
 > |A|B||
 > |B|A||
 > |A|C||
@@ -147,7 +147,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > Para cada configuración ajustar en el generador y anotar lo observado en el osciloscopio:
 > 
 > |Tipo de onda|Frecuencia|Vpp (V)|Observaciones|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |Sinusoidal|100 Hz|10||
 > |Triangular|1 kHz|5||
 > |Cuadrada|10 kHz|12||

@@ -23,7 +23,7 @@ dg-publish: true
 > Son circuitos integrados de 3 terminales (entrada, tierra, salida) que entregan un voltaje de salida **fijo** predefinido por el número de parte.
 > 
 > |Familia|Función|Rango típico|
-> |---|---|---|
+> |:---|:---|:---|
 > |**78AXX**|Tensiones positivas|3.3 V a 24 V / 0.1 A a 10 A|
 > |**79XXX**|Tensiones negativas|Equivalente en negativo|
 > 
@@ -34,6 +34,8 @@ dg-publish: true
 > - Capacitor de salida ($C_O$, típico 0.1 µF): mejora la respuesta transitoria.
 >     
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Los dos últimos dígitos del número de parte indican el voltaje de salida (p. ej. 7805 → 5 V, 7812 → 12 V).
 
 ---
@@ -58,7 +60,7 @@ dg-publish: true
 > [!success] 📊 Fijos vs. ajustables
 > 
 > |Característica|78xx/79xx (fijos)|LM317/LM337/LM137 (ajustables)|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Voltaje de salida**|Predefinido por el número de parte|Configurable con R1 y R2|
 > |**Componentes externos**|Mínimos (capacitores de desacople)|Divisor resistivo (R1, R2) + capacitores|
 > |**Flexibilidad**|Baja (un valor por IC)|Alta (un solo IC sirve para varios voltajes)|
@@ -81,7 +83,7 @@ dg-publish: true
 > **Dato:** Se requiere un voltaje de salida $V_O = 9\text{ V}$ usando un LM317 con $R_1 = 240\ \Omega$. Calcular $R_2$.
 > 
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|Partir de $V_O = 1.25\cdot(1 + R_2/R_1)$|
 > |**2**|Despejar: $R_2 = R_1\left(\dfrac{V_O}{1.25} - 1\right)$|
 > |**3**|$R_2 = 240\cdot\left(\dfrac{9}{1.25} - 1\right) = 240\times(7.2-1) = 240\times6.2 \approx 1488\ \Omega$|
@@ -141,11 +143,11 @@ dg-publish: true
 
 > [!quote] 🔗 Conexiones
 >
-> - [[04 - Circuitos de Filtrado y Fuentes Lineales]] — etapas previas de la fuente lineal (transformador, rectificador, filtro capacitivo) que entregan el voltaje que este regulador estabiliza.
-> - [[02 - El Diodo - Unión P-N]] — el diodo Zener, mencionado como alternativa sencilla de regulación, es una aplicación de la unión PN en polarización inversa.
-> - Previo: [[04 - Circuitos de Filtrado y Fuentes Lineales]] — rizado que regula
-> - Siguiente: [[06 - Ruido Electrónico e Interferencia]] — lo que filtra
-> - Adelante: [[01 - CI no programables]] — el 7805 como CI
+> - [[04 - Circuitos de Filtrado y Fuentes Lineales|tipo:prerequisito|04 - Circuitos de Filtrado y Fuentes Lineales]] — etapas previas de la fuente lineal (transformador, rectificador, filtro capacitivo) que entregan el voltaje que este regulador estabiliza.
+> - [[02 - El Diodo - Unión P-N|tipo:ver_también|02 - El Diodo - Unión P-N]] — el diodo Zener, mencionado como alternativa sencilla de regulación, es una aplicación de la unión PN en polarización inversa.
+> - Previo: [[04 - Circuitos de Filtrado y Fuentes Lineales|tipo:prerequisito|04 - Circuitos de Filtrado y Fuentes Lineales]] — rizado que regula
+> - Siguiente: [[06 - Ruido Electrónico e Interferencia|tipo:ver_también|06 - Ruido Electrónico e Interferencia]] — lo que filtra
+> - Adelante: [[01 - CI no programables|tipo:ver_también|01 - CI no programables]] — el 7805 como CI
 
 ---
 
@@ -153,9 +155,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[06 - Ruido Electrónico e Interferencia]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[06 - Ruido Electrónico e Interferencia|tipo:ver_también|06 - Ruido Electrónico e Interferencia]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #reguladores #fuentesLineales #EYAG1037 #FESD #ESPOL #unidad2

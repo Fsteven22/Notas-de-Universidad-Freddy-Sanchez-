@@ -14,7 +14,7 @@ dg-publish: true
 > - Solución paso a paso con verificación
 > 
 > |S|Tema|Concepto clave|
-> |---|---|---|
+> |:---|:---|:---|
 > |S1|Coulomb + Campo|Superposición de fuerzas vectoriales|
 > |S2|Fuentes dependientes|VCCS en red con KVL|
 > |S3|Ohm + Potencia|Validar diseño por disipación|
@@ -53,7 +53,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | $F = K_e\dfrac{\lvert q_a\rvert\lvert q_b\rvert}{r^2}$ | Calcular la magnitud de la fuerza entre cada par de cargas (Pasos 1-2) |
 > | $\vec{F}_{neta} = \sum \vec{F}_i$ | Sumar vectorialmente las fuerzas individuales sobre $q_2$ (Paso 3) |
 > | $E = K_e\dfrac{Q}{r^2}$ | Obtener el campo eléctrico que crea cada carga en el punto P, sin colocar ahí la carga de prueba (Paso 4) |
@@ -115,7 +115,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | KVL: $\sum V = 0$ | Plantear la malla izquierda para hallar $I_x$, la variable controladora (Paso 1) |
 > | $I_{dep} = 3I_x$ | Relación de la fuente dependiente; se evalúa **después** de conocer $I_x$, nunca antes (Paso 2) |
 > | $V = I \times R$ (Ohm) | Obtener $V_{R3}$ una vez que toda la corriente de la fuente dependiente se conoce (Paso 3) |
@@ -170,7 +170,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | $I_{max} = \sqrt{P_{max}/R}$ | Despejada de $P=I^2R$, da la corriente máxima que tolera cada resistencia (Paso 1) |
 > | $I_{max,circuito} = \min(I_{1,max}, I_{2,max}, I_{3,max})$ | En serie la corriente es única, así que manda la resistencia más restrictiva (Paso 2) |
 > | $R_{eq} = R_1+R_2+R_3$ (serie) | Reducir el circuito a una sola resistencia equivalente (Paso 3) |
@@ -232,7 +232,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | $R_{paralelo} = \dfrac{R_a R_b}{R_a+R_b}$ | Simplificar $R_3 \| R_4$ antes de plantear KCL (Paso 1) |
 > | KCL: $\sum I_{entran} = \sum I_{salen}$ | Plantear una ecuación por cada nodo desconocido (Pasos 2-3) |
 > | $I = \dfrac{\Delta V}{R}$ | Expresar cada corriente de rama en función de las tensiones de nodo $V_A$, $V_B$ (Pasos 2-3) |
@@ -304,7 +304,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | KVL: $\sum V = 0$ alrededor de la malla | Encontrar $I$, asignando signo según si el recorrido entra por − o + de cada fuente (Paso 1) |
 > | $P = V \times I$ | Calcular la potencia de cada fuente; el signo indica si entrega o absorbe (Paso 2) |
 > | $P = I^2 R$ | Calcular la potencia disipada en cada resistencia (Paso 2) |
@@ -326,7 +326,7 @@ dg-publish: true
 > **Paso 2 — Potencia de cada elemento:**
 > 
 > |Elemento|Rol|Cálculo|Resultado|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |$V_{s1} = 24\,\text{V}$|Corriente entra por − → **entrega**|$P = 24 \times 2$|$+48\,\text{W}$|
 > |$V_{s2} = 8\,\text{V}$|Corriente entra por + → **absorbe**|$P = 8 \times 2$|$-16\,\text{W}$|
 > |$V_{s3} = 4\,\text{V}$|Corriente entra por − → **entrega**|$P = 4 \times 2$|$+8\,\text{W}$|
@@ -355,7 +355,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | KVL: $\sum V = 0$ por cada malla | Generar las tres ecuaciones del sistema (Paso 1) |
 > | $I_{rama compartida} = I_k - I_j$ | Calcular la corriente real cuando dos mallas comparten un elemento (Paso 1 y Paso 4) |
 > | Sistema matricial $[R][I]=[V]$ | Organizar las tres ecuaciones para resolver por Cramer (Paso 2) |
@@ -410,7 +410,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | $R_{kk} = \sum R_{\text{propias de la malla }k}$ | Llenar la diagonal de la matriz sin escribir KVL explícitamente |
 > | $R_{kj} = -R_{\text{compartida entre }k\text{ y }j}$ | Llenar las posiciones fuera de la diagonal |
 > | $V_k = \sum$ fuentes de la malla $k$ (signo según orientación) | Llenar el vector del lado derecho del sistema |
@@ -420,7 +420,7 @@ dg-publish: true
 > **Reglas de construcción:**
 > 
 > |Posición|Regla|Signo|
-> |---|---|---|
+> |:---|:---|:---|
 > |$R_{kk}$ (diagonal)|Suma de **todas** las R en la malla $k$|+|
 > |$R_{kj}$ (fuera diagonal)|R **compartida** entre malla $k$ y malla $j$|−|
 > |$V_k$ (vector derecho)|Fuentes en malla $k$: $-\to+$ es $+$, $+\to-$ es $-$|según orientación|
@@ -453,7 +453,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | $G = 1/R$ | Convertir cada resistencia a conductancia antes de construir la matriz |
 > | $G_{kk} = \sum G_{\text{propias del nodo }k}$ | Llenar la diagonal de la matriz de conductancias |
 > | $G_{kj} = -G_{\text{compartida entre nodo }k\text{ y }j}$ | Llenar las posiciones fuera de la diagonal |
@@ -509,7 +509,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | $V_{eq} = V_1 \pm V_2$ (fuentes de voltaje en serie) | Combinar $V_{s1}$ y $V_{s2}$ del ramal izquierdo en una sola fuente (Paso 1) |
 > | $I_{eq} = I_1 \pm I_2$ (fuentes de corriente en paralelo) | Combinar $I_{s1}$ e $I_{s2}$ en una sola fuente (Paso 2) |
 > | Transformación de fuente: $V = I \times R$ | Convertir la fuente de corriente equivalente en una fuente de voltaje en serie con $R_2$ (Paso 4) |
@@ -556,7 +556,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | $R_{serie} = R_a + R_b$ | Reducir $R_3$ y $R_4$, que están en serie dentro de la rama B (Paso 1) |
 > | $R_{paralelo} = \dfrac{R_a R_b}{R_a+R_b}$ | Reducir el grupo paralelo $R_2 \| R_{34}$ (Paso 2) |
 > | $R_{eq} = R_1 + R_{paralelo} + R_5$ | Obtener la resistencia equivalente total del circuito mixto (Paso 3) |
@@ -622,7 +622,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | $C_{paralelo} = C_a + C_b$ | Combinar $C_2$ y $C_3$, que están en paralelo |
 > | $\dfrac{1}{C_{serie}} = \dfrac{1}{C_a}+\dfrac{1}{C_b}$ | Combinar $C_1$ en serie con el grupo $C_{23}$ |
 > | $L_{serie} = L_a + L_b$ | Combinar $L_2$ y $L_3$, que están en serie |
@@ -661,7 +661,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | $R_{paralelo} = \dfrac{R_a R_b}{R_a+R_b}$ | Reducir cada grupo paralelo (A y B) a una sola resistencia (Paso 1) |
 > | $R_{eq} = \sum R_i$ (serie) | Sumar todo el circuito ya reducido a una sola malla serie (Paso 2) |
 > | Divisor de voltaje: $V_k = V_s \cdot \dfrac{R_k}{R_{eq}}$ | Repartir el voltaje de la fuente entre cada elemento serie, incluidos los grupos reducidos (Paso 3) |
@@ -697,7 +697,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | $\dfrac{1}{R_{eq}} = \sum \dfrac{1}{R_i}$ | Reducir las tres resistencias en paralelo a una sola (Paso 1) |
 > | $V = I \times R$ (Ohm) | Obtener el voltaje común a las tres ramas, usando $I_f$ y $R_{eq}$ (Paso 2) |
 > | Divisor de corriente: $I_{Ri} = I_f \cdot \dfrac{R_{eq}}{R_i}$ | Repartir la corriente de la fuente entre las tres ramas (Paso 3) |
@@ -732,7 +732,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | Apagar fuentes: $V_s \to$ cortocircuito, $I_s \to$ circuito abierto | Crear cada sub-circuito dejando activa solo una fuente a la vez |
 > | $R_{paralelo} = \dfrac{R_a R_b}{R_a+R_b}$ | Reducir la red resistiva en cada sub-circuito |
 > | Divisor de voltaje: $V_k = V_s \cdot \dfrac{R_k}{R_{eq}}$ o $V = I\times R$ | Calcular la contribución de cada fuente sobre $V_A$ |
@@ -757,7 +757,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | $V_{Th} = V_{ca}$ (voltaje a circuito abierto en las terminales de interés) | Calcular $V_{Th}$ a partir de $I_x$ y la caída en $R_2$ |
 > | Fuente de prueba $V_x$, $I_x$ (con la fuente independiente apagada) | Calcular $R_{Th} = V_x/I_T$ cuando hay fuentes dependientes — apagar solo las independientes |
 > | Divisor de corriente o KVL | Hallar la corriente en $R_L$ una vez que se tiene el equivalente Thévenin |
@@ -781,7 +781,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | $V_{Th} = V_{ca}$ | Calcular el voltaje Thévenin en las terminales de carga |
 > | $R_{Th}$ = resistencia vista desde las terminales (fuentes independientes apagadas) | Obtener la resistencia equivalente del circuito |
 > | $I_N = V_{Th}/R_{Th}$ | Convertir el equivalente Thévenin a su equivalente Norton ($R_N = R_{Th}$) |
@@ -795,6 +795,8 @@ dg-publish: true
 > 
 > **MTP:** $R_L = R_{Th} = 4.5\,\Omega$ → $P_{max} = \dfrac{18^2}{4 \times 4.5} = \boxed{18\,\text{W}}$
 > 
+> > [!tip] 💡 Clave
+> >
 > > 💡 En este punto la eficiencia es 50%: la fuente disipa $18\,\text{W}$ en $R_{Th}$ y entrega $18\,\text{W}$ a la carga. Aceptable en telecomunicaciones; inaceptable en sistemas de potencia.
 
 ---
@@ -808,7 +810,7 @@ dg-publish: true
 > **🔑 Fórmulas que vamos a usar:**
 > 
 > | Fórmula | Para qué / cuándo |
-> |---|---|
+> |:---|:---|
 > | Voltaje → Corriente: $I_N = V_s/R_s$ (misma $R$) | Convertir $V_{s1}$ en una fuente de corriente equivalente para poder combinarla con $I_{s1}$ (T1) |
 > | Fuentes de corriente en paralelo se suman; sus resistencias se combinan en paralelo | Combinar las dos fuentes de corriente en una sola |
 > | Corriente → Voltaje: $V_{Th} = I_N \cdot R_N$ (misma $R$) | Convertir el resultado de vuelta a fuente de voltaje para combinarlo en serie con $V_{s2}$ (T2) |
@@ -832,7 +834,7 @@ dg-publish: true
 > [!success] Formulas que necesitas para resolver los ejercicios
 > 
 > |Concepto|Fórmula|Ejercicio|
-> |---|---|---|
+> |:---|:---|:---|
 > |Coulomb vectorial|$\vec{F}_{neta} = \sum K_e\dfrac{q_a q_b}{r^2}\hat{r}$|S1|
 > |Potencia máxima tolerable|$I_{max} = \sqrt{P_{max}/R}$|S3|
 > |Tensiones de nodo|$I_{saliente} = \dfrac{V_A - V_B}{R}$|S4, S8|
@@ -863,8 +865,8 @@ dg-publish: true
 
 > [!quote] 🔗 Conexiones
 >
-> - Teoría: [[01 - Conceptos Fundamentales de la Electricidad]], [[03 - Elementos Basicos de un Circuito Electrico]], [[04 - Circuitos en Serie Paralelo y Mixtos]], [[05 - Leyes de Ohm y Kirchhoff]] y [[06 - Teoremas de Analisis de Circuitos]]
-> - Práctica: [[Práctica 2 — Ley de Ohm y Kirchhoff|🧪 Práctica 2 — Ley de Ohm y Kirchhoff]]
+> - Teoría: [[01 - Conceptos Fundamentales de la Electricidad|tipo:ver_también|01 - Conceptos Fundamentales de la Electricidad]], [[03 - Elementos Basicos de un Circuito Electrico|tipo:ver_también|03 - Elementos Basicos de un Circuito Electrico]], [[04 - Circuitos en Serie Paralelo y Mixtos|tipo:ver_también|04 - Circuitos en Serie Paralelo y Mixtos]], [[05 - Leyes de Ohm y Kirchhoff|tipo:ver_también|05 - Leyes de Ohm y Kirchhoff]] y [[06 - Teoremas de Analisis de Circuitos|tipo:ver_también|06 - Teoremas de Analisis de Circuitos]]
+> - Práctica: [[Práctica 2 — Ley de Ohm y Kirchhoff|tipo:ejercicio|🧪 Práctica 2 — Ley de Ohm y Kirchhoff]]
 
 ---
 
@@ -872,9 +874,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[02 - Principios de Generacion de Energia Electrica]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[02 - Principios de Generacion de Energia Electrica|tipo:ver_también|02 - Principios de Generacion de Energia Electrica]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #ejercicios #práctica #repaso #ohm #kirchhoff #KCL #KVL #thévenin #norton #superposición #serie #paralelo #mixto #divisor #fuentes #dependientes #matricial #EYAG1037 #FESD #ESPOL #unidad1

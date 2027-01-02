@@ -14,6 +14,8 @@ tags: [unidad0, indice, recursos]
 >
 > Ver [[Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|Bienvenida y Syllabus]] — objetivos, evaluación y contenido.
 
+---
+
 ## 📚 Guías y material de clase
 
 > [!tip] 🚪 Entradas por unidad/módulo
@@ -34,6 +36,8 @@ tags: [unidad0, indice, recursos]
 > - `Teórico/Unidad 0 - Guías y Ejercicios/Figuras/` — 81 imágenes de clase y capturas de trabajo.
 > - `Teórico/Unidad 0 - Guías y Ejercicios/Diapositivas/` — PDF de las sesiones del curso.
 > - `Teórico/Unidad 0 - Guías y Ejercicios/Guías/` — PDF de guías y ejercicios resueltos.
+
+---
 
 ## 📥 Pendiente de cargar
 
@@ -78,18 +82,18 @@ tags: [unidad0, indice, recursos]
 > [!info] 🎬 Videos recomendados de la Unidad 0
 >
 > | Video | Enlace | Autor y duración | Para qué sirve |
-> | --- | --- | --- | --- |
-> |  | [Link](ANÁLISIS DE NODOS: pasos para calcular voltaje con leyes de Kirchhoff) | [Link](https://www.youtube.com/watch?v=rshQaTLyiQE) | El_estudiante, 6:48 |
-> |  | [Link](Método de los nodos, parte 1: explicación) | [Link](https://www.youtube.com/watch?v=zYW3DEgVUsg) | Electrónica FP, 12:18 |
-> |  | [Link](Teorema de Thévenin) | [Link](https://www.youtube.com/watch?v=VF_qr9VUwvw) | Electrónica FP, 8:52 |
-> |  | [Link](Equivalentes de Thévenin y Norton) | [Link](https://www.youtube.com/watch?v=BlkME9ypmuc) | El Traductor de Ingeniería, 28:00 |
-> |  | [Link](CI 555: aplicación biestable) | [Link](https://www.youtube.com/watch?v=4EfFQS2afb0) | ACADENAS, 16:32 |
-> |  | [Link](Teoría y análisis del circuito integrado 555, modo biestable) | [Link](https://www.youtube.com/watch?v=egk8ahqDMAc) | Dix al Cubo, 21:05 |
-> |  | [Link](Diodos explicados) | [Link](https://www.youtube.com/watch?v=aPY3I8pG478) | Mentalidad de Ingeniería, 11:33 |
-> |  | [Link](Amplificadores operacionales desde cero) | [Link](https://www.youtube.com/watch?v=YNKE5-vuziU) | AulaVirtual, 32:35 |
-> |  | [Link](Amplificador operacional: lo que debes saber para empezar) | [Link](https://www.youtube.com/watch?v=-jNR4824ifo) | ACADENAS, 20:25 |
-> |  | [Link](Amplificador integrador en 6 minutos) | [Link](https://www.youtube.com/watch?v=qMHSr4FAPAM) | Les Ingenieurs, 7:57 |
-> |  | [Link](Amplificador operacional: comparador) | [Link](https://www.youtube.com/watch?v=EbobLluwmP4) | Electrónica FP, 6:38 |
+> |:---|:---|:---|:---|
+> | ANÁLISIS DE NODOS: pasos para calcular voltaje con leyes de Kirchhoff | [Ver video](https://www.youtube.com/watch?v=rshQaTLyiQE) | El_estudiante, 6:48 | Aplicar KCL en nodos para hallar voltajes. |
+> | Método de los nodos, parte 1: explicación | [Ver video](https://www.youtube.com/watch?v=zYW3DEgVUsg) | Electrónica FP, 12:18 | Introducción paso a paso al análisis nodal. |
+> | Teorema de Thévenin | [Ver video](https://www.youtube.com/watch?v=VF_qr9VUwvw) | Electrónica FP, 8:52 | Reducir un circuito a fuente y resistencia equivalentes. |
+> | Equivalentes de Thévenin y Norton | [Ver video](https://www.youtube.com/watch?v=BlkME9ypmuc) | El Traductor de Ingeniería, 28:00 | Relacionar ambos equivalentes y sus usos. |
+> | CI 555: aplicación biestable | [Ver video](https://www.youtube.com/watch?v=4EfFQS2afb0) | ACADENAS, 16:32 | Configurar el 555 en modo biestable. |
+> | Teoría y análisis del circuito integrado 555, modo biestable | [Ver video](https://www.youtube.com/watch?v=egk8ahqDMAc) | Dix al Cubo, 21:05 | Análisis detallado del 555 biestable. |
+> | Diodos explicados | [Ver video](https://www.youtube.com/watch?v=aPY3I8pG478) | Mentalidad de Ingeniería, 11:33 | Fundamentos del diodo y su polarización. |
+> | Amplificadores operacionales desde cero | [Ver video](https://www.youtube.com/watch?v=YNKE5-vuziU) | AulaVirtual, 32:35 | Bases del OPAM y sus configuraciones. |
+> | Amplificador operacional: lo que debes saber para empezar | [Ver video](https://www.youtube.com/watch?v=-jNR4824ifo) | ACADENAS, 20:25 | Repaso práctico de conceptos clave del OPAM. |
+> | Amplificador integrador en 6 minutos | [Ver video](https://www.youtube.com/watch?v=qMHSr4FAPAM) | Les Ingenieurs, 7:57 | Montaje y funcionamiento del integrador. |
+> | Amplificador operacional: comparador | [Ver video](https://www.youtube.com/watch?v=EbobLluwmP4) | Electrónica FP, 6:38 | Uso del OPAM como comparador de voltaje. |
 ### 📎 Guías y formatos oficiales del laboratorio
 
 > [!info] 📎 Guías y formatos oficiales (PDF del aula virtual)
@@ -109,6 +113,8 @@ tags: [unidad0, indice, recursos]
 > - [[Practico/Fundamentos del Laboratorio/FESD_Practico_2026_PAO1_Politicas.pdf|FESD — Políticas del práctico 2026.pdf]]
 > - [[Practico/Fundamentos del Laboratorio/FORMATO INFORME DE PRÁCTICA.pdf|FORMATO INFORME DE PRÁCTICA.pdf]]
 > - [[Practico/Fundamentos del Laboratorio/Formato Pre-prácticas.pdf|Formato Pre-prácticas.pdf]]
+
+---
 
 ## 🔗 Navegación
 

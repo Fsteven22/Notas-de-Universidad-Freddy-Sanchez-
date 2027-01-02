@@ -68,6 +68,8 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > **Enunciado simple:**
 >
+> > [!quote] 💬 Cita
+> >
 > > "La naturaleza se resiste a los cambios en el flujo magnético."
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_03.svg]]
@@ -79,7 +81,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **Procedimiento para determinar la dirección de la corriente inducida:**
 >
 > | Paso | Acción |
-> |---|---|
+> |:---|:---|
 > | **1** | Identificar la dirección del campo magnético externo $\vec{B}$ |
 > | **2** | Determinar si el flujo $\Phi = \vec{B} \cdot \vec{A}$ aumenta o disminuye |
 > | **3** | El campo inducido debe **oponerse** al cambio: si $\Phi$ sube → $\vec{B}_{ind}$ apunta en contra; si baja → $\vec{B}_{ind}$ apunta igual |
@@ -88,7 +90,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **Consecuencias prácticas:**
 >
 > | Aplicación | Efecto de Lenz |
-> |---|---|
+> |:---|:---|
 > | **Freno magnético** | Imán cayendo por tubo de cobre se frena (corrientes de Foucault opuestas al movimiento) |
 > | **Transformador** | La corriente secundaria genera flujo opuesto al primario (regulación natural) |
 > | **Motor** | La FEM de retroceso (back-EMF) limita la corriente cuando el motor acelera |
@@ -96,6 +98,8 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > **Ejemplo:**
 >
+> > [!example] ✏️ Desarrollo
+> >
 > > Un imán de barra se acerca a una bobina con su polo Norte apuntando hacia ella.
 > > El flujo $\Phi$ **aumenta**. Por Lenz, la bobina genera un campo que **se opone** al imán → la cara de la bobina más cercana se comporta como polo **Norte** (repele al imán). La corriente inducida circula en sentido antihorario vista desde el imán.
 > > 
@@ -116,7 +120,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > A finales del siglo XIX, dos sistemas compitieron por convertirse en el estándar mundial:
 >
 > | Característica | Corriente Continua (DC) | Corriente Alterna (AC) |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Defensor** | Thomas Edison | Nikola Tesla / Westinghouse |
 > | **Forma de onda** | Constante (plana) | Senoidal |
 > | **Transmisión** | Difícil a larga distancia | ✅ Eficiente con transformadores |
@@ -143,7 +147,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_05.svg]]
 >
 > | Característica | Alternador (AC) | Dínamo (DC) |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Salida** | Corriente alterna senoidal | Corriente continua |
 > | **Mantenimiento** | Bajo | Alto (escobillas) |
 > | **Eficiencia** | ✅ Alta | Media |
@@ -180,7 +184,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_07.svg]]
 >
 > | Aspecto | Detalle |
-> |---|---|
+> |:---|:---|
 > | **Principio** | Energía potencial → cinética → eléctrica |
 > | **Ventaja** | Renovable, sin emisiones, regulable |
 > | **Desventaja** | Impacto ambiental, dependiente de lluvia |
@@ -201,7 +205,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_08.svg]]
 >
 > | Aspecto | Detalle |
-> |---|---|
+> |:---|:---|
 > | **Principio** | Energía química → térmica → mecánica → eléctrica |
 > | **Ventaja** | Alta disponibilidad, regulable a demanda |
 > | **Desventaja** | Emisiones CO₂, uso de recursos no renovables |
@@ -222,7 +226,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_09.svg]]
 >
 > | Aspecto | Detalle |
-> |---|---|
+> |:---|:---|
 > | **Principio** | Efecto fotovoltaico (fotón → par electrón-hueco) |
 > | **Ventaja** | Renovable, sin emisiones, modular, bajo mantenimiento |
 > | **Desventaja** | Intermitente (depende del sol), costo inicial alto |
@@ -241,7 +245,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > Convierte la energía **cinética del viento** en electricidad mediante aerogeneradores.
 >
 > | Aspecto | Detalle |
-> |---|---|
+> |:---|:---|
 > | **Principio** | Energía cinética del viento → mecánica → eléctrica |
 > | **Ventaja** | Renovable, sin emisiones, bajo costo operativo |
 > | **Desventaja** | Intermitente, impacto visual y acústico |
@@ -260,7 +264,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > Utiliza el calor generado por la **fisión de átomos de uranio** para producir vapor y mover turbinas.
 >
 > | Aspecto | Detalle |
-> |---|---|
+> |:---|:---|
 > | **Principio** | Fisión nuclear → calor → vapor → turbina → generador |
 > | **Ventaja** | Alta densidad energética, sin emisiones de CO₂ |
 > | **Desventaja** | Residuos radiactivos, alto costo, riesgos de seguridad |
@@ -279,7 +283,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > [!warning]- 📊 Cuadro Comparativo
 >
 > | Fuente | Renovable | Emisiones CO₂ | Costo operativo | Disponibilidad | Uso en Ecuador |
-> |---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|
 > | **Hidroeléctrica** | ✅ | Muy bajas | Bajo | Alta (depende de lluvia) | ✅ Predominante |
 > | **Termoeléctrica** | ❌ | Altas | Alto | ✅ Constante | Complementaria |
 > | **Solar** | ✅ | Nulas | Muy bajo | Media (sol) | Creciente |
@@ -294,7 +298,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_10.svg]]
 >
 > | Etapa | Voltaje típico | Función |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Generación** | 13.8 kV | Alternador en la planta |
 > | **Transmisión** | 230 – 500 kV | Transporte de energía a larga distancia |
 > | **Subtransmisión** | 69 kV | Conexión a ciudades/industrias |
@@ -312,6 +316,8 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > **Por qué importa:** es el índice de la unidad de generación: cubre principio, máquinas, fuentes y el camino hasta el enchufe para repasar antes del examen.
 
+---
+
 ## 📚 Referencias
 
 > [!quote]- 📖 Fuentes consultadas
@@ -325,6 +331,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > [4] C. K. Alexander y M. N. O. Sadiku, *Fundamentals of Electric Circuits*, 6th ed. New York, USA: McGraw-Hill, 2016, pp. 39–70.
 >
 > [5] M. A. El-Sharkawi, *Electric Energy: An Introduction*, 3rd ed. Boca Raton, FL, USA: CRC Press, 2012, pp. 1–60.
+
+---
 
 ## ✅ Metas de Aprendizaje
 > [!note] Nivel Basico
@@ -354,9 +362,9 @@ tags: [EYAG1037, unidad1, electricidad]
 
 > [!quote] 🔗 Conexiones
 >
-> - Previo: [[01 - Conceptos Fundamentales de la Electricidad]] — carga y campo base para induccion
-> - Siguiente: [[03 - Elementos Basicos de un Circuito Electrico]] — del generador a los componentes
-> - Relacionado: [[04 - Circuitos en Serie Paralelo y Mixtos]] — donde aplicas la energia generada
+> - Previo: [[01 - Conceptos Fundamentales de la Electricidad|tipo:prerequisito|01 - Conceptos Fundamentales de la Electricidad]] — carga y campo base para induccion
+> - Siguiente: [[03 - Elementos Basicos de un Circuito Electrico|tipo:ver_también|03 - Elementos Basicos de un Circuito Electrico]] — del generador a los componentes
+> - Relacionado: [[04 - Circuitos en Serie Paralelo y Mixtos|tipo:ver_también|04 - Circuitos en Serie Paralelo y Mixtos]] — donde aplicas la energia generada
 
 ---
 
@@ -364,9 +372,9 @@ tags: [EYAG1037, unidad1, electricidad]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[03 - Elementos Basicos de un Circuito Electrico]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[03 - Elementos Basicos de un Circuito Electrico|tipo:ver_también|03 - Elementos Basicos de un Circuito Electrico]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #generacion #electricidad #orsted #faraday #lenz #induccion #hidroelectrica #solar #eolica #termoelectrica #nuclear #EYAG1037 #FESD #ESPOL #unidad1

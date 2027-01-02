@@ -22,7 +22,7 @@ dg-publish: true
 > [!note] 🗂️ Qué ya viste y qué es nuevo
 >
 > |Configuración|Estado en tu vault|
-> |---|---|
+> |:---|:---|
 > |Seguidor de tensión ($v_o=v_i$)|Ya en [[02 - Aplicaciones de los OPAMs - Minimización de Ruido#🔌 Seguidor de Tensión (Buffer) — Aislamiento de Impedancias\|02 - Buffer]]|
 > |Diferencial simple y de instrumentación|Ya en [[02 - Aplicaciones de los OPAMs - Minimización de Ruido#➖ Amplificador Diferencial — Rechazo de Modo Común\|02]]|
 > |**Inversor, no inversor, sumadores, eliminación DC, convertidores**|**Nuevos aquí (esta nota, PDF pp. 4-13 y 18-20)**|
@@ -46,7 +46,7 @@ dg-publish: true
 > [!success] 📊 Derivación rápida (dos alternativas del PDF p.5)
 >
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|Nodo inversor es tierra virtual ($0$ V). Corrientes: $i_1 = v_i/R_1$, $i_2 = -v_o/R_2$|
 > |**2**|KCL: $i_1 = i_2$ (no entra corriente al OPAM) $\Rightarrow v_i/R_1 = -v_o/R_2$|
 > |**3**|Despejando: $v_o = -(R_2/R_1)v_i$|
@@ -104,6 +104,8 @@ dg-publish: true
 >
 > $$\boxed{v_o = \left(1+\frac{R_B}{R_A}\right) v_x = \left(1+\frac{R_B}{R_A}\right)\frac{\sum v_k/R_k}{\sum 1/R_k}}$$
 >
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Truco del PDF p.11: puedes construir un sumador no inversor con un **sumador inversor + inversor** en cascada: $v_x=-R\sum v_k/R_k$, $v_o=-(R_5/R_4)v_x$.
 >
 
@@ -247,10 +249,10 @@ dg-publish: true
 
 > [!quote] 🔗 Conexiones
 >
-> - Previo: [[02 - Aplicaciones de los OPAMs - Minimización de Ruido]] — seguidor, diferencial e instrumentación (ya cubiertos, no se repiten aquí).
-> - Siguiente: [[04 - Integrador, Derivador y Circuitos No Lineales]] — integrador/derivador (extienden estas bases con $C$) y circuitos no lineales.
-> - Luego: [[05 - Ejercicios Resueltos y de Oposición]] — problemas numéricos con estas mismas topologías.
-> - Después: [[06 - Aplicaciones de Integrados 555 - ADC - PWM]] y [[07 - Lógica fija y tablas de verdad]].
+> - Previo: [[02 - Aplicaciones de los OPAMs - Minimización de Ruido|tipo:prerequisito|02 - Aplicaciones de los OPAMs - Minimización de Ruido]] — seguidor, diferencial e instrumentación (ya cubiertos, no se repiten aquí).
+> - Siguiente: [[04 - Integrador, Derivador y Circuitos No Lineales|tipo:ver_también|04 - Integrador, Derivador y Circuitos No Lineales]] — integrador/derivador (extienden estas bases con $C$) y circuitos no lineales.
+> - Luego: [[05 - Ejercicios Resueltos y de Oposición|tipo:ejercicio|05 - Ejercicios Resueltos y de Oposición]] — problemas numéricos con estas mismas topologías.
+> - Después: [[06 - Aplicaciones de Integrados 555 - ADC - PWM|tipo:ver_también|06 - Aplicaciones de Integrados 555 - ADC - PWM]] y [[07 - Lógica fija y tablas de verdad|tipo:ver_también|07 - Lógica fija y tablas de verdad]].
 
 ---
 
@@ -258,9 +260,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[04 - Integrador, Derivador y Circuitos No Lineales]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[04 - Integrador, Derivador y Circuitos No Lineales|tipo:ver_también|04 - Integrador, Derivador y Circuitos No Lineales]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #amplificadorOperacional #inversor #noInversor #sumador #convertidorVI #EYAG1037 #FESD #ESPOL #unidad3

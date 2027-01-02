@@ -12,7 +12,7 @@ dg-publish: true
 > El **diodo** se forma al unir un material tipo P con uno tipo N (ver [[01 - Semiconductores y Bandas de Energía]]). Es el elemento semiconductor más básico — un **dispositivo no lineal de dos terminales** que funciona como interruptor (encendido o apagado).
 > 
 > |Terminal|Región|Polaridad|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Ánodo (+)**|Tipo P|Entrada de corriente convencional|
 > |**Cátodo (−)**|Tipo N|Salida de corriente convencional|
 > 
@@ -53,6 +53,8 @@ dg-publish: true
 > - $I_{mayoritarios} = 0$ — los portadores mayoritarios no pueden cruzar.
 > - Solo circula una corriente mínima de saturación inversa $I_S$ (del orden de $\mu A$), causada por portadores minoritarios activados térmicamente.
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 $I_S$ del silicio es mucho menor que $I_S$ del germanio — el Si es mejor para bloquear corriente inversa.
 >
 
@@ -73,7 +75,7 @@ dg-publish: true
 > Para que conduzca, el voltaje aplicado debe superar la barrera:
 > 
 > |Material|Tensión de umbral|
-> |---|---|
+> |:---|:---|
 > |**Silicio (Si)**|$V_{umbral} \approx 0.7\text{ V}$|
 > |**Germanio (Ge)**|$V_{umbral} \approx 0.3\text{ V}$|
 
@@ -97,10 +99,12 @@ dg-publish: true
 > Para análisis de circuitos se usan modelos simplificados:
 > 
 > |Modelo|Directa|Inversa|Cuándo usar|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**Ideal (1ª aprox.)**|Cortocircuito $V_D = 0$|Circuito abierto|Análisis rápido|
 > |**2ª aproximación**|Fuente de $0.7\text{ V}$ en serie|Circuito abierto|Análisis más preciso|
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 **Regla práctica:** diodo ideal en directa = interruptor cerrado; en inversa = interruptor abierto.
 
 > [!note] 🖼️ Curva Característica I-V
@@ -118,12 +122,14 @@ dg-publish: true
 > [!tip] 💡 Variantes del diodo
 > 
 > |Tipo|Aplicación principal|Nota|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Rectificador**|Convertir CA → CD|El más común|
 > |**Zener**|Regulación de voltaje|Opera en ruptura de forma controlada|
 > |**LED**|Emisión de luz|Emite fotones al conducir|
 > |**Varicap (Varactor)**|Capacitancia variable|Controlada por voltaje inverso|
 > 
+> > [!tip] 💡 Clave
+> >
 > > 💡 El **Zener** está diseñado específicamente para operar en la zona de ruptura manteniendo un voltaje constante — por eso se usa como regulador de voltaje.
 
 ---
@@ -135,7 +141,7 @@ dg-publish: true
 > **Circuito (a):** $V_S = 10\text{ V}$, diodo ideal, $R_L = 1\text{ k}\Omega$.
 > 
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|Verificar polarización: $V_S > 0$ → ánodo más positivo que cátodo → **directa**|
 > |**2**|Diodo ideal en directa = cortocircuito ($V_D = 0$)|
 > |**3**|$I_L = \dfrac{V_S}{R_L} = \dfrac{10}{1000} = 10\text{ mA}$|
@@ -143,7 +149,7 @@ dg-publish: true
 > **Circuito (b):** $V_S = 36\text{ V}$, $R_1 = 6\text{ k}\Omega$, $R_2 = 3\text{ k}\Omega$, $R_3 = 1\text{ k}\Omega$, diodo ideal.
 > 
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|Verificar polarización: ánodo conectado al nodo entre $R_1$ y $R_2$, cátodo a $R_3$ → asumir **directa**|
 > |**2**|Diodo ideal en directa = cortocircuito → $R_2$ queda en paralelo con $R_3$|
 > |**3**|$R_{2\|3} = \dfrac{3k \cdot 1k}{3k + 1k} = 0.75\text{ k}\Omega$|
@@ -152,6 +158,8 @@ dg-publish: true
 > |**6**|$V_{R_{2\|3}} = 5.33\text{ mA} \times 750\ \Omega = 4\text{ V}$|
 > |**7**|$I_{R_3} = \dfrac{4\text{ V}}{1\text{ k}\Omega} = 4\text{ mA}$ → corriente que pasa por $R_3$|
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Verificación: el ánodo está a $4\text{ V}$ y el cátodo también (cortocircuito ideal) → polarización directa confirmada ✅
 
 ---
@@ -206,11 +214,11 @@ dg-publish: true
 
 > [!quote] 🔗 Conexiones
 >
-> - [[01 - Semiconductores y Bandas de Energía]] — fundamento de la unión P-N.
-> - [[03 - Transistor BJT]] — dos uniones P-N combinadas forman el transistor.
-> - Previo: [[01 - Semiconductores y Bandas de Energía]] — base fisica
-> - Siguiente: [[03 - Transistor BJT]] — dos uniones P-N
-> - Adelante: [[06 - Ruido Electrónico e Interferencia]] y [[04 - Circuitos de Filtrado y Fuentes Lineales]]
+> - [[01 - Semiconductores y Bandas de Energía|tipo:ver_también|01 - Semiconductores y Bandas de Energía]] — fundamento de la unión P-N.
+> - [[03 - Transistor BJT|tipo:ver_también|03 - Transistor BJT]] — dos uniones P-N combinadas forman el transistor.
+> - Previo: [[01 - Semiconductores y Bandas de Energía|tipo:prerequisito|01 - Semiconductores y Bandas de Energía]] — base fisica
+> - Siguiente: [[03 - Transistor BJT|tipo:ver_también|03 - Transistor BJT]] — dos uniones P-N
+> - Adelante: [[06 - Ruido Electrónico e Interferencia|tipo:ver_también|06 - Ruido Electrónico e Interferencia]] y [[04 - Circuitos de Filtrado y Fuentes Lineales|tipo:ver_también|04 - Circuitos de Filtrado y Fuentes Lineales]]
 
 ---
 
@@ -218,9 +226,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[03 - Transistor BJT]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[03 - Transistor BJT|tipo:ver_también|03 - Transistor BJT]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #diodo #unionPN #regionVaciamiento #zener #LED #varicap #EYAG1037 #FESD #ESPOL #unidad2

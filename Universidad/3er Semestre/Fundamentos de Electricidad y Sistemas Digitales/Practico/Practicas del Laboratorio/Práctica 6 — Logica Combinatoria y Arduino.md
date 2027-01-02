@@ -34,7 +34,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📦 Materiales necesarios
 >
 > | Material | Especificación |
-> |---|---|
+> |:---|:---|
 > | Fuente DC |  |
 > | Multímetro | FLUKE 179 |
 > | Op-Amp | LM358 |
@@ -60,7 +60,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 🟢 Compuertas lógicas
 >
 > |Compuerta|IC|Función|Salida|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**NOT**|74LS04|Inversión|$A'$|
 > |**AND**|74LS08|Conjunción|$A \cdot B$|
 > |**OR**|74HC32|Disyunción|$A + B$|
@@ -104,7 +104,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📊 Tabla de verdad
 >
 > |A|B|C|F|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |0|0|0|1|
 > |0|0|1|1|
 > |0|1|0|1|
@@ -134,7 +134,7 @@ tags: [EYAG1037, laboratorio, practicas]
 
 > [!note] 📐 Código Arduino
 >
-> ```cpp
+> ```cpp title="Control de LEDs por nivel de luz"
 > int rojo = 7;
 > int amarillo = 5;
 > int verde = 3;
@@ -173,7 +173,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!question] ❓ Funciones clave de Arduino
 >
 > |Función|Descripción|
-> |---|---|
+> |:---|:---|
 > |`analogRead(pin)`|Lee voltaje (0–5 V) y retorna 0–1023 (ADC 10 bits)|
 > |`digitalWrite(pin, value)`|Escribe HIGH (5 V) o LOW (0 V) en pin digital|
 > |`Serial.begin(9600)`|Inicializa comunicación serial a 9600 baudios|
@@ -186,7 +186,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!success] 📊 Comparación de enfoques
 >
 > |Aspecto|Compuertas lógicas (HW)|Arduino (SW)|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Velocidad**|Nanosegundos (casi instantáneo)|Ciclos de reloj (ms)|
 > |**Flexibilidad**|Nula — hay que recablear para cambiar lógica|Alta — solo cambiar código|
 > |**Escalabilidad**|Limitada por espacio físico|Amplia (agregar funciones con código)|
@@ -210,6 +210,14 @@ tags: [EYAG1037, laboratorio, practicas]
 >
 > Usa [[../Fundamentos del Laboratorio/FORMATO INFORME DE PRÁCTICA.pdf|FORMATO INFORME DE PRÁCTICA.pdf]] y [[../Fundamentos del Laboratorio/Formato Pre-prácticas.pdf|Formato Pre-prácticas.pdf]] para entregar. Simulaciones en Proteus.
 
+> [!quote] 🔗 Conexiones
+>
+> - Teoría: [[01 - Introducción a la Electrónica Digital]], [[02 - Minimización de Funciones Lógicas]] y [[07 - Lógica fija y tablas de verdad]]
+> - Previa: [[Práctica 5 — Filtros Activos]]
+> - Equipos: [[Equipos del Laboratorio - FESD]]
+
+---
+
 ## ✅ Metas de Aprendizaje
 > [!note] Nivel Básico
 >
@@ -232,11 +240,6 @@ tags: [EYAG1037, laboratorio, practicas]
 > - [ ] Comparo ventajas y desventajas de controlar con compuertas lógicas vs Arduino en una aplicación real.
 >
 
-> [!quote] 🔗 Conexiones
->
-> - Teoría: [[01 - Introducción a la Electrónica Digital]], [[02 - Minimización de Funciones Lógicas]] y [[07 - Lógica fija y tablas de verdad]]
-> - Previa: [[Práctica 5 — Filtros Activos]]
-> - Equipos: [[Equipos del Laboratorio - FESD]]
 
 ---
 

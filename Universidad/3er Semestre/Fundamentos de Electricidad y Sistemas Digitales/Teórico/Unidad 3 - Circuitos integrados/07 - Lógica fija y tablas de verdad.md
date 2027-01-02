@@ -28,7 +28,7 @@ dg-publish: true
 > [!note] 📋 Tabla de verdad — Compuertas de 2 entradas
 > 
 > |A|B|AND|OR|NAND|NOR|XOR|XNOR|
-> |---|---|---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|:---|:---|
 > |0|0|0|0|1|1|0|1|
 > |0|1|0|1|1|0|1|0|
 > |1|0|0|1|1|0|1|0|
@@ -46,7 +46,7 @@ dg-publish: true
 > Única compuerta de una sola entrada: invierte el valor lógico.
 > 
 > |A|NOT A|
-> |---|---|
+> |:---|:---|
 > |0|1|
 > |1|0|
 
@@ -62,7 +62,7 @@ dg-publish: true
 > [!success] 📊 Comparación TTL vs. CMOS
 > 
 > |Característica|TTL (serie 74xx)|CMOS (serie 40xx / 74HCxx)|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Tecnología**|Transistores bipolares (BJT)|Transistores MOSFET|
 > |**Voltaje de alimentación**|5 V (fijo)|3 V a 15 V (flexible)|
 > |**Consumo de potencia**|Mayor, incluso en reposo|Muy bajo en reposo|
@@ -77,7 +77,7 @@ dg-publish: true
 > [!note] 🔧 Familia 74xx — ejemplos típicos
 > 
 > |IC|Función|N.º de compuertas|
-> |---|---|---|
+> |:---|:---|:---|
 > |**7400**|4× NAND de 2 entradas|4|
 > |**7402**|4× NOR de 2 entradas|4|
 > |**7404**|6× NOT (inversor)|6|
@@ -85,6 +85,8 @@ dg-publish: true
 > |**7432**|4× OR de 2 entradas|4|
 > |**7486**|4× XOR de 2 entradas|4|
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Estos encapsulados suelen venir en formato DIP de 14 pines, con pines de alimentación ($V_{CC}$, GND) compartidos entre todas las compuertas internas.
 >
 
@@ -107,7 +109,7 @@ dg-publish: true
 > **Dato:** $S = (A \cdot B) + \overline{C}$, con $A, B, C$ como entradas.
 > 
 > |A|B|C|$A\cdot B$|$\overline{C}$|$S$|
-> |---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|
 > |0|0|0|0|1|1|
 > |0|0|1|0|0|0|
 > |0|1|0|0|1|1|
@@ -117,6 +119,8 @@ dg-publish: true
 > |1|1|0|1|1|1|
 > |1|1|1|1|0|1|
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 $S$ es 1 en 5 de las 8 combinaciones posibles — este tipo de tabla es el punto de partida para simplificar la función con Karnaugh o álgebra de Boole (ver [[../../Fundamentos de Electricidad y Sistemas Digitales|Fundamentos de Electricidad y Sistemas Digitales]]).
 >
 
@@ -125,7 +129,7 @@ dg-publish: true
 > **Dato:** Implementar $S = A + B$ (OR) usando únicamente compuertas NAND.
 > 
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|Invertir cada entrada con NAND en modo inversor: $\overline{A} = NAND(A,A)$, $\overline{B} = NAND(B,B)$|
 > |**2**|Aplicar una tercera NAND a las entradas invertidas: $S = NAND(\overline{A}, \overline{B})$|
 > |**3**|Verificación: $NAND(\overline{A},\overline{B}) = \overline{\overline{A}\cdot\overline{B}} = A + B$ (por la ley de De Morgan) ✅|
@@ -193,9 +197,9 @@ dg-publish: true
 
 > [!quote] 🔗 Conexiones
 >
-> - [[06 - Aplicaciones de Integrados 555 - ADC - PWM]] — tema previo de la unidad.
-> - [[05 - Ejercicios Resueltos y de Oposición]] y [[04 - Integrador, Derivador y Circuitos No Lineales]] — bloque de OPAMs que antecede al 555.
-> - [[01 - CI no programables]] — fundamento de los CI de lógica fija.
+> - [[06 - Aplicaciones de Integrados 555 - ADC - PWM|tipo:prerequisito|06 - Aplicaciones de Integrados 555 - ADC - PWM]] — tema previo de la unidad.
+> - [[05 - Ejercicios Resueltos y de Oposición|tipo:ejercicio|05 - Ejercicios Resueltos y de Oposición]] y [[04 - Integrador, Derivador y Circuitos No Lineales|tipo:ejercicio|04 - Integrador, Derivador y Circuitos No Lineales]] — bloque de OPAMs que antecede al 555.
+> - [[01 - CI no programables|tipo:ver_también|01 - CI no programables]] — fundamento de los CI de lógica fija.
 > - Unidad 4 — Fundamentos de sistemas digitales: introduce codificación, álgebra de Bool y minimización de funciones lógicas a partir de estas mismas tablas de verdad.
 
 ---
@@ -204,9 +208,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[01 - Introducción a la Electrónica Digital]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[01 - Introducción a la Electrónica Digital|tipo:ver_también|01 - Introducción a la Electrónica Digital]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #circuitosIntegrados #logicaFija #tablasVerdad #TTL #CMOS #EYAG1037 #FESD #ESPOL #unidad3

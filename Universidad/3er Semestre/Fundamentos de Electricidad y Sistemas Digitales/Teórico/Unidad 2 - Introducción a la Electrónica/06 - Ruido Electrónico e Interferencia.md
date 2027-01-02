@@ -30,6 +30,8 @@ dg-publish: true
 > 
 > Donde $k$ = constante de Boltzmann ($1.38\times10^{-23}$ J/K), $T$ = temperatura absoluta (K), $R$ = resistencia (Ω), $B$ = ancho de banda (Hz).
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 A mayor resistencia, mayor temperatura o mayor ancho de banda de trabajo, mayor ruido térmico — por eso los circuitos de bajo ruido buscan resistencias pequeñas y anchos de banda acotados al mínimo necesario.
 >
 
@@ -46,7 +48,7 @@ dg-publish: true
 > [!success] 📊 Comparación de ruido interno
 > 
 > |Tipo|Origen|Depende de|Relevante en|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**Térmico**|Agitación térmica en resistencias|$T$, $R$, $B$|Cualquier circuito con resistencias|
 > |**Shot**|Cruce de portadores en uniones PN|Corriente CD|Diodos, transistores, uniones|
 > |**Flicker (1/f)**|Defectos superficiales en semiconductores|Frecuencia (baja)|Instrumentación de precisión, CD|
@@ -62,7 +64,7 @@ dg-publish: true
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/06_-_Ruido_Electrónico_e_Interferencia_02.svg]]
 > 
 > |Modo|Mecanismo|Mitigación típica|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Conducido**|Comparte cables de alimentación o tierra con la fuente de ruido|Filtros de línea, desacople|
 > |**Capacitivo**|Acoplamiento por campo eléctrico entre conductores cercanos|Blindaje (shielding), separación física|
 > |**Inductivo**|Acoplamiento por campo magnético (bucles de corriente)|Cables trenzados (twisted pair), minimizar área de lazo|
@@ -75,7 +77,7 @@ dg-publish: true
 > [!note] 🛠️ Herramientas prácticas de reducción de ruido
 > 
 > |Técnica|Componente|Qué logra|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Desacople (decoupling)**|Capacitor cerámico cerca de cada IC|Absorbe picos de corriente de conmutación antes de que se propaguen|
 > |**Filtro de línea**|LPF pasivo (ver [[04 - Circuitos de Filtrado y Fuentes Lineales]])|Atenúa ruido de alta frecuencia conducido por la alimentación|
 > |**Diodo Zener / TVS**|Diodo en polarización inversa|Recorta (clamping) picos de voltaje transitorios que superan un umbral|
@@ -84,6 +86,8 @@ dg-publish: true
 > |**Blindaje (shielding)**|Malla o carcasa conductora conectada a tierra|Bloquea acoplamiento capacitivo e inductivo externo|
 > |**Cable trenzado (twisted pair)**|Par de conductores entrelazados|Cancela el acoplamiento inductivo entre ambos conductores|
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Muchas de estas técnicas ya las conoces de unidades anteriores: el diodo Zener regulador de [[05 - Reguladores en Fuentes Lineales]] y el filtro capacitivo de la fuente lineal cumplen, de hecho, una función de reducción de ruido además de su función original.
 >
 
@@ -108,7 +112,7 @@ dg-publish: true
 > **Dato:** Una resistencia $R = 10\text{ k}\Omega$ trabaja a temperatura ambiente $T = 300\text{ K}$, en un circuito con ancho de banda $B = 20\text{ kHz}$.
 > 
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|$V_n = \sqrt{4kTRB}$|
 > |**2**|$V_n = \sqrt{4 \times 1.38\times10^{-23} \times 300 \times 10000 \times 20000}$|
 > |**3**|$V_n \approx \sqrt{3.312\times10^{-12}} \approx 1.82\ \mu V$|
@@ -168,9 +172,9 @@ dg-publish: true
 
 > [!quote] 🔗 Conexiones
 >
-> - [[04 - Circuitos de Filtrado y Fuentes Lineales]] — el filtro capacitivo y los conceptos de LPF/HPF ya vistos son la base de varias técnicas de mitigación de ruido.
-> - [[05 - Reguladores en Fuentes Lineales]] — el diodo Zener regulador reaparece aquí como elemento de recorte de transitorios (TVS).
-> - [[02 - El Diodo - Unión P-N]] — el ruido de disparo (shot noise) se origina en la misma unión P-N estudiada ahí.
+> - [[04 - Circuitos de Filtrado y Fuentes Lineales|tipo:ver_también|04 - Circuitos de Filtrado y Fuentes Lineales]] — el filtro capacitivo y los conceptos de LPF/HPF ya vistos son la base de varias técnicas de mitigación de ruido.
+> - [[05 - Reguladores en Fuentes Lineales|tipo:ver_también|05 - Reguladores en Fuentes Lineales]] — el diodo Zener regulador reaparece aquí como elemento de recorte de transitorios (TVS).
+> - [[02 - El Diodo - Unión P-N|tipo:ver_también|02 - El Diodo - Unión P-N]] — el ruido de disparo (shot noise) se origina en la misma unión P-N estudiada ahí.
 > - Siguiente tema (Unidad 3): Aplicaciones de los OPAMs para minimización de ruido — amplificador diferencial y rechazo de modo común.
 
 ---
@@ -179,9 +183,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[01 - CI no programables]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[01 - CI no programables|tipo:ver_también|01 - CI no programables]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #ruidoElectronico #interferenciaEMI #fuentesLineales #EYAG1037 #FESD #ESPOL #unidad2

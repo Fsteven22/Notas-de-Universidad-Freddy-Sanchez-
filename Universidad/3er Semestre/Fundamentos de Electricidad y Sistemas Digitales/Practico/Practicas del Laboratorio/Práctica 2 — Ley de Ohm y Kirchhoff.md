@@ -34,7 +34,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📦 Materiales necesarios
 >
 > | Material | Especificación |
-> |---|---|
+> |:---|:---|
 > | Fuente de Voltaje | Dual DC, CH1 |
 > | Multímetro | FLUKE 179 |
 > | Resistencias | 100 KΩ, 10 KΩ, 5 KΩ, 1 KΩ, 560 Ω, 2.2 KΩ |
@@ -63,7 +63,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > $$I = \frac{V}{R} \qquad\qquad R = \frac{V}{I}$$
 >
 > |Comportamiento|Descripción|
-> |---|---|
+> |:---|:---|
 > |**Elemento lineal**|Cumple $V = IR$ para todo rango|
 > |**Elemento no lineal**|No cumple $V = IR$ (diodos, transistores)|
 >
@@ -110,7 +110,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📊 Tabla 1 — Resultados del Procedimiento 1
 >
 > |Resistencia|Amperaje (mA)|Teórico $I = V/R$ (mA)|Error %|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |100 KΩ| | | |
 > |10 KΩ| | | |
 > |5 KΩ| | | |
@@ -138,7 +138,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📊 Tabla 2 — Resultados del Procedimiento 2
 >
 > |Resistencia|10 V, 1 A (mA)|15 V, 1 A (mA)|Divisor de corriente teórico|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |1 KΩ| | | |
 > |2.2 KΩ| | | |
 > |560 Ω| | | |
@@ -165,7 +165,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📊 Tabla 3 — Resultados del Procedimiento 3
 >
 > |Resistencia|Voltaje medido (V)|Divisor de tensión teórico (V)|
-> |---|---|---|
+> |:---|:---|:---|
 > |1 KΩ| | |
 > |2.2 KΩ| | |
 > |560 Ω| | |
@@ -194,6 +194,15 @@ tags: [EYAG1037, laboratorio, practicas]
 >
 > Usa [[../Fundamentos del Laboratorio/FORMATO INFORME DE PRÁCTICA.pdf|FORMATO INFORME DE PRÁCTICA.pdf]] y [[../Fundamentos del Laboratorio/Formato Pre-prácticas.pdf|Formato Pre-prácticas.pdf]] para entregar. Simulaciones en Proteus.
 
+> [!quote] 🔗 Conexiones
+>
+> - Teoría: [[05 - Leyes de Ohm y Kirchhoff]], [[04 - Circuitos en Serie Paralelo y Mixtos]] y [[06 - Teoremas de Analisis de Circuitos]]
+> - Previa: [[Práctica 1 — Manejo de Equipos del Laboratorio]]
+> - Equipos: [[Equipos del Laboratorio - FESD]]
+> - Siguiente: [[Práctica 3 — Diodos y Transistores]]
+
+---
+
 ## ✅ Metas de Aprendizaje
 > [!note] Nivel Básico
 >
@@ -216,12 +225,6 @@ tags: [EYAG1037, laboratorio, practicas]
 > - [ ] Mido voltajes en serie y confirmo que suman el voltaje de la fuente (KVL).
 >
 
-> [!quote] 🔗 Conexiones
->
-> - Teoría: [[05 - Leyes de Ohm y Kirchhoff]], [[04 - Circuitos en Serie Paralelo y Mixtos]] y [[06 - Teoremas de Analisis de Circuitos]]
-> - Previa: [[Práctica 1 — Manejo de Equipos del Laboratorio]]
-> - Equipos: [[Equipos del Laboratorio - FESD]]
-> - Siguiente: [[Práctica 3 — Diodos y Transistores]]
 
 ---
 

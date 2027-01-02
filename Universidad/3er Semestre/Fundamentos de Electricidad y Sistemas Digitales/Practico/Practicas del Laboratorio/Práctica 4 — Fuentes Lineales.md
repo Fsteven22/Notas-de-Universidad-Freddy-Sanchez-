@@ -34,7 +34,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📦 Materiales necesarios
 >
 > | Material | Especificación |
-> |---|---|
+> |:---|:---|
 > | Multímetro | FLUKE 179 |
 > | Generador de funciones |  |
 > | Osciloscopio | GW INSTEK |
@@ -87,7 +87,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📊 Tabla 1 — Regulador variable
 >
 > |Ajuste del Potenciómetro|Voltaje de salida $V_o$ (V)|
-> |---|---|
+> |:---|:---|
 > |0 KΩ| |
 > |0.2 KΩ| |
 > |0.5 KΩ| |
@@ -109,7 +109,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📊 Tabla 2 — Fuente regulada
 >
 > |Parámetro|Valor|
-> |---|---|
+> |:---|:---|
 > |$V_{pp}$ onda rizada (antes del regulador)| |
 > |Factor de rizado medido| |
 > |Voltaje DC de la carga (salida)| |
@@ -125,7 +125,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📊 Tabla comparativa de reguladores
 >
 > |Regulador|Voltaje de salida|Carga máxima|
-> |---|---|---|
+> |:---|:---|:---|
 > |LM7912| | |
 > |LM7915| | |
 > |LM317| | |
@@ -147,6 +147,14 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!tip] 📄 Informe
 >
 > Usa [[../Fundamentos del Laboratorio/FORMATO INFORME DE PRÁCTICA.pdf|FORMATO INFORME DE PRÁCTICA.pdf]] y [[../Fundamentos del Laboratorio/Formato Pre-prácticas.pdf|Formato Pre-prácticas.pdf]] para entregar.
+
+> [!quote] 🔗 Conexiones
+>
+> - Teoría: [[02 - El Diodo - Unión P-N]], [[04 - Circuitos de Filtrado y Fuentes Lineales]] y [[05 - Reguladores en Fuentes Lineales]]
+> - Previa: [[Práctica 3 — Diodos y Transistores]]
+> - Siguiente: [[Práctica 5 — Filtros Activos]]
+
+---
 
 ## ✅ Metas de Aprendizaje
 > [!note] Nivel Básico
@@ -170,11 +178,6 @@ tags: [EYAG1037, laboratorio, practicas]
 > - [ ] Identifico en qué condiciones el LM7805 puede dañarse (caída de tensión excesiva sin carga adecuada).
 >
 
-> [!quote] 🔗 Conexiones
->
-> - Teoría: [[02 - El Diodo - Unión P-N]], [[04 - Circuitos de Filtrado y Fuentes Lineales]] y [[05 - Reguladores en Fuentes Lineales]]
-> - Previa: [[Práctica 3 — Diodos y Transistores]]
-> - Siguiente: [[Práctica 5 — Filtros Activos]]
 
 ---
 

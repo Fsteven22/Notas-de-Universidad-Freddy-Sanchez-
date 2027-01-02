@@ -33,6 +33,8 @@ dg-publish: true
 > - Impedancia de salida: muy baja (puede manejar cargas exigentes sin degradarse).
 >     
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Es el primer paso de acondicionamiento antes de amplificar o filtrar una señal proveniente de un sensor de alta impedancia (termopar, galga extensiométrica).
 
 ---
@@ -52,6 +54,8 @@ dg-publish: true
 > - Este comportamiento se cuantifica con la **razón de rechazo en modo común (CMRR)**: cuanto mayor, mejor cancela el ruido común.
 >     
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Es la base de los sensores de instrumentación (termopares, galgas extensiométricas) mencionados en la guía de ejercicios, precisamente porque el ruido de la red eléctrica suele acoplarse igual a ambos cables de la señal del sensor.
 
 ---
@@ -67,6 +71,8 @@ dg-publish: true
 > 
 > $$V_O = \frac{R_3}{R_1}\cdot\left(1+\frac{2\cdot R_2}{R_G}\right)\cdot(V_2-V_1)$$
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Es la configuración estándar en instrumentación biomédica e industrial precisamente por su combinación de alta impedancia de entrada + alto CMRR — máxima inmunidad al ruido posible con OPAMs.
 
 ---
@@ -78,11 +84,13 @@ dg-publish: true
 > En [[04 - Circuitos de Filtrado y Fuentes Lineales]] viste los filtros LPF/HPF pasivos (solo R, L, C). Combinando esas mismas redes RC con un OPAM en configuración inversora o no inversora se obtiene un **filtro activo**, con dos ventajas clave para reducir ruido:
 > 
 > |Ventaja del filtro activo|Efecto sobre el ruido|
-> |---|---|
+> |:---|:---|
 > |**Ganancia adicional** (no solo atenuación)|La señal útil se puede amplificar mientras se filtra el ruido fuera de banda|
 > |**Baja impedancia de salida**|La etapa siguiente no carga ni degrada la respuesta del filtro|
 > |**Sin bobinas**|Se evita el ruido y las pérdidas asociadas a inductores reales|
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Un integrador OPAM (visto en la guía de ejercicios) es, de hecho, un LPF activo de un polo: su respuesta atenúa las frecuencias altas — un mecanismo directo de "suavizado" de ruido de alta frecuencia sobre una señal de CD o baja frecuencia.
 
 ---
@@ -101,6 +109,8 @@ dg-publish: true
 > 
 > **Por qué importa:** Sin histéresis, el ruido superpuesto al umbral produce múltiples disparos falsos que una etapa digital posterior interpreta como pulsos reales — el error clásico al convertir una señal analógica ruidosa a digital.
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Es la configuración recomendada siempre que una señal analógica ruidosa deba convertirse en una señal digital limpia — puente directo hacia el siguiente tema de esta unidad (555, ADC, PWM).
 
 > [!note] 🖼️ Comparador con Histéresis — Inmunidad en Señales Digitales
@@ -120,7 +130,7 @@ dg-publish: true
 > **Dato:** Un sensor entrega $v_1 = 2.000\text{ V}$ y $v_2 = 2.010\text{ V}$ (diferencia útil de 10 mV), pero ambas líneas recogen 50 mV de ruido de red idéntico (modo común). Se usa un amplificador diferencial con $R_1 = 1\text{ k}\Omega$, $R_2 = 100\text{ k}\Omega$.
 > 
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|Señal diferencial real: $v_2-v_1 = 10\text{ mV}$ (el ruido de 50 mV es igual en ambas entradas, así que no aparece en la resta)|
 > |**2**|Ganancia: $R_2/R_1 = 100\text{k}/1\text{k} = 100$|
 > |**3**|$v_o = 100\times10\text{ mV} = 1\text{ V}$|
@@ -140,7 +150,7 @@ dg-publish: true
 > **Circuito:** $V_i$ a través de $R_1$ hacia la entrada inversora del OPAM. Realimentación en forma de **T**: $R_2$ desde la salida del nodo intermedio hasta la entrada inversora, $R_3$ del nodo intermedio a tierra, y $R_4$ del nodo intermedio hasta $V_o$.
 >
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|Nodo inversor es tierra virtual ($V_-=0$). Toda la corriente que entra por $R_1$ ($i=V_i/R_1$) debe salir hacia el nodo intermedio $X$ a través de $R_2$ (no entra corriente al OPAM).|
 > |**2**|KCL en el nodo inversor: $\dfrac{V_i}{R_1}+\dfrac{V_X}{R_2}=0 \Rightarrow V_X=-\dfrac{R_2}{R_1}V_i$|
 > |**3**|KCL en el nodo intermedio $X$ (conectado a $R_2$, $R_3$ a tierra, y $R_4$ a $V_o$): $\dfrac{V_X}{R_2}+\dfrac{V_X}{R_3}+\dfrac{V_X-V_o}{R_4}=0$|
@@ -149,6 +159,8 @@ dg-publish: true
 >
 > $$\boxed{\dfrac{V_o}{V_i} = -\dfrac{R_2}{R_1}\left(1+\dfrac{R_4}{R_2}+\dfrac{R_4}{R_3}\right)}$$
 >
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Esta red en T logra **ganancias altas** sin necesitar una resistencia de realimentación físicamente enorme — muy usado cuando $R_2$ tendría que ser poco práctica de conseguir o generaría demasiado ruido térmico por su valor elevado.
 >
 
@@ -157,13 +169,15 @@ dg-publish: true
 > **Circuito:** Primera etapa (U1): $V_2$ a través de una resistencia $R$ hacia la entrada inversora, con realimentación $R$ (mismo valor) — inversor de ganancia unitaria. Segunda etapa (U2): suma inversora de $V_1$ (a través de $R_1$) y la salida de U1 (a través de otra $R_1$), con realimentación $R_2$.
 >
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|Primera etapa (inversor, ganancia $-R/R=-1$): $V_{U1} = -V_2$|
 > |**2**|Segunda etapa (sumador inversor con dos entradas, ambas por $R_1$, realimentación $R_2$): $V_o = -\dfrac{R_2}{R_1}(V_1+V_{U1})$|
 > |**3**|Sustituyendo $V_{U1}=-V_2$: $V_o = -\dfrac{R_2}{R_1}(V_1-V_2)$|
 >
 > $$\boxed{V_o = \dfrac{R_2}{R_1}(V_2-V_1)}$$
 >
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Es el clásico **amplificador diferencial de dos OPAMs**: la primera etapa invierte una de las entradas para que la segunda pueda sumarlas y obtener la resta con una sola resistencia de ganancia ($R_2/R_1$) en vez de dos resistencias emparejadas como en el diferencial de un solo OPAM.
 >
 
@@ -188,7 +202,7 @@ dg-publish: true
 > **Circuito:** Primera etapa: $V_{s1}$ a través de $2R$ hacia la entrada inversora, realimentación $R$ — inversor de ganancia $-R/2R=-1/2$. Segunda etapa: suma inversora de la salida de la primera etapa (a través de $2R$) y $V_{s2}$ (a través de $0.5R$), con realimentación $2R$.
 >
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|Primera etapa (inversor, ganancia $-R/2R=-0.5$): $V_{etapa1} = -0.5\,V_{s1}$|
 > |**2**|Segunda etapa (sumador inversor): $V_{out} = -\dfrac{2R}{2R}V_{etapa1} - \dfrac{2R}{0.5R}V_{s2} = -V_{etapa1}-4V_{s2}$|
 > |**3**|Sustituyendo $V_{etapa1}$: $V_{out} = 0.5\,V_{s1} - 4\,V_{s2}$|
@@ -253,12 +267,12 @@ dg-publish: true
 
 > [!quote] 🔗 Conexiones
 >
-> - [[06 - Ruido Electrónico e Interferencia]] — el concepto de rechazo de modo común anticipado ahí se desarrolla aquí con el amplificador diferencial.
-> - [[04 - Circuitos de Filtrado y Fuentes Lineales]] — los filtros pasivos LPF/HPF se retoman aquí en su versión activa con OPAM.
-> - [[01 - CI no programables]] — el OPAM como ejemplo central de CI no programable.
-> - Siguiente nota: [[03 - Configuraciones Lineales Básicas del OPAM]] — inversores, sumadores y convertidores (base del PDF EjREsAmpOp).
-> - Luego: [[04 - Integrador, Derivador y Circuitos No Lineales]] y [[05 - Ejercicios Resueltos y de Oposición]] — completan el PDF.
-> - Después: [[06 - Aplicaciones de Integrados 555 - ADC - PWM]] — acondicionamiento con 555/ADC/PWM.
+> - [[06 - Ruido Electrónico e Interferencia|tipo:ver_también|06 - Ruido Electrónico e Interferencia]] — el concepto de rechazo de modo común anticipado ahí se desarrolla aquí con el amplificador diferencial.
+> - [[04 - Circuitos de Filtrado y Fuentes Lineales|tipo:ver_también|04 - Circuitos de Filtrado y Fuentes Lineales]] — los filtros pasivos LPF/HPF se retoman aquí en su versión activa con OPAM.
+> - [[01 - CI no programables|tipo:ver_también|01 - CI no programables]] — el OPAM como ejemplo central de CI no programable.
+> - Siguiente nota: [[03 - Configuraciones Lineales Básicas del OPAM|tipo:ver_también|03 - Configuraciones Lineales Básicas del OPAM]] — inversores, sumadores y convertidores (base del PDF EjREsAmpOp).
+> - Luego: [[04 - Integrador, Derivador y Circuitos No Lineales|tipo:ejercicio|04 - Integrador, Derivador y Circuitos No Lineales]] y [[05 - Ejercicios Resueltos y de Oposición|tipo:ejercicio|05 - Ejercicios Resueltos y de Oposición]] — completan el PDF.
+> - Después: [[06 - Aplicaciones de Integrados 555 - ADC - PWM|tipo:ver_también|06 - Aplicaciones de Integrados 555 - ADC - PWM]] — acondicionamiento con 555/ADC/PWM.
 
 ---
 
@@ -266,9 +280,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[03 - Configuraciones Lineales Básicas del OPAM]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[03 - Configuraciones Lineales Básicas del OPAM|tipo:ver_también|03 - Configuraciones Lineales Básicas del OPAM]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #amplificadorOperacional #minimizacionRuido #EYAG1037 #FESD #ESPOL #unidad3

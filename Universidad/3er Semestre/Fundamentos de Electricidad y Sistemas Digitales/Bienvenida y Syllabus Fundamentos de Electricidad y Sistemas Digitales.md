@@ -12,7 +12,7 @@ tags: [EYAG1037, electricidad, syllabus]
 > ¡Hola y bienvenido/a! Esta materia te introduce a los conceptos fundamentales de electricidad y sistemas digitales. Aprenderás a analizar circuitos eléctricos y electrónicos, a trabajar con elementos semiconductores y circuitos integrados, y a diseñar sistemas digitales usando álgebra de Bool y técnicas de diseño lógico.
 >
 > | Dato | Detalle |
-> |---|---|
+> |:---|:---|
 > | **Materia** | Fundamentos de Electricidad y Sistemas Digitales |
 > | **Código** | EYAG1037 |
 > | **Institución** | ESPOL — Facultad de Ingeniería en Electricidad y Computación (FIEC) |
@@ -33,7 +33,7 @@ tags: [EYAG1037, electricidad, syllabus]
 > **Resultados de aprendizaje al finalizar el curso:**
 >
 > | # | Capacidad |
-> |---|---|
+> |:---|:---|
 > | 1 | Aplicar las definiciones y teoremas relacionados a la electricidad mediante la utilización de componentes para el manejo de circuitos eléctricos y electrónicos de bajo consumo |
 > | 2 | Utilizar los componentes eléctricos para consumo adecuado de energía |
 > | 3 | Minimizar el ruido mediante el diseño de sistemas electrónicos |
@@ -46,7 +46,7 @@ tags: [EYAG1037, electricidad, syllabus]
 > [!warning] 📊 Métodos de evaluación
 >
 > | Actividad | Aplica |
-> |---|---|
+> |:---|:---|
 > | Exámenes | ✅ |
 > | Lecciones | ✅ |
 > | Tareas | ✅ |
@@ -65,7 +65,7 @@ tags: [EYAG1037, electricidad, syllabus]
 > ![[Teórico/Unidad 0 - Guías y Ejercicios/Diagramas/Bienvenida_y_Syllabus_FESD_01.svg]]
 >
 > | Unidad | Tema | Horas |
-> |---|---|---|
+> |:---|:---|:---|
 > | **1** | Fundamentos de la electricidad y leyes de los circuitos eléctricos | 8 h |
 > | **2** | Introducción a la electrónica | 6 h |
 > | **3** | Introducción a los circuitos integrados | 6 h |
@@ -85,7 +85,7 @@ tags: [EYAG1037, electricidad, syllabus]
 
 ## 📖 Detalle de Unidades
 
-> [!abstract] Unidad 1 — Fundamentos de la electricidad y leyes de los circuitos eléctricos (8 h)
+> [!note] Unidad 1 — Fundamentos de la electricidad y leyes de los circuitos eléctricos (8 h)
 >
 > 1. Conceptos fundamentales de la electricidad
 > 2. Principios de generación de energía eléctrica
@@ -94,14 +94,16 @@ tags: [EYAG1037, electricidad, syllabus]
 > 5. Leyes fundamentales para análisis de circuitos (Ohm, Kirchhoff)
 > 6. Teoremas para análisis de circuitos (Divisores de voltaje y corriente, Superposición)
 >
-> [!abstract] Unidad 2 — Introducción a la electrónica (6 h)
+
+> [!note] Unidad 2 — Introducción a la electrónica (6 h)
 >
 > 1. Introducción a la electrónica y semiconductores (Diodos, Transistores)
 > 2. Circuitos básicos de filtrado y aplicaciones con fuentes lineales
 > 3. Aplicaciones de semiconductores para minimización de ruido electrónico
 > 4. Uso de reguladores en fuentes lineales
 >
-> [!abstract] Unidad 3 — Introducción a los circuitos integrados (6 h) — **actualizada**
+
+> [!note] Unidad 3 — Introducción a los circuitos integrados (6 h) — **actualizada**
 >
 > 1. Introducción a los circuitos integrados no programables
 > 2. Aplicaciones de los OPAMs (Minimización de ruido)
@@ -111,7 +113,8 @@ tags: [EYAG1037, electricidad, syllabus]
 > 6. Aplicaciones de integrados 555 / ADC / PWM (Acondicionamiento de señales)
 > 7. Circuitos integrados de lógica fija y tablas de verdad
 >
-> [!abstract] Unidad 4 — Fundamentos de sistemas digitales (8 h)
+
+> [!note] Unidad 4 — Fundamentos de sistemas digitales (8 h)
 >
 > 1. Introducción a la electrónica digital (Codificación y álgebra de Bool)
 > 2. Solución de problemas con circuitos electrónicos digitales
@@ -141,7 +144,7 @@ tags: [EYAG1037, electricidad, syllabus]
 > [!info] 🧑‍🏫 Responsables de la asignatura
 >
 > | Profesor | Correo | Rol |
-> |---|---|---|
+> |:---|:---|:---|
 > | Ronald David Solís Mesa | rdsolis@espol.edu.ec | Coordinador / Responsable de contenido |
 > | David Alejandro Vaca Benavides | davaca@espol.edu.ec | Colaborador |
 > | José Luis Asencio Mera | jlasenci@espol.edu.ec | Colaborador |

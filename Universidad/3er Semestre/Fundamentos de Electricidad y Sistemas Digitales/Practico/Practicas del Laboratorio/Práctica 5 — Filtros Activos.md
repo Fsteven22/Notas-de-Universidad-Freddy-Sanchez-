@@ -34,7 +34,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📦 Procedimiento 1 — Filtro Activo
 >
 > | Material | Especificación |
-> |---|---|
+> |:---|:---|
 > | Fuente DC | Dual ±15 V |
 > | Multímetro | FLUKE 179 |
 > | Osciloscopio | GW INSTEK |
@@ -47,7 +47,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📦 Procedimiento 2 — Acondicionador de Señal
 >
 > | Material | Especificación |
-> |---|---|
+> |:---|:---|
 > | Op-Amp | LM358 (U1, U2) |
 > | Resistencias | R1=10 KΩ, R2=5 KΩ, R3=R4=R5=10 KΩ |
 > | Potenciómetro | R6=10 KΩ |
@@ -61,7 +61,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > Circuito integrado con 2 entradas (+) no inversora y (-) inversora, y 1 salida. Entrada de alta impedancia, salida de baja impedancia, ganancia de lazo abierto idealmente infinita.
 >
 > |Configuración|Fórmula|Propiedades|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Inversor**|$V_o/V_{in} = -R_F/R_1$|Desfase 180°, ganancia negativa|
 > |**No inversor**|$V_o/V_{in} = 1 + R_F/R_1$|En fase, ganancia ≥ 1|
 > |**Sumador inversor**|$V_o = -R_F(R_1^{-1}v_1 + R_2^{-1}v_2 + \ldots)$|Suma ponderada invertida|
@@ -97,7 +97,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📊 Tabla 2 — Respuesta del filtro
 >
 > |Frecuencia ruido|$V_{o(pp)}$|$V_{sum(pp)}$|Ganancia normalizada ($V_o/V_{sum}$)|Ganancia (dB)|$V_{sum}$ (DC)|$V_o$ (DC)|
-> |---|---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|:---|
 > |10 KHz| | | | | | |
 > |50 KHz| | | | | | |
 > |100 KHz| | | | | | |
@@ -125,7 +125,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📊 Tabla 1 — Acondicionador
 >
 > |$V_{in}$|$V_o$|
-> |---|---|
+> |:---|:---|
 > |0 V|-5 V|
 > |1 V| |
 > |2 V| |
@@ -160,6 +160,14 @@ tags: [EYAG1037, laboratorio, practicas]
 >
 > Usa [[../Fundamentos del Laboratorio/FORMATO INFORME DE PRÁCTICA.pdf|FORMATO INFORME DE PRÁCTICA.pdf]] y [[../Fundamentos del Laboratorio/Formato Pre-prácticas.pdf|Formato Pre-prácticas.pdf]] para entregar. Simulaciones en Proteus.
 
+> [!quote] 🔗 Conexiones
+>
+> - Teoría: [[02 - Aplicaciones de los OPAMs - Minimización de Ruido]], [[03 - Configuraciones Lineales Básicas del OPAM]] y [[04 - Integrador, Derivador y Circuitos No Lineales]]
+> - Previa: [[Práctica 4 — Fuentes Lineales]]
+> - Siguiente: [[Práctica 6 — Logica Combinatoria y Arduino]]
+
+---
+
 ## ✅ Metas de Aprendizaje
 > [!note] Nivel Básico
 >
@@ -182,11 +190,6 @@ tags: [EYAG1037, laboratorio, practicas]
 > - [ ] Explico por qué el voltaje DC persiste en todo el barrido de frecuencia del filtro.
 >
 
-> [!quote] 🔗 Conexiones
->
-> - Teoría: [[02 - Aplicaciones de los OPAMs - Minimización de Ruido]], [[03 - Configuraciones Lineales Básicas del OPAM]] y [[04 - Integrador, Derivador y Circuitos No Lineales]]
-> - Previa: [[Práctica 4 — Fuentes Lineales]]
-> - Siguiente: [[Práctica 6 — Logica Combinatoria y Arduino]]
 
 ---
 

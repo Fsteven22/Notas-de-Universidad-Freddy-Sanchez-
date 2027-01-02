@@ -21,7 +21,7 @@ dg-publish: true
 > **Las tres magnitudes esenciales:**
 > 
 > |Magnitud|Símbolo|Unidad|Descripción|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**Voltaje**|V|Voltio (V)|Diferencia de potencial eléctrico|
 > |**Corriente**|I|Amperio (A)|Flujo de carga por unidad de tiempo|
 > |**Resistencia**|R|Ohmio (Ω)|Oposición al paso de la corriente|
@@ -39,7 +39,7 @@ dg-publish: true
 > **Propiedades de la carga:**
 > 
 > |Propiedad|Descripción|
-> |---|---|
+> |:---|:---|
 > |**Cuantización**|La carga existe en múltiplos de la carga elemental: $e = 1.6 \times 10^{-19}$ C|
 > |**Conservación**|La carga total de un sistema aislado permanece constante|
 > |**Atracción/Repulsión**|Cargas iguales se repelen; opuestas se atraen|
@@ -67,7 +67,7 @@ dg-publish: true
 > En 1909, **Robert Millikan** midió la carga del electrón mediante el experimento de la gota de aceite, estableciendo el valor de la carga elemental que usamos hoy.
 > 
 > |Partícula|Carga (C)|Masa (kg)|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Electrón**|$-1.6 \times 10^{-19}$|$9.109 \times 10^{-31}$|
 > |**Protón**|$+1.6 \times 10^{-19}$|$1.673 \times 10^{-27}$|
 > |**Neutrón**|$0$|$1.675 \times 10^{-27}$|
@@ -99,7 +99,7 @@ dg-publish: true
 > **Regla de signos:**
 > 
 > |Cargas|Fuerza|
-> |---|---|
+> |:---|:---|
 > |Mismo signo ($++$ o $--$)|Repulsiva (se alejan)|
 > |Signo opuesto ($+-$)|Atractiva (se acercan)|
 > 
@@ -107,6 +107,8 @@ dg-publish: true
 > 
 > **Ejemplo resuelto:**
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Dos cargas $q_1 = +2,\mu\text{C}$ y $q_2 = -3,\mu\text{C}$ separadas $r = 0.1,\text{m}$.
 > > 
 > > $$F_e = 9\times10^9 \cdot \frac{(2\times10^{-6})(3\times10^{-6})}{(0.1)^2} = 5.4,\text{N}$$
@@ -126,14 +128,14 @@ dg-publish: true
 > **Dirección de las líneas de campo:**
 > 
 > |Tipo de carga|Comportamiento de las líneas|
-> |---|---|
+> |:---|:---|
 > |Carga positiva ($Q > 0$)|Las líneas **parten** de la carga hacia afuera|
 > |Carga negativa ($Q < 0$)|Las líneas **apuntan** hacia la carga|
 > 
 > **Propiedades de las líneas de campo:**
 > 
 > |Propiedad|Descripción|
-> |---|---|
+> |:---|:---|
 > |Dirección|Del $+$ al $-$|
 > |Densidad|Proporcional a la magnitud de $E$|
 > |No se cruzan|Dos líneas nunca se intersectan|
@@ -169,12 +171,14 @@ dg-publish: true
 > 
 > $$\Delta V = \frac{W}{q} \qquad \Longrightarrow \qquad \Delta U = q \cdot \Delta V$$
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > El campo eléctrico apunta de mayor a menor potencial, igual que el agua fluye de mayor a menor altura.
 > 
 > **Comparación de conceptos:**
 > 
 > |Magnitud|Símbolo|Unidad|Tipo|Depende de $q_{prueba}$|
-> |---|---|---|---|---|
+> |:---|:---|:---|:---|:---|
 > |Fuerza de Coulomb|$F_e$|N|Vectorial|✅ Sí|
 > |Campo eléctrico|$E$|V/m|Vectorial|❌ No|
 > |Energía potencial|$U$|J|Escalar|✅ Sí|
@@ -205,7 +209,7 @@ dg-publish: true
 > **Comparación DC vs AC:**
 > 
 > |Aspecto|DC (Corriente Continua)|AC (Corriente Alterna)|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Dirección**|Un solo sentido|Cambia periódicamente|
 > |**Fuentes**|Baterías, pilas, paneles solares|Red eléctrica, generadores|
 > |**Uso típico**|Electrónica, dispositivos móviles|Electrodomésticos, motores|
@@ -220,7 +224,7 @@ dg-publish: true
 > El curso se llama **Fundamentos de Electricidad y Sistemas Digitales** porque abarca ambos campos. Aunque están íntimamente relacionados, tienen enfoques y objetivos distintos.
 > 
 > |Aspecto|Electrónica|Electricidad|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Definición**|Diseña y usa componentes para controlar el flujo de electrones y procesar señales|Se enfoca en la generación, transmisión, distribución y uso de energía eléctrica|
 > |**Enfoque principal**|Controlar señales y datos mediante circuitos digitales o analógicos|Transportar y utilizar energía para alimentar equipos y sistemas|
 > |**Componentes**|Resistencias, capacitores, diodos, transistores, microcontroladores, sensores|Generadores, transformadores, cables, interruptores, fusibles, motores|
@@ -290,8 +294,8 @@ dg-publish: true
 
 > [!quote] 🔗 Conexiones
 >
-> - Siguiente: [[02 - Principios de Generacion de Energia Electrica]] — de la carga al generador
-> - Relacionado: [[03 - Elementos Basicos de un Circuito Electrico]] y [[05 - Leyes de Ohm y Kirchhoff]] — aplicas Coulomb y campo en circuitos
+> - Siguiente: [[02 - Principios de Generacion de Energia Electrica|tipo:ver_también|02 - Principios de Generacion de Energia Electrica]] — de la carga al generador
+> - Relacionado: [[03 - Elementos Basicos de un Circuito Electrico|tipo:ver_también|03 - Elementos Basicos de un Circuito Electrico]] y [[05 - Leyes de Ohm y Kirchhoff|tipo:ver_también|05 - Leyes de Ohm y Kirchhoff]] — aplicas Coulomb y campo en circuitos
 
 ---
 
@@ -299,9 +303,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[02 - Principios de Generacion de Energia Electrica]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[02 - Principios de Generacion de Energia Electrica|tipo:ver_también|02 - Principios de Generacion de Energia Electrica]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #electricidad #carga #voltaje #corriente #coulomb #campo #potencial #millikan #EYAG1037 #FESD #ESPOL #unidad1

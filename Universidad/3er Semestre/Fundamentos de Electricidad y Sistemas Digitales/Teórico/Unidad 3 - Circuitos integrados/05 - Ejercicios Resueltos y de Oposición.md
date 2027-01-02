@@ -29,7 +29,7 @@ dg-publish: true
 > [!success] 📋 Receta (válida para cualquier ejercicio del PDF)
 >
 > |Paso|Acción|Herramienta|
-> |---|---|---|
+> |:---|:---|:---|
 > |**1**|Verifica realimentación negativa $\Rightarrow$ zona lineal|Si no hay, es comparador (ver [[04 - Integrador, Derivador y Circuitos No Lineales#⚖️ Comparadores — OPAM en lazo abierto\|04]])|
 > |**2**|Aplica $V_+\approx V_-$ (cortocircuito virtual) y $I\approx 0$|Fija el potencial del nodo inversor|
 > |**3**|Escribe KCL en el/los nodos con incógnita (nodo inversor, nodo $X$, nodo $C$)|$\sum i_{salientes}=0$|
@@ -48,7 +48,7 @@ dg-publish: true
 > [!success] 📊 Solución (PDF p.28-29, con KCL en $X$)
 >
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|Tierra virtual: $V_-=0$ V. Corrientes al nodo inversor: $I_1=V_1/5\text{k}$, $I_{10k}=(0-V_X)/10\text{k}$|
 > |**2**|KCL nodo inversor ($I_+=0$): $V_1/5 + (-V_X)/10=0 \Rightarrow V_X = -2V_1$? No — cuidado: PDF define $I_1=(V_1-0)/5$, $I_2=(V_X-0)/10$ con signo. Resolviendo sistema completo del PDF:|
 > |**3**|KCL nodo $X$: $(V_X-V_2)/2 + V_X/1 + V_X/10 =0$ (corrientes salientes de $X$ hacia $V_2$, masa y nodo inversor)|
@@ -57,6 +57,8 @@ dg-publish: true
 >
 > $$\boxed{\frac{V_2}{V_1} = -\frac{160}{25} = -6.4}$$
 >
+> > [!note] 📌 Nota clave
+> >
 > > 📌 El factor $6.4$ es mayor que el simple cociente $R_2/R_1$ por la red en derivación a masa ($1\text{ k}$) que forma un divisor adicional.
 
 ---
@@ -71,7 +73,7 @@ dg-publish: true
 > [!success] 📊 Solución
 >
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|Primer OPAM inversor: $v_s$ por $50$ a inversor, realimentación $100$ $\Rightarrow$ ganancia $-2$|
 > |**2**|$v_2 = -2\,v_s = -2\sin 100t$ **V**|
 > |**3**|Segundo nodo: $v_1 = v_s -20\cdot i_1$, con $i_1 = v_s/50$ (corriente por la rama de entrada)|
@@ -79,6 +81,8 @@ dg-publish: true
 >
 > $$\boxed{v_2 = -2\sin100t\ \text{V}, \quad v_1 = \frac{3}{5}\sin100t\ \text{V}}$$
 >
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Coincide con el PDF p.31: $v_1=3/5\,v_s$.
 
 ---
@@ -93,7 +97,7 @@ dg-publish: true
 > [!success] 📊 Solución (PDF p.33-34 + Thevenin)
 >
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|KCL en $C$ (corrientes salientes positivas): $-(9-v_C)/4 + v_C/3 + v_C/6 =0$|
 > |**2**|Despejando: $v_C/3+v_C/6 = (9-v_C)/4 \Rightarrow v_C(1/3+1/6+1/4)=9/4 \Rightarrow v_C=3\text{ V}$|
 > |**3**|$i_1=(9-v_C)/4=(9-3)/4=1.5\text{ A}$|
@@ -103,6 +107,8 @@ dg-publish: true
 >
 > $$\boxed{v_C=3\text{ V},\ i_1=1.5\text{ A},\ R_{in}=6\ \Omega,\ v_2=-5\text{ V},\ i_4=-0.5\text{ A}}$$
 >
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Ampliación Thevenin (PDF p.34): visto desde $A$-$B$ (fuente $9$ V con $3,4,6$): $I=9/10=0.9\text{ A}$, $V_{th}=6\times0.9=5.4\text{ V}$, $R_{th}=3+ (6\cdot4)/(6+4)=5.4\ \Omega$.
 
 ---
@@ -117,7 +123,7 @@ dg-publish: true
 > [!success] 📊 Solución
 >
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|KCL en $C$: $-(21-v_C)/3 + v_C/8 + v_C/6 + (v_C-v_2)/3=0$|
 > |**2**|OPAM inversor: $v_2 = -(5/3)v_C$|
 > |**3**|Sustituyendo $v_2$: $-(21-v_C)/3+v_C/8+v_C/6+v_C/3+ (5v_C)/(9)=0 \Rightarrow v_C=6\text{ V}$ (PDF p.38 corrige valor exacto a $6$ V; el $5.25$ es paso intermedio)|
@@ -146,6 +152,8 @@ dg-publish: true
 >
 > Es el diferencial de dos OPAMs visto en clase (equivalente al de [[02 - Aplicaciones de los OPAMs - Minimización de Ruido]]).
 
+---
+
 ## 📐 Ejercicio 6 — Dos Etapas No Inversoras (PDF pp. 41-43)
 
 > [!example] ✏️ Enunciado
@@ -159,6 +167,8 @@ dg-publish: true
 > $$v_o = \left(1+\frac{R_2}{R_1}\right)v_2 - \frac{R_2}{R_1}v_3 = \left(1+\frac{R_2}{R_1}\right)(v_2-v_1)$$
 >
 > $$\boxed{v_o = \left(1+\frac{R_2}{R_1}\right)(v_2-v_1)}$$
+
+---
 
 ## 📐 Ejercicio 7 — No Inversor con $v_i=-0.4$ V (PDF p. 44)
 
@@ -187,7 +197,7 @@ dg-publish: true
 > [!success] 📊 Solución
 >
 > |Inciso|Paso|Resultado|
-> |---|---|---|
+> |:---|:---|:---|
 > |**a**|Divisor $v_i = v_s\cdot R_1/(R_1+R_s)=10/(15)v_s$|$v_i = \frac{2}{3}v_s$|
 > |**b**|$v_o = -(R_2/R_1)v_i = -4\cdot \frac{2}{3}v_s$|$v_o = -\frac{8}{3}v_s$|
 > |**c**|$I_L = v_o/R_L = -\frac{8}{15}v_s$ (mA si $v_s$ en V)|$\boxed{I_L = -\frac{8}{15}v_s}$|
@@ -286,10 +296,10 @@ dg-publish: true
 
 > [!quote] 🔗 Conexiones
 >
-> - Base teórica: [[03 - Configuraciones Lineales Básicas del OPAM]] y [[04 - Integrador, Derivador y Circuitos No Lineales]] — fórmulas usadas aquí.
-> - Tarea #2 y ruido: [[02 - Aplicaciones de los OPAMs - Minimización de Ruido#📋 Ejercicios de la Tarea Autónoma #2 (Análisis Cuantitativo de Redes de OPAMs)|02 - Tarea #2]] — red en T y cascadas.
-> - Siguiente: [[06 - Aplicaciones de Integrados 555 - ADC - PWM]] — cambia de OPAM a 555/ADC.
-> - Previo: [[01 - CI no programables]] — por qué el OPAM es un CI no programable.
+> - Base teórica: [[03 - Configuraciones Lineales Básicas del OPAM|tipo:prerequisito|03 - Configuraciones Lineales Básicas del OPAM]] y [[04 - Integrador, Derivador y Circuitos No Lineales|tipo:prerequisito|04 - Integrador, Derivador y Circuitos No Lineales]] — fórmulas usadas aquí.
+> - Tarea #2 y ruido: [[02 - Aplicaciones de los OPAMs - Minimización de Ruido#📋 Ejercicios de la Tarea Autónoma #2 (Análisis Cuantitativo de Redes de OPAMs)|tipo:ejercicio|02 - Tarea #2]] — red en T y cascadas.
+> - Siguiente: [[06 - Aplicaciones de Integrados 555 - ADC - PWM|tipo:ver_también|06 - Aplicaciones de Integrados 555 - ADC - PWM]] — cambia de OPAM a 555/ADC.
+> - Previo: [[01 - CI no programables|tipo:prerequisito|01 - CI no programables]] — por qué el OPAM es un CI no programable.
 
 ---
 
@@ -297,9 +307,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[06 - Aplicaciones de Integrados 555 - ADC - PWM]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[06 - Aplicaciones de Integrados 555 - ADC - PWM|tipo:ver_también|06 - Aplicaciones de Integrados 555 - ADC - PWM]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #amplificadorOperacional #ejerciciosResueltos #oposicion #analisisNodal #thevenin #EYAG1037 #FESD #ESPOL #unidad3

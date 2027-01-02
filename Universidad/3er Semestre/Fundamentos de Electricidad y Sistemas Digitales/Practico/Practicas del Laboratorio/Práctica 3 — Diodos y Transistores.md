@@ -37,7 +37,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📦 Materiales necesarios
 >
 > | Material | Especificación |
-> |---|---|
+> |:---|:---|
 > | D1 | 1N4007 |
 > | Q1 | 2N3904 (NPN) |
 > | Relé | 12 V |
@@ -56,7 +56,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > El diodo es un elemento semiconductor con **ánodo** (A) y **cátodo** (K).
 >
 > |Condición|Comportamiento|Ecuación|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Directa** ($V_A > V_K$)|Conduce, actúa como cortocircuito|$V_D \approx 0.7\text{ V}$ (silicio)|
 > |**Inversa** ($V_A < V_K$)|Bloquea, actúa como circuito abierto|$I \approx 0$|
 >
@@ -68,7 +68,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > El BJT tiene 3 terminales: **Base** (B), **Colector** (C), **Emisor** (E). Configuración NPN.
 >
 > |Modo|Condición|Comportamiento|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Corte**|$V_{BE} < 0.7\text{ V}$|Switch abierto, $I_C = 0$|
 > |**Saturación**|$V_{BE} \gg 0.7\text{ V}$|Switch cerrado, $V_{CE(sat)} \approx 0.2\text{ V}$|
 >
@@ -89,7 +89,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📊 Tabla 1 — Salida del diodo
 >
 > |Condición|$V_{max}$ (V)|$V_{min}$ (V)|Observación|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |Polarización directa| | |Solo pasa semiciclo positivo|
 > |Polarización inversa| | |Se bloquea el semiciclo negativo|
 >
@@ -114,7 +114,7 @@ tags: [EYAG1037, laboratorio, practicas]
 > [!note] 📊 Tabla 2 — Mediciones del BJT
 >
 > |Variable|Pulsador sin presionar|Pulsador presionado|Modo|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |$V_x$| | | |
 > |$V_{BE}$| | |Corte / Saturación|
 > |$V_{CE}$| | |Corte / Saturación|
@@ -160,6 +160,14 @@ tags: [EYAG1037, laboratorio, practicas]
 >
 > Usa [[../Fundamentos del Laboratorio/FORMATO INFORME DE PRÁCTICA.pdf|FORMATO INFORME DE PRÁCTICA.pdf]] y [[../Fundamentos del Laboratorio/Formato Pre-prácticas.pdf|Formato Pre-prácticas.pdf]] para entregar. Simulaciones en Proteus.
 
+> [!quote] 🔗 Conexiones
+>
+> - Teoría: [[01 - Semiconductores y Bandas de Energía]], [[02 - El Diodo - Unión P-N]] y [[03 - Transistor BJT]]
+> - Previa: [[Práctica 2 — Ley de Ohm y Kirchhoff]]
+> - Siguiente: [[Práctica 4 — Fuentes Lineales]]
+
+---
+
 ## ✅ Metas de Aprendizaje
 > [!note] Nivel Básico
 >
@@ -182,11 +190,6 @@ tags: [EYAG1037, laboratorio, practicas]
 > - [ ] Relaciono el comportamiento del sensor de luz con la región de operación del BJT (corte vs saturación).
 >
 
-> [!quote] 🔗 Conexiones
->
-> - Teoría: [[01 - Semiconductores y Bandas de Energía]], [[02 - El Diodo - Unión P-N]] y [[03 - Transistor BJT]]
-> - Previa: [[Práctica 2 — Ley de Ohm y Kirchhoff]]
-> - Siguiente: [[Práctica 4 — Fuentes Lineales]]
 
 ---
 

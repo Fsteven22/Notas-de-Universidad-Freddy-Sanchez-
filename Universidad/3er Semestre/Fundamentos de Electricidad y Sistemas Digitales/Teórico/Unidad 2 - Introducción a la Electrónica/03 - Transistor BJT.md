@@ -12,7 +12,7 @@ dg-publish: true
 > El **transistor BJT (Bipolar Junction Transistor)** es un elemento semiconductor de tres terminales formado por dos uniones P-N (ver [[02 - El Diodo - Unión P-N]]). Puede operar como **interruptor (switch)** o como **amplificador de señal**.
 > 
 > |Terminal|Símbolo|Función|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Base (B)**|Control|Controla la corriente de colector|
 > |**Colector (C)**|Principal|Por donde entra la corriente principal|
 > |**Emisor (E)**|Salida|Por donde sale la corriente total|
@@ -32,6 +32,8 @@ dg-publish: true
 > - Cuánto abras la llave (cuánto $I_B$ metas) determina cuánta agua pasa (cuánto $I_C$ circula) — eso es **amplificar**.
 > - Si cierras la llave del todo, no pasa agua (**corte**). Si la abres al máximo, pasa todo lo que la tubería permite (**saturación**).
 > 
+> > [!tip] 💡 Clave
+> >
 > > 💡 En una unión (Emisor-Base) el transistor está "abierto" a propósito (como un diodo en directa) para que la corriente entre; en la otra unión (Base-Colector) está "cerrado" a propósito (como un diodo en inversa) para que la corriente no se escape por ahí, sino que sea "succionada" hacia el Colector.
 
 ---
@@ -43,7 +45,7 @@ dg-publish: true
 > El NPN y el PNP funcionan bajo el mismo principio (una corriente pequeña de base controla una corriente grande), pero con los materiales y las corrientes invertidas entre sí.
 > 
 > |Aspecto|NPN|PNP|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Estructura**|N — P — N|P — N — P|
 > |**Portador mayoritario**|Electrones|Huecos|
 > |**Flecha en el símbolo (emisor)**|Apunta hacia afuera de la base|Apunta hacia adentro de la base|
@@ -80,7 +82,7 @@ dg-publish: true
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/03_-_Transistor_BJT_01.svg]]
 > 
 > |Región|Condición|$I_C$|$V_{CE}$|Uso|
-> |---|---|---|---|---|
+> |:---|:---|:---|:---|:---|
 > |**Corte**|$I_B = 0$|$\approx 0$|$V_{CC}$|Switch abierto|
 > |**Activa**|$I_B > 0$, sin saturar|$beta \cdot I_B$|Variable|Amplificador|
 > |**Saturación**|$I_B$ suficientemente grande|$I_{C_{max}}$|$\approx 0$|Switch cerrado|
@@ -166,11 +168,11 @@ dg-publish: true
 
 > [!quote] 🔗 Conexiones
 >
-> - [[02 - El Diodo - Unión P-N]] — el transistor BJT combina dos uniones P-N.
-> - [[01 - Semiconductores y Bandas de Energía]] — base física de las regiones N y P.
-> - Previo: [[02 - El Diodo - Unión P-N]] y [[01 - Semiconductores y Bandas de Energía]]
-> - Siguiente: [[04 - Circuitos de Filtrado y Fuentes Lineales]] — donde el BJT conmuta
-> - Adelante: [[02 - Aplicaciones de los OPAMs - Minimización de Ruido]]
+> - [[02 - El Diodo - Unión P-N|tipo:ver_también|02 - El Diodo - Unión P-N]] — el transistor BJT combina dos uniones P-N.
+> - [[01 - Semiconductores y Bandas de Energía|tipo:ver_también|01 - Semiconductores y Bandas de Energía]] — base física de las regiones N y P.
+> - Previo: [[02 - El Diodo - Unión P-N|tipo:prerequisito|02 - El Diodo - Unión P-N]] y [[01 - Semiconductores y Bandas de Energía|tipo:prerequisito|01 - Semiconductores y Bandas de Energía]]
+> - Siguiente: [[04 - Circuitos de Filtrado y Fuentes Lineales|tipo:ver_también|04 - Circuitos de Filtrado y Fuentes Lineales]] — donde el BJT conmuta
+> - Adelante: [[02 - Aplicaciones de los OPAMs - Minimización de Ruido|tipo:ver_también|02 - Aplicaciones de los OPAMs - Minimización de Ruido]]
 
 ---
 
@@ -178,9 +180,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[04 - Circuitos de Filtrado y Fuentes Lineales]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[04 - Circuitos de Filtrado y Fuentes Lineales|tipo:ver_también|04 - Circuitos de Filtrado y Fuentes Lineales]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #transistor #BJT #NPN #PNP #switch #amplificador #saturacion #EYAG1037 #FESD #ESPOL #unidad2

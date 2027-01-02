@@ -16,7 +16,7 @@ dg-publish: true
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/01_-_Semiconductores_y_Bandas_de_Energía_01.svg]]
 > 
 > |Elemento|Tipo|Función principal|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Resistor**|Pasivo lineal|Limitar corriente|
 > |**Diodo**|Activo no lineal|Paso unidireccional de corriente|
 > |**Transistor**|Activo no lineal|Switch o amplificador|
@@ -36,7 +36,7 @@ dg-publish: true
 > Donde $\delta$ es la resistividad $(\Omega \cdot m)$, $l$ es la longitud de la muestra $(m)$ y $A$ es el área superficial incidente $(m^2)$.
 > 
 > |Material|Tipo|Resistividad|
-> |---|---|---|
+> |:---|:---|:---|
 > |Cobre|Conductor|$10^{-6}\ \Omega\cdot cm$|
 > |Germanio (Ge)|Semiconductor|$50\ \Omega\cdot cm$|
 > |Silicio (Si)|Semiconductor|$50\times10^{3}\ \Omega\cdot cm$|
@@ -60,7 +60,7 @@ dg-publish: true
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/01_-_Semiconductores_y_Bandas_de_Energía_02.svg]]
 > 
 > |Material|Band gap $E_g$|Comportamiento|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Aislante**|$> 5\text{ eV}$|Electrones no pueden saltar a conducción|
 > |**Semiconductor Si**|$1.1\text{ eV}$|Salto posible con energía térmica o luz|
 > |**Semiconductor Ge**|$0.67\text{ eV}$|Más fácil de excitar que el Si|
@@ -103,6 +103,8 @@ dg-publish: true
 > - **Portador minoritario:** huecos.
 > - Cuando el electrón extra abandona el átomo donador, ese átomo queda con carga positiva neta.
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 El material tipo N es eléctricamente neutro en conjunto — los iones positivos fijos compensan los electrones libres.
 >
 
@@ -114,6 +116,8 @@ dg-publish: true
 > - **Portador mayoritario:** huecos (carga positiva).
 > - **Portador minoritario:** electrones.
 > 
+> > [!tip] 💡 Clave
+> >
 > > 💡 **Analogía del hueco:** es como un asiento vacío en un bus. El asiento no se mueve, pero cuando alguien lo ocupa deja otro vacío — la "ausencia" se desplaza.
 
 > [!note] 🖼️ Tipos de Semiconductores
@@ -131,7 +135,7 @@ dg-publish: true
 > [!success] 📊 Conductor vs Semiconductor vs Aislante
 > 
 > |Propiedad|Conductor|Semiconductor|Aislante|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**Resistividad**|$\sim 10^{-6}\ \Omega\cdot cm$|$50$ a $50\times10^3\ \Omega\cdot cm$|$10^{12}\ \Omega\cdot cm$|
 > |**Ejemplo**|Cobre|Silicio, Germanio|Mica, vidrio|
 > |**Band gap**|$\approx 0$|$0.67$ a $1.1\text{ eV}$|$>5\text{ eV}$|
@@ -194,10 +198,10 @@ dg-publish: true
 > [!quote] 🔗 Conexiones
 >
 > Esta nota es la base conceptual para:
-> - [[02 - El Diodo - Unión P-N]] — la unión de un material tipo P con uno tipo N.
-> - [[03 - Transistor BJT]] — dispositivo de tres terminales formado por dos uniones P-N.
-> - Siguiente: [[02 - El Diodo - Unión P-N]] — union P-N
-> - Luego: [[03 - Transistor BJT]] y [[04 - Circuitos de Filtrado y Fuentes Lineales]]
+> - [[02 - El Diodo - Unión P-N|tipo:ver_también|02 - El Diodo - Unión P-N]] — la unión de un material tipo P con uno tipo N.
+> - [[03 - Transistor BJT|tipo:ver_también|03 - Transistor BJT]] — dispositivo de tres terminales formado por dos uniones P-N.
+> - Siguiente: [[02 - El Diodo - Unión P-N|tipo:ver_también|02 - El Diodo - Unión P-N]] — union P-N
+> - Luego: [[03 - Transistor BJT|tipo:ver_también|03 - Transistor BJT]] y [[04 - Circuitos de Filtrado y Fuentes Lineales|tipo:ver_también|04 - Circuitos de Filtrado y Fuentes Lineales]]
 
 ---
 
@@ -205,9 +209,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[02 - El Diodo - Unión P-N]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[02 - El Diodo - Unión P-N|tipo:ver_también|02 - El Diodo - Unión P-N]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #semiconductores #electronica #bandasEnergia #tipoN #tipoP #EYAG1037 #FESD #ESPOL #unidad2

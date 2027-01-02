@@ -26,7 +26,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/06_-_Teoremas_de_Analisis_de_Circuitos_01.svg]]
 > 
 > |Teorema|Utilidad principal|
-> |---|---|
+> |:---|:---|
 > |**Superposición**|Circuitos con múltiples fuentes independientes|
 > |**Thévenin**|Simplificar una red para analizar el elemento de carga|
 > |**Norton**|Alternativa corriente al equivalente Thévenin|
@@ -57,6 +57,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > El **Teorema de Superposición** establece que en un circuito lineal con múltiples fuentes independientes, la respuesta (voltaje o corriente) en cualquier elemento es la **suma algebraica** de las respuestas producidas por cada fuente actuando individualmente, mientras las demás se eliminan.
 > 
+> > [!quote] 💬 Cita
+> >
 > > _"La respuesta total es la superposición (suma) de las respuestas individuales de cada fuente."_
 > 
 > ### ⚙️ Procedimiento
@@ -66,14 +68,18 @@ tags: [EYAG1037, unidad1, electricidad]
 > ### 🔕 Cómo "apagar" una fuente
 > 
 > |Tipo de fuente|Acción para apagarla|Equivalente eléctrico|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Fuente de voltaje independiente**|Reemplazar por un **cortocircuito** ($V = 0$)|Cable conductor|
 > |**Fuente de corriente independiente**|Reemplazar por un **circuito abierto** ($I = 0$)|Desconexión|
 > 
+> > [!warning] ⚠️ Precaución
+> >
 > > ⚠️ Las **fuentes dependientes** (controladas) **nunca se apagan**; permanecen activas durante todo el análisis.
 > 
 > ### 🧮 Ejemplo resuelto
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Dado: $V_s = 12\text{ V}$, $I_s = 2\text{ A}$, $R_1 = 6\ \Omega$, $R_2 = 3\ \Omega$. Encontrar $V_{R2}$.
 > > 
 > > **Paso 1 — Solo $V_s$ activa** (apagar $I_s$: circuito abierto):
@@ -93,7 +99,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > ### ⚠️ Limitaciones
 > 
 > |Aplica|No aplica|
-> |---|---|
+> |:---|:---|
 > |Voltajes y corrientes (cantidades lineales)|Potencia ($P = I^2R$: no lineal)|
 > |Circuitos con elementos lineales|Circuitos con elementos no lineales|
 
@@ -117,6 +123,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > **Aplica a:** circuitos de **una sola malla** (resistores en serie con una fuente de voltaje).
 > 
+> > [!quote] 💬 Cita
+> >
 > > _"Método para hallar la tensión a través de una resistencia en un circuito de una sola malla."_
 > 
 > $$\boxed{V_{R_i} = \frac{V_f \cdot R_i}{R_{eq}}}$$
@@ -125,6 +133,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > **Ejemplo resuelto:**
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Circuito: $V_S = 12\text{ V}$, $R_3 = 4\ \Omega$ (serie), $R_1 = 6\ \Omega | R_2 = 3\ \Omega$ en paralelo.
 > > 
 > > Paso 1 — Reducir paralelo: $R_{1|2} = \dfrac{6 \times 3}{6 + 3} = 2\ \Omega$
@@ -139,16 +149,22 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > **Aplica a:** circuitos con **un solo par de nodos** (resistores en paralelo con una fuente de corriente).
 > 
+> > [!quote] 💬 Cita
+> >
 > > _"Método para hallar la corriente a través de una resistencia en un circuito con un solo par de nodos."_
 > 
 > $$\boxed{I_{R_i} = \frac{R_{eq} \cdot I_f}{R_i}}$$
 > 
 > Donde $R_{eq}$ es la resistencia equivalente del paralelo, $I_f$ es la fuente de corriente, y $R_i$ es la resistencia de la **rama donde se calcula** la corriente.
 > 
+> > [!tip] 💡 Clave
+> >
 > > 💡 **Equivalencia para dos resistores en paralelo:** las dos expresiones siguientes son idénticas algebraicamente: $$I_{R_1} = I_f \cdot \frac{R_{eq}}{R_1} \equiv I_f \cdot \frac{R_2}{R_1 + R_2}$$ La segunda forma surge de sustituir $R_{eq} = \dfrac{R_1 R_2}{R_1+R_2}$ y simplificar. Usa la que prefieras, pero no las mezcles en el mismo desarrollo.
 > 
 > **Ejemplo resuelto:**
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Circuito: fuente de corriente $I_f = 3\text{ A}$, $R_1 = 6\ \Omega$ y $R_2 = 3\ \Omega$ en paralelo. Encontrar $I_{R_1}$ e $I_{R_2}$.
 > > 
 > > $R_{eq} = \dfrac{6 \times 3}{6 + 3} = 2\ \Omega$
@@ -162,7 +178,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > ### 📊 Comparación rápida
 > 
 > ||Divisor de voltaje|Divisor de corriente|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Configuración**|Resistores en **serie**|Resistores en **paralelo**|
 > |**Fuente**|Fuente de voltaje $V_f$|Fuente de corriente $I_f$|
 > |**Fórmula**|$V_{R_i} = \dfrac{V_f \cdot R_i}{R_{eq}}$|$I_{R_i} = \dfrac{R_{eq} \cdot I_f}{R_j}$|
@@ -207,7 +223,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **Cálculo de $R_{Th}$:**
 > 
 > |Condición del circuito|Método|
-> |---|---|
+> |:---|:---|
 > |**Solo fuentes independientes**|Apagar todas las fuentes; calcular $R_{eq}$ vista desde $A$-$B$|
 > |**Con fuentes dependientes**|Aplicar fuente de prueba $V_x$ (o $I_x$) en $A$-$B$; $R_{Th} = V_x / I_x$|
 > 
@@ -221,6 +237,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > ### 🧮 Ejemplo resuelto
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Dado: $V_s = 30\text{ V}$, $R_1 = 6\ \Omega$, $R_2 = 4\ \Omega$, $R_3 = 3\ \Omega$ (carga a retirar). Terminales $A$-$B$ tras retirar $R_3$.
 > > 
 > > **$V_{Th}$** (circuito abierto en $A$-$B$):
@@ -253,7 +271,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > ### ⚙️ Parámetros del equivalente Norton
 > 
 > |Parámetro|Definición|Cómo se obtiene|
-> |---|---|---|
+> |:---|:---|:---|
 > |$I_N$|Corriente de cortocircuito entre $A$ y $B$|Cortocircuitar terminales $A$-$B$ y medir $I_{sc}$|
 > |$R_N$|Resistencia vista desde $A$-$B$|Idéntica a $R_{Th}$|
 > 
@@ -269,6 +287,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > ### 🧮 Ejemplo resuelto
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Usando el mismo circuito del ejemplo Thévenin: $V_s = 30\text{ V}$, $R_1 = 6\ \Omega$, $R_2 = 4\ \Omega$.
 > > 
 > > **$R_N = R_{Th} = 2.4\ \Omega$** (igual al caso Thévenin)
@@ -302,14 +322,18 @@ tags: [EYAG1037, unidad1, electricidad]
 > ### ⚙️ Fórmulas de transformación
 > 
 > |De → A|Fórmula|Resistencia|
-> |---|---|---|
+> |:---|:---|:---|
 > |Voltaje → Corriente|$I_s = \dfrac{V_s}{R_s}$|$R_s$ pasa de serie a **paralelo**|
 > |Corriente → Voltaje|$V_s = I_s \cdot R_s$|$R_s$ pasa de paralelo a **serie**|
 > 
+> > [!warning] ⚠️ Precaución
+> >
 > > ⚠️ La transformación aplica solo a **fuentes independientes**. Las fuentes dependientes no pueden transformarse de esta manera sin modificar las variables de control.
 > 
 > ### 🧮 Ejemplo resuelto
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Fuente de voltaje: $V_s = 20\text{ V}$, $R_s = 5\ \Omega$ en serie.
 > > 
 > > Equivalente Norton: $$I_s = \frac{20}{5} = 4\text{ A} \qquad \text{con } R_s = 5\ \Omega \text{ en paralelo}$$
@@ -330,6 +354,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > El **Teorema de Máxima Transferencia de Potencia** establece la condición bajo la cual una carga $R_L$ extrae la mayor potencia posible de una red con equivalente Thévenin ($V_{Th}$, $R_{Th}$).
 > 
+> > [!quote] 💬 Cita
+> >
 > > _"La máxima potencia se transfiere a la carga cuando $R_L = R_{Th}$."_
 > 
 > $$\boxed{R_L = R_{Th}} \quad \Longrightarrow \quad P_{máx} = \frac{V_{Th}^2}{4 R_{Th}}$$
@@ -347,15 +373,19 @@ tags: [EYAG1037, unidad1, electricidad]
 > ### 📊 Comportamiento de la potencia en función de $R_L$
 > 
 > |Condición|Potencia en $R_L$|Eficiencia|
-> |---|---|---|
+> |:---|:---|:---|
 > |$R_L \ll R_{Th}$|Baja (casi cortocircuito)|Baja|
 > |$R_L = R_{Th}$|**Máxima**: $P_{máx} = \dfrac{V_{Th}^2}{4R_{Th}}$|50 %|
 > |$R_L \gg R_{Th}$|Tiende a cero (casi circuito abierto)|Alta pero $P \to 0$|
 > 
+> > [!tip] 💡 Clave
+> >
 > > 💡 Nótese que la **eficiencia en el punto de máxima potencia es solo del 50 %**: la mitad de la potencia se disipa en $R_{Th}$. Este compromiso es aceptable en telecomunicaciones y electrónica de señal, pero no en sistemas de potencia, donde se prioriza la eficiencia.
 > 
 > ### 🧮 Ejemplo resuelto
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Dado el equivalente Thévenin: $V_{Th} = 12\text{ V}$, $R_{Th} = 3\ \Omega$.
 > > 
 > > **Condición:** $R_L = R_{Th} = 3\ \Omega$
@@ -380,13 +410,17 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > El **método de corrientes de malla** (y su forma matricial) solo puede aplicarse a **circuitos planos**.
 > 
+> > [!quote] 💬 Cita
+> >
 > > _"Un circuito es plano si puede dibujarse en un plano de manera que ninguna rama pase sobre o por debajo de otra rama."_
 > 
 > |Tipo|Descripción|Método aplicable|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Circuito plano**|Se puede redibujar sin cruces de ramas|Mallas ✅|
 > |**Circuito no plano**|Alguna rama inevitablemente cruza otra|Solo nodos ✅|
 > 
+> > [!tip] 💡 Clave
+> >
 > > 💡 La mayoría de circuitos en cursos introductorios son planos. Si un circuito parece tener cruces, intenta redibujarlo antes de concluir que es no plano.
 
 ---
@@ -413,12 +447,14 @@ tags: [EYAG1037, unidad1, electricidad]
 > **Lado izquierdo — matriz $[R]$:**
 > 
 > |Entrada|Regla|Signo|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Término propio** $R_{kk}$|Corriente de malla $k$ × suma de **todas** las resistencias de la malla $k$|**Positivo**|
 > |**Término mutuo** $R_{kj}$|Corriente de malla $j$ × resistencias **compartidas** entre malla $k$ y malla $j$|**Negativo** (corrientes opuestas)|
 > 
 > **Ejercicio de la Sesión 5 — dos mallas:**
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Circuito con $V_1$, $V_2$, $R_1$, $R_2$, $R_3$ (compartida entre mallas), $R_4$, $R_5$. Corrientes $I_1$ (malla izq.) e $I_2$ (malla der.).
 > > 
 > > Por inspección directa:
@@ -451,14 +487,18 @@ tags: [EYAG1037, unidad1, electricidad]
 > **Lado izquierdo — matriz $[G]$:**
 > 
 > |Entrada|Regla|Signo|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Término propio** $G_{kk}$|Tensión $V_k$ × suma de **todas** las conductancias conectadas al nodo $k$|**Positivo**|
 > |**Término mutuo** $G_{kj}$|Tensión $V_j$ × conductancias del ramal que une **directamente** el nodo $k$ con el nodo $j$|**Negativo**|
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 **Propiedad importante:** la matriz $G$ es **simétrica respecto a la diagonal principal** ($G_{kj} = G_{jk}$) siempre que el circuito contenga únicamente fuentes de corriente independientes. Con fuentes dependientes esto puede no cumplirse.
 > 
 > **Ejercicio de la Sesión 5 — dos nodos:**
 > 
+> > [!example] ✏️ Desarrollo
+> >
 > > Circuito: fuente $I_a$ (↑), $G_1$ y $G_2$ entre nodos, $I_b$ (↓), $G_3$. Nodo de referencia en tierra.
 > > 
 > > Por inspección directa:
@@ -495,7 +535,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > [!success]- 📊 Resumen comparativo
 > 
 > |Teorema|Modelo equivalente|Condición|Ventaja principal|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**Superposición**|Sin reducción|Múltiples fuentes|Analiza cada fuente por separado|
 > |**Thévenin**|$V_{Th}$ + $R_{Th}$ en serie|Red lineal|Simplifica el análisis de la carga|
 > |**Norton**|$I_N$ + $R_N$ en paralelo|Red lineal|Dual de Thévenin, útil con cargas en paralelo|
@@ -536,6 +576,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > [5] A. Hermosa Donante, _Electrónica Aplicada_, 1.ª ed. Mexico: Alfaomega Grupo Editor, 2013, pp. 76–130. ISBN-13: 9786077074045.
 
+---
+
 ## ✅ Metas de Aprendizaje
 > [!note] Nivel Basico
 >
@@ -564,9 +606,9 @@ tags: [EYAG1037, unidad1, electricidad]
 
 > [!quote] 🔗 Conexiones
 >
-> - Previo: [[05 - Leyes de Ohm y Kirchhoff]] — base para Thevenin/Norton y mallas/nodos
-> - Siguiente: [[04 - Circuitos de Filtrado y Fuentes Lineales]] — Thevenin aplicado a fuentes
-> - Adelante: [[02 - Aplicaciones de los OPAMs - Minimización de Ruido]] — donde Thevenin reaparece con OPAMs
+> - Previo: [[05 - Leyes de Ohm y Kirchhoff|tipo:prerequisito|05 - Leyes de Ohm y Kirchhoff]] — base para Thevenin/Norton y mallas/nodos
+> - Siguiente: [[04 - Circuitos de Filtrado y Fuentes Lineales|tipo:ver_también|04 - Circuitos de Filtrado y Fuentes Lineales]] — Thevenin aplicado a fuentes
+> - Adelante: [[02 - Aplicaciones de los OPAMs - Minimización de Ruido|tipo:ver_también|02 - Aplicaciones de los OPAMs - Minimización de Ruido]] — donde Thevenin reaparece con OPAMs
 
 ---
 
@@ -574,9 +616,9 @@ tags: [EYAG1037, unidad1, electricidad]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[01 - Semiconductores y Bandas de Energía]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[01 - Semiconductores y Bandas de Energía|tipo:ver_también|01 - Semiconductores y Bandas de Energía]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #teoremas #superposición #thévenin #norton #transformación #potencia #divisorVoltaje #divisorCorriente #mallas #nodos #matricial #circuitoPlano #circuitos #análisis #EYAG1037 #FESD #ESPOL #unidad1

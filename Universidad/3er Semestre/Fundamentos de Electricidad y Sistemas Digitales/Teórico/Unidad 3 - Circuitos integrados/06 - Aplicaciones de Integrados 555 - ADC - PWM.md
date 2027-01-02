@@ -54,7 +54,7 @@ dg-publish: true
 > A diferencia de los otros dos modos, el biestable **no usa red RC de temporización** — no hay condensadores ni resistencias que definan tiempos. Su comportamiento depende exclusivamente de dos entradas digitales, y el circuito se comporta como un **flip-flop Set-Reset (latch SR)**: permanece indefinidamente en uno de dos estados estables (salida ALTA o BAJA) hasta que una señal externa lo obliga a cambiar.
 >
 > |Pin|Función en modo biestable|
-> |---|---|
+> |:---|:---|
 > |**Pin 2 (Trigger)**|Entrada **SET**: un pulso en BAJO pone la salida en ALTO|
 > |**Pin 4 (Reset)**|Entrada **RESET**: un pulso en BAJO fuerza la salida a BAJO|
 > |**Pin 6 (Threshold)**|Conectado directamente a **tierra** — evita que el temporizador cambie de estado por sí solo|
@@ -68,13 +68,15 @@ dg-publish: true
 > 
 > **Por qué importa:** Entender que la salida depende del último pulso y no de la duración del mismo evita medir "anchos de pulso" donde solo hay enclavamiento — el error típico al confundir el biestable con el monoestable.
 >
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Es, en esencia, una **memoria de 1 bit**: no mide tiempo, solo recuerda cuál de los dos botones se presionó por última vez.
 >
 
 > [!success] 📊 Astable vs. Monoestable vs. Biestable
 > 
 > |Característica|Astable|Monoestable|Biestable|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**Salida**|Onda cuadrada continua|Un solo pulso por disparo|Se mantiene ALTA o BAJA indefinidamente|
 > |**Componentes clave**|$R_1, R_2, C$|$R, C$|Ninguno de temporización (solo resistencias pull-up en Trigger/Reset)|
 > |**Fórmula principal**|$f = 1.44/((R_1+2R_2)C)$|$t = 1.1RC$|No aplica (no hay temporización)|
@@ -90,13 +92,15 @@ dg-publish: true
 > **Secuencia observada (según el cronograma de tiempos del informe):**
 >
 > |Intervalo|Evento|Estado de la salida (Pin 3)|
-> |---|---|---|
+> |:---|:---|:---|
 > |$t=0$ a $1\text{ s}$|Reposo — ambos pulsadores sin presionar (Trigger y Reset en ALTO)|BAJO (LED apagado)|
 > |$t\approx1\text{ s}$|Se presiona el pulsador de **Trigger** — Pin 2 cae a BAJO brevemente|Cambia a ALTO|
 > |$t=1.5\text{ s}$ a $5\text{ s}$|Trigger vuelve a ALTO; la salida se **enclava** en ALTO (memoria)|ALTO (LED encendido)|
 > |$t\approx5\text{ s}$|Se presiona el pulsador de **Reset** — Pin 4 cae a BAJO brevemente|Cambia a BAJO|
 > |$t>5.5\text{ s}$|Reset vuelve a ALTO; la salida se enclava en BAJO|BAJO (LED apagado)|
 >
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Nótese que la salida **no depende de cuánto dura el pulso** (a diferencia del monoestable, donde $t=1.1RC$ fija la duración exacta): basta un pulso momentáneo en Trigger o Reset para que el estado cambie y se mantenga, sin importar que el pulsador se suelte de inmediato.
 
 ---
@@ -120,11 +124,13 @@ dg-publish: true
 > **Formas comunes de generar PWM:**
 > 
 > |Método|Descripción|
-> |---|---|
+> |:---|:---|
 > |**555 astable modificado**|Variando $R_2$ (o con diodo) se ajusta el duty cycle manteniendo la frecuencia|
 > |**Comparador + onda triangular**|Se compara una señal de control con una portadora triangular; el cruce define el ancho del pulso|
 > |**Microcontrolador**|Módulos de hardware (Timer/PWM) generan la señal digitalmente|
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 El PWM es la base de muchas fuentes conmutadas y controladores de motor: en vez de disipar potencia en un elemento resistivo (como en un control lineal), se conmuta a plena carga/apagado, reduciendo drásticamente las pérdidas.
 
 ---
@@ -152,6 +158,8 @@ dg-publish: true
 > 
 > Donde $LSB$ (bit menos significativo) es el menor cambio de voltaje que el ADC puede distinguir, y $V_{ref}$ es el voltaje de referencia del conversor.
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 A mayor número de bits, mayor precisión, pero también mayor tiempo de conversión y complejidad del circuito.
 >
 
@@ -167,7 +175,7 @@ dg-publish: true
 > [!success] 📊 Tipos comunes de ADC
 > 
 > |Tipo|Principio|Velocidad|Complejidad|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**Flash (paralelo)**|Banco de comparadores simultáneos|Muy alta|Alta (requiere $2^n-1$ comparadores)|
 > |**Aproximaciones sucesivas (SAR)**|Búsqueda binaria comparando contra un DAC interno|Media-alta|Media|
 > |**Rampa / doble rampa**|Cuenta el tiempo que tarda una rampa en alcanzar la señal|Baja|Baja (pero muy precisa)|
@@ -190,7 +198,7 @@ dg-publish: true
 > **Dato:** $R_1 = 1\text{ k}\Omega$, $R_2 = 10\text{ k}\Omega$, $C = 0.1\ \mu F$.
 > 
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|$f = \dfrac{1.44}{(R_1+2R_2)C} = \dfrac{1.44}{(1000+20000)\times 0.1\times10^{-6}} \approx 686\text{ Hz}$|
 > |**2**|$D = \dfrac{R_1+R_2}{R_1+2R_2} = \dfrac{1000+10000}{1000+20000} \approx 0.524 ;(52.4%)$|
 > |**3**|Conclusión: oscilador de ~686 Hz con duty cycle cercano al 50% , útil como reloj o tono audible|
@@ -201,7 +209,7 @@ dg-publish: true
 > **Dato:** ADC de $n = 10$ bits, $V_{ref} = 5\text{ V}$.
 > 
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|Niveles $= 2^{10} = 1024$|
 > |**2**|$LSB = \dfrac{5}{1024} \approx 4.88\text{ mV}$|
 > |**3**|Conclusión: el ADC puede distinguir cambios de voltaje de aproximadamente 4.88 mV; una señal de entrada de 2.5 V se codificaría como el código digital $512$ (a mitad de escala)|
@@ -212,12 +220,14 @@ dg-publish: true
 > **Dato:** Un 555 en modo biestable parte con la salida en BAJO. Se presiona Trigger, luego (sin tocar Reset) se vuelve a presionar Trigger, y finalmente se presiona Reset.
 >
 > |Paso|Acción|Estado de salida resultante|
-> |---|---|---|
+> |:---|:---|:---|
 > |**1**|Estado inicial|BAJO|
 > |**2**|Primer pulso en Trigger (SET)|ALTO|
 > |**3**|Segundo pulso en Trigger (SET) — la salida ya estaba en ALTO|Permanece ALTO (un SET repetido no cambia nada)|
 > |**4**|Pulso en Reset (RESET)|BAJO|
 >
+> > [!note] 📌 Nota clave
+> >
 > > 📌 A diferencia de un flip-flop JK, este SR simple **no tiene un comportamiento especial** si ambas entradas se activan a la vez (condición no permitida) — en la práctica basta con no presionar los dos pulsadores simultáneamente.
 
 ---
@@ -282,9 +292,9 @@ dg-publish: true
 
 > [!quote] 🔗 Conexiones
 >
-> - [[02 - Aplicaciones de los OPAMs - Minimización de Ruido]] → [[03 - Configuraciones Lineales Básicas del OPAM]] → [[04 - Integrador, Derivador y Circuitos No Lineales]] → [[05 - Ejercicios Resueltos y de Oposición]] — bloque completo de OPAMs del PDF EjREsAmpOp.
-> - [[01 - CI no programables]] — fundamento de los CI usados aquí.
-> - [[07 - Lógica fija y tablas de verdad]] — siguiente tema de la unidad: lógica digital fija (el biestable comparte la idea de "enclavamiento" con los flip-flops que se ven más adelante en Unidad 4).
+> - [[02 - Aplicaciones de los OPAMs - Minimización de Ruido|tipo:ejercicio|02 - Aplicaciones de los OPAMs - Minimización de Ruido]] → [[03 - Configuraciones Lineales Básicas del OPAM|tipo:ejercicio|03 - Configuraciones Lineales Básicas del OPAM]] → [[04 - Integrador, Derivador y Circuitos No Lineales|tipo:ejercicio|04 - Integrador, Derivador y Circuitos No Lineales]] → [[05 - Ejercicios Resueltos y de Oposición|tipo:ejercicio|05 - Ejercicios Resueltos y de Oposición]] — bloque completo de OPAMs del PDF EjREsAmpOp.
+> - [[01 - CI no programables|tipo:ver_también|01 - CI no programables]] — fundamento de los CI usados aquí.
+> - [[07 - Lógica fija y tablas de verdad|tipo:ver_también|07 - Lógica fija y tablas de verdad]] — siguiente tema de la unidad: lógica digital fija (el biestable comparte la idea de "enclavamiento" con los flip-flops que se ven más adelante en Unidad 4).
 
 ---
 
@@ -292,9 +302,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[07 - Lógica fija y tablas de verdad]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[07 - Lógica fija y tablas de verdad|tipo:ver_también|07 - Lógica fija y tablas de verdad]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #circuitosIntegrados #555 #PWM #ADC #modoBiestable #acondicionamientoDeSeñales #EYAG1037 #FESD #ESPOL #unidad3

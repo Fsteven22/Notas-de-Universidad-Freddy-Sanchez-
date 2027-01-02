@@ -8,7 +8,7 @@ dg-publish: true
 > [!info] 📌 Sobre esta nota Esta nota cubre todos los equipos que se usan en las prácticas del Laboratorio de Electrónica. Sirve como referencia rápida antes de cada práctica.
 > 
 > |Equipo|Función principal|
-> |---|---|
+> |:---|:---|
 > |Tablero Universal|Armar circuitos sin soldar|
 > |Protoboard|Probar circuitos en etapa inicial|
 > |Fuente DC|Alimentar circuitos con voltaje continuo|
@@ -35,6 +35,8 @@ dg-publish: true
 > 
 > **Por qué importa:** Tener claro qué puntos están unidos entre sí antes de armar evita cortos accidentales y «conexiones fantasma»: nodos que parecen correctos en el tablero pero no están eléctricamente unidos.
 >
+> > [!warning] ⚠️ Precaución
+> >
 > > ⚠️ Los puntos grandes están **aislados entre sí**. No confundir con el protoboard.
 > 
 > ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260525231332.png]]
@@ -57,10 +59,12 @@ dg-publish: true
 > **Conexiones correctas vs. incorrectas:**
 > 
 > |Situación|Resultado|
-> |---|---|
+> |:---|:---|
 > |Resistencia con pines en **distintas** regletas|✅ Correcto|
 > |Resistencia con ambos pines en la **misma** regleta|❌ Cortocircuito|
 > 
+> > [!tip] 💡 Clave
+> >
 > > 💡 Usar el programa **Fritzing** para simular conexiones antes de armar físicamente.
 > 
 > ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260525231403.png]]
@@ -83,7 +87,7 @@ dg-publish: true
 > La fuente DC (modelo **GW INSTEK GPS-4303**) entrega corriente continua para alimentar circuitos. Tiene **4 canales** independientes:
 > 
 > |Canal|Voltaje|Corriente máx.|
-> |---|---|---|
+> |:---|:---|:---|
 > |CH1 y CH2|0 – 30 V|0 – 3 A|
 > |CH3|0 – 5.2 V|1 A|
 > |CH4|8 – 15 V|1 A|
@@ -99,6 +103,8 @@ dg-publish: true
 > 4. Presionar el botón **rectangular (OUTPUT)** → la fuente entrega energía al circuito.
 >     
 > 
+> > [!warning] ⚠️ Precaución
+> >
 > > ⚠️ Nunca energizar el circuito antes de calibrar. Puede dañar componentes o causar accidentes.
 > 
 > **Modo dual (+Vcc / −Vcc):**
@@ -111,7 +117,7 @@ dg-publish: true
 > - No usar la bornera GND como referencia en modo dual.
 > 
 > |Cable|Color convención|Nodo|
-> |---|---|---|
+> |:---|:---|:---|
 > |Verde|Referencia (0V)|CH3(+) — CH1(−)|
 > |Rojo|+Vcc|CH1(+)|
 > |Azul|−Vcc|CH3(−)|
@@ -136,7 +142,7 @@ dg-publish: true
 > El **LCR** (modelo GW INSTEK) es un medidor de impedancias de alta precisión. Mide:
 > 
 > |Magnitud|Símbolo|Unidad|
-> |---|---|---|
+> |:---|:---|:---|
 > |Resistencia|R|Ω|
 > |Capacitancia|C|F|
 > |Inductancia|L|H|
@@ -150,6 +156,8 @@ dg-publish: true
 > 3. Leer el valor en la pantalla.
 >     
 > 
+> > [!tip] 💡 Clave
+> >
 > > 💡 En el curso se usa principalmente para medir **inductancia de bobinas**.
 
 ---
@@ -168,7 +176,7 @@ dg-publish: true
 > **Borneras:**
 > 
 > |Medición|Bornera +|Bornera −|
-> |---|---|---|
+> |:---|:---|:---|
 > |Voltaje / Resistencia / Continuidad|V / Ω|COM|
 > |Corriente ≤ 400 mA|mA|COM|
 > |Corriente ≤ 10 A|10A|COM|
@@ -176,7 +184,7 @@ dg-publish: true
 > **Variables que puede medir:**
 > 
 > |Posición|Variable|
-> |---|---|
+> |:---|:---|
 > |V~|Tensión CA (30 mV – 1000 V)|
 > |V—|Tensión CC (1 mV – 1000 V)|
 > |mV—|Tensión CC en milivoltios|
@@ -193,6 +201,8 @@ dg-publish: true
 > - **Botón amarillo**: alterna entre dos funciones del mismo selector (blanco/amarillo).
 >     
 > 
+> > [!warning] ⚠️ Precaución
+> >
 > > ⚠️ Al terminar, siempre regresar la perilla a **OFF** para no gastar la batería.
 > > 
 > > ⚠️ No exceder los 400 mA en la bornera mA — quema el fusible interno.
@@ -217,7 +227,7 @@ dg-publish: true
 > El generador de funciones produce señales AC de distintas formas. Disponibles en el lab:
 > 
 > |Modelo|Frecuencia|Amplitud máx.|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Meterman**|0.1 Hz – 10 MHz|24 Vpp|
 > |**GW INSTEK**|0.1 Hz – 10 MHz|24 Vpp|
 > 
@@ -243,7 +253,7 @@ dg-publish: true
 > **Cable BNC – lagarto:**
 > 
 > |Lagarto|Color|Función|
-> |---|---|---|
+> |:---|:---|:---|
 > |Rojo|+|Señal positiva|
 > |Negro|−|Referencia (GND)|
 
@@ -271,7 +281,7 @@ dg-publish: true
 > **Controles principales:**
 > 
 > |Control|Función|
-> |---|---|
+> |:---|:---|
 > |POSITION (vertical)|Desplaza la gráfica verticalmente|
 > |VOLTS/DIV|Ajusta la escala de amplitud por canal|
 > |MATH|Operaciones entre señales (suma, resta, FFT)|
@@ -292,6 +302,8 @@ dg-publish: true
 > 3. Si no aparece → la punta está fallando.
 >     
 > 
+> > [!tip] 💡 Clave
+> >
 > > 💡 El lagarto de la punta de prueba se conecta siempre a la **referencia (GND)** del circuito.
 
 ---

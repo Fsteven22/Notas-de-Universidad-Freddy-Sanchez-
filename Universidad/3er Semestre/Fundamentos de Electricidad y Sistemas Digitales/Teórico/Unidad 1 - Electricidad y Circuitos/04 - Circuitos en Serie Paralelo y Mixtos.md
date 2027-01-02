@@ -20,7 +20,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/04_-_Circuitos_en_Serie_Paralelo_y_Mixtos_01.svg]]
 >
 > | Configuración | Corriente | Voltaje | Aplicación típica |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | **Serie** | Igual en todos los elementos | Se divide entre elementos | Guirnaldas, fusibles |
 > | **Paralelo** | Se divide entre ramas | Igual en todas las ramas | Instalaciones domésticas |
 > | **Mixto** | Varía por sección | Varía por sección | Circuitos electrónicos |
@@ -65,6 +65,8 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > $$R_{eq} = R_1 + R_2 + R_3 + \cdots + R_n$$
 >
+> > [!note] 📌 Nota clave
+> >
 > > 📌 **Nota:** En serie, $R_{eq}$ siempre es **mayor** que cualquiera de las resistencias individuales.
 >
 > ### 📐 Divisor de voltaje
@@ -75,6 +77,8 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > **Ejemplo resuelto:**
 >
+> > [!example] ✏️ Desarrollo
+> >
 > > Dado: $V_s = 12\text{ V}$, $R_1 = 100\ \Omega$, $R_2 = 200\ \Omega$, $R_3 = 300\ \Omega$
 > >
 > > $R_{eq} = 100 + 200 + 300 = 600\ \Omega$
@@ -92,7 +96,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > ### ⚠️ Características importantes
 >
 > | Característica | Descripción |
-> |---|---|
+> |:---|:---|
 > | **Fallo en cadena** | Si un elemento falla (circuito abierto), toda la corriente se interrumpe |
 > | **Mayor resistencia** | $R_{eq}$ siempre supera a cualquier resistencia individual |
 > | **Distribución de voltaje** | Elementos de mayor R tienen mayor caída de voltaje |
@@ -135,10 +139,14 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > $$\frac{1}{R_{eq}} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + \cdots + \frac{1}{R_n}$$
 >
+> > [!note] 📌 Nota clave
+> >
 > > 📌 **Caso especial — dos resistencias en paralelo:**
 > >
 > > $$R_{eq} = \frac{R_1 \cdot R_2}{R_1 + R_2}$$
 >
+> > [!note] 📌 Nota clave
+> >
 > > 📌 **Nota:** En paralelo, $R_{eq}$ siempre es **menor** que la menor resistencia del conjunto.
 >
 > ### 📐 Divisor de corriente
@@ -149,6 +157,8 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > **Ejemplo resuelto:**
 >
+> > [!example] ✏️ Desarrollo
+> >
 > > Dado: $V_s = 12\text{ V}$, $R_1 = 60\ \Omega$, $R_2 = 30\ \Omega$
 > >
 > > $R_{eq} = \dfrac{60 \times 30}{60 + 30} = \dfrac{1800}{90} = 20\ \Omega$
@@ -164,7 +174,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > ### ⚠️ Características importantes
 >
 > | Característica | Descripción |
-> |---|---|
+> |:---|:---|
 > | **Independencia de ramas** | El fallo de una rama no afecta a las demás |
 > | **Menor resistencia** | $R_{eq}$ siempre es menor que cualquier $R_k$ |
 > | **Mismo voltaje** | Todos los elementos operan a la misma tensión |
@@ -194,15 +204,19 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > $$\frac{1}{C_t} = \frac{1}{C_1} + \frac{1}{C_2} + \frac{1}{C_3} + \ldots$$
 >
+> > [!tip] 💡 Clave
+> >
 > > 💡 **Regla mnemotécnica:** Los capacitores se combinan al **revés** que las resistencias — paralelo suma directo, serie suma inversos.
 >
 > | Configuración | Fórmula | Resultado vs C individual |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Paralelo** | $C_t = C_1 + C_2 + \ldots$ | Mayor |
 > | **Serie** | $\frac{1}{C_t} = \frac{1}{C_1} + \frac{1}{C_2} + \ldots$ | Menor |
 >
 > **Ejemplo:**
 >
+> > [!example] ✏️ Desarrollo
+> >
 > > $C_1 = 4\,\mu F$, $C_2 = 6\,\mu F$
 > >
 > > En paralelo: $C_t = 4 + 6 = 10\,\mu F$
@@ -233,15 +247,19 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > $$\frac{1}{L_t} = \frac{1}{L_1} + \frac{1}{L_2} + \frac{1}{L_3} + \ldots$$
 >
+> > [!tip] 💡 Clave
+> >
 > > 💡 **Regla mnemotécnica:** Inductores = Resistencias en cuanto a combinación. Capacitores = al revés.
 >
 > | Configuración | Fórmula | Resultado vs L individual |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Serie** | $L_t = L_1 + L_2 + \ldots$ | Mayor |
 > | **Paralelo** | $\frac{1}{L_t} = \frac{1}{L_1} + \frac{1}{L_2} + \ldots$ | Menor |
 >
 > **Ejemplo:**
 >
+> > [!example] ✏️ Desarrollo
+> >
 > > $L_1 = 3\,mH$, $L_2 = 6\,mH$
 > >
 > > En serie: $L_t = 3 + 6 = 9\,mH$
@@ -273,6 +291,8 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > **Ejemplo resuelto:**
 >
+> > [!example] ✏️ Desarrollo
+> >
 > > Dado: $V_s = 24\text{ V}$, $R_1 = 4\ \Omega$ (serie), $R_2 = 12\ \Omega$ y $R_3 = 6\ \Omega$ (paralelo entre sí), $R_4 = 2\ \Omega$ (serie)
 > >
 > > **Paso 1:** Calcular equivalente de $R_2 \| R_3$:
@@ -318,7 +338,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **Comparación de potencia según configuración:**
 >
 > | Parámetro | Serie | Paralelo |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Potencia total** | $P_T = I^2 R_{eq}$ | $P_T = \dfrac{V_s^2}{R_{eq}}$ |
 > | **Potencia por elemento** | $P_k = I^2 R_k$ (mayor R → mayor P) | $P_k = \dfrac{V_s^2}{R_k}$ (menor R → mayor P) |
 > | **Al agregar elementos** | $R_{eq}$ aumenta → $P_T$ disminuye | $R_{eq}$ disminuye → $P_T$ aumenta |
@@ -330,7 +350,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > [!success]- 📊 Serie vs. Paralelo vs. Mixto
 >
 > | Característica | Serie | Paralelo | Mixto |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | **Trayectorias de corriente** | Una sola | Múltiples | Combinadas |
 > | **Corriente** | $I_1 = I_2 = \cdots$ | Se divide | Varía por sección |
 > | **Voltaje** | Se divide | $V_1 = V_2 = \cdots$ | Varía por sección |
@@ -368,12 +388,14 @@ tags: [EYAG1037, unidad1, electricidad]
 > **Estrategia de solución:**
 >
 > | Paso | Acción |
-> |---|---|
+> |:---|:---|
 > | **1** | Identificar qué resistencias están en serie y cuáles en paralelo |
 > | **2** | Reducir los grupos paralelos primero: $R_{paralelo} = \frac{R_a \cdot R_b}{R_a + R_b}$ |
 > | **3** | Sumar los resultados en serie con las resistencias restantes |
 > | **4** | Verificar con KVL/KCL si el enunciado da valores de voltaje o corriente |
 >
+> > [!tip] 💡 Clave
+> >
 > > 💡 Siempre redibuja el circuito simplificado después de cada reducción para no perder la topología.
 >
 
@@ -384,13 +406,15 @@ tags: [EYAG1037, unidad1, electricidad]
 > **Estrategia de solución:**
 >
 > | Paso | Acción |
-> |---|---|
+> |:---|:---|
 > | **1** | Identificar los lazos independientes del circuito |
 > | **2** | Asignar sentido horario a cada corriente de malla (I1, I2) |
 > | **3** | Aplicar KVL a cada lazo: $\sum V = 0$ |
 > | **4** | En la rama compartida, la corriente neta es $I_1 - I_2$ (o $I_2 - I_1$ según sentido) |
 > | **5** | Resolver el sistema de ecuaciones resultante |
 >
+> > [!tip] 💡 Clave
+> >
 > > 💡 En la rama común a dos mallas, la corriente que circula es la **diferencia algebraica** de las corrientes de malla, respetando el sentido asignado.
 
 ---
@@ -407,6 +431,8 @@ tags: [EYAG1037, unidad1, electricidad]
 > [4] J. W. Nilsson y S. A. Riedel, *Electric Circuits*, 11th ed. Hoboken, NJ, USA: Pearson, 2019, pp. 22–100.
 >
 > [5] A. Hermosa Donante, *Electrónica Aplicada*, 1.ª ed. Mexico: Alfaomega Grupo Editor, 2013, pp. 76–130. ISBN-13: 9786077074045.
+
+---
 
 ## ✅ Metas de Aprendizaje
 > [!note] Nivel Basico
@@ -436,9 +462,9 @@ tags: [EYAG1037, unidad1, electricidad]
 
 > [!quote] 🔗 Conexiones
 >
-> - Previo: [[03 - Elementos Basicos de un Circuito Electrico]] — R, C, L que combinas aqui
-> - Siguiente: [[05 - Leyes de Ohm y Kirchhoff]] — KVL/KCL que usas para resolver mixtos
-> - Adelante: [[04 - Circuitos de Filtrado y Fuentes Lineales]] — filtros que usan estas mismas combinaciones
+> - Previo: [[03 - Elementos Basicos de un Circuito Electrico|tipo:prerequisito|03 - Elementos Basicos de un Circuito Electrico]] — R, C, L que combinas aqui
+> - Siguiente: [[05 - Leyes de Ohm y Kirchhoff|tipo:ver_también|05 - Leyes de Ohm y Kirchhoff]] — KVL/KCL que usas para resolver mixtos
+> - Adelante: [[04 - Circuitos de Filtrado y Fuentes Lineales|tipo:ver_también|04 - Circuitos de Filtrado y Fuentes Lineales]] — filtros que usan estas mismas combinaciones
 
 ---
 
@@ -446,9 +472,9 @@ tags: [EYAG1037, unidad1, electricidad]
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[05 - Leyes de Ohm y Kirchhoff]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[05 - Leyes de Ohm y Kirchhoff|tipo:ver_también|05 - Leyes de Ohm y Kirchhoff]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #circuito #serie #paralelo #mixto #kirchhoff #KVL #KCL #divisor #resistencia #potencia #EYAG1037 #FESD #ESPOL #unidad1

@@ -37,7 +37,7 @@ dg-publish: true
 > La forma **SOP** es la **suma de todos los minterms** cuya salida sea 1 en la tabla de verdad.
 > 
 > |A|B|C|$F_1$|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |0|0|0|0|
 > |0|0|1|1|
 > |0|1|0|1|
@@ -62,7 +62,7 @@ dg-publish: true
 > [!success] 📊 SOP vs. POS
 > 
 > |Característica|SOP (Suma de Productos)|POS (Producto de Sumas)|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Se construye a partir de**|Minterms (salidas en 1)|Maxterms (salidas en 0)|
 > |**Operación externa**|Suma (OR) de términos|Producto (AND) de términos|
 > |**Operación interna de cada término**|Producto (AND)|Suma (OR)|
@@ -112,7 +112,7 @@ dg-publish: true
 > Tabla con $F=1$ en $A=1,B=0$ y $A=1,B=1$ (columna $A=1$ completa):
 > 
 > ||A=0|A=1|
-> |---|---|---|
+> |:---|:---|:---|
 > |**B=0**|0|1|
 > |**B=1**|0|1|
 > 
@@ -124,7 +124,7 @@ dg-publish: true
 > [!example]- 🟢 Ejemplo — Mapa de 3 variables ($A$, $B$, $C$)
 > 
 > |AB\C|0|1|
-> |---|---|---|
+> |:---|:---|:---|
 > |**00**|①|0|
 > |**01**|①|0|
 > |**11**|0|0|
@@ -150,6 +150,8 @@ dg-publish: true
 > 
 > $$F = \overline{A},\overline{C} + AC$$
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Este ejemplo muestra el proceso en dos etapas: primero se combinan parejas adyacentes ($G_1$ con $G_2$, $G_3$ con $G_4$), y luego se observa que los grupos resultantes ($G_{12}$ y $G_{34}$) ya no pueden simplificarse más entre sí.
 
 > [!note] 🖼️ Chuleta MK de 4 variables
@@ -172,11 +174,13 @@ dg-publish: true
 > [!success] 📊 Equivalencias: NOT, AND y OR con NAND / NOR únicamente
 > 
 > |Función|Con puertas NAND|Con puertas NOR|
-> |---|---|---|
+> |:---|:---|:---|
 > |**NOT** ($\overline{A}$)|$NAND(A,A)$|$NOR(A,A)$|
 > |**AND** ($A\cdot B$)|$NAND(NAND(A,B),NAND(A,B))$ — niega la salida de una NAND|$NAND(NAND(A,A),NAND(B,B))$ — niega cada entrada y las combina|
 > |**OR** ($A+B$)|$NAND(NAND(A,A),NAND(B,B))$ — niega cada entrada y las combina|$NOR(NOR(A,B),NOR(A,B))$ — niega la salida de una NOR|
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 El patrón general: con **NAND**, para obtener AND necesitas negar la salida; para obtener OR necesitas negar las entradas. Con **NOR** es al revés: para OR niegas la salida, para AND niegas las entradas.
 
 
@@ -300,8 +304,8 @@ dg-publish: true
 
 > [!quote] 🔗 Conexiones
 >
-> - [[01 - Introducción a la Electrónica Digital]] — tema previo de la unidad: sistemas de numeración, tablas de verdad y lógica positiva/negativa/mixta.
-> - [[07 - Lógica fija y tablas de verdad]] — compuertas lógicas y la propiedad de completitud funcional de NAND/NOR (Unidad 3).
+> - [[01 - Introducción a la Electrónica Digital|tipo:prerequisito|01 - Introducción a la Electrónica Digital]] — tema previo de la unidad: sistemas de numeración, tablas de verdad y lógica positiva/negativa/mixta.
+> - [[07 - Lógica fija y tablas de verdad|tipo:ver_también|07 - Lógica fija y tablas de verdad]] — compuertas lógicas y la propiedad de completitud funcional de NAND/NOR (Unidad 3).
 > - Próxima nota (Unidad 4, punto 4): Circuitos integrados programables.
 
 ---
@@ -310,9 +314,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[../../Índice de Contenido|Índice de Contenido]] — repaso del curso completo
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[../../Índice de Contenido|tipo:ver_también|Índice de Contenido]] — repaso del curso completo
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #minimizacionLogica #mapaKarnaugh #SOP #POS #minterm #maxterm #EYAG1037 #FESD #ESPOL #unidad4

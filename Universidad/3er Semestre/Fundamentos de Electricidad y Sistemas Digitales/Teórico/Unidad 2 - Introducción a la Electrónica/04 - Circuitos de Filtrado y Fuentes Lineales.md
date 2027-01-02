@@ -15,7 +15,7 @@ dg-publish: true
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/04_-_Circuitos_de_Filtrado_y_Fuentes_Lineales_01.svg]]
 > 
 > |Etapa|Función|Elemento típico|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Transformador**|Adaptar el voltaje de línea|Núcleo + devanados|
 > |**Rectificador**|CA → CD pulsante|Diodo(s)|
 > |**Filtro**|Suavizar el rizado|Capacitor|
@@ -73,7 +73,7 @@ dg-publish: true
 > [!success] 📊 Resumen de filtros pasivos
 > 
 > |Tipo|Deja pasar|Atenúa|Parámetro clave|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**LPF**|$f < f_c$|$f > f_c$|$\omega_c = 1/RC$|
 > |**HPF**|$f > f_c$|$f < f_c$|$\omega_c = 1/RC$|
 > |**BPF**|$\omega_1 < f < \omega_2$|Fuera de la banda|$\omega_1, \omega_2$|
@@ -93,10 +93,12 @@ dg-publish: true
 > Donde $V_p, N_p$ son voltaje y número de vueltas del primario, y $V_s, N_s$ los del secundario.
 > 
 > |Tipo de transformador|Uso en la fuente lineal|
-> |---|---|
+> |:---|:---|
 > |**Simple (2 terminales en secundario)**|Alimenta un rectificador de media onda o un puente de diodos|
 > |**Con derivación central (center-tap)**|Alimenta un rectificador de onda completa de 2 diodos|
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 El voltaje pico que llega al rectificador es $V_m = \sqrt{2}\cdot V_{s(rms)}$, ya que el transformador entrega un valor RMS pero el rectificador y el filtro trabajan con el valor pico de la onda.
 
 ---
@@ -137,13 +139,15 @@ dg-publish: true
 > - Frecuencia de rizado = $2f$ (el doble de la línea).
 >     
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Diodos rectificadores comerciales típicos para esta configuración: **1N4007** (1 A, hasta 1000 V pol. inversa) y **1N5408** (3 A, hasta 700 V pol. inversa) — la elección depende de la corriente de carga esperada.
 >
 
 > [!success] 📊 Comparación de rectificadores
 > 
 > |Característica|Media onda|Onda completa (center-tap)|Onda completa (puente)|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**N.º de diodos**|1|2|4|
 > |**Transformador**|Simple|Con derivación central|Simple|
 > |**$V_{DC}$**|$0.318 V_m$|$0.636 V_m$|$0.636 V_m$|
@@ -171,6 +175,8 @@ dg-publish: true
 > 
 > $$V_{DC} \approx V_p - \frac{V_r(pp)}{2}$$
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 A mayor capacitancia $C$ o mayor frecuencia de rizado $f$, menor rizado. Por eso el puente de diodos (que duplica $f$) siempre da menos rizado que el rectificador de media onda para la misma $C$.
 >
 
@@ -186,6 +192,8 @@ dg-publish: true
 > 
 > Después del filtro, el voltaje ya es CD pero todavía **varía** — cambia si la carga consume más o menos corriente, o si el voltaje de línea fluctúa. El **regulador** es la etapa final: se encarga de tomar ese voltaje variable y entregar un voltaje de salida **fijo y seguro** para los demás componentes del circuito, sin importar esas variaciones.
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 El detalle de cómo lo logra (Zener, transistor en serie, IC 78xx/79xx, LM317/LM337) se desarrolla en [[05 - Reguladores en Fuentes Lineales]].
 
 > [!note] 🖼️ El Regulador (adelanto)
@@ -204,6 +212,8 @@ dg-publish: true
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Diagramas/04_-_Circuitos_de_Filtrado_y_Fuentes_Lineales_04.svg]]
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 La etapa de **regulación** (Zener, serie o IC) es un tema aparte — ver [[05 - Reguladores en Fuentes Lineales]].
 
 ---
@@ -215,7 +225,7 @@ dg-publish: true
 > **Dato:** $V_m = 20\text{ V}$, $f_{línea} = 60\text{ Hz}$, $R_L = 1\text{ k}\Omega$, $C = 100\ \mu F$.
 > 
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|$I_{DC} \approx \dfrac{V_m}{R_L} = \dfrac{20}{1000} = 20\text{ mA}$|
 > |**2**|Media onda → $f_{rizado} = f_{línea} = 60\text{ Hz}$|
 > |**3**|$V_r(pp) = \dfrac{I_{DC}}{f \cdot C} = \dfrac{0.02}{60 \times 100\times10^{-6}} \approx 3.33\text{ V}$|
@@ -227,12 +237,14 @@ dg-publish: true
 > **Dato:** mismos valores que el Ejercicio 1, pero con **puente de diodos** en vez de media onda.
 > 
 > |Paso|Acción|
-> |---|---|
+> |:---|:---|
 > |**1**|$I_{DC} \approx 20\text{ mA}$ (igual)|
 > |**2**|Onda completa → $f_{rizado} = 2f_{línea} = 120\text{ Hz}$|
 > |**3**|$V_r(pp) = \dfrac{0.02}{120 \times 100\times10^{-6}} \approx 1.67\text{ V}$|
 > |**4**|$V_{DC} \approx 20 - 0.83 \approx 19.17\text{ V}$|
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Con el doble de frecuencia de rizado, el rizado se reduce a la mitad usando el mismo capacitor — el puente es claramente superior con el mismo costo de filtrado.
 
 ---
@@ -292,9 +304,9 @@ dg-publish: true
 
 > [!quote] 🔗 Conexiones
 >
-> - [[02 - El Diodo - Unión P-N]] — el rectificador es una aplicación directa del diodo en polarización directa/inversa.
-> - [[01 - Semiconductores y Bandas de Energía]] — fundamento físico de los diodos usados en la rectificación.
-> - [[05 - Reguladores en Fuentes Lineales]] — tema siguiente de la unidad: reguladores en serie fijos (78xx/79xx) y ajustables (LM317/LM337/LM137).
+> - [[02 - El Diodo - Unión P-N|tipo:ver_también|02 - El Diodo - Unión P-N]] — el rectificador es una aplicación directa del diodo en polarización directa/inversa.
+> - [[01 - Semiconductores y Bandas de Energía|tipo:ver_también|01 - Semiconductores y Bandas de Energía]] — fundamento físico de los diodos usados en la rectificación.
+> - [[05 - Reguladores en Fuentes Lineales|tipo:ver_también|05 - Reguladores en Fuentes Lineales]] — tema siguiente de la unidad: reguladores en serie fijos (78xx/79xx) y ajustables (LM317/LM337/LM137).
 
 ---
 
@@ -302,9 +314,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[05 - Reguladores en Fuentes Lineales]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[05 - Reguladores en Fuentes Lineales|tipo:ver_también|05 - Reguladores en Fuentes Lineales]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #fuentesLineales #rectificacion #filtroCapacitivo #filtros #EYAG1037 #FESD #ESPOL #unidad2

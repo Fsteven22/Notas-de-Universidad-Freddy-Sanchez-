@@ -25,7 +25,7 @@ dg-publish: true
 > [!success] 📊 Discreto vs. Integrado
 > 
 > |Característica|Circuito discreto|Circuito integrado|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Tamaño**|Grande (componentes individuales)|Muy reducido|
 > |**Costo por unidad (alto volumen)**|Alto|Bajo|
 > |**Consistencia entre unidades**|Variable (tolerancias distintas)|Alta (mismo proceso de fabricación)|
@@ -40,7 +40,7 @@ dg-publish: true
 > [!note] 🗂️ Por tipo de señal que procesan
 > 
 > |Tipo|Procesa|Ejemplos|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Analógicos**|Señales continuas|Amplificadores operacionales, comparadores, reguladores de voltaje|
 > |**Digitales**|Señales binarias (0/1)|Compuertas lógicas, flip-flops, microcontroladores|
 > |**Mixtos (mixed-signal)**|Ambas, en el mismo chip|Convertidores ADC/DAC, temporizador 555 (tiene etapas analógicas y salida digital)|
@@ -51,7 +51,7 @@ dg-publish: true
 > Según la cantidad de transistores equivalentes dentro del chip:
 > 
 > |Escala|Sigla|Orden de transistores|Ejemplo típico|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |Integración a pequeña escala|**SSI**|Decenas|Compuertas lógicas simples (74xx básicas)|
 > |Integración a media escala|**MSI**|Cientos|Contadores, decodificadores|
 > |Integración a gran escala|**LSI**|Miles|Memorias pequeñas, ALUs simples|
@@ -67,10 +67,12 @@ dg-publish: true
 > **Por qué importa:** Si confundes ambas ramas, aplicarías criterios de microcontrolador (reprogramar, cargar firmware) a un chip de función fija como el LM741 o el 555, que solo admite ajuste con pasivos.
 > 
 > |Tipo|Definición|Ejemplos|
-> |---|---|---|
+> |:---|:---|:---|
 > |**No programables**|Su función queda fija desde la fabricación; el diseñador solo elige componentes externos (resistencias, capacitores) para ajustar parámetros, pero no puede cambiar la lógica interna|Amplificadores operacionales (LM741, LM358), comparadores, reguladores (7805, LM317 — ya vistos), temporizador 555, compuertas lógicas de la familia 74xx/40xx, ADC/DAC de función fija|
 > |**Programables**|Su comportamiento se define después de fabricado, mediante software o configuración cargada por el usuario|Microcontroladores, FPGAs, CPLDs, memorias programables|
 > 
+> > [!note] 📌 Nota clave
+> >
 > > 📌 Esta unidad se enfoca exclusivamente en los **no programables**: su lógica interna es inmodificable, pero siguen siendo enormemente versátiles porque su comportamiento externo se puede ajustar con componentes pasivos — exactamente como ya viste con el LM317, donde $R_1$ y $R_2$ definen el voltaje de salida sin alterar el chip en sí.
 
 ---
@@ -80,7 +82,7 @@ dg-publish: true
 > [!note] 📦 Cómo se presenta físicamente un CI
 > 
 > |Encapsulado|Descripción|Uso típico|
-> |---|---|---|
+> |:---|:---|:---|
 > |**DIP (Dual In-line Package)**|Dos filas paralelas de pines, para montaje en protoboard o socket|Prototipado, laboratorio (555, op-amps clásicos)|
 > |**SOIC / SMD**|Montaje superficial, mucho más pequeño|Producción en serie, PCBs compactas|
 > |**TO-220 / TO-92**|Con pines robustos, a veces con disipador|Reguladores de potencia (7805, LM317), transistores de potencia|
@@ -92,7 +94,7 @@ dg-publish: true
 > [!note] 🔭 Los CI no programables que se estudiarán a continuación
 > 
 > |Próxima nota|CI protagonista|Función|
-> |---|---|---|
+> |:---|:---|:---|
 > |**02 — Aplicaciones de los OPAMs**|Amplificador operacional|Minimización de ruido (amplificador diferencial, seguidor de tensión, filtros activos)|
 > |**03 — Configuraciones Lineales Básicas del OPAM**|Amplificador operacional|Inversor, no inversor, sumadores, eliminación de DC, convertidores V-I/I-V|
 > |**04 — Integrador, Derivador y No Lineales**|Amplificador operacional|Integrador, derivador, comparadores, rectificadores, log/antilog|
@@ -117,7 +119,7 @@ dg-publish: true
 > **Dato:** Clasifica los siguientes CI como programables o no programables, e indica si son analógicos, digitales o mixtos: (a) LM358, (b) Arduino Uno (ATmega328P), (c) NE555, (d) 74HC08 (compuertas AND).
 > 
 > |CI|Programable / No programable|Tipo de señal|
-> |---|---|---|
+> |:---|:---|:---|
 > |**(a) LM358**|No programable|Analógico (amplificador operacional doble)|
 > |**(b) ATmega328P**|Programable|Digital (microcontrolador)|
 > |**(c) NE555**|No programable|Mixto (comparadores analógicos internos, salida digital)|
@@ -177,8 +179,8 @@ dg-publish: true
 
 > [!quote] 🔗 Conexiones
 >
-> - [[05 - Reguladores en Fuentes Lineales]] — el 78xx/79xx y el LM317 son, en sí mismos, ejemplos de CI no programables ya estudiados.
-> - [[02 - El Diodo - Unión P-N]] y [[03 - Transistor BJT]] — los componentes discretos que un CI integra internamente en un solo chip.
+> - [[05 - Reguladores en Fuentes Lineales|tipo:ver_también|05 - Reguladores en Fuentes Lineales]] — el 78xx/79xx y el LM317 son, en sí mismos, ejemplos de CI no programables ya estudiados.
+> - [[02 - El Diodo - Unión P-N|tipo:ver_también|02 - El Diodo - Unión P-N]] y [[03 - Transistor BJT|tipo:ver_también|03 - Transistor BJT]] — los componentes discretos que un CI integra internamente en un solo chip.
 > - Siguiente nota (Unidad 3, punto 2): Aplicaciones de los OPAMs para minimización de ruido.
 
 ---
@@ -187,9 +189,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[02 - Aplicaciones de los OPAMs - Minimización de Ruido]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[02 - Aplicaciones de los OPAMs - Minimización de Ruido|tipo:ver_también|02 - Aplicaciones de los OPAMs - Minimización de Ruido]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #circuitosIntegrados #CInoProgramable #EYAG1037 #FESD #ESPOL #unidad3

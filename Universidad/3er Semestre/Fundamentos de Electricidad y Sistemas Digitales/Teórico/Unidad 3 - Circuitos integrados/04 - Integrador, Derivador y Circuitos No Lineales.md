@@ -35,7 +35,7 @@ dg-publish: true
 > [!success] 📊 Interpretación
 >
 > |Entrada $v_i$|Salida $v_o$|
-> |---|---|
+> |:---|:---|
 > |Positiva constante|Rampa con pendiente **negativa**|
 > |Negativa constante|Rampa con pendiente **positiva**|
 > |Cero|$v_o$ se mantiene (memoria)|
@@ -271,10 +271,10 @@ dg-publish: true
 
 > [!quote] 🔗 Conexiones
 >
-> - Previo: [[03 - Configuraciones Lineales Básicas del OPAM]] — inversor/no inversor/sumadores (base sin $C$).
-> - Previo ruido: [[02 - Aplicaciones de los OPAMs - Minimización de Ruido#🌊 Filtros Activos — Extendiendo los Filtros Pasivos|02 - Filtros activos]] — integrador visto como LPF activo.
-> - Siguiente: [[05 - Ejercicios Resueltos y de Oposición]] — problemas numéricos que usan integrador/derivador.
-> - Luego: [[06 - Aplicaciones de Integrados 555 - ADC - PWM]] y [[07 - Lógica fija y tablas de verdad]].
+> - Previo: [[03 - Configuraciones Lineales Básicas del OPAM|tipo:prerequisito|03 - Configuraciones Lineales Básicas del OPAM]] — inversor/no inversor/sumadores (base sin $C$).
+> - Previo ruido: [[02 - Aplicaciones de los OPAMs - Minimización de Ruido#🌊 Filtros Activos — Extendiendo los Filtros Pasivos|tipo:prerequisito|02 - Filtros activos]] — integrador visto como LPF activo.
+> - Siguiente: [[05 - Ejercicios Resueltos y de Oposición|tipo:ejercicio|05 - Ejercicios Resueltos y de Oposición]] — problemas numéricos que usan integrador/derivador.
+> - Luego: [[06 - Aplicaciones de Integrados 555 - ADC - PWM|tipo:ver_también|06 - Aplicaciones de Integrados 555 - ADC - PWM]] y [[07 - Lógica fija y tablas de verdad|tipo:ver_también|07 - Lógica fija y tablas de verdad]].
 
 ---
 
@@ -282,9 +282,9 @@ dg-publish: true
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|⚡ Mapa de contenido]]
-> - Índice de la materia: [[../../Índice de Contenido|Índice de Contenido]]
-> - Siguiente: [[06 - Aplicaciones de Integrados 555 - ADC - PWM]]
-> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|👋 Bienvenida y Syllabus]]
+> - Mapa de contenido: [[../../Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|⚡ Mapa de contenido]]
+> - Índice de la materia: [[../../Índice de Contenido|tipo:referencia|Índice de Contenido]]
+> - Siguiente: [[06 - Aplicaciones de Integrados 555 - ADC - PWM|tipo:ver_también|06 - Aplicaciones de Integrados 555 - ADC - PWM]]
+> - Syllabus: [[../../Bienvenida y Syllabus Fundamentos de Electricidad y Sistemas Digitales|tipo:referencia|👋 Bienvenida y Syllabus]]
 
 **Tags:** #amplificadorOperacional #integrador #derivador #comparador #rectificador #logaritmico #EYAG1037 #FESD #ESPOL #unidad3
