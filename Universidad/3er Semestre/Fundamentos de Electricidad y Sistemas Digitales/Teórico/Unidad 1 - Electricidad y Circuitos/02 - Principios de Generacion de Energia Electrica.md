@@ -16,7 +16,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > - Generar electricidad es como llenar un tanque de agua: necesitas una fuente (río, lluvia, pozo) que convierta algo disponible en algo utilizable.
 > - Cada tipo de generación usa una "fuente" diferente: sol, viento, agua, combustible.
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_01.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-02-01-graph.svg]]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 19 may 2026, 22_52_00.png]]
 >
@@ -40,7 +40,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > - $\Phi$ = Flujo magnético (Webers, Wb)
 > - $t$ = Tiempo (segundos, s)
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_02.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-02-02-graph.svg]]
 > 
 > **Se lee así:** Flujograma en cadena de cuatro bloques: el movimiento mecánico provoca una variación del flujo magnético, esa variación induce una FEM ($\mathcal{E} = -N \cdot d\Phi/dt$) y la FEM produce corriente eléctrica en el circuito.
 > 
@@ -72,7 +72,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > >
 > > "La naturaleza se resiste a los cambios en el flujo magnético."
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_03.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-02-03-graph.svg]]
 > 
 > **Se lee así:** Diagrama de dos ramas: si el flujo magnético **aumenta**, la corriente inducida crea un campo que se opone al aumento (campo inducido en sentido contrario al externo); si el flujo magnético **disminuye**, la corriente crea un campo que se opone a la disminución (campo inducido en el mismo sentido).
 > 
@@ -136,7 +136,7 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > **Generador de Corriente Alterna (Alternador):**
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_04.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-02-04-graph.svg]]
 > 
 > **Se lee así:** Diagrama de tres pasos: un rotor (imán) gira dentro del estátor (bobinas) y esa rotación entrega una salida AC senoidal.
 > 
@@ -144,7 +144,7 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > **Generador de Corriente Continua (Dínamo):**
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_05.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-02-05-graph.svg]]
 >
 > | Característica | Alternador (AC) | Dínamo (DC) |
 > |:---|:---|:---|
@@ -166,7 +166,7 @@ tags: [EYAG1037, unidad1, electricidad]
 
 > [!info]- 🏭 De la Fuente a tu Enchufe
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_06.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-02-06-graph.svg]]
 >
 > **Se lee así:** el proceso completo: materia prima → turbina → generador → transformador elevador → red de transmisión → transformador reductor → consumidor.
 >
@@ -181,7 +181,7 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > Convierte la energía **potencial del agua** en energía eléctrica mediante turbinas.
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_07.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-02-07-graph.svg]]
 >
 > | Aspecto | Detalle |
 > |:---|:---|
@@ -202,7 +202,7 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > Quema combustibles fósiles (gas, petróleo, carbón) para producir vapor que mueve turbinas.
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_08.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-02-08-graph.svg]]
 >
 > | Aspecto | Detalle |
 > |:---|:---|
@@ -223,7 +223,7 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > Convierte directamente la luz solar en electricidad mediante el **efecto fotoeléctrico** en celdas semiconductoras de silicio.
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_09.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-02-09-graph.svg]]
 >
 > | Aspecto | Detalle |
 > |:---|:---|
@@ -295,7 +295,7 @@ tags: [EYAG1037, unidad1, electricidad]
 
 > [!tip]- 🔌 Etapas y Voltajes Típicos
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_10.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-02-10-graph.svg]]
 >
 > | Etapa | Voltaje típico | Función |
 > |:---|:---|:---|
@@ -310,7 +310,7 @@ tags: [EYAG1037, unidad1, electricidad]
 ## 📊 Resumen Visual 
 > [!note] 🖼️ Resumen Visual
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_Principios_de_Generacion_de_Energia_Electrica_11.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-02-11-mind.svg]]
 >
 > **Se lee así:** mapa mental «Generación Eléctrica»: principio base (Ley de Faraday, efecto fotovoltaico, reacción química), tipos de generador (alternador AC, dínamo DC), fuentes (hidro, termo, solar, eólica, nuclear) y sistema de potencia (generación → transmisión → distribución → consumo).
 >

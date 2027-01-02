@@ -12,7 +12,7 @@ dg-publish: true
 > 
 > Este enfoque —anterior a las fuentes conmutadas (switching)— sigue siendo relevante en equipos de audio de alta fidelidad, instrumentación de precisión y aplicaciones donde el ruido eléctrico debe ser mínimo, precisamente porque no genera la interferencia de alta frecuencia típica de un convertidor conmutado.
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/04_-_Circuitos_de_Filtrado_y_Fuentes_Lineales_01.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u2-04-01-graph.svg]]
 > 
 > |Etapa|Función|Elemento típico|
 > |:---|:---|:---|
@@ -109,7 +109,7 @@ dg-publish: true
 > 
 > El circuito más simple: un solo diodo en serie con la carga (ver [[02 - El Diodo - Unión P-N]]). Solo deja pasar el semiciclo positivo (o negativo, según orientación) de la señal de entrada.
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/04_-_Circuitos_de_Filtrado_y_Fuentes_Lineales_02.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u2-04-02-graph.svg]]
 > 
 > $$V_{DC} = \frac{V_m}{\pi} \approx 0.318 \times V_m$$
 > 
@@ -163,7 +163,7 @@ dg-publish: true
 > 
 > Un capacitor en paralelo con la carga se carga hasta el pico de la señal rectificada y se descarga lentamente a través de $R_L$ mientras el rectificador no conduce, "rellenando" el valle entre pulsos.
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/04_-_Circuitos_de_Filtrado_y_Fuentes_Lineales_03.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u2-04-03-graph.svg]]
 > 
 > **Voltaje de rizado pico a pico:**
 > 
@@ -210,7 +210,7 @@ dg-publish: true
 
 > [!note] 🧭 Cómo elegir la configuración
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/04_-_Circuitos_de_Filtrado_y_Fuentes_Lineales_04.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u2-04-04-graph.svg]]
 > 
 > > [!note] 📌 Nota clave
 > >
@@ -279,7 +279,7 @@ dg-publish: true
 
 > [!note] 🖼️ Resumen Visual
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/04_-_Circuitos_de_Filtrado_y_Fuentes_Lineales_05.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u2-04-05-mind.svg]]
 > 
 > **Se lee así:** el mapa mental resume la nota en una raíz «Filtrado y Fuentes Lineales»: los cuatro filtros por frecuencia (LPF, HPF, BPF, Notch), el transformador (relación de vueltas, aislamiento galvánico), la rectificación en sus tres variantes (media onda, onda completa center-tap, puente de Graetz), el filtro capacitivo con el rizado $V_r$ y el $V_{DC}$ aproximado, y el paso siguiente a los reguladores en serie.
 > 

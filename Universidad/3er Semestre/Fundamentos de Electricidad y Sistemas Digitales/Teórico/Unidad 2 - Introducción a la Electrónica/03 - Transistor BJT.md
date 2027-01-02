@@ -79,7 +79,7 @@ dg-publish: true
 > 
 > Siguiendo la analogía de la llave: **corte** = llave cerrada (nada pasa), **activa** = llave a medio abrir (tú controlas cuánto pasa), **saturación** = llave abierta al máximo (ya no puedes controlar más, pasa todo lo que la tubería permite).
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/03_-_Transistor_BJT_01.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u2-03-01-graph.svg]]
 > 
 > |Región|Condición|$I_C$|$V_{CE}$|Uso|
 > |:---|:---|:---|:---|:---|
@@ -101,7 +101,7 @@ dg-publish: true
 
 > [!warning] 🧮 Pasos para determinar la región de operación
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/03_-_Transistor_BJT_02.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u2-03-02-graph.svg]]
 > 
 > **Datos típicos del problema:**
 > 
@@ -147,7 +147,7 @@ dg-publish: true
 
 > [!note] 🖼️ Resumen Visual
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/03_-_Transistor_BJT_03.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u2-03-03-mind.svg]]
 > 
 > **Se lee así:** el mapa mental resume la nota en una raíz «Transistor BJT»: la analogía de la llave de agua ($I_B$ abre o cierra, $I_C$ fluye controlado), los terminales Base/Colector/Emisor, NPN vs PNP con la flecha del símbolo y las polaridades típicas, las ecuaciones $I_E = I_C + I_B$ e $I_C = \beta \cdot I_B$ en activa, y las tres regiones con su uso (corte, activa, saturación).
 > 

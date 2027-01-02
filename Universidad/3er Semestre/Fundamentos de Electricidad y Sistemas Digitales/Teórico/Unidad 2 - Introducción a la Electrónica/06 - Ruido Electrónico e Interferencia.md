@@ -12,7 +12,7 @@ dg-publish: true
 > 
 > Este tema conecta directamente con lo visto en [[04 - Circuitos de Filtrado y Fuentes Lineales]] (el rizado de una fuente lineal es, en el fondo, un tipo de ruido de baja frecuencia) y sirve de puente hacia las aplicaciones de amplificadores operacionales para minimización de ruido de la Unidad 3.
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/06_-_Ruido_Electrónico_e_Interferencia_01.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u2-06-01-graph.svg]]
 > 
 > **Se lee así:** el diagrama de flujo separa cualquier perturbación no deseada según su origen — interna al componente (ruido electrónico) o externa al circuito (interferencia EMI/RFI) — y muestra que ambos caminos desembocan en el mismo final: una señal degradada.
 > 
@@ -61,7 +61,7 @@ dg-publish: true
 > 
 > Una señal de ruido externa (motores, líneas de potencia, radiofrecuencia, conmutación digital) puede acoplarse al circuito de cuatro maneras:
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/06_-_Ruido_Electrónico_e_Interferencia_02.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u2-06-02-graph.svg]]
 > 
 > |Modo|Mecanismo|Mitigación típica|
 > |:---|:---|:---|
@@ -147,7 +147,7 @@ dg-publish: true
 
 > [!note] 🖼️ Resumen Visual
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/06_-_Ruido_Electrónico_e_Interferencia_03.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u2-06-03-mind.svg]]
 > 
 > **Se lee así:** el mapa mental resume la nota en una raíz «Ruido e Interferencia»: los tres ruidos internos (térmico Johnson-Nyquist, shot, flicker 1/f), los cuatro modos de acoplamiento externo (conducida, capacitiva, inductiva, radiada), las seis técnicas de mitigación clave y el puente hacia el amplificador diferencial de la Unidad 3.
 > 

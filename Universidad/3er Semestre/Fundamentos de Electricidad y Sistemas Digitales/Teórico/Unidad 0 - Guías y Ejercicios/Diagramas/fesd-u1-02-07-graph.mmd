@@ -1,0 +1,15 @@
+%% version: "1.0.0"
+%% author: "steven.sanchez@espol.edu.ec"
+%% date: "2027-01-01"
+%% description: "Principios de Generacion de Energia Electrica — diagrama 07"
+%% generator: "mmdc_ligero.py"
+graph LR
+    A[Embalse<br/>💧 Agua] -->|caída| B[Turbina<br/>hidráulica]
+    B -->|eje mecánico| C[Generador<br/>AC]
+    C --> D[Transformador<br/>⚡]
+    D --> E[Red eléctrica]
+    style A fill:#e1f5ff
+    style B fill:#e1ffe1
+    style C fill:#fff4e1
+    style D fill:#ffe1e1
+    style E fill:#f5e1ff

@@ -62,7 +62,7 @@ tags: [EYAG1037, electricidad, syllabus]
 
 > [!tip] 📚 Temas a cubrir
 >
-> ![[Teórico/Unidad 0 - Guías y Ejercicios/Diagramas/Bienvenida_y_Syllabus_FESD_01.svg]]
+> ![[Teórico/Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u0-00-01-graph.svg]]
 >
 > | Unidad | Tema | Horas |
 > |:---|:---|:---|

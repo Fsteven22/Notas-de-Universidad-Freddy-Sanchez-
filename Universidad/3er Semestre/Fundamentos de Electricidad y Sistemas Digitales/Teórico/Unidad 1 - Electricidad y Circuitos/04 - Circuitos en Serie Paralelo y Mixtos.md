@@ -17,7 +17,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > - Un circuito en **paralelo** es como los carriles de una autopista: si uno se cierra, los demás siguen funcionando.
 > - Un circuito **mixto** combina ambas configuraciones, como las instalaciones eléctricas de un edificio.
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/04_-_Circuitos_en_Serie_Paralelo_y_Mixtos_01.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-04-01-graph.svg]]
 >
 > | Configuración | Corriente | Voltaje | Aplicación típica |
 > |:---|:---|:---|:---|
@@ -49,7 +49,7 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > En un **circuito en serie**, los elementos están conectados uno tras otro formando una única trayectoria. La misma corriente recorre todos los elementos secuencialmente.
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/04_-_Circuitos_en_Serie_Paralelo_y_Mixtos_02.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-04-02-graph.svg]]
 >
 > ### ⚙️ Leyes fundamentales en serie
 >
@@ -119,7 +119,7 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > En un **circuito en paralelo**, los elementos comparten los mismos dos nodos (terminales), por lo que el voltaje en todos ellos es idéntico. La corriente total se reparte entre las ramas disponibles.
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/04_-_Circuitos_en_Serie_Paralelo_y_Mixtos_03.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-04-03-graph.svg]]
 > 
 > **Se lee así:** Diagrama de una fuente Vs conectada a tres ramas en paralelo entre el nodo positivo y el nodo negativo: la corriente se reparte como I1, I2 e I3 hacia cada rama y todas reconfluyen en el nodo inferior para cerrar el lazo. Es la vista mínima de "las mismas dos terminales" que define a un circuito en paralelo.
 > 
@@ -283,11 +283,11 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > El método de análisis consiste en **simplificar progresivamente** el circuito, reduciendo grupos paralelos o series a su equivalente, hasta obtener un único $R_{eq}$.
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/04_-_Circuitos_en_Serie_Paralelo_y_Mixtos_04.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-04-04-graph.svg]]
 >
 > ### 🧮 Metodología de simplificación paso a paso
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/04_-_Circuitos_en_Serie_Paralelo_y_Mixtos_05.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-04-05-graph.svg]]
 >
 > **Ejemplo resuelto:**
 >
@@ -359,7 +359,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > | **Fallo de un elemento** | Interrumpe todo | Solo esa rama | Depende de la ubicación |
 > | **Ejemplo real** | Luces navideñas antiguas | Tomacorrientes del hogar | Circuitos electrónicos |
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/04_-_Circuitos_en_Serie_Paralelo_y_Mixtos_06.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-04-06-graph.svg]]
 > 
 > **Se lee así:** Diagrama de decisión que parte de "Fuente Vs" y se bifurca en tres tipos de circuito: Serie (I constante, V se divide, Req = ΣRk), Paralelo (V constante, I se divide, Req < Rmin) y Mixto (simplificar paso a paso, KVL + KCL). Cada rama resume el comportamiento y la estrategia de análisis de esa topología.
 > 
@@ -371,7 +371,7 @@ tags: [EYAG1037, unidad1, electricidad]
 
 > [!note] 🖼️ Resumen Visual
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/04_-_Circuitos_en_Serie_Paralelo_y_Mixtos_07.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-04-07-mind.svg]]
 > 
 > **Se lee así:** Mapa mental con raíz "Circuitos Eléctricos" y cuatro ramas: Serie (I constante, V se divide, KVL, divisor de voltaje), Paralelo (V constante, I se divide, KCL, divisor de corriente), Mixto (simplificación paso a paso, KVL + KCL, aplicaciones reales) y Leyes de Kirchhoff (KCL en nodos, KVL en mallas, conservación). Resume en una sola vista todo lo desarrollado en la nota.
 > 

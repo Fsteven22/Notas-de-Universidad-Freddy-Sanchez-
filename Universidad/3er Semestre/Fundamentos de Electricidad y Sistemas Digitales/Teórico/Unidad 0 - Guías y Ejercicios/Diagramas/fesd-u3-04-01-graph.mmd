@@ -1,0 +1,14 @@
+%% version: "1.0.0"
+%% author: "steven.sanchez@espol.edu.ec"
+%% date: "2027-01-01"
+%% description: "Integrador, Derivador y Circuitos No Lineales — diagrama 01"
+%% generator: "mmdc_ligero.py"
+graph TD
+    A[OPAM con R y C] --> B[Integrador<br/>1/sCs en realimentación]
+    A --> C[Derivador<br/>Cs en entrada]
+    D[OPAM en lazo abierto<br/>o con diodo] --> E[Comparadores<br/>paso por cero / Zener / Vref / histéresis]
+    D --> F[Rectificadores<br/>media/onda completa]
+    D --> G[Log / Antilog<br/>con diodo exponencial]
+    style B fill:#e1f5ff
+    style C fill:#fff4e1
+    style E fill:#ffe1e1

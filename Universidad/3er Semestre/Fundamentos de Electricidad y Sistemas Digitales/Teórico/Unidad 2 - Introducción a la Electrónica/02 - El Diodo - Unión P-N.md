@@ -87,7 +87,7 @@ dg-publish: true
 > 
 > La curva muestra tres zonas claramente diferenciadas:
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_El_Diodo_-_Unión_P-N_01.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u2-02-01-graph.svg]]
 > 
 > - **Zona directa:** para $V_D > V_{umbral}$, la corriente crece exponencialmente.
 > - **Zona inversa:** corriente prácticamente nula ($\approx -I_S$).
@@ -191,7 +191,7 @@ dg-publish: true
 
 > [!note] 🖼️ Resumen Visual
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/02_-_El_Diodo_-_Unión_P-N_02.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u2-02-02-mind.svg]]
 > 
 > **Se lee así:** el mapa mental resume la nota en una raíz «Diodo unión P-N»: región de vaciamiento, conducción en directa ($I_D$) y bloqueo en inversa ($I_S$), umbrales (0.7 V Si, 0.3 V Ge), ruptura (breakdown), los modelos ideal y de segunda aproximación, y los tipos vistos (Zener, LED, varicap).
 > 

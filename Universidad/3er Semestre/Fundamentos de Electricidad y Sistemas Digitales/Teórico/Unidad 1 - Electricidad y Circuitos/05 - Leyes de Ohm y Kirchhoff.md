@@ -20,7 +20,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > - KCL es como un cruce de tuberías: el agua que entra debe ser igual al agua que sale.
 > - KVL es como una ruta circular de montaña: si subes 1000 m, al volver al punto de inicio habrás bajado exactamente 1000 m.
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/05_-_Leyes_de_Ohm_y_Kirchhoff_01.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-05-01-graph.svg]]
 > 
 > **Se lee así:** Diagrama de flujo que organiza la unidad en dos ramas a partir de "Análisis de Circuitos": la Ley de Ohm (relación V, I, R en un elemento individual) y las Leyes de Kirchhoff (KCL en nodos, con conservación de la carga; KVL en mallas, con conservación de la energía). Es el índice conceptual que la tabla de abajo detalla.
 > 
@@ -56,7 +56,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > $$I = \frac{V}{R} \qquad\qquad R = \frac{V}{I}$$
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/05_-_Leyes_de_Ohm_y_Kirchhoff_02.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-05-02-graph.svg]]
 > 
 > ### 📐 Relación gráfica: curva V-I
 > 
@@ -143,7 +143,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > Un **nodo** es cualquier punto de conexión entre dos o más elementos. Un **nodo principal** conecta tres o más elementos.
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/05_-_Leyes_de_Ohm_y_Kirchhoff_03.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-05-03-graph.svg]]
 > 
 > **Se lee así:** Esquema mínimo de un nodo A con dos corrientes entrantes (I1, I2) y tres salientes (I3, I4, I5), dibujadas como flechas que llegan al mismo punto y que parten de él. Es la representación gráfica de la ecuación $I_1 + I_2 - I_3 - I_4 - I_5 = 0$ que se enuncia justo debajo.
 > 
@@ -209,7 +209,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > |**Resistencia**|La corriente asumida va en el mismo sentido del recorrido|−|
 > |**Resistencia**|La corriente asumida va en sentido contrario al recorrido|+|
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/05_-_Leyes_de_Ohm_y_Kirchhoff_04.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-05-04-graph.svg]]
 > 
 > **Se lee así:** Diagrama de una única malla recorrida en un mismo sentido: la fuente Vs (de − a +) y las resistencias R1, R2, R3 en serie, con las señales $+V_s$, $-V_{R1}$, $-V_{R2}$ y $-V_{R3}$ sobre cada tramo del recorrido, cerrando el lazo de vuelta a la fuente. Es el circuito que ilustra la ecuación $+V_s - V_{R1} - V_{R2} - V_{R3} = 0$ que aparece justo debajo.
 > 
@@ -249,7 +249,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > Para circuitos con múltiples mallas, se asigna una **corriente de malla** a cada malla independiente y se aplica KVL en cada una. Esto genera un sistema de ecuaciones que se resuelve simultáneamente.
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/05_-_Leyes_de_Ohm_y_Kirchhoff_05.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-05-05-graph.svg]]
 > 
 > **Procedimiento:**
 > 
@@ -367,7 +367,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > >
 > > Una vez memorizado el patrón, construir la matriz toma **menos de un minuto** por circuito. No se necesita recorrer mallas ni escribir KVL/KCL paso a paso — el sistema completo surge directamente de la topología del circuito.
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/05_-_Leyes_de_Ohm_y_Kirchhoff_06.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-05-06-graph.svg]]
 > 
 > **Se lee así:** Diagrama de flujo del armado de la matriz por inspección: identificar mallas o nodos → llenar la diagonal con los términos propios (suma de las resistencias o conductancias asociadas, signo positivo) → llenar fuera de la diagonal con los términos mutuos (resistencia o conductancia compartida, signo negativo) → llenar el vector de fuentes con el signo según el sentido → resolver por regla de Cramer o sustitución.
 > 
@@ -470,7 +470,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > >
 > > ⚠️ Dos fuentes de corriente **no pueden conectarse en serie** a menos que entreguen exactamente la misma corriente; de lo contrario, violan KCL.
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/05_-_Leyes_de_Ohm_y_Kirchhoff_07.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-05-07-graph.svg]]
 > 
 > **Se lee así:** Diagrama con dos entradas y una salida común: "Fuentes en SERIE → sumar voltajes ($V_{eq} = \sum V_k$)" y "Fuentes en PARALELO → sumar corrientes ($I_{eq} = \sum I_k$)" convergen en "Fuente equivalente única". Es el resumen gráfico de las dos reglas de la sección, válidas sumando algebraicamente según la orientación o el sentido de cada fuente.
 > 
@@ -488,7 +488,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > |**Mallas (KVL)**|$\sum V = 0$|Corrientes de malla|Hay pocas mallas y muchos nodos|
 > |**Nodos (KCL)**|$\sum I = 0$|Tensiones de nodo|Hay pocos nodos y muchas mallas|
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/05_-_Leyes_de_Ohm_y_Kirchhoff_08.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-05-08-graph.svg]]
 > 
 > > [!tip] 💡 Clave
 > >
@@ -502,7 +502,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > En la práctica, las tres leyes se aplican de manera conjunta e iterativa para resolver cualquier circuito:
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/05_-_Leyes_de_Ohm_y_Kirchhoff_09.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-05-09-graph.svg]]
 > 
 > **Resumen de fórmulas esenciales:**
 > 
@@ -522,7 +522,7 @@ tags: [EYAG1037, unidad1, electricidad]
 
 > [!note] 🖼️ Resumen Visual
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/05_-_Leyes_de_Ohm_y_Kirchhoff_10.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-05-10-mind.svg]]
 > 
 > **Se lee así:** Mapa mental con raíz "Ohm y Kirchhoff" y seis ramas: Ley de Ohm ($V = IR$, elemento lineal, tres formas, curva V–I), KCL (nodos, $\sum I = 0$, conservación de la carga, paralelo), KVL (mallas, $\sum V = 0$, conservación de la energía, serie), Métodos de análisis (corrientes de malla, tensiones de nodo, sistema de ecuaciones), Forma Matricial ($[R]\cdot[I] = [V]$, $[G]\cdot[V] = [I]$, propio positivo, mutuo negativo) e Interconexión de Fuentes (voltaje en serie y corriente en paralelo se suman algebraicamente, con sus restricciones).
 > 

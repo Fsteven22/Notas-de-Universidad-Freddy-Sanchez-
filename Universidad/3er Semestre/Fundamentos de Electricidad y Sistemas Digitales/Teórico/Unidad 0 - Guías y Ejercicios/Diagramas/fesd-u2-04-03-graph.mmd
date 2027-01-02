@@ -1,0 +1,13 @@
+%% version: "1.0.0"
+%% author: "steven.sanchez@espol.edu.ec"
+%% date: "2027-01-01"
+%% description: "Circuitos de Filtrado y Fuentes Lineales — diagrama 03"
+%% generator: "mmdc_ligero.py"
+graph TD
+    A[Salida del<br/>rectificador] --> B["Capacitor C<br/>en paralelo con RL"]
+    B --> C[Carga en picos]
+    B --> D[Descarga entre picos<br/>a través de RL]
+    C --> E[Voltaje de rizado Vr]
+    D --> E
+    style B fill:#e1f5ff
+    style E fill:#fff4e1

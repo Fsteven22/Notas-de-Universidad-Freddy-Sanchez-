@@ -16,7 +16,7 @@ dg-publish: true
 > - **Electricidad** → Como el agua en una tubería: el voltaje es la presión, la corriente es el caudal, y la resistencia es el diámetro de la tubería.
 > - **Sin diferencia de presión** → Sin voltaje = sin flujo de corriente.
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/01_-_Conceptos_Fundamentales_de_la_Electricidad_01.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-01-01-graph.svg]]
 > 
 > **Las tres magnitudes esenciales:**
 > 
@@ -34,7 +34,7 @@ dg-publish: true
 > 
 > La **carga eléctrica** es la propiedad fundamental de la materia que da origen a los fenómenos eléctricos. Existe en dos tipos: positiva (+) y negativa (−).
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/01_-_Conceptos_Fundamentales_de_la_Electricidad_02.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-01-02-graph.svg]]
 > 
 > **Propiedades de la carga:**
 > 
@@ -103,7 +103,7 @@ dg-publish: true
 > |Mismo signo ($++$ o $--$)|Repulsiva (se alejan)|
 > |Signo opuesto ($+-$)|Atractiva (se acercan)|
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/01_-_Conceptos_Fundamentales_de_la_Electricidad_03.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-01-03-graph.svg]]
 > 
 > **Ejemplo resuelto:**
 > 
@@ -200,7 +200,7 @@ dg-publish: true
 > - $Q$ = Carga (Culombios, C)
 > - $t$ = Tiempo (Segundos, s)
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/01_-_Conceptos_Fundamentales_de_la_Electricidad_04.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-01-04-graph.svg]]
 >
 > **Se lee así:** diagrama DC vs AC: de la corriente eléctrica nacen las dos ramas — DC (flujo constante en un sentido: baterías, pilas, paneles) y AC (dirección oscilante: red eléctrica, generadores).
 >
@@ -241,7 +241,7 @@ dg-publish: true
 
 > [!note] 🖼️ Resumen Visual
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/01_-_Conceptos_Fundamentales_de_la_Electricidad_05.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-01-05-mind.svg]]
 > 
 > **Se lee así:** Es un mapa mental de la sesión: parte de "Sesión 1 — Conceptos Fundamentales" y ramifica en cinco nodos — Carga Eléctrica ($Q = n \cdot e$, culombio, Millikan 1909), Fuerza Eléctrica (Ley de Coulomb, $F_e = K_e q_1 q_2 / r^2$), Campo Eléctrico ($E = kQ/r^2$, líneas de campo), Potencial Eléctrico ($U = F_e \cdot r$, $V = U/q$, $\Delta V = W/q$) y Corriente Eléctrica ($I = Q/t$, DC vs AC).
 > 

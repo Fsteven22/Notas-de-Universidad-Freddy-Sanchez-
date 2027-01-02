@@ -23,7 +23,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > - El **Teorema de Norton** es el equivalente usando una fuente de corriente.
 > - La **Máxima Transferencia de Potencia** responde cuándo una carga extrae el máximo de energía posible de la fuente.
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/06_-_Teoremas_de_Analisis_de_Circuitos_01.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-06-01-graph.svg]]
 > 
 > |Teorema|Utilidad principal|
 > |:---|:---|
@@ -63,7 +63,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > ### ⚙️ Procedimiento
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/06_-_Teoremas_de_Analisis_de_Circuitos_02.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-06-02-graph.svg]]
 > 
 > ### 🔕 Cómo "apagar" una fuente
 > 
@@ -184,7 +184,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > |**Fórmula**|$V_{R_i} = \dfrac{V_f \cdot R_i}{R_{eq}}$|$I_{R_i} = \dfrac{R_{eq} \cdot I_f}{R_j}$|
 > |**Estructura**|Una sola malla|Un solo par de nodos|
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/06_-_Teoremas_de_Analisis_de_Circuitos_03.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-06-03-graph.svg]]
 > 
 > **Se lee así:** Diagrama de decisión que parte de un circuito simple y bifurca según la estructura: resistores en **serie** con fuente de voltaje lleva al **divisor de voltaje** ($V_{Ri} = V_f \cdot R_i / R_{eq}$), y resistores en **paralelo** con fuente de corriente lleva al **divisor de corriente** ($I_{Ri} = R_{eq} \cdot I_f / R_j$). Es la síntesis gráfica de la regla "mira la topología antes de elegir la fórmula".
 > 
@@ -211,7 +211,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > Fue enunciado por el ingeniero francés **Léon Charles Thévenin** en 1883.
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/06_-_Teoremas_de_Analisis_de_Circuitos_04.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-06-04-graph.svg]]
 > 
 > ### ⚙️ Procedimiento para obtener $V_{Th}$ y $R_{Th}$
 > 
@@ -266,7 +266,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > Fue enunciado por **Edward Lawry Norton** en 1926.
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/06_-_Teoremas_de_Analisis_de_Circuitos_05.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-06-05-graph.svg]]
 > 
 > ### ⚙️ Parámetros del equivalente Norton
 > 
@@ -283,7 +283,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > $$V_{Th} = I_N \cdot R_N \qquad\qquad I_N = \frac{V_{Th}}{R_{Th}}$$
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/06_-_Teoremas_de_Analisis_de_Circuitos_06.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-06-06-graph.svg]]
 > 
 > ### 🧮 Ejemplo resuelto
 > 
@@ -317,7 +317,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > Es la base práctica de la relación Thévenin-Norton.
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/06_-_Teoremas_de_Analisis_de_Circuitos_07.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-06-07-graph.svg]]
 > 
 > ### ⚙️ Fórmulas de transformación
 > 
@@ -514,7 +514,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > ### ⚡ Regla mnemotécnica — mismo patrón para mallas y nodos
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/06_-_Teoremas_de_Analisis_de_Circuitos_08.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-06-08-graph.svg]]
 > 
 > **Se lee así:** Diagrama de la **regla mnemotécnica** para el método directo: la diagonal principal (término propio) es la suma de las $R$ o $G$ propias del nodo/malla y lleva **signo positivo**; los términos fuera de la diagonal (mutuos) son la $R$ o $G$ compartida entre nodos/mallas y llevan **signo negativo**; y el vector de fuentes toma su signo según el sentido de recorrido de la malla o de inyección en el nodo.
 > 
@@ -542,7 +542,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > |**Transf. de fuentes**|Intercambia Vs ↔ Is|Fuente + resistencia|Simplifica nodos o mallas sucesivos|
 > |**Máx. transferencia**|$R_L = R_{Th}$|Red Thévenin conocida|Optimiza la potencia entregada|
 > 
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/06_-_Teoremas_de_Analisis_de_Circuitos_09.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-06-09-graph.svg]]
 > 
 > **Se lee así:** Diagrama de decisión que parte de "¿qué se busca?" ante un circuito complejo: si es la respuesta ante varias fuentes, lleva a **Superposición**; si es simplificar la red para la carga, pregunta por el tipo de equivalente y lleva a **Thévenin** (voltaje + serie) o **Norton** (corriente + paralelo), conectados entre sí por la **transformación de fuentes**; y si es optimizar la potencia entregada, lleva a **Máxima transferencia de potencia**.
 > 
@@ -554,7 +554,7 @@ tags: [EYAG1037, unidad1, electricidad]
 
 > [!note] 🖼️ Resumen Visual
 >
-> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/06_-_Teoremas_de_Analisis_de_Circuitos_10.svg]]
+> ![[../Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u1-06-10-mind.svg]]
 > 
 > **Se lee así:** Mapa mental de **Teoremas de Circuitos** con siete ramas: Superposición (una fuente a la vez, apagar fuentes, sumar respuestas, solo cantidades lineales), Divisores (voltaje → serie, corriente → paralelo), Thévenin ($V_{Th} = V_{oc}$, $R_{Th} = R_{eq}$ sin fuentes, serie con la carga, Thévenin 1883), Norton ($I_N = I_{sc}$, $R_N = R_{Th}$, paralelo con la carga, dual de Thévenin), Transformación ($V_s/R_s \leftrightarrow I_s \cdot R_s$, serie ↔ paralelo), Máxima transferencia ($R_L = R_{Th}$, $P_{máx} = V_{Th}^2/4R_{Th}$, eficiencia 50 %) y Métodos matriciales ($R \cdot I = V$, $G \cdot V = I_f$, propio positivo / mutuo negativo, $G$ simétrica con fuentes independientes, circuito plano para mallas).
 > 

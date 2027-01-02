@@ -29,7 +29,7 @@ dg-publish: true
 > - **Puntos grandes**: aislados entre sí eléctricamente.
 > - **Puntos pequeños alrededor de un punto grande**: comparten potencial con él (arriba, abajo, izquierda, derecha).
 > 
-> ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Diagramas/Equipos_del_Laboratorio_-_FESD_01.svg]]
+> ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Diagramas/fesd-u0-00-07-graph.svg]]
 > 
 > **Se lee así:** El diagrama muestra un punto grande del tablero y los cuatro puntos pequeños que se conectan a él: los puntos pequeños alrededor de un punto grande comparten su potencial. Es la regla de conexiones más básica del tablero universal.
 > 

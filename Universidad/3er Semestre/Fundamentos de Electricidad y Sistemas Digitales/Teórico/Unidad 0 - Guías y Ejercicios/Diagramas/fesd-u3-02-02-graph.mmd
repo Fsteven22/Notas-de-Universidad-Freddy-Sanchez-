@@ -1,0 +1,12 @@
+%% version: "1.0.0"
+%% author: "steven.sanchez@espol.edu.ec"
+%% date: "2027-01-01"
+%% description: "Aplicaciones de los OPAMs - Minimización de Ruido — diagrama 02"
+%% generator: "mmdc_ligero.py"
+graph LR
+    A["Señal ruidosa<br/>cerca del umbral"] --> B{Comparador simple}
+    A --> C{Comparador con histéresis}
+    B --> D["Salida oscila<br/>falsamente"]
+    C --> E["Salida estable<br/>una sola transición"]
+    style D fill:#ffe1e1
+    style E fill:#e1ffe1

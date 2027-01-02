@@ -1,0 +1,11 @@
+%% version: "1.0.0"
+%% author: "steven.sanchez@espol.edu.ec"
+%% date: "2027-01-01"
+%% description: "Reguladores en Fuentes Lineales — diagrama 03"
+%% generator: "mmdc_ligero.py"
+graph LR
+    A[Vin] --> B[LM317]
+    B --> C[Vout]
+    B --> D[Adjust] --> E[R2] --> F[GND]
+    C --> G[R1] --> D
+    style B fill:#e1ffe1
