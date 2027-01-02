@@ -20,6 +20,21 @@ dg-publish: true
 
 ---
 
+## 📐 Definiciones Formales: Aplicaciones de OPAM y Ruido
+
+> [!note] 📐 Definiciones clave
+>
+> - **Amplificador operacional (OPAM):** amplificador diferencial de alta ganancia con entradas $+$ y $-$ y una salida; idealmente $A_v\to\infty$, $R_{in}\to\infty$, $R_{out}\to0$ y $BW\to\infty$.
+> - **Realimentación negativa:** la salida vuelve a la entrada inversora; estabiliza la ganancia y mantiene el OPAM en zona lineal con $V_+\approx V_-$.
+> - **Seguidor de tensión (buffer):** $v_o=v_i$; ganancia unitaria, altísima impedancia de entrada y baja de salida, usado para aislar etapas.
+> - **Amplificador diferencial:** amplifica la diferencia $v_o=\dfrac{R_2}{R_1}(v_2-v_1)$ y rechaza las señales presentes en ambas entradas.
+> - **Relación de rechazo de modo común (CMRR):** cociente entre la ganancia diferencial y la ganancia en modo común; mide la inmunidad al ruido común.
+> - **Amplificador de instrumentación:** topología de tres OPAMs; $V_O=\dfrac{R_3}{R_1}\left(1+\dfrac{2R_2}{R_G}\right)(V_2-V_1)$, con alta precisión y CMRR.
+> - **Filtro activo:** combina OPAM y red RC; aporta ganancia, baja impedancia de salida y evita inductores reales.
+> - **Comparador con histéresis (Schmitt trigger):** usa realimentación positiva con dos umbrales para entregar una salida digital limpia frente al ruido.
+
+---
+
 ## 🔌 Seguidor de Tensión (Buffer) — Aislamiento de Impedancias
 
 > [!note] 🔌 ¿Cómo reduce ruido un simple seguidor?
@@ -126,7 +141,7 @@ dg-publish: true
 
 ---
 
-## 🧪 Ejercicio Práctico
+## 📝 Ejercicios Propuestos
 
 > [!example]- ✏️ Ejercicio — Amplificador diferencial rechazando ruido de red
 > 
@@ -236,6 +251,22 @@ dg-publish: true
 > - [ ] Diseño una cadena de acondicionamiento de señal (buffer + diferencial/instrumentación + filtro activo) para un sensor ruidoso dado.
 > - [ ] Justifico la elección entre comparador simple y con histéresis según el nivel de ruido esperado en la señal de entrada.
 > - [ ] Resuelvo redes de OPAMs en cascada (2 o 3 etapas) aplicando $V_+\approx V_-$ e $I_+=I_-=0$ nodo por nodo, identificando la configuración de cada etapa.
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u3
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Cuáles son las características ideales de un OPAM?::$A_v\to\infty$, $R_{in}\to\infty$, $R_{out}\to0$ y ancho de banda infinito. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué hace un seguidor de tensión y para qué se usa?::Cumple $v_o=v_i$ con ganancia 1; se usa como buffer para aislar impedancias entre etapas. <!--SR:!2027-02-15,1,250-->
+> - Escribe la fórmula del amplificador diferencial.::$v_o=\dfrac{R_2}{R_1}(v_2-v_1)$; amplifica la diferencia y rechaza el modo común. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es el CMRR?::La relación entre la ganancia diferencial y la ganancia en modo común; mide cuánto rechaza el amplificador el ruido presente en ambas entradas. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué ventajas tiene un filtro activo frente a uno pasivo?::Aporta ganancia, baja impedancia de salida y no necesita bobinas reales. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo funciona un comparador con histéresis?::Con realimentación positiva fija dos umbrales $V_{TH}$ y $V_{TL}$; la salida cambia solo cuando la entrada cruza el umbral correspondiente, evitando conmutaciones por ruido. <!--SR:!2027-02-15,1,250-->
+> - ¿Para qué sirve un amplificador de instrumentación?::Para amplificar señales diferenciales muy pequeñas con alta precisión y alto rechazo de modo común, como sensores y puentes. <!--SR:!2027-02-15,1,250-->
 
 ---
 

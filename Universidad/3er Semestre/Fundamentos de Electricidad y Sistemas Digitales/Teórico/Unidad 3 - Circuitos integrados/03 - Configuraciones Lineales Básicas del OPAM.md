@@ -30,6 +30,22 @@ dg-publish: true
 
 ---
 
+## 📐 Definiciones Formales: Configuraciones Lineales del OPAM
+
+> [!note] 📐 Definiciones clave
+>
+> - **Tierra virtual:** nodo inversor que queda a $\approx0\,\text{V}$ cuando $V_+=0$ y hay realimentación negativa ($V_-\approx V_+$).
+> - **Cortocircuito virtual:** con realimentación negativa ideal se cumple $V_+\approx V_-$ y las corrientes de entrada son $\approx0$.
+> - **Amplificador inversor:** entrada por $R_1$ al nodo inversor y $R_2$ de realimentación; $\boxed{v_o=-\dfrac{R_2}{R_1}v_i}$ con desfase de $180^\circ$.
+> - **Amplificador no inversor:** la señal entra por $V_+$; $\boxed{v_o=\left(1+\dfrac{R_2}{R_1}\right)v_i}$ con alta impedancia de entrada.
+> - **Sumador ponderado inversor:** $\boxed{v_o=-R_f\left(\dfrac{v_1}{R_1}+\dfrac{v_2}{R_2}+\dfrac{v_3}{R_3}\right)}$; cada entrada se escala con su propia resistencia.
+> - **Promediador ponderado:** versión no inversora; $v_o=\left(1+\dfrac{R_B}{R_A}\right)\dfrac{\sum v_k/R_k}{\sum 1/R_k}$.
+> - **Eliminación de nivel DC (acoplo AC):** un capacitor en serie con la entrada bloquea la componente continua y deja pasar la alterna; forma un HPF con $f_c=1/(2\pi RC)$.
+> - **Convertidores V-I e I-V:** el V-I entrega $i_s=v_i/R$; el I-V convierte corriente en tensión con $\boxed{v_o=-R\,i_e}$.
+> - **Amplificador de intensidad con carga flotante:** ganancia de corriente $A_i=\dfrac{i_s}{i_e}=1+\dfrac{R_2}{R_1}$ con la carga fuera de tierra.
+
+---
+
 ## 🔄 Amplificador Inversor — El bloque que invierte y escala
 
 > [!note] 🔄 ¿Cómo funciona?
@@ -180,7 +196,7 @@ dg-publish: true
 
 ---
 
-## 🧪 Mini-ejercicios de Cálculo Rápido
+## 📝 Ejercicios Propuestos
 
 > [!example]- ✏️ Ejercicio 1 — Inversor genérico (base para oposiciones Murcia)
 >
@@ -219,6 +235,22 @@ dg-publish: true
 > - [ ] Diseño un sumador inversor que haga $v_o=-(2v_1+0.5v_2)$ eligiendo $R,R_1,R_2$.
 > - [ ] Predigo a qué frecuencia el circuito con $R_pC$ deja de atenuar la continua.
 > - [ ] Eligo entre inversor / no inversor / convertidor según si la fuente es de tensión, corriente, alta o baja impedancia.
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u3
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Qué es una tierra virtual en un OPAM?::Un nodo que, por la realimentación negativa y $V_+\approx V_-$, se mantiene cerca de $0\,\text{V}$ sin estar conectado a tierra. <!--SR:!2027-02-15,1,250-->
+> - Escribe la fórmula del amplificador inversor.::$\boxed{v_o=-(R_2/R_1)v_i}$; invierte la fase $180^\circ$ y su ganancia depende del cociente de resistencias. <!--SR:!2027-02-15,1,250-->
+> - Escribe la fórmula del amplificador no inversor.::$\boxed{v_o=(1+R_2/R_1)v_i}$; la señal entra por $V_+$ y la impedancia de entrada es muy alta. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se calcula la salida de un sumador ponderado inversor?::$v_o=-R_f(v_1/R_1+v_2/R_2+v_3/R_3)$; cada entrada tiene su peso según su resistencia. <!--SR:!2027-02-15,1,250-->
+> - ¿Para qué sirve un acoplo AC con OPAM?::Para eliminar el nivel DC de la señal y amplificar solo la componente alterna mediante un capacitor en serie. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué hace un convertidor tensión-corriente (V-I)?::Convierte una tensión de entrada en una corriente de salida proporcional, $i_s=v_i/R$. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué ganancia de corriente ofrece un amplificador con carga flotante?::$A_i=i_s/i_e=1+R_2/R_1$; la carga se conecta fuera de tierra. <!--SR:!2027-02-15,1,250-->
 
 ---
 

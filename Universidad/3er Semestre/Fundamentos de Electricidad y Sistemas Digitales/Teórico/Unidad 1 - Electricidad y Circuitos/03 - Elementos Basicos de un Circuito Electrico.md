@@ -60,6 +60,22 @@ tags: [EYAG1037, unidad1, electricidad]
 
 ---
 
+## 📐 Definiciones Formales: Elementos de Circuito y Fuentes
+
+> [!note] 📐 Definiciones clave
+>
+> - **Circuito eléctrico:** trayectoria cerrada de corriente formada por elementos activos (fuentes) y pasivos (resistencia, capacitor, inductor).
+> - **Conductor:** material de baja resistividad que transporta corriente; el cobre ofrece el mejor equilibrio entre costo y conductividad.
+> - **Resistencia:** oposición al paso de la corriente, $R=\rho l/A$, en ohmios ($\Omega$); disipa energía como calor, $P=I^2R$.
+> - **Capacitor:** almacena energía en campo eléctrico, $C=Q/V=\varepsilon A/d$, en faradios ($\text{F}$); bloquea DC y permite AC.
+> - **Inductor:** almacena energía en campo magnético, $V_L=L\,dI/dt$, en henrios ($\text{H}$); se opone a los cambios bruscos de corriente.
+> - **Fuente independiente vs. dependiente:** la independiente fija su valor; la dependiente lo controla otra variable del circuito (VCVS, CCVS, VCCS, CCCS).
+> - **Elemento activo vs. pasivo:** el activo puede entregar energía y controlar el flujo; el pasivo solo consume o almacena energía.
+> - **Elementos de control:** interruptor (abre o cierra de forma permanente), pulsador NA/NC (temporal) y relé (accionado por una bobina).
+> - **Simbología EU vs. US:** la resistencia se dibuja en zigzag (US) o rectángulo (EU); el inductor con semicírculos y la tierra con líneas decrecientes.
+
+---
+
 ## 🎛️ Fuentes Dependientes (Controladas)
 
 > [!note]- 🔗 Fuentes Controladas por otra Variable del Circuito
@@ -431,6 +447,64 @@ tags: [EYAG1037, unidad1, electricidad]
 
 ---
 
+## 📝 Ejercicios Propuestos
+
+> [!question] 📋 Nivel 1 — Básico
+>
+> **1.** Un cable de cobre tiene $\rho=1.72\times10^{-8}\,\Omega\cdot\text{m}$, $l=100\,\text{m}$ y $A=2\times10^{-6}\,\text{m}^2$. Calcula su resistencia.
+>
+> **2.** ¿Qué potencia disipa una resistencia de $100\,\Omega$ cuando circulan $0.5\,\text{A}$?
+>
+> **3.** Clasifica el tipo de fuente dependiente asociada a: transistor BJT, MOSFET y amplificador operacional.
+>
+
+> [!success]- ✅ Respuestas — Nivel 1 — Básico
+>
+> **1.** $R = \rho l/A = 1.72\times10^{-8}\times100/(2\times10^{-6}) = 0.86\,\Omega$.
+>
+> **2.** $P = I^2R = 0.5^2\times100 = 25\,\text{W}$.
+>
+> **3.** BJT → CCCS ($I_C=\beta I_B$); MOSFET → VCCS ($I_D=g_mV_{GS}$); amplificador operacional → VCVS ($V_{out}=A_{ol}V_{diff}$).
+>
+
+> [!question] 📋 Nivel 2 — Intermedio
+>
+> **1.** Un capacitor de $4\,\mu\text{F}$ se carga a $50\,\text{V}$. Calcula la carga almacenada y la energía.
+>
+> **2.** Un inductor de $10\,\text{mH}$ ve variar su corriente a $20\,\text{A/s}$. ¿Qué voltaje induce?
+>
+> **3.** Explica por qué un capacitor bloquea la DC y un inductor se comporta como cortocircuito en DC.
+>
+
+> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+>
+> **1.** $Q = CV = 4\times10^{-6}\times50 = 200\,\mu\text{C}$; $E = \tfrac12 CV^2 = 0.5\times4\times10^{-6}\times2500 = 5\,\text{mJ}$.
+>
+> **2.** $V_L = L\,dI/dt = 10\times10^{-3}\times20 = 0.2\,\text{V}$.
+>
+> **3.** En DC las placas del capacitor se cargan por completo y no fluye corriente; en el inductor $dI/dt=0$, por lo que $V_L=0$ y actúa como un conductor.
+>
+
+> [!question] 📋 Nivel 3 — Avanzado
+>
+> **1.** Calcula la energía almacenada por un capacitor de $100\,\mu\text{F}$ cargado a $12\,\text{V}$.
+>
+> **2.** Una resistencia de $120\,\Omega$ soporta $24\,\text{V}$. Calcula la corriente y la potencia disipada.
+>
+> **3.** Una fuente dependiente entrega $3I_x$ y su salida está controlada por una corriente. ¿Qué tipo de fuente es y qué representa su ganancia?
+>
+
+> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+>
+> **1.** $E = \tfrac12 CV^2 = 0.5\times100\times10^{-6}\times12^2 = 7.2\,\text{mJ}$.
+>
+> **2.** $I = V/R = 24/120 = 0.2\,\text{A}$; $P = VI = 24\times0.2 = 4.8\,\text{W}$.
+>
+> **3.** Es una fuente CCCS (corriente controlada por corriente); la ganancia $\beta$ es adimensional (A/A).
+>
+
+---
+
 ## 📊 Resumen Visual
 
 > [!note] 🖼️ Resumen Visual
@@ -480,6 +554,22 @@ tags: [EYAG1037, unidad1, electricidad]
 > - [ ] Modelo un BJT/FET/OpAmp como fuente dependiente (IC=beta·IB).
 > - [ ] Comparo simbologia US vs EU y justifico el uso de ANSI.
 >
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u1
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Cómo se calcula la resistencia de un conductor?::$R=\rho l/A$, con resistividad $\rho$, longitud $l$ y área $A$; se mide en ohmios ($\Omega$). <!--SR:!2027-02-15,1,250-->
+> - ¿Qué energía almacena un capacitor y con qué fórmula?::Energía en campo eléctrico, $E=\tfrac12 CV^2$; su capacidad es $C=Q/V$ en faradios. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se comporta un capacitor en DC y en AC?::En DC estacionario se carga y bloquea la corriente; en AC permite el paso mediante corriente de desplazamiento. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué ecuación relaciona voltaje y corriente en un inductor?::$V_L=L\,dI/dt$; almacena energía $E=\tfrac12 LI^2$ y en DC se comporta como cortocircuito. <!--SR:!2027-02-15,1,250-->
+> - ¿Cuáles son los cuatro tipos de fuentes dependientes?::VCVS (tensión controlada por tensión, $\mu$), CCVS (tensión controlada por corriente, $r_m$), VCCS (corriente controlada por tensión, $g_m$) y CCCS (corriente controlada por corriente, $\beta$). <!--SR:!2027-02-15,1,250-->
+> - ¿Qué diferencia hay entre un pulsador NA y uno NC?::El NA está abierto en reposo y cierra al pulsar; el NC está cerrado en reposo y abre al pulsar. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué distingue la simbología estadounidense de la europea en resistencias e inductores?::US usa zigzag para la resistencia; EU usa rectángulo. El inductor usa semicírculos o rectángulo según la norma. <!--SR:!2027-02-15,1,250-->
 
 ---
 

@@ -24,6 +24,21 @@ dg-publish: true
 
 ---
 
+## 📐 Definiciones Formales: Resolución de Circuitos con OPAM
+
+> [!note] 📐 Definiciones clave
+>
+> - **Realimentación negativa:** la salida retorna a la entrada inversora; impone $V_+\approx V_-$ y permite usar el OPAM en zona lineal.
+> - **Cortocircuito virtual y tierra virtual:** con OPAM ideal en zona lineal, $V_+=V_-$ y $I_+=I_-=0$; si $V_+=0$, el nodo inversor es tierra virtual.
+> - **Análisis nodal en la salida del OPAM:** se plantea KCL en el nodo $C$ o en el nodo $X$ con corrientes salientes $\sum (V_a-V_b)/R=0$.
+> - **Resistencia de entrada ($R_{in}$):** cociente $V_{fuente}/I_{fuente}$ visto por la fuente; en un inversor suele ser aproximadamente $R_1$.
+> - **Equivalente de Thévenin:** reduce la red que alimenta al OPAM a $V_{Th}$ y $R_{Th}$ para simplificar el cálculo de $v_C$ o $R_{in}$.
+> - **Saturación del OPAM:** la salida no puede superar las alimentaciones ($\pm V_{sat}$); si el cálculo lineal excede ese valor, se recorta.
+> - **Método general de resolución:** verificar realimentación negativa → aplicar $V_+\approx V_-$ e $I\approx0$ → KCL en los nodos con incógnita → despejar $v_o$, $v_C$, $R_{in}$ o $i_L$.
+> - **Ejercicios de oposición:** problemas tipo Murcia o Valladolid con fuentes con resistencia interna, cargas en la salida y OPAM no ideales en alimentación.
+
+---
+
 ## 🛠️ Método General para Todos los Ejercicios
 
 > [!success] 📋 Receta (válida para cualquier ejercicio del PDF)
@@ -266,6 +281,80 @@ dg-publish: true
 >
 > - [ ] Resuelvo cualquier red del PDF (incluidas las 3 etapas de la Tarea #2 en [[02 - Aplicaciones de los OPAMs - Minimización de Ruido]]) nodo por nodo sin memorizar fórmulas.
 > - [ ] Resuelvo problemas de oposición bajo tiempo, identificando la topología (inversor/sumador/instrumentación/corriente) en segundos.
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u3
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Cuál es el primer paso al resolver un circuito con OPAM?::Verificar que exista realimentación negativa; si la hay, el OPAM trabaja en zona lineal y se aplica $V_+\approx V_-$. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es el cortocircuito virtual?::La condición $V_+\approx V_-$ con $I_+=I_-=0$ en un OPAM ideal con realimentación negativa. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se plantea KCL en el nodo de un OPAM?::Con corrientes salientes: $\sum (V_{nodo}-V_{vecino})/R=0$, igualando a cero porque el OPAM no absorbe corriente. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se calcula $R_{in}$ vista por la fuente?::$R_{in}=V_{fuente}/I_{fuente}$; en un inversor suele ser aproximadamente $R_1$. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué representa el equivalente de Thévenin en estos ejercicios?::La red que alimenta al nodo $C$ reducida a $V_{Th}$ y $R_{Th}$, para simplificar KCL y el cálculo de $R_{in}$. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué ocurre si la salida teórica de un OPAM supera las alimentaciones?::La salida satura en $\pm V_{sat}$ y se pierde la linealidad; el modelo $V_+\approx V_-$ deja de ser válido. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se resuelve un problema de dos etapas con OPAM?::Se analiza cada etapa por separado (inversor, sumador, no inversor) y se sustituye la salida de la primera como entrada de la segunda. <!--SR:!2027-02-15,1,250-->
+
+---
+
+## 📝 Ejercicios Propuestos
+
+> [!question] 📋 Nivel 1 — Básico
+>
+> **1.** Un amplificador inversor tiene $R_1=2\,\text{k}\Omega$, $R_2=10\,\text{k}\Omega$ y $v_i=0.2\,\text{V}$. Calcula $v_o$.
+>
+> **2.** Un amplificador no inversor tiene $R_1=1\,\text{k}\Omega$, $R_2=4\,\text{k}\Omega$ y $v_i=0.5\,\text{V}$. Calcula $v_o$.
+>
+> **3.** ¿Qué condición permiten aplicar $V_+\approx V_-$ e $I\approx0$?
+>
+
+> [!success]- ✅ Respuestas — Nivel 1 — Básico
+>
+> **1.** $v_o=-(R_2/R_1)v_i=-(10/2)\times0.2=-1\,\text{V}$.
+>
+> **2.** $v_o=(1+R_2/R_1)v_i=(1+4)\times0.5=2.5\,\text{V}$.
+>
+> **3.** Realimentación negativa con el OPAM trabajando en zona lineal.
+>
+
+> [!question] 📋 Nivel 2 — Intermedio
+>
+> **1.** Dos etapas en cascada: la primera invierte con ganancia $-2$ y la segunda con ganancia $-3$. Si $v_i=0.1\,\text{V}$, ¿cuál es la salida final?
+>
+> **2.** Un inversor con $R_1=2\,\text{k}\Omega$ se alimenta con una fuente de $1\,\text{V}$ en serie con $R_s=1\,\text{k}\Omega$. ¿Qué fracción de la tensión llega al nodo de entrada?
+>
+> **3.** Una fuente de $9\,\text{V}$ con $R_s=3\,\text{k}\Omega$ alimenta un nodo con $6\,\text{k}\Omega$ a tierra. Calcula $v_{nodo}$, la corriente de la fuente y $R_{in}$.
+>
+
+> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+>
+> **1.** Ganancia total $=(-2)(-3)=6$; $v_o=6\times0.1=0.6\,\text{V}$.
+>
+> **2.** El nodo de entrada ve $R_1$ a tierra virtual; divisor: $v_{nodo}/v_s=R_1/(R_1+R_s)=2/(2+1)=2/3$.
+>
+> **3.** $v_{nodo}=9\cdot6/(3+6)=6\,\text{V}$; $I=9/9\,\text{k}=1\,\text{mA}$; $R_{in}=9\,\text{V}/1\,\text{mA}=9\,\text{k}\Omega$.
+>
+
+> [!question] 📋 Nivel 3 — Avanzado
+>
+> **1.** Diseña un amplificador no inversor de ganancia $10$ con $R_1=1\,\text{k}\Omega$. ¿Qué $R_2$ se necesita?
+>
+> **2.** Un inversor tiene ganancia $-4$ ($R_1=10\,\text{k}\Omega$, $R_2=40\,\text{k}\Omega$) y se alimenta desde una fuente con $R_s=5\,\text{k}\Omega$. Halla $v_o/v_s$.
+>
+> **3.** Un OPAM con alimentaciones $\pm12\,\text{V}$ debería entregar $v_o=20\,\text{V}$ según el cálculo lineal. ¿Cuál es la salida real?
+>
+
+> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+>
+> **1.** $10=1+R_2/R_1 \Rightarrow R_2=9R_1=9\,\text{k}\Omega$.
+>
+> **2.** Atenuación de entrada $=R_1/(R_1+R_s)=10/15=2/3$; ganancia total $=-4\cdot2/3=-8/3\approx-2.67$.
+>
+> **3.** La salida se recorta en $+12\,\text{V}$ (saturación positiva): el resultado lineal no es físicamente alcanzable.
+>
 
 ---
 

@@ -20,6 +20,21 @@ dg-publish: true
 
 ---
 
+## 📐 Definiciones Formales: Temporizador 555, PWM y ADC
+
+> [!note] 📐 Definiciones clave
+>
+> - **Circuito integrado 555:** temporizador mixto con dos comparadores internos (umbrales $\tfrac13V_{CC}$ y $\tfrac23V_{CC}$), un flip-flop y un transistor de descarga.
+> - **Modo astable:** oscilador libre que genera onda cuadrada; $f=\dfrac{1.44}{(R_1+2R_2)C}$ y $D=\dfrac{R_1+R_2}{R_1+2R_2}$.
+> - **Modo monoestable:** genera un solo pulso de duración $t=1.1RC$ por cada disparo en el pin 2 (Trigger).
+> - **Modo biestable (Schmitt):** mantiene el estado; Trigger (pin 2) pone la salida en ALTO (SET), Reset (pin 4) la pone en BAJO (RESET) y Threshold (pin 6) se conecta a tierra.
+> - **PWM (modulación por ancho de pulso):** varía el tiempo en ALTO respecto al período; $D=t_{on}/T$ y tensión promedio $V_{prom}=D\cdot V_{max}$.
+> - **ADC (conversor analógico-digital):** traduce una tensión analógica a un código binario de $n$ bits; $\text{Niveles}=2^n$ y $LSB=V_{ref}/2^n$.
+> - **Tipos de ADC:** flash (muy rápido, $2^n-1$ comparadores), aproximaciones sucesivas SAR (rápido y económico), rampa (lento y preciso) y sigma-delta (sobremuestreo y alta resolución).
+> - **Criterio de muestreo (Nyquist):** la frecuencia de muestreo debe cumplir $f_s>2f_{max}$ para evitar aliasing al digitalizar una señal.
+
+---
+
 ## ⏱️ El Circuito Integrado 555
 
 > [!info] 🔧 ¿Qué es el 555?
@@ -194,7 +209,7 @@ dg-publish: true
 
 ---
 
-## 🧪 Ejercicios Prácticos
+## 📝 Ejercicios Propuestos
 
 > [!example]- ✏️ Ejercicio 1 — 555 en modo astable
 > 
@@ -259,6 +274,23 @@ dg-publish: true
 > - [ ] Explico el compromiso entre resolución, velocidad y complejidad al elegir un tipo de ADC.
 > - [ ] Relaciono el teorema de Nyquist con el fenómeno de aliasing en un sistema de muestreo real.
 > - [ ] Predigo el estado de salida de un 555 biestable ante una secuencia arbitraria de pulsos en Trigger y Reset.
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u3
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Qué bloques internos tiene el 555?::Dos comparadores con umbrales $V_{CC}/3$ y $2V_{CC}/3$, un flip-flop RS y un transistor de descarga. <!--SR:!2027-02-15,1,250-->
+> - Escribe las fórmulas del 555 en modo astable.::$f=\dfrac{1.44}{(R_1+2R_2)C}$ y $D=\dfrac{R_1+R_2}{R_1+2R_2}$. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué duración tiene el pulso de un 555 monoestable?::$t=1.1RC$ por cada disparo en el pin 2 (Trigger). <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se conecta el 555 en modo biestable?::Trigger (pin 2) como SET, Reset (pin 4) como RESET y Threshold (pin 6) a tierra; mantiene su estado como memoria de 1 bit. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es el duty cycle en PWM y qué tensión promedio produce?::$D=t_{on}/T$; la tensión promedio es $V_{prom}=D\cdot V_{max}$. <!--SR:!2027-02-15,1,250-->
+> - ¿Cuántos niveles y cuál es el LSB de un ADC de $n$ bits?::Niveles $=2^n$; $LSB=V_{ref}/2^n$ (por ejemplo, 10 bits y 5 V dan 1024 niveles y $4.88\,\text{mV}$). <!--SR:!2027-02-15,1,250-->
+> - ¿Qué características tienen los ADC flash y SAR?::Flash: muy rápido pero necesita $2^n-1$ comparadores; SAR: búsqueda binaria con DAC interno, velocidad media-alta y costo moderado. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué condición de muestreo exige el teorema de Nyquist?::Muestrear a $f_s>2f_{max}$ para reconstruir la señal sin aliasing. <!--SR:!2027-02-15,1,250-->
 
 ---
 

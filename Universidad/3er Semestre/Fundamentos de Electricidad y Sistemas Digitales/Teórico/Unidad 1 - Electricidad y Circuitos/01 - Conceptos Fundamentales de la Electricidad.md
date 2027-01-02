@@ -28,6 +28,22 @@ dg-publish: true
 
 ---
 
+## 📐 Definiciones Formales: Electricidad y Magnitudes Eléctricas
+
+> [!note] 📐 Definiciones clave
+>
+> - **Carga eléctrica:** propiedad fundamental de la materia que origina los fenómenos eléctricos; existe en dos tipos, positiva y negativa, y se mide en culombios ($\text{C}$).
+> - **Cuantización de la carga:** toda carga es múltiplo entero de la carga elemental $e = 1.60\times10^{-19}\,\text{C}$, de modo que $Q = n\cdot e$.
+> - **Conservación de la carga:** en un sistema aislado la carga total permanece constante; no se crea ni se destruye.
+> - **Ley de Coulomb:** $F_e = K_e\dfrac{|q_1q_2|}{r^2}$ con $K_e \approx 9\times10^9\,\text{N·m}^2/\text{C}^2$; es atractiva entre cargas de signo opuesto y repulsiva entre cargas del mismo signo.
+> - **Campo eléctrico:** fuerza por unidad de carga de prueba, $E = F/q = K_eQ/r^2$, en $\text{N/C}$ o $\text{V/m}$; es vectorial y no depende de la carga de prueba.
+> - **Energía potencial eléctrica ($U$):** trabajo almacenado por una carga dentro de un campo eléctrico; se mide en julios ($\text{J}$).
+> - **Potencial eléctrico ($V$) y diferencia de potencial ($\Delta V$):** $V = U/q$ y $\Delta V = W/q$, en voltios ($\text{V} = \text{J/C}$); $\Delta U = q\cdot\Delta V$.
+> - **Corriente eléctrica:** flujo neto de carga por unidad de tiempo, $I = Q/t$, en amperios ($\text{A}$); puede ser continua (DC) o alterna (AC).
+> - **Electrónica vs. electricidad:** la electrónica controla el flujo de electrones y procesa señales con semiconductores; la electricidad genera, transmite y distribuye energía.
+
+---
+
 ## ⚛️ Carga Eléctrica
 
 > [!note] 🔬 Fundamentos de la Carga
@@ -243,6 +259,64 @@ dg-publish: true
 
 ---
 
+## 📝 Ejercicios Propuestos
+
+> [!question] 📋 Nivel 1 — Básico
+>
+> **1.** ¿Cuánta carga transportan $5\times10^{15}$ electrones? ($e=1.60\times10^{-19}$ C)
+>
+> **2.** Asocia cada magnitud con su unidad: voltaje, corriente, resistencia y carga.
+>
+> **3.** Por un conductor pasan $12\,\text{C}$ en $4\,\text{s}$. ¿Cuál es la corriente?
+>
+
+> [!success]- ✅ Respuestas — Nivel 1 — Básico
+>
+> **1.** $Q = n\cdot e = 5\times10^{15}\times1.60\times10^{-19} = 8\times10^{-4}\,\text{C} = 0.8\,\text{mC}$ (negativa si se cuenta la carga del electrón).
+>
+> **2.** Voltaje → voltio (V); corriente → amperio (A); resistencia → ohmio ($\Omega$); carga → culombio (C).
+>
+> **3.** $I = Q/t = 12/4 = 3\,\text{A}$.
+>
+
+> [!question] 📋 Nivel 2 — Intermedio
+>
+> **1.** Dos cargas $q_1=+2\,\mu\text{C}$ y $q_2=+3\,\mu\text{C}$ están separadas $0.30\,\text{m}$. Calcula la fuerza entre ellas.
+>
+> **2.** ¿Qué campo eléctrico produce $Q=+4\,\mu\text{C}$ a $0.20\,\text{m}$ de distancia?
+>
+> **3.** Para mover una carga de $2\,\text{C}$ se realiza un trabajo de $6\,\text{J}$. ¿Qué diferencia de potencial hay?
+>
+
+> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+>
+> **1.** $F = 9\times10^9\cdot\dfrac{2\times10^{-6}\times3\times10^{-6}}{0.30^2} = 9\times10^9\cdot\dfrac{6\times10^{-12}}{0.09} = 0.6\,\text{N}$, repulsiva.
+>
+> **2.** $E = K_eQ/r^2 = 9\times10^9\cdot\dfrac{4\times10^{-6}}{0.20^2} = 9\times10^5\,\text{N/C}$, dirigido hacia afuera de la carga.
+>
+> **3.** $\Delta V = W/q = 6/2 = 3\,\text{V}$; la energía potencial cambia $\Delta U = q\Delta V = 6\,\text{J}$.
+>
+
+> [!question] 📋 Nivel 3 — Avanzado
+>
+> **1.** Dos cargas de $+4\,\mu\text{C}$ y $-1\,\mu\text{C}$ están separadas $0.20\,\text{m}$. Calcula la magnitud y el tipo de fuerza.
+>
+> **2.** Por un conductor circulan $2\times10^{19}$ electrones en $4\,\text{s}$. Calcula la carga y la corriente.
+>
+> **3.** Clasifica como electrónica o electricidad: (a) diseñar un amplificador con transistores, (b) instalar la acometida de una vivienda.
+>
+
+> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+>
+> **1.** $F = 9\times10^9\cdot\dfrac{4\times10^{-6}\times1\times10^{-6}}{0.20^2} = 0.9\,\text{N}$; por tener signos opuestos, es atractiva.
+>
+> **2.** $Q = 2\times10^{19}\times1.60\times10^{-19} = 3.2\,\text{C}$; $I = Q/t = 3.2/4 = 0.8\,\text{A}$.
+>
+> **3.** (a) Electrónica: procesa señales con semiconductores. (b) Electricidad: genera, transmite y distribuye energía.
+>
+
+---
+
 ## 📊 Resumen Visual
 
 > [!note] 🖼️ Resumen Visual
@@ -276,6 +350,22 @@ dg-publish: true
 > - [ ] Resuelvo un problema completo que combine Coulomb, campo y potencial en un sistema de cargas.
 > - [ ] Relaciono I = Q/t con el flujo de electrones y distingo DC vs AC en aplicaciones reales.
 > - [ ] Justifico la diferencia entre electronica y electricidad segun su enfoque y componentes.
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u1
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Qué es la carga eléctrica y cuál es su unidad?::Propiedad de la materia que origina los fenómenos eléctricos; se mide en culombios (C) y existe en dos tipos, positiva y negativa. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se calcula la carga cuantizada?::$Q = n\cdot e$, con $e = 1.60\times10^{-19}\,\text{C}$ y $n$ entero. <!--SR:!2027-02-15,1,250-->
+> - Enuncia la Ley de Coulomb.::$F_e = K_e\dfrac{|q_1q_2|}{r^2}$ con $K_e\approx9\times10^9\,\text{N·m}^2/\text{C}^2$; atrae cargas opuestas y repele cargas iguales. <!--SR:!2027-02-15,1,250-->
+> - ¿Cuál es la fórmula y la unidad del campo eléctrico?::$E=F/q=K_eQ/r^2$, en N/C (equivalente a V/m); es vectorial y sus líneas van del + al −. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué diferencia hay entre energía potencial $U$ y potencial eléctrico $V$?::$U$ se mide en julios y depende de la carga de prueba; $V=U/q$ se mide en voltios y no depende de ella. $\Delta V=W/q$. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se define la corriente eléctrica y qué unidades tiene?::$I=Q/t$, en amperios (A); DC mantiene un sentido y AC cambia periódicamente. <!--SR:!2027-02-15,1,250-->
+> - ¿En qué se diferencia la electrónica de la electricidad?::La electrónica controla señales y flujos de electrones con semiconductores; la electricidad genera, transmite y distribuye energía. <!--SR:!2027-02-15,1,250-->
 
 ---
 

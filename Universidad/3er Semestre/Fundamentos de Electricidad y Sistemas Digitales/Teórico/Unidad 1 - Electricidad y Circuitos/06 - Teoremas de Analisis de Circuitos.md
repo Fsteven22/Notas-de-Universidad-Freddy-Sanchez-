@@ -57,6 +57,21 @@ tags: [EYAG1037, unidad1, electricidad]
 
 ---
 
+## 📐 Definiciones Formales: Teoremas de Redes Lineales
+
+> [!note] 📐 Definiciones clave
+>
+> - **Superposición:** en una red lineal, la respuesta total es la suma algebraica de las respuestas producidas por cada fuente independiente por separado; no se aplica a la potencia.
+> - **Divisor de voltaje y de corriente:** $V_{R_i}=V_f R_i/R_{eq}$ para resistencias en serie e $I_{R_i}=R_{eq}I_f/R_i$ para ramas en paralelo.
+> - **Teorema de Thévenin:** cualquier red lineal de dos terminales equivale a una fuente $V_{Th}$ en serie con una resistencia $R_{Th}$.
+> - **Teorema de Norton:** la misma red equivale a una fuente de corriente $I_N$ en paralelo con $R_N=R_{Th}$; se cumple $V_{Th}=I_NR_N$.
+> - **Transformación de fuentes:** una fuente $V_s$ en serie con $R_s$ equivale a $I_s=V_s/R_s$ en paralelo con $R_s$, y viceversa.
+> - **Máxima transferencia de potencia:** la carga recibe potencia máxima cuando $R_L=R_{Th}$, con $P_{máx}=\dfrac{V_{Th}^2}{4R_{Th}}$ y eficiencia del 50 %.
+> - **Circuito plano:** puede redibujarse sin cruces de ramas; admite análisis de mallas. Si no es plano, solo se aplica análisis nodal.
+> - **Métodos matriciales de mallas y nodos:** $[R][I]=[V]$ y $[G][V]=[I]$, con términos propios positivos y términos mutuos negativos.
+
+---
+
 ## 🔀 Teorema de Superposición
 
 > [!note]- 🔀 Una fuente activa a la vez
@@ -574,6 +589,64 @@ tags: [EYAG1037, unidad1, electricidad]
 
 ---
 
+## 📝 Ejercicios Propuestos
+
+> [!question] 📋 Nivel 1 — Básico
+>
+> **1.** Un divisor de voltaje con $12\,\text{V}$ alimenta resistencias de $4\,\Omega$ y $8\,\Omega$ en serie. Halla el voltaje en cada una.
+>
+> **2.** Un divisor de corriente reparte $6\,\text{A}$ entre $3\,\Omega$ y $6\,\Omega$ en paralelo. Halla cada corriente.
+>
+> **3.** Convierte a equivalente Norton: $V_{Th}=12\,\text{V}$ y $R_{Th}=4\,\Omega$.
+>
+
+> [!success]- ✅ Respuestas — Nivel 1 — Básico
+>
+> **1.** $R_{eq}=12\,\Omega$; $V_4=12\cdot4/12=4\,\text{V}$ y $V_8=12\cdot8/12=8\,\text{V}$.
+>
+> **2.** $R_{eq}=2\,\Omega$; $I_{3\Omega}=6\cdot2/3=4\,\text{A}$ e $I_{6\Omega}=6\cdot2/6=2\,\text{A}$.
+>
+> **3.** $I_N=V_{Th}/R_{Th}=3\,\text{A}$ y $R_N=4\,\Omega$ en paralelo.
+>
+
+> [!question] 📋 Nivel 2 — Intermedio
+>
+> **1.** Una fuente de $24\,\text{V}$ con $6\,\Omega$ en serie alimenta una carga de $3\,\Omega$. Halla $V_{Th}$ y $R_{Th}$ desde la carga.
+>
+> **2.** Para el Thévenin anterior ($V_{Th}=8\,\text{V}$, $R_{Th}=2\,\Omega$), halla $R_L$ y $P_{máx}$.
+>
+> **3.** Dos fuentes de $12\,\text{V}$ y $6\,\text{V}$ opuestas alimentan una resistencia de $2\,\Omega$ en serie. Halla la corriente por superposición.
+>
+
+> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+>
+> **1.** $V_{Th}=24\cdot\dfrac{3}{6+3}=8\,\text{V}$; $R_{Th}=6\parallel3=2\,\Omega$.
+>
+> **2.** $R_L=R_{Th}=2\,\Omega$; $P_{máx}=\dfrac{8^2}{4\times2}=8\,\text{W}$.
+>
+> **3.** Contribución de $12\,\text{V}$: $12/2=6\,\text{A}$; de $6\,\text{V}$: $-6/2=-3\,\text{A}$; total $I=6-3=3\,\text{A}$.
+>
+
+> [!question] 📋 Nivel 3 — Avanzado
+>
+> **1.** Un equivalente Thévenin tiene $V_{Th}=10\,\text{V}$ y $R_{Th}=5\,\Omega$. Con $R_L=5\,\Omega$, calcula $I_L$ y $P_L$.
+>
+> **2.** Transforma $V_s=18\,\text{V}$ con $R_s=6\,\Omega$ en serie a su equivalente de corriente.
+>
+> **3.** ¿Qué eficiencia tiene el circuito del ejercicio 5 en condición de máxima transferencia?
+>
+
+> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+>
+> **1.** $I_L=10/(5+5)=1\,\text{A}$; $P_L=I_L^2R_L=5\,\text{W}$.
+>
+> **2.** $I_s=V_s/R_s=18/6=3\,\text{A}$ en paralelo con $R_s=6\,\Omega$.
+>
+> **3.** La eficiencia es del 50 %: la mitad de la potencia la entrega la fuente al propio $R_{Th}$ y la otra mitad llega a la carga.
+>
+
+---
+
 ## 📊 Resumen Visual
 
 > [!note] 🖼️ Resumen Visual
@@ -623,6 +696,22 @@ tags: [EYAG1037, unidad1, electricidad]
 > - [ ] Armo matriz R·I=V y G·V=If por inspeccion.
 > - [ ] Decido teorema optimo segun lo que se pide y topologia.
 >
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u1
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Cuándo se usa superposición y qué cantidades pueden superponerse?::En circuitos lineales con varias fuentes independientes; se superponen voltajes y corrientes, nunca potencias. <!--SR:!2027-02-15,1,250-->
+> - Escribe las fórmulas del divisor de voltaje y del divisor de corriente.::$V_{R_i}=V_f R_i/R_{eq}$ en serie; $I_{R_i}=R_{eq}I_f/R_i$ en paralelo. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es el equivalente de Thévenin?::Una fuente $V_{Th}$ en serie con una resistencia $R_{Th}$, vista desde dos terminales de una red lineal. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué relación hay entre los equivalentes de Thévenin y Norton?::$R_N=R_{Th}$, $I_N=V_{Th}/R_{Th}$ y $V_{Th}=I_NR_N$. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se convierte una fuente de voltaje en fuente de corriente?::$I_s=V_s/R_s$; la resistencia pasa de estar en serie a estar en paralelo. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué condición maximiza la potencia en la carga y cuánto vale?::$R_L=R_{Th}$ y $P_{máx}=V_{Th}^2/(4R_{Th})$, con eficiencia del 50 %. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es un circuito plano?::Un circuito que puede redibujarse sin que las ramas se crucen; permite aplicar análisis de mallas. <!--SR:!2027-02-15,1,250-->
 
 ---
 

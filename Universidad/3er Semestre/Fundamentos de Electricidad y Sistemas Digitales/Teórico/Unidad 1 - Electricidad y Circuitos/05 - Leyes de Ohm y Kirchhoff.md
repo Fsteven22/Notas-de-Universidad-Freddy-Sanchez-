@@ -34,6 +34,22 @@ tags: [EYAG1037, unidad1, electricidad]
 
 ---
 
+## 📐 Definiciones Formales: Ley de Ohm y Leyes de Kirchhoff
+
+> [!note] 📐 Definiciones clave
+>
+> - **Ley de Ohm:** $V=IR$; relaciona voltaje, corriente y resistencia en un elemento lineal, con $V$ en voltios, $I$ en amperios y $R$ en ohmios.
+> - **Elemento lineal vs. no lineal:** el lineal cumple $V=IR$ en todo su rango; el no lineal no lo cumple (diodos, transistores, termistores).
+> - **Nodo y rama:** nodo es el punto de unión de dos o más elementos; rama es el camino conductor entre dos nodos.
+> - **KCL (Ley de Corriente de Kirchhoff):** $\sum I=0$ en un nodo; la corriente que entra es igual a la que sale (conservación de la carga).
+> - **KVL (Ley de Voltaje de Kirchhoff):** $\sum V=0$ alrededor de una malla; la suma algebraica de caídas y subidas de voltaje es cero.
+> - **Malla y lazo:** el lazo es cualquier trayectoria cerrada; la malla es un lazo que no contiene otro lazo en su interior.
+> - **Método matricial de mallas:** $[R][I]=[V]$; $R_{kk}$ es la suma positiva de resistencias propias y $R_{kj}$ la resistencia compartida con signo negativo.
+> - **Método matricial de nodos:** $[G][V]=[I]$ con conductancias $G=1/R$; $G_{kk}$ es positivo y $G_{kj}$ negativo.
+> - **Interconexión de fuentes:** fuentes de voltaje en serie se suman según su polaridad; fuentes de corriente en paralelo se suman según su sentido.
+
+---
+
 ## 🔵 Ley de Ohm
 
 > [!note]- 🔵 La relación fundamental entre V, I y R
@@ -530,6 +546,64 @@ tags: [EYAG1037, unidad1, electricidad]
 
 ---
 
+## 📝 Ejercicios Propuestos
+
+> [!question] 📋 Nivel 1 — Básico
+>
+> **1.** Una resistencia de $15\,\Omega$ lleva una corriente de $2\,\text{A}$. ¿Qué voltaje tiene?
+>
+> **2.** A un nodo entran $5\,\text{A}$ y $2\,\text{A}$, y sale una sola rama. ¿Cuánto sale por ella?
+>
+> **3.** En una malla hay una fuente de $12\,\text{V}$ y caídas de $4\,\text{V}$ y $3\,\text{V}$. ¿Cuánto cae en la resistencia restante?
+>
+
+> [!success]- ✅ Respuestas — Nivel 1 — Básico
+>
+> **1.** $V = IR = 2\times15 = 30\,\text{V}$.
+>
+> **2.** Por KCL: $I_{salida} = 5 + 2 = 7\,\text{A}$.
+>
+> **3.** Por KVL: $V_R = 12 - 4 - 3 = 5\,\text{V}$.
+>
+
+> [!question] 📋 Nivel 2 — Intermedio
+>
+> **1.** Tres resistencias de $10$, $20$ y $30\,\Omega$ en serie se conectan a $120\,\text{V}$. Calcula la corriente y las caídas.
+>
+> **2.** Resistencias de $6\,\Omega$ y $3\,\Omega$ en paralelo reciben $12\,\text{V}$. Calcula $R_{eq}$ y las corrientes.
+>
+> **3.** Una malla tiene fuentes de $24\,\text{V}$ y $8\,\text{V}$ opuestas, con resistencias de $4\,\Omega$ y $6\,\Omega$ en serie. Calcula la corriente.
+>
+
+> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+>
+> **1.** $R_{eq}=10+20+30=60\,\Omega$; $I=120/60=2\,\text{A}$; caídas: $20\,\text{V}$, $40\,\text{V}$ y $60\,\text{V}$.
+>
+> **2.** $R_{eq}=6\parallel3=2\,\Omega$; $I_{total}=12/2=6\,\text{A}$; $I_6=12/6=2\,\text{A}$ y $I_3=12/3=4\,\text{A}$.
+>
+> **3.** $V_{neta}=24-8=16\,\text{V}$; $I=16/(4+6)=1.6\,\text{A}$.
+>
+
+> [!question] 📋 Nivel 3 — Avanzado
+>
+> **1.** Resuelve el sistema de mallas $\begin{bmatrix}10 & -6\\-6 & 8\end{bmatrix}\begin{bmatrix}I_1\\I_2\end{bmatrix}=\begin{bmatrix}20\\0\end{bmatrix}$.
+>
+> **2.** Un nodo recibe $5\,\text{A}$ de una fuente y tiene resistencias de $2\,\Omega$ y $3\,\Omega$ a tierra. Halla el voltaje del nodo.
+>
+> **3.** Verifica el balance de potencia del ejercicio anterior.
+>
+
+> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+>
+> **1.** Determinante $= 80-36 = 44$; $I_1 = 160/44 \approx 3.64\,\text{A}$ e $I_2 = 120/44 \approx 2.73\,\text{A}$.
+>
+> **2.** KCL: $5 = V/2 + V/3 = V(5/6)$; $V = 6\,\text{V}$.
+>
+> **3.** La fuente entrega $5\times6=30\,\text{W}$; $R_2$ disipa $(6/2)^2\times2=18\,\text{W}$ y $R_3$ disipa $(6/3)^2\times3=12\,\text{W}$; total $30\,\text{W}$, el balance cierra.
+>
+
+---
+
 ## 📊 Resumen Visual
 
 > [!note] 🖼️ Resumen Visual
@@ -579,6 +653,22 @@ tags: [EYAG1037, unidad1, electricidad]
 > - [ ] Interpreto curva V-I y determino R por pendiente.
 > - [ ] Integro Ohm+KCL+KVL para hallar corrientes y voltajes completos.
 >
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u1
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - Enuncia la Ley de Ohm y sus unidades.::$V=IR$; $V$ en voltios, $I$ en amperios y $R$ en ohmios. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué dice la KCL?::La suma algebraica de corrientes en un nodo es cero: $\sum I=0$; lo que entra es igual a lo que sale. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué dice la KVL?::La suma algebraica de voltajes alrededor de una malla cerrada es cero: $\sum V=0$. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es una malla en análisis de circuitos?::Un lazo cerrado que no contiene ningún otro lazo en su interior (lazo independiente). <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se llena la matriz de mallas?::$R_{kk}$ positivo con todas las resistencias de la malla $k$; $R_{kj}$ negativo con la resistencia compartida entre las mallas $k$ y $j$. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se llena la matriz de nodos?::Con conductancias $G=1/R$: $G_{kk}$ positivo con las conductancias del nodo $k$; $G_{kj}$ negativo con la conductancia compartida entre nodos. <!--SR:!2027-02-15,1,250-->
+> - Escribe las fórmulas de potencia y energía eléctrica.::$P=VI=I^2R=V^2/R$; $W=P\cdot t$ en julios. <!--SR:!2027-02-15,1,250-->
 
 ---
 

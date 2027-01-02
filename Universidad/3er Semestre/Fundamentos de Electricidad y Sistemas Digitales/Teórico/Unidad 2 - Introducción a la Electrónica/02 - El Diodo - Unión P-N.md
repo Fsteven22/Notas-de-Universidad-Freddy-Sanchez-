@@ -31,6 +31,22 @@ dg-publish: true
 
 ---
 
+## 📐 Definiciones Formales: Diodos y Unión P-N
+
+> [!note] 📐 Definiciones clave
+>
+> - **Diodo:** dispositivo semiconductor de dos terminales, ánodo y cátodo, que conduce corriente en un solo sentido.
+> - **Unión P-N:** interfaz entre un semiconductor tipo P y otro tipo N; al difundir los portadores queda una región sin portadores libres.
+> - **Región de vaciamiento:** zona con iones fijos que crea una barrera de potencial: $\approx0.7\,\text{V}$ en silicio y $\approx0.3\,\text{V}$ en germanio a $25\,^\circ\text{C}$.
+> - **Polarización directa:** el ánodo es más positivo que el cátodo; se vence la barrera y el diodo conduce corriente apreciable.
+> - **Polarización inversa:** el ánodo es más negativo que el cátodo; solo circula una corriente inversa de saturación muy pequeña.
+> - **Curva característica I-V:** exponencial en directa a partir del voltaje umbral y prácticamente plana en inversa hasta la ruptura.
+> - **Diodo ideal vs. segunda aproximación:** el ideal es cortocircuito en directa y circuito abierto en inversa; el modelo real usa $V_\gamma=0.7\,\text{V}$ (Si) o $0.3\,\text{V}$ (Ge).
+> - **Diodo Zener:** opera en la zona de ruptura inversa de forma controlada y se usa para regular o recortar voltajes.
+> - **LED:** diodo que emite luz cuando los portadores se recombinan en polarización directa.
+
+---
+
 ## 🏗️ Región de Vaciamiento
 
 > [!note] 🏗️ Sin polarización
@@ -140,7 +156,7 @@ dg-publish: true
 
 ---
 
-## 🧪 Ejercicios Prácticos
+## 📝 Ejercicios Propuestos
 
 > [!example]- ✏️ Ejercicio 1 — Diodo ideal en circuito (Sesión 6,7)
 > 
@@ -190,6 +206,22 @@ dg-publish: true
 > - [ ] Resuelvo un circuito con 2-3 resistencias y diodo determinando si conduce antes de calcular.
 > - [ ] Justifico por que Is(Si) << Is(Ge) y que implica en bloqueo inverso.
 > - [ ] Predigo el comportamiento en ruptura y por que solo el Zener esta disenado para operar ahi.
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u2
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Qué es un diodo y cuáles son sus terminales?::Dispositivo semiconductor de dos terminales que conduce en un sentido; ánodo (tipo P) y cátodo (tipo N). <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es la región de vaciamiento de una unión PN?::Zona sin portadores libres, con iones fijos, que crea una barrera de potencial de $\approx0.7\,\text{V}$ en Si y $\approx0.3\,\text{V}$ en Ge. <!--SR:!2027-02-15,1,250-->
+> - ¿Cuándo está polarizado en directa un diodo?::Cuando el ánodo es más positivo que el cátodo; se vence la barrera y circula corriente. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué pasa en polarización inversa?::La corriente es mínima (saturación inversa) hasta que se alcanza la ruptura. <!--SR:!2027-02-15,1,250-->
+> - ¿En qué se diferencia el diodo ideal del modelo real?::El ideal es cortocircuito en directa y circuito abierto en inversa; el real tiene caída umbral de $0.7\,\text{V}$ (Si) o $0.3\,\text{V}$ (Ge). <!--SR:!2027-02-15,1,250-->
+> - ¿Para qué se usa un diodo Zener?::Para regular voltaje o recortar picos trabajando en ruptura inversa controlada. <!--SR:!2027-02-15,1,250-->
+> - ¿En qué se usa un LED?::Como indicador o iluminación: emite fotones al recombinarse los portadores en polarización directa. <!--SR:!2027-02-15,1,250-->
 
 ---
 

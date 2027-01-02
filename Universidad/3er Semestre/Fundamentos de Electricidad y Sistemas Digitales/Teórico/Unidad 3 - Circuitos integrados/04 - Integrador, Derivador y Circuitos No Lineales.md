@@ -21,6 +21,21 @@ dg-publish: true
 
 ---
 
+## 📐 Definiciones Formales: Integrador, Derivador y No Lineales
+
+> [!note] 📐 Definiciones clave
+>
+> - **Integrador:** OPAM con resistencia en la entrada y capacitor en la realimentación; $\boxed{v_o(t)=-\dfrac{1}{RC}\int_0^t v_i(\tau)\,d\tau+v_o(0)}$.
+> - **Constante de tiempo RC:** producto $RC$ que fija la pendiente del integrador y la ganancia del derivador; se mide en segundos.
+> - **Derivador:** dual del integrador (capacitor en la entrada y resistencia en la realimentación); $\boxed{v_o(t)=-RC\,\dfrac{dv_i(t)}{dt}}$.
+> - **Comparador:** OPAM en lazo abierto (sin realimentación); compara $v_i$ con una referencia y satura la salida en $\pm V_{sat}$.
+> - **Comparador con histéresis:** realimentación positiva con divisor; fija dos umbrales $V_{TH}=\dfrac{R_1}{R_1+R_2}V_{sat}$ y $V_{TL}=-\dfrac{R_1}{R_1+R_2}V_{sat}$.
+> - **Rectificador de precisión:** OPAM con diodos que rectifica señales pequeñas sin la caída de $0.7\,\text{V}$ del diodo común.
+> - **Amplificador logarítmico:** diodo o transistor en la realimentación; $\boxed{v_o=-V_T\ln\left(\dfrac{v_i}{R_1 I_S}\right)}$ con $V_T\approx26\,\text{mV}$ a temperatura ambiente.
+> - **Amplificador antilogarítmico (exponencial):** $\boxed{v_o=-R_1 I_S\,e^{v_i/V_T}}$; es el dual del logarítmico.
+
+---
+
 ## ➗ Integrador — La salida es la integral de la entrada
 
 > [!note] ∫ Principio (PDF p. 21)
@@ -241,6 +256,80 @@ dg-publish: true
 > - [ ] Diseño un integrador que genere rampa de $1$ V/ms a partir de $1$ V DC eligiendo $RC$.
 > - [ ] Justifico cuándo usar comparador con histéresis vs paso por cero según el ruido esperado.
 > - [ ] Explico por qué el derivador amplifica ruido y cómo mitigarlo.
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u3
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - Escribe la ecuación del integrador con OPAM.::$v_o(t)=-\dfrac{1}{RC}\int_0^t v_i(\tau)\,d\tau+v_o(0)$; una entrada positiva constante produce una rampa negativa. <!--SR:!2027-02-15,1,250-->
+> - Escribe la ecuación del derivador con OPAM.::$v_o(t)=-RC\,\dfrac{dv_i(t)}{dt}$; es el dual del integrador (C en entrada, R en realimentación). <!--SR:!2027-02-15,1,250-->
+> - ¿Qué diferencia un comparador de un amplificador lineal?::El comparador no tiene realimentación (lazo abierto) y satura la salida en $\pm V_{sat}$ según $v_i$ frente a la referencia. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es la histéresis en un comparador y para qué sirve?::Dos umbrales $V_{TH}$ y $V_{TL}$ por realimentación positiva; evita que el ruido provoque conmutaciones múltiples. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se obtiene un amplificador logarítmico?::Colocando un diodo o transistor en la realimentación del OPAM: $v_o=-V_T\ln(v_i/(R_1I_S))$. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es un rectificador de precisión?::Un OPAM con diodos que rectifica señales pequeñas sin la caída de $0.7\,\text{V}$ del diodo común. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué efecto tiene una entrada constante positiva en un integrador inversor?::El capacitor se carga linealmente y la salida es una rampa con pendiente negativa constante. <!--SR:!2027-02-15,1,250-->
+
+---
+
+## 📝 Ejercicios Propuestos
+
+> [!question] 📋 Nivel 1 — Básico
+>
+> **1.** Identifica la configuración: OPAM con resistencia en la entrada y capacitor en la realimentación.
+>
+> **2.** ¿Qué condiciones debe cumplir un OPAM para operar en zona lineal?
+>
+> **3.** En un integrador inversor, ¿qué forma tiene la salida ante una entrada de tensión constante positiva?
+>
+
+> [!success]- ✅ Respuestas — Nivel 1 — Básico
+>
+> **1.** Es un integrador inversor.
+>
+> **2.** Realimentación negativa y salida dentro de los límites de alimentación ($\pm V_{sat}$); entonces $V_+\approx V_-$ e $I_{entrada}\approx0$.
+>
+> **3.** Una rampa lineal con pendiente negativa de valor $-v_i/(RC)$.
+>
+
+> [!question] 📋 Nivel 2 — Intermedio
+>
+> **1.** Integrador inversor con $R=100\,\text{k}\Omega$, $C=1\,\mu\text{F}$ y $v_i=2\,\text{V}$ constante. ¿Cuánto vale la salida a los $0.05\,\text{s}$ si parte de cero?
+>
+> **2.** Derivador con $R=10\,\text{k}\Omega$, $C=0.01\,\mu\text{F}$ y entrada en rampa de $2\,\text{V/ms}$. Calcula la salida.
+>
+> **3.** Un OPAM ideal ($A_{OL}=100\,000$) en lazo abierto recibe $1\,\text{mV}$ entre sus entradas y se alimenta con $\pm12\,\text{V}$. ¿Cuál es la salida real?
+>
+
+> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+>
+> **1.** $RC=0.1\,\text{s}$; pendiente $=-v_i/(RC)=-20\,\text{V/s}$; $v_o(0.05)=-20\times0.05=-1\,\text{V}$.
+>
+> **2.** $RC=10^4\times10^{-8}=10^{-4}\,\text{s}$; $dv_i/dt=2000\,\text{V/s}$; $v_o=-RC\,dv_i/dt=-0.2\,\text{V}$.
+>
+> **3.** Teóricamente $100\,000\times1\,\text{mV}=100\,\text{V}$, pero la salida satura en $+12\,\text{V}$.
+>
+
+> [!question] 📋 Nivel 3 — Avanzado
+>
+> **1.** Un integrador inversor con $RC=1\,\text{ms}$ y alimentación $\pm12\,\text{V}$ recibe $v_i=5\sin(2\pi\cdot1000t)$. Calcula la amplitud de la salida sinusoidal en zona lineal.
+>
+> **2.** En un amplificador logarítmico con $V_T\approx26\,\text{mV}$, ¿cuánto cambia la salida si la entrada se duplica?
+>
+> **3.** ¿Qué circuito genera una salida proporcional a la derivada de la entrada y cuál a su integral?
+>
+
+> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+>
+> **1.** $|V_o|=\dfrac{5}{\omega RC}=\dfrac{5}{2\pi\cdot1000\cdot10^{-3}}\approx0.796\,\text{V}$; está lejos de saturar.
+>
+> **2.** $\Delta v_o=-V_T\ln2\approx-26\,\text{mV}\times0.693\approx-18\,\text{mV}$: una variación aditiva constante independiente del nivel de entrada.
+>
+> **3.** El derivador (C en entrada, R en realimentación) genera $-RC\,dv_i/dt$; el integrador (R en entrada, C en realimentación) genera $-\frac1{RC}\int v_i\,dt$.
+>
 
 ---
 

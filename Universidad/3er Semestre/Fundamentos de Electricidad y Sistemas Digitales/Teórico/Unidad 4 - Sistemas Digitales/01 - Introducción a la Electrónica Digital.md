@@ -20,6 +20,21 @@ dg-publish: true
 
 ---
 
+## 📐 Definiciones Formales: Sistemas de Numeración y Lógica Digital
+
+> [!note] 📐 Definiciones clave
+>
+> - **Electrónica digital:** rama que procesa señales binarias (0 y 1) mediante compuertas y circuitos lógicos para almacenar, transmitir y procesar información.
+> - **Señal analógica vs. digital:** la analógica varía de forma continua en amplitud y tiempo; la digital solo toma valores discretos ($H/L$ o 0/1).
+> - **Sistema de numeración posicional:** $(N)_r=\sum d_i r^i$; cada dígito pondera por la potencia de la base $r$ según su posición.
+> - **Bases usuales:** binario (base 2, dígitos 0–1), octal (base 8, 0–7), decimal (base 10, 0–9) y hexadecimal (base 16, 0–9 y A–F).
+> - **Conversión entre bases:** decimal → base por divisiones sucesivas para la parte entera y multiplicaciones sucesivas para la fraccionaria; base → decimal por potencias.
+> - **BCD (decimal codificado en binario):** cada dígito decimal se representa con 4 bits (0 = 0000 … 9 = 1001); los códigos 1010–1111 no se usan.
+> - **Compuertas básicas y tabla de verdad:** AND ($F=A\cdot B$), OR ($F=A+B$) y NOT ($F=\overline A$); una función de $n$ entradas tiene $2^n$ combinaciones.
+> - **Lógica positiva y negativa:** positiva asigna $H=1$ y $L=0$ (con pull-down); negativa asigna $H=0$ y $L=1$ (con pull-up); se cumple $A.H\leftrightarrow\overline A.L$.
+
+---
+
 ## 🔟 Sistemas de Numeración
 
 > [!note] 📋 Notación general
@@ -316,6 +331,22 @@ dg-publish: true
 > - [ ] Resuelvo un circuito lógico de varias etapas (como el ejercicio $N_1$–$N_4$) obteniendo la expresión booleana final y evaluándola para valores concretos.
 > - [ ] Diseño la tabla de verdad de un sistema real (como la alarma) a partir de una descripción en lenguaje natural.
 > - [ ] Decido correctamente qué convención de lógica (positiva, negativa o mixta) usar dado un conjunto de señales de entrada con distintas polaridades.
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u4
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Qué diferencia hay entre una señal analógica y una digital?::La analógica varía de forma continua; la digital toma valores discretos, típicamente dos niveles 0 y 1. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se expresa un número en base $r$?::$(N)_r=\sum d_i r^i$; cada dígito se multiplica por la potencia de la base correspondiente a su posición. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se convierte un entero decimal a binario?::Por divisiones sucesivas entre 2: los residuos, leídos de abajo hacia arriba (LSB→MSB), forman el número binario. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es el código BCD y cuántos bits usa por dígito?::Decimal codificado en binario: cada dígito decimal se representa con 4 bits; solo se usan 0000–1001. <!--SR:!2027-02-15,1,250-->
+> - Escribe las operaciones de AND, OR y NOT.::AND: $F=A\cdot B$; OR: $F=A+B$; NOT: $F=\overline A$. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es la lógica positiva frente a la lógica negativa?::Positiva: H=1, L=0 (pull-down); negativa: H=0, L=1 (pull-up); $A.H\leftrightarrow\overline A.L$. <!--SR:!2027-02-15,1,250-->
+> - ¿Cuántas combinaciones tiene una tabla de verdad de $n$ entradas?::$2^n$ filas. <!--SR:!2027-02-15,1,250-->
 
 ---
 

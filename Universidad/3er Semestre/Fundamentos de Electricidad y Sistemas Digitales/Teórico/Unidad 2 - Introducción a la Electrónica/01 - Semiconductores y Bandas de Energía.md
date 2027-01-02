@@ -23,6 +23,21 @@ dg-publish: true
 
 ---
 
+## 📐 Definiciones Formales: Semiconductores y Bandas de Energía
+
+> [!note] 📐 Definiciones clave
+>
+> - **Semiconductor:** material con resistividad intermedia entre conductor y aislante; el silicio ($E_g=1.1\,\text{eV}$) y el germanio ($E_g=0.67\,\text{eV}$) son los más usados.
+> - **Band gap ($E_g$):** energía mínima que necesita un electrón para saltar de la banda de valencia a la banda de conducción.
+> - **Conductor y aislante:** en un conductor las bandas se solapan ($E_g\approx0$); en un aislante el band gap supera $5\,\text{eV}$ y los electrones no pueden saltar.
+> - **Portadores de carga:** electrones libres en la banda de conducción y huecos (ausencias de electrón) en la banda de valencia.
+> - **Semiconductor intrínseco vs. extrínseco:** el intrínseco es silicio puro; el extrínseco está dopado con impurezas para controlar su conductividad.
+> - **Dopaje tipo N:** impurezas pentavalentes (fósforo, arsénico) aportan electrones libres; los electrones son mayoritarios y los huecos minoritarios.
+> - **Dopaje tipo P:** impurezas trivalentes (boro, aluminio, galio) crean huecos; los huecos son mayoritarios y los electrones minoritarios.
+> - **Resistividad controlable:** $R=\rho l/A$; en semiconductores $\rho$ cambia con el dopaje, la temperatura y la luz recibida.
+
+---
+
 ## 🔬 Semiconductores
 
 > [!note] 🔬 ¿Qué es un semiconductor?
@@ -149,6 +164,64 @@ dg-publish: true
 
 ---
 
+## 📝 Ejercicios Propuestos
+
+> [!question] 📋 Nivel 1 — Básico
+>
+> **1.** Ordena de menor a mayor resistividad: cobre, silicio y mica.
+>
+> **2.** ¿Qué semiconductor tiene mayor band gap, el Si ($1.1\,\text{eV}$) o el Ge ($0.67\,\text{eV}$)? ¿Cuál se excita más fácil?
+>
+> **3.** ¿Qué portadores son mayoritarios en silicio tipo N y en silicio tipo P?
+>
+
+> [!success]- ✅ Respuestas — Nivel 1 — Básico
+>
+> **1.** Cobre $\sim10^{-6}\,\Omega\cdot\text{cm}$ < silicio $50$ a $50\times10^3\,\Omega\cdot\text{cm}$ < mica $\sim10^{12}\,\Omega\cdot\text{cm}$.
+>
+> **2.** El silicio tiene mayor $E_g$; el germanio se excita más fácil por su menor band gap.
+>
+> **3.** Tipo N: electrones; tipo P: huecos.
+>
+
+> [!question] 📋 Nivel 2 — Intermedio
+>
+> **1.** Se dopa silicio con fósforo pentavalente. ¿Resulta tipo N o tipo P y por qué?
+>
+> **2.** Una varilla de silicio tiene $\rho=50\,\Omega\cdot\text{cm}=0.5\,\Omega\cdot\text{m}$, $l=10\,\text{cm}$ y $A=1\,\text{cm}^2$. Calcula su resistencia.
+>
+> **3.** Explica por qué aumenta la conductividad de un semiconductor al iluminarlo.
+>
+
+> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+>
+> **1.** Tipo N: el átomo pentavalente tiene un electrón extra que queda libre como portador mayoritario.
+>
+> **2.** $R=\rho l/A = 0.5\times0.10/(1\times10^{-4}) = 500\,\Omega$.
+>
+> **3.** Los fotones con energía suficiente generan pares electrón-hueco, aumentando el número de portadores libres y reduciendo la resistividad.
+>
+
+> [!question] 📋 Nivel 3 — Avanzado
+>
+> **1.** ¿Qué longitud de onda máxima puede absorber el silicio con $E_g=1.1\,\text{eV}$? Usa $hc\approx1240\,\text{eV·nm}$.
+>
+> **2.** Compara conductor, semiconductor y aislante en resistividad, band gap y controlabilidad.
+>
+> **3.** Un material disminuye rápidamente su resistividad al aumentar la temperatura. ¿Es conductor, semiconductor o aislante?
+>
+
+> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+>
+> **1.** $\lambda = hc/E_g = 1240/1.1 \approx 1127\,\text{nm}$, en el infrarrojo cercano.
+>
+> **2.** Conductor: resistividad muy baja y $E_g\approx0$; semiconductor: resistividad media, $E_g$ de $0.67$ a $1.1\,\text{eV}$ y conductividad controlable por dopaje; aislante: resistividad muy alta, $E_g>5\,\text{eV}$ y no controlable.
+>
+> **3.** Es un semiconductor: al subir la temperatura se liberan más portadores y la resistividad cae (coeficiente negativo).
+>
+
+---
+
 ## 📊 Resumen Visual
 
 > [!note] 🖼️ Resumen Visual
@@ -181,6 +254,22 @@ dg-publish: true
 > - [ ] Relaciono coeficiente negativo de temperatura con liberacion de portadores.
 > - [ ] Predigo portador mayoritario/minoritario y el ion fijo tras el dopaje.
 > - [ ] Conecto bandas y dopaje con la futura union P-N y el BJT.
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u2
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Qué es un semiconductor?::Material con resistividad intermedia entre conductor y aislante, como el silicio o el germanio, cuya conductividad se puede controlar. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es el band gap y cómo varía entre materiales?::Energía para saltar de valencia a conducción; conductor $\approx0$, silicio $1.1\,\text{eV}$, germanio $0.67\,\text{eV}$ y aislante $>5\,\text{eV}$. <!--SR:!2027-02-15,1,250-->
+> - ¿Cuáles son los dos tipos de portadores de carga en un semiconductor?::Electrones libres en la banda de conducción y huecos en la banda de valencia. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué ocurre al dopar silicio con fósforo pentavalente?::Se obtiene silicio tipo N: cada átomo dona un electrón libre y los electrones son mayoritarios. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué ocurre al dopar silicio con boro trivalente?::Se obtiene silicio tipo P: cada átomo genera un hueco y los huecos son mayoritarios. <!--SR:!2027-02-15,1,250-->
+> - ¿Cuál conduce con más facilidad a temperatura ambiente, el Si o el Ge, y por qué?::El Ge, porque su band gap ($0.67\,\text{eV}$) es menor que el del Si ($1.1\,\text{eV}$). <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se controla la conductividad de un semiconductor?::Mediante el dopaje, la temperatura y la iluminación, que cambian la cantidad de portadores disponibles. <!--SR:!2027-02-15,1,250-->
 
 ---
 

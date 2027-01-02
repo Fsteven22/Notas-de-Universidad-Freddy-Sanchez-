@@ -16,6 +16,21 @@ dg-publish: true
 
 ---
 
+## 📐 Definiciones Formales: Reguladores de Tensión Lineales
+
+> [!note] 📐 Definiciones clave
+>
+> - **Regulador lineal:** circuito serie que mantiene fija la tensión de salida disipando el exceso de potencia $(V_{in}-V_o)I_L$ como calor.
+> - **Reguladores fijos 78xx/79xx:** entregan tensiones fijas positivas o negativas; por ejemplo, 7805 da $+5\,\text{V}$ y 7912 da $-12\,\text{V}$.
+> - **Reguladores ajustables LM317/LM337:** mantienen una referencia de $1.25\,\text{V}$ entre salida y ajuste; un divisor $R_1,R_2$ fija la salida.
+> - **Ecuación del LM317:** $V_O=1.25\cdot\left(1+\dfrac{R_2}{R_1}\right)$; $R_1$ suele ser $240\,\Omega$ y $R_2$ se elige para el voltaje deseado.
+> - **Tensión de dropout:** diferencia mínima $V_{in}-V_o$ que necesita el regulador para mantener la regulación (típicamente $2$–$3\,\text{V}$).
+> - **Disipación de potencia:** $P\approx(V_{in}-V_o)I_L$ más la pequeña corriente de tierra; si es alta necesita disipador térmico.
+> - **Protecciones integradas:** limitación de corriente, apagado térmico y protección contra sobrecarga o área segura de operación.
+> - **Rechazo de rizado:** capacidad del regulador para atenuar el rizado que llega del filtro, expresada en dB.
+
+---
+
 ## 🔒 Reguladores en Serie Fijos (78xx / 79xx)
 
 > [!note] 🔒 Familia 78xx / 79xx
@@ -79,7 +94,7 @@ dg-publish: true
 
 ---
 
-## 🧪 Ejercicio Práctico
+## 📝 Ejercicios Propuestos
 
 > [!example]- ✏️ Ejercicio — Diseño con LM317
 > 
@@ -114,6 +129,22 @@ dg-publish: true
 > 
 > - [ ] Comparo el criterio de selección entre un regulador fijo y uno ajustable para un diseño dado.
 > - [ ] Relaciono esta etapa con las anteriores (transformador, rectificador, filtro) para diseñar una fuente lineal completa.
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u2
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Qué hace un regulador lineal?::Mantiene constante el voltaje de salida disipando el exceso $(V_{in}-V_o)I_L$ en forma de calor. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué significan las familias 78xx y 79xx?::Reguladores fijos: 78xx para tensiones positivas y 79xx para tensiones negativas. <!--SR:!2027-02-15,1,250-->
+> - ¿Cuál es la ecuación del LM317?::$V_O=1.25(1+R_2/R_1)$; el integrado mantiene $1.25\,\text{V}$ entre salida y ajuste. <!--SR:!2027-02-15,1,250-->
+> - ¿Cuál es un valor típico de $R_1$ en el LM317 y por qué?::$240\,\Omega$, porque garantiza la corriente mínima de carga que exige el regulador. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es el dropout de un regulador lineal?::La diferencia mínima $V_{in}-V_o$ necesaria para que siga regulando ($\approx2$–$3\,\text{V}$ en reguladores clásicos). <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se calcula la potencia disipada por un regulador lineal?::$P\approx(V_{in}-V_o)I_L$; si supera la capacidad del encapsulado exige disipador. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué protecciones suele incluir un regulador lineal?::Limitación de corriente, apagado por sobretemperatura y protección de área segura. <!--SR:!2027-02-15,1,250-->
 
 ---
 

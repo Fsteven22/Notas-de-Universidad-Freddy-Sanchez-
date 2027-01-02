@@ -18,6 +18,21 @@ dg-publish: true
 
 ---
 
+## 📐 Definiciones Formales: Lógica Combinacional y Familias Lógicas
+
+> [!note] 📐 Definiciones clave
+>
+> - **Lógica combinacional:** circuito en el que la salida depende únicamente de las entradas actuales, sin memoria ni realimentación de estado.
+> - **Compuertas lógicas básicas:** AND ($F=A\cdot B$), OR ($F=A+B$) y NOT ($F=\overline{A}$); de ellas derivan NAND, NOR, XOR y XNOR.
+> - **Tabla de verdad:** tabla que enumera las $2^n$ combinaciones posibles de $n$ entradas y la salida correspondiente.
+> - **Universalidad de NAND y NOR:** con solo compuertas NAND (o solo NOR) se puede implementar cualquier función lógica.
+> - **Familias lógicas TTL y CMOS:** TTL usa transistores bipolares y alimentación fija de $5\,\text{V}$; CMOS usa MOSFET, $3$–$15\,\text{V}$ y consume mucho menos.
+> - **Niveles lógicos y márgenes de ruido:** $V_{OH}$, $V_{OL}$, $V_{IH}$ y $V_{IL}$ definen los niveles válidos y la inmunidad al ruido entre familias.
+> - **Circuitos integrados 74xx:** 7400 (4 NAND de 2 entradas), 7402 (4 NOR), 7404 (6 NOT), 7408 (4 AND), 7432 (4 OR) y 7486 (4 XOR).
+> - **Leyes de De Morgan:** $\overline{A\cdot B}=\overline{A}+\overline{B}$ y $\overline{A+B}=\overline{A}\cdot\overline{B}$; permiten convertir entre AND/OR con inversores.
+
+---
+
 ## 🔲 Compuertas Lógicas Básicas
 
 > [!info] 🔲 Álgebra de Boole y compuertas
@@ -102,7 +117,7 @@ dg-publish: true
 
 ---
 
-## 🧪 Ejercicios Prácticos
+## 📝 Ejercicios Propuestos
 
 > [!example]- ✏️ Ejercicio 1 — Tabla de verdad de una función compuesta
 > 
@@ -168,6 +183,22 @@ dg-publish: true
 > - [ ] Implemento una función booleana dada usando únicamente compuertas NAND (o NOR).
 > - [ ] Selecciono la familia lógica adecuada (TTL vs. CMOS) según requerimientos de consumo, velocidad e inmunidad al ruido.
 > - [ ] Relaciono una tabla de verdad con su posible simplificación algebraica como paso previo a Karnaugh (Unidad 4).
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u3
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Qué caracteriza a un circuito de lógica combinacional?::La salida depende solo de las entradas actuales; no tiene memoria ni estado almacenado. <!--SR:!2027-02-15,1,250-->
+> - Escribe la operación de AND, OR y NOT.::AND: $F=A\cdot B$ (1 solo si ambas son 1); OR: $F=A+B$ (1 si al menos una es 1); NOT: $F=\overline A$. <!--SR:!2027-02-15,1,250-->
+> - ¿Por qué se dice que NAND y NOR son universales?::Porque con cualquiera de ellas, repetida y combinada, se puede implementar cualquier función lógica. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué diferencia hay entre TTL y CMOS?::TTL usa BJT y alimentación fija de 5 V con mayor consumo; CMOS usa MOSFET, alimentación flexible de 3–15 V y consumo muy bajo. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es una tabla de verdad?::La enumeración de las $2^n$ combinaciones de entrada de una función y su salida correspondiente. <!--SR:!2027-02-15,1,250-->
+> - Escribe las leyes de De Morgan.::$\overline{A\cdot B}=\overline A+\overline B$ y $\overline{A+B}=\overline A\cdot\overline B$. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué compuertas integran el 7400 y el 7404?::El 7400 contiene 4 NAND de 2 entradas; el 7404 contiene 6 inversores NOT. <!--SR:!2027-02-15,1,250-->
 
 ---
 

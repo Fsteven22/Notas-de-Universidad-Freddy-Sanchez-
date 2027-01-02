@@ -20,6 +20,21 @@ dg-publish: true
 
 ---
 
+## 📐 Definiciones Formales: Minimización de Funciones Lógicas
+
+> [!note] 📐 Definiciones clave
+>
+> - **Función lógica:** relación booleana que asigna una salida binaria a cada combinación de variables de entrada.
+> - **Minterm:** producto completo de todas las variables (cada una negada o no) que vale 1 para una sola combinación; se usa en SOP.
+> - **Maxterm:** suma completa de todas las variables que vale 0 para una sola combinación; se usa en POS.
+> - **SOP y POS:** forma canónica suma de productos (OR de minterms) y producto de sumas (AND de maxterms); SOP conviene cuando hay pocos 1 y POS cuando hay pocos 0.
+> - **Adyacencia:** dos términos difieren en una sola variable; se simplifican con $AB+\overline{A}B=B$.
+> - **Mapa de Karnaugh (MK):** representación visual de la tabla de verdad en celdas ordenadas por código Gray; permite agrupar 1, 2, 4, 8 o 16 celdas adyacentes para minimizar.
+> - **Condición don't care (X):** salida no especificada que puede tomar 0 o 1 convencionalmente para agrandar los grupos del mapa.
+> - **Implementación con NAND o NOR:** cualquier función se implementa solo con NAND o solo con NOR; por ejemplo, NOT = NAND(A,A) y AND = NAND(NAND(A,B),NAND(A,B)).
+
+---
+
 ## 🧩 De Tabla de Verdad a Función Lógica
 
 > [!note] 📋 Minterm (m) y Maxterm (M)
@@ -277,6 +292,22 @@ dg-publish: true
 > - [ ] Minimizo una función de 4 variables completa usando MK, identificando los grupos primos esenciales.
 > - [ ] Utilizo condiciones "don't care" en un mapa de Karnaugh para lograr una minimización más simple.
 > - [ ] Reimplemento un circuito lógico de varias etapas usando una sola familia de compuertas (solo NAND o solo NOR).
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u4
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Qué es un minterm y un maxterm?::Minterm: producto completo que vale 1 en una sola combinación; maxterm: suma completa que vale 0 en una sola combinación. <!--SR:!2027-02-15,1,250-->
+> - ¿Cuándo conviene usar SOP y cuándo POS?::SOP cuando hay pocos 1 en la tabla de verdad (minterms); POS cuando hay pocos 0 (maxterms). <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es la adyacencia lógica?::Dos términos que difieren en una sola variable; se simplifican eliminando esa variable, por ejemplo $AB+\overline{A}B=B$. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es un mapa de Karnaugh y para qué sirve?::Una representación visual de la tabla de verdad en celdas con código Gray; agrupar 1 en potencias de 2 permite obtener la expresión mínima. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es una condición don't care en un mapa de Karnaugh?::Una salida no especificada (X) que se puede considerar 0 o 1 para ampliar grupos y simplificar la función. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se implementa cualquier función solo con NAND o solo con NOR?::Aprovechando su universalidad: con NAND se forman NOT ($NAND(A,A)$), AND y OR; con NOR ocurre lo equivalente. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué relación usan las implementaciones con NAND/NOR para convertir expresiones?::Las leyes de De Morgan: $\overline{A\cdot B}=\overline A+\overline B$ y $\overline{A+B}=\overline A\cdot\overline B$. <!--SR:!2027-02-15,1,250-->
 
 ---
 

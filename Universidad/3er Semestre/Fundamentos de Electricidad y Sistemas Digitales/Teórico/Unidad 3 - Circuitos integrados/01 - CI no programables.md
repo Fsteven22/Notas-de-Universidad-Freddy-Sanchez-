@@ -20,6 +20,21 @@ dg-publish: true
 
 ---
 
+## 📐 Definiciones Formales: Circuitos Integrados No Programables
+
+> [!note] 📐 Definiciones clave
+>
+> - **Circuito integrado (CI):** circuito electrónico completo fabricado sobre una oblea semiconductora que reúne transistores, resistencias y capacitores en un solo chip.
+> - **Ventajas de la integración:** menor tamaño, menor costo en alto volumen, alta consistencia entre unidades, menor consumo y menos parásitos que el cableado discreto.
+> - **CI analógico, digital y mixto:** el analógico procesa señales continuas (OPAM, reguladores), el digital señales binarias (compuertas, microcontroladores) y el mixto combina ambos (ADC/DAC, 555).
+> - **Escalas de integración:** SSI (decenas de transistores, compuertas), MSI (cientos, contadores), LSI (miles, memorias) y VLSI (millones o más, microprocesadores).
+> - **CI no programable:** su función queda fija desde la fabricación; el diseñador solo ajusta parámetros con componentes externos (LM358, NE555, 74HC08).
+> - **CI programable:** su comportamiento se define después de fabricado mediante software o configuración (microcontroladores, FPGA, CPLD).
+> - **Encapsulados comunes:** DIP (dos filas de pines para protoboard o socket), SOIC/SMD (montaje superficial compacto) y TO-220/TO-92 (potencia con disipador).
+> - **Pinout:** asignación y numeración de pines de un chip, identificada por la muesca o el punto de orientación.
+
+---
+
 ## 📐 Ventajas de la Integración
 
 > [!success] 📊 Discreto vs. Integrado
@@ -115,7 +130,7 @@ dg-publish: true
 
 ---
 
-## 🧪 Ejercicio Práctico
+## 📝 Ejercicios Propuestos
 
 > [!example]- ✏️ Ejercicio — Clasificar circuitos integrados
 > 
@@ -150,6 +165,22 @@ dg-publish: true
 > 
 > - [ ] Justifico la elección entre un CI no programable de función fija y uno programable para un diseño dado, según flexibilidad y costo.
 > - [ ] Anticipo qué tipo de CI no programable (OPAM, 555, lógica fija) conviene para un requerimiento específico de acondicionamiento de señal.
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u3
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Qué es un circuito integrado?::Un circuito electrónico completo fabricado sobre un chip semiconductor que integra transistores, resistencias y capacitores. <!--SR:!2027-02-15,1,250-->
+> - ¿Cuáles son las ventajas de integrar un circuito?::Menor tamaño y costo en volumen, alta consistencia, menor consumo y menos parásitos. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se clasifican los CI por tipo de señal?::Analógicos (señales continuas), digitales (binarias) y mixtos (ambas). <!--SR:!2027-02-15,1,250-->
+> - ¿Qué significan SSI, MSI, LSI y VLSI?::Escalas de integración: decenas (SSI), cientos (MSI), miles (LSI) y millones o más (VLSI) de elementos por chip. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué diferencia hay entre un CI programable y uno no programable?::El programable define su función después de fabricado (microcontrolador, FPGA); el no programable tiene función fija (LM358, 555, 74HC08). <!--SR:!2027-02-15,1,250-->
+> - ¿Para qué se usa un encapsulado DIP y uno SOIC?::DIP para protoboard, socket y laboratorio; SOIC/SMD para producción en serie y PCB compactas. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué es el pinout de un CI?::La asignación y numeración de sus pines, orientada por la muesca o el punto marcado en el encapsulado. <!--SR:!2027-02-15,1,250-->
 
 ---
 

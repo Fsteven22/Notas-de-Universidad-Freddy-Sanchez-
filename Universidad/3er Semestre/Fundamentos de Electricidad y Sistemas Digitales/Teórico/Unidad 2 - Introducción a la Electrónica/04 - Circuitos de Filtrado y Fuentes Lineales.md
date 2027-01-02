@@ -23,6 +23,21 @@ dg-publish: true
 
 ---
 
+## 📐 Definiciones Formales: Filtros y Fuentes Lineales
+
+> [!note] 📐 Definiciones clave
+>
+> - **Fuente lineal:** cadena formada por transformador, rectificador, filtro y regulador que convierte la tensión alterna de la línea en continua estable.
+> - **Transformador:** transfiere energía por inducción magnética; $\dfrac{V_p}{V_s}=\dfrac{N_p}{N_s}$ y proporciona aislamiento y ajuste de nivel.
+> - **Rectificador de media onda:** un diodo; entrega $V_{DC}\approx0.318\,V_m$ con rizado a frecuencia $f$.
+> - **Rectificador de onda completa:** dos diodos con derivación central o cuatro en puente; entrega $V_{DC}\approx0.636\,V_m$ con rizado a $2f$.
+> - **PIV (voltaje inverso pico):** máxima tensión inversa que debe soportar el diodo; $V_m$ en media onda y puente, $2V_m$ en derivación central.
+> - **Filtro capacitivo:** almacena carga y reduce el rizado; $V_r(pp)\approx\dfrac{I_{DC}}{fC}$ y $V_{DC}\approx V_p-\dfrac{V_r(pp)}{2}$.
+> - **Filtros activos y pasivos:** LPF deja pasar $f<f_c$ con $\omega_c=1/RC$; HPF deja pasar $f>f_c$; BPF selecciona una banda y notch rechaza una frecuencia.
+> - **Regulador:** etapa final que mantiene constante el voltaje de salida frente a variaciones de línea y de carga.
+
+---
+
 ## 🎛️ Filtros: Concepto General y Clasificación por Frecuencia
 
 > [!info] 🎛️ ¿Qué es un filtro?
@@ -221,7 +236,7 @@ dg-publish: true
 
 ---
 
-## 🧪 Ejercicios Prácticos
+## 📝 Ejercicios Propuestos
 
 > [!example]- ✏️ Ejercicio 1 — Rectificador de media onda con filtro
 > 
@@ -275,6 +290,22 @@ dg-publish: true
 > - [ ] Comparo PIV, eficiencia y rizado entre las tres configuraciones de rectificador para elegir la más adecuada a un requerimiento dado.
 > - [ ] Explico el trade-off entre capacitancia del filtro, corriente de carga y rizado tolerado.
 > - [ ] Identifico las limitaciones de un filtro puramente capacitivo (sin regulación) frente a variaciones de carga.
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u2
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Cuáles son las cuatro etapas de una fuente lineal?::Transformador → rectificador → filtro → regulador. <!--SR:!2027-02-15,1,250-->
+> - Escribe la relación del transformador.::$V_p/V_s=N_p/N_s$; ajusta el nivel de alterna y aísla galvánicamente. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué $V_{DC}$ y rizado entrega un rectificador de media onda?::$V_{DC}=V_m/\pi\approx0.318\,V_m$ con rizado a frecuencia $f$. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué $V_{DC}$ y rizado entrega un rectificador de onda completa?::$V_{DC}=2V_m/\pi\approx0.636\,V_m$ con rizado a frecuencia $2f$. <!--SR:!2027-02-15,1,250-->
+> - ¿Cuál es el PIV en media onda, puente y derivación central?::Media onda: $V_m$; puente: $V_m$; derivación central: $2V_m$. <!--SR:!2027-02-15,1,250-->
+> - Escribe las fórmulas del filtro capacitivo.::Voltaje de rizado $V_r(pp)\approx I_{DC}/(fC)$ y voltaje medio $V_{DC}\approx V_p - V_r(pp)/2$. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se calcula la frecuencia de corte de un filtro RC?::$\omega_c=1/RC$ rad/s; $f_c=1/(2\pi RC)$ Hz. <!--SR:!2027-02-15,1,250-->
 
 ---
 

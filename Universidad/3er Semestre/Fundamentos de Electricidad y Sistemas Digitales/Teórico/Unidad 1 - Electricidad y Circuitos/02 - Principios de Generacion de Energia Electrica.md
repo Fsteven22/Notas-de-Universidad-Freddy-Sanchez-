@@ -30,6 +30,21 @@ tags: [EYAG1037, unidad1, electricidad]
 
 ---
 
+## 📐 Definiciones Formales: Generación y Sistemas de Potencia
+
+> [!note] 📐 Definiciones clave
+>
+> - **Generación eléctrica:** conversión de energía mecánica, química, solar o térmica en energía eléctrica utilizable.
+> - **Ley de Faraday:** $\mathcal{E} = -N\,d\Phi/dt$; se induce una fuerza electromotriz en una bobina cuando el flujo magnético que la atraviesa cambia con el tiempo.
+> - **Flujo magnético ($\Phi$):** campo magnético que atraviesa un área, $\Phi = \vec{B}\cdot\vec{A}$, medido en webers ($\text{Wb}$).
+> - **Ley de Lenz:** la corriente inducida circula de modo que su campo magnético se opone al cambio de flujo que la originó; es el signo negativo de la Ley de Faraday.
+> - **Alternador vs. dinamo:** el alternador genera corriente alterna senoidal sin colector; el dinamo genera corriente continua mediante colector y escobillas.
+> - **AC vs. DC:** la corriente alterna cambia de sentido y se transforma con facilidad; la continua mantiene un solo sentido y es difícil de transformar.
+> - **Efecto fotovoltaico:** un fotón libera un par electrón-hueco en un semiconductor y genera corriente eléctrica directamente desde la luz solar.
+> - **Sistema eléctrico de potencia:** etapas de generación (13.8 kV), transmisión (230–500 kV), subtransmisión (69 kV), distribución (13.8 kV) y consumo (110/220 V).
+
+---
+
 ## 🧲 Campo Magnético e Inducción — Orsted y Faraday
 
 > [!note]- 📐 La Base de la Generación Mecánica
@@ -336,6 +351,64 @@ tags: [EYAG1037, unidad1, electricidad]
 > | **Consumo** | 110 V / 220 V | Hogares y comercios |
 
 ---
+
+## 📝 Ejercicios Propuestos
+
+> [!question] 📋 Nivel 1 — Básico
+>
+> **1.** ¿En qué unidades se miden la fuerza electromotriz y el flujo magnético?
+>
+> **2.** ¿Qué máquina genera corriente alterna senoidal y cuál corriente continua?
+>
+> **3.** ¿Qué significa que una fuente de energía sea renovable?
+>
+
+> [!success]- ✅ Respuestas — Nivel 1 — Básico
+>
+> **1.** La fuerza electromotriz en voltios (V) y el flujo magnético en webers (Wb).
+>
+> **2.** El alternador genera CA senoidal; el dinamo genera CC.
+>
+> **3.** Que se regenera a escala humana de forma natural, como el sol, el viento o el agua.
+>
+
+> [!question] 📋 Nivel 2 — Intermedio
+>
+> **1.** Una bobina de $200$ vueltas experimenta una variación de flujo de $0.02\,\text{Wb/s}$. Calcula la magnitud de la fem inducida.
+>
+> **2.** Un aerogenerador con área barrida de $100\,\text{m}^2$ recibe viento de $10\,\text{m/s}$ ($\rho=1.225\,\text{kg/m}^3$). Estima la potencia disponible.
+>
+> **3.** ¿Qué etapa del sistema eléctrico trabaja a $230$–$500\,\text{kV}$ y por qué?
+>
+
+> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+>
+> **1.** $|\mathcal{E}| = N\,\dfrac{d\Phi}{dt} = 200\times0.02 = 4\,\text{V}$.
+>
+> **2.** $P = \dfrac12\rho A v^3 = 0.5\times1.225\times100\times10^3 \approx 61{,}25\,\text{kW}$.
+>
+> **3.** La transmisión: eleva el voltaje para reducir la corriente y, con ella, las pérdidas $I^2R$ en largas distancias.
+>
+
+> [!question] 📋 Nivel 3 — Avanzado
+>
+> **1.** Una central hidroeléctrica turbina $1000\,\text{kg/s}$ con una caída de $50\,\text{m}$. Calcula la potencia hidráulica disponible ($g=9.81\,\text{m/s}^2$).
+>
+> **2.** Un imán se acerca con su polo norte hacia una bobina. ¿Qué polaridad induce la cara cercana de la bobina?
+>
+> **3.** Compara hidroeléctrica, solar y nuclear en renovabilidad, emisiones y disponibilidad.
+>
+
+> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+>
+> **1.** $P = \dot{m}gh = 1000\times9.81\times50 \approx 490.5\,\text{kW}$ antes de considerar la eficiencia de la turbina.
+>
+> **2.** Induce un polo norte: por la Ley de Lenz, el campo inducido se opone al aumento de flujo y repele al imán.
+>
+> **3.** Hidroeléctrica: renovable, bajas emisiones y depende de la lluvia; solar: renovable, sin emisiones y con intermitencia diaria; nuclear: no renovable, sin CO₂ en operación pero con residuos radiactivos y disponibilidad constante.
+>
+
+---
   
 ## 📊 Resumen Visual 
 > [!note] 🖼️ Resumen Visual
@@ -385,6 +458,22 @@ tags: [EYAG1037, unidad1, electricidad]
 > - [ ] Estimo la potencia eolica P = 1/2 rho A v3 y discuto su dependencia cubica.
 > - [ ] Justifico la eleccion de una fuente segun disponibilidad y contexto de Ecuador.
 >
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u1
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - Escribe la Ley de Faraday y explica sus términos.::$\mathcal{E} = -N\,d\Phi/dt$: $N$ es el número de vueltas, $\Phi$ el flujo en Wb y $t$ el tiempo; la fem inducida se mide en voltios y se opone al cambio de flujo. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué dice la Ley de Lenz?::La corriente inducida circula de modo que su campo magnético se opone al cambio de flujo que la originó (el signo − de Faraday). <!--SR:!2027-02-15,1,250-->
+> - ¿Cuál es la diferencia entre un alternador y un dinamo?::El alternador produce CA senoidal sin colector; el dinamo produce CC mediante colector y escobillas. <!--SR:!2027-02-15,1,250-->
+> - ¿Por qué se impuso la corriente alterna sobre la continua?::Porque los transformadores permiten elevar el voltaje para transmitir con bajas pérdidas y reducirlo después para el consumo. <!--SR:!2027-02-15,1,250-->
+> - ¿Cuál es el principio de la energía solar fotovoltaica?::El efecto fotovoltaico: los fotones liberan pares electrón-hueco en celdas de silicio y generan corriente eléctrica. <!--SR:!2027-02-15,1,250-->
+> - Enumera las etapas del sistema eléctrico de potencia y sus voltajes típicos.::Generación 13.8 kV → transmisión 230–500 kV → subtransmisión 69 kV → distribución 13.8 kV → consumo 110/220 V. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se genera electricidad en una central hidroeléctrica?::La energía potencial del agua se convierte en cinética al mover las turbinas acopladas a un alternador. <!--SR:!2027-02-15,1,250-->
 
 ---
 

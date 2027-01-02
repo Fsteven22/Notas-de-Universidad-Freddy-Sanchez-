@@ -49,6 +49,21 @@ tags: [EYAG1037, unidad1, electricidad]
 
 ---
 
+## 📐 Definiciones Formales: Circuitos Serie, Paralelo y Mixtos
+
+> [!note] 📐 Definiciones clave
+>
+> - **Circuito serie:** un solo camino para la corriente; la corriente es igual en todos los elementos, el voltaje se reparte y $R_{eq}=\sum R_i$.
+> - **Circuito paralelo:** varias ramas con el mismo voltaje; la corriente se divide entre ramas y $1/R_{eq}=\sum 1/R_i$.
+> - **Circuito mixto:** combinación de conexiones serie y paralelo que se reduce por secciones hasta un solo resistor equivalente.
+> - **Divisor de voltaje:** $V_k = V_s\dfrac{R_k}{R_{eq}}$; se aplica a resistencias en serie.
+> - **Divisor de corriente:** $I_k = I_{total}\dfrac{R_{eq}}{R_k}$; se aplica a ramas en paralelo.
+> - **Capacitores en serie y paralelo:** se combinan al revés que las resistencias; en paralelo suman $C_t=C_1+C_2+\cdots$ y en serie usan la inversa.
+> - **Inductores en serie y paralelo:** se combinan igual que las resistencias; en serie suman $L_t=L_1+L_2+\cdots$ y en paralelo usan la inversa.
+> - **Potencia eléctrica:** $P=VI=I^2R=V^2/R$; la potencia suministrada por las fuentes iguala la disipada por las resistencias.
+
+---
+
 ## 🔗 Circuito en Serie
 
 > [!note]- 🔗 Una sola trayectoria para la corriente
@@ -400,7 +415,7 @@ tags: [EYAG1037, unidad1, electricidad]
 
 ---
 
-## 📝 Ejercicios Prácticos
+## 📝 Ejercicios Propuestos
 
 > [!example]- ✏️ Ejercicio 1 — Resistencia Total en Circuito Mixto (terminales AO)
 >
@@ -476,6 +491,22 @@ tags: [EYAG1037, unidad1, electricidad]
 > - [ ] Predigo efecto de agregar/quitar una rama paralela sobre Req y potencia.
 > - [ ] Justifico por que un fallo en serie interrumpe todo y en paralelo no.
 >
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u1
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Cómo se calcula $R_{eq}$ en serie?::$R_{eq}=R_1+R_2+\cdots+R_n$; la corriente es la misma y $R_{eq}$ supera a cualquier resistencia individual. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se calcula $R_{eq}$ en paralelo?::$\dfrac1{R_{eq}}=\dfrac1{R_1}+\dfrac1{R_2}+\cdots$; el voltaje es común y $R_{eq}$ es menor que la menor resistencia. <!--SR:!2027-02-15,1,250-->
+> - Escribe la fórmula del divisor de voltaje.::$V_k=V_s\cdot R_k/R_{eq}$ para resistencias en serie. <!--SR:!2027-02-15,1,250-->
+> - Escribe la fórmula del divisor de corriente.::$I_k=I_{total}\cdot R_{eq}/R_k$ para ramas en paralelo. <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se combinan capacitores e inductores?::Capacitores: en paralelo suman y en serie usan inversa; inductores: igual que resistencias (serie suma, paralelo inversa). <!--SR:!2027-02-15,1,250-->
+> - Escribe las tres formas de la potencia eléctrica.::$P=VI=I^2R=V^2/R$. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué ocurre al agregar una rama en paralelo a una fuente de voltaje?::$R_{eq}$ disminuye y la corriente total aumenta; cada rama conserva el mismo voltaje. <!--SR:!2027-02-15,1,250-->
 
 ---
 

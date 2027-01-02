@@ -20,6 +20,21 @@ dg-publish: true
 
 ---
 
+## 📐 Definiciones Formales: Ruido Electrónico e Interferencia
+
+> [!note] 📐 Definiciones clave
+>
+> - **Ruido electrónico:** fluctuaciones aleatorias de origen interno generadas por los componentes; no puede eliminarse por completo, solo reducirse.
+> - **Ruido térmico:** agitación de portadores en las resistencias; $V_n=\sqrt{4kTRB}$ con $k=1.38\times10^{-23}\,\text{J/K}$.
+> - **Ruido shot:** aparece al cruzar portadores una unión PN; depende de la corriente continua que circula.
+> - **Ruido flicker (1/f):** dominante a baja frecuencia y asociado a defectos superficiales de semiconductores.
+> - **Interferencia electromagnética (EMI):** perturbación de origen externo; puede ser conducida, inductiva o radiada.
+> - **SNR (relación señal-ruido):** cociente entre la potencia de señal y la de ruido; cuanto mayor, mejor calidad de medida.
+> - **Ancho de banda ($B$):** rango de frecuencias del sistema; el ruido térmico crece con $\sqrt{B}$.
+> - **Técnicas de mitigación:** filtros de desacople, ferrite beads, cable trenzado, blindaje, optoacopladores y diodos TVS/Zener.
+
+---
+
 ## 🌡️ Ruido Electrónico (origen interno)
 
 > [!note] 🌡️ Ruido térmico (Johnson-Nyquist)
@@ -108,7 +123,7 @@ dg-publish: true
 
 ---
 
-## 🧪 Ejercicio Práctico
+## 📝 Ejercicios Propuestos
 
 > [!example]- ✏️ Ejercicio — Ruido térmico de una resistencia
 > 
@@ -143,6 +158,22 @@ dg-publish: true
 > 
 > - [ ] Propongo una estrategia de mitigación completa para un circuito expuesto a varios tipos de interferencia simultáneamente.
 > - [ ] Explico el concepto de rechazo de modo común como antesala al amplificador diferencial de la Unidad 3.
+
+---
+
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/fesd-u2
+
+> [!note] 🧠 Repasa con Spaced Repetition
+>
+> - ¿Qué es el ruido electrónico?::Fluctuaciones aleatorias internas de un circuito, como el ruido térmico, shot o flicker. <!--SR:!2027-02-15,1,250-->
+> - Escribe la fórmula del ruido térmico.::$V_n=\sqrt{4kTRB}$ con $k=1.38\times10^{-23}\,\text{J/K}$, $T$ en kelvin, $R$ en ohmios y $B$ en hercios. <!--SR:!2027-02-15,1,250-->
+> - ¿De qué depende el ruido shot?::Del cruce de portadores por una unión PN y de la corriente continua que circula por ella. <!--SR:!2027-02-15,1,250-->
+> - ¿Cuándo domina el ruido flicker o 1/f?::A bajas frecuencias, especialmente en instrumentación de precisión y circuitos de continua. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué tipos de acoplamiento tiene la interferencia electromagnética?::Conducido (por cables), inductivo (campo magnético) y radiado (ondas electromagnéticas). <!--SR:!2027-02-15,1,250-->
+> - ¿Cómo se mitiga el ruido inductivo en cables?::Con cable trenzado (twisted pair) y minimizando el área de los lazos de corriente. <!--SR:!2027-02-15,1,250-->
+> - ¿Qué función cumple un optoacoplador?::Aísla galvánicamente dos circuitos mediante luz, cortando lazos de tierra y el ruido conducido. <!--SR:!2027-02-15,1,250-->
 
 ---
 
