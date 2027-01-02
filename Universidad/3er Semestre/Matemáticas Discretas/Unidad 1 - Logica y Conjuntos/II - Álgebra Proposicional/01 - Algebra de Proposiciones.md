@@ -28,7 +28,7 @@ tags: [matematicas-discretas, algebra-proposicional, demostraciones-algebraicas,
 > [!success] 🗂️ Tabla de leyes (para consultar al demostrar)
 > 
 > | Ley | Para $\vee$ | Para $\wedge$ |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Asociativa** | $(p \vee q) \vee r \Leftrightarrow p \vee (q \vee r)$ | $(p \wedge q) \wedge r \Leftrightarrow p \wedge (q \wedge r)$ |
 > | **Conmutativa** | $p \vee q \Leftrightarrow q \vee p$ | $p \wedge q \Leftrightarrow q \wedge p$ |
 > | **Distributiva** | $p \vee (q \wedge r) \Leftrightarrow (p \vee q) \wedge (p \vee r)$ | $p \wedge (q \vee r) \Leftrightarrow (p \wedge q) \vee (p \wedge r)$ |
@@ -143,7 +143,7 @@ tags: [matematicas-discretas, algebra-proposicional, demostraciones-algebraicas,
 > **Contraejemplo:** Sean $VL(p) = VL(q) = VL(r) = 0$ (todos falsos):
 > 
 > | Expresión | Evaluación | Resultado |
-> |---|---|---|
+> |:---|:---|:---|
 > | $q \to r$ | $F \to F$ | $V$ |
 > | $p \to (q \to r)$ | $F \to V$ | $V$ |
 > | $p \to q$ | $F \to F$ | $V$ |
@@ -156,7 +156,7 @@ tags: [matematicas-discretas, algebra-proposicional, demostraciones-algebraicas,
 > La relación $P \equiv Q$ sobre el conjunto de todas las formas proposicionales cumple:
 > 
 > | Propiedad | Significado |
-> |---|---|
+> |:---|:---|
 > | **Reflexiva** | $P \equiv P$ |
 > | **Simétrica** | Si $P \equiv Q$ entonces $Q \equiv P$ |
 > | **Transitiva** | Si $P \equiv Q$ y $Q \equiv R$ entonces $P \equiv R$ |
@@ -180,7 +180,7 @@ tags: [matematicas-discretas, algebra-proposicional, demostraciones-algebraicas,
 > **Análisis por casos:**
 > 
 > | Caso | Inscripción 1 | Inscripción 2 | Inscripción 3 | ¿Exactamente una V? |
-> |---|:-:|:-:|:-:|:-:|
+> |:---|:---:|:---:|:---:|:---:|
 > | Tesoro en baúl 1 | F (hay tesoro) | V (está vacío) | F (no está en 2) | ✅ Una sola V |
 > | Tesoro en baúl 2 | V (está vacío) | F (hay tesoro) | V (está en 2) | ❌ Dos verdaderas |
 > | Tesoro en baúl 3 | V (está vacío) | V (está vacío) | F (no está en 2) | ❌ Dos verdaderas |
@@ -230,9 +230,9 @@ tags: [matematicas-discretas, algebra-proposicional, demostraciones-algebraicas,
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿De Morgan (2)?::$\neg(p \vee q) \equiv \neg p \wedge \neg q$; $\neg(p \wedge q) \equiv \neg p \vee \neg q$.
-> - ¿Condicional como disyunción?::$p \to q \equiv \neg p \vee q$.
-> - ¿Absorción?::$p \vee (p \wedge q) \equiv p$ (y dual con $\wedge$).
+> - ¿De Morgan (2)?::$\neg(p \vee q) \equiv \neg p \wedge \neg q$; $\neg(p \wedge q) \equiv \neg p \vee \neg q$. <!--SR:!2027-02-15,1,250-->
+> - ¿Condicional como disyunción?::$p \to q \equiv \neg p \vee q$. <!--SR:!2027-02-15,1,250-->
+> - ¿Absorción?::$p \vee (p \wedge q) \equiv p$ (y dual con $\wedge$). <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -240,9 +240,9 @@ tags: [matematicas-discretas, algebra-proposicional, demostraciones-algebraicas,
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Matemáticas Discretas|Matemáticas Discretas]]
-> - Base: [[01 - Proposiciones y conectivos]] · [[02 - Proposiciones Condicionales y Equivalencia Lógica]]
-> - Siguiente: [[02 - Cuantificadores]] · [[03 - Demostraciones]]
+> - Mapa de contenido: [[../../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]]
+> - Base: [[01 - Proposiciones y conectivos|tipo:prerequisito|01 - Proposiciones y conectivos]] · [[02 - Proposiciones Condicionales y Equivalencia Lógica|tipo:prerequisito|02 - Proposiciones Condicionales y Equivalencia Lógica]]
+> - Siguiente: [[02 - Cuantificadores|tipo:ver_también|02 - Cuantificadores]] · [[03 - Demostraciones|tipo:ver_también|03 - Demostraciones]]
 
 ---
 

@@ -295,14 +295,14 @@ tags: [matematicas-discretas, induccion-matematica, induccion-fuerte, demostraci
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Principio simple en 2 condiciones?::S(1) verdadera + (S(n) → S(n+1)) ∀n.
-> - ¿4 casos de inducción simple?::Sumatorias, divisibilidad, desigualdades y fórmulas cerradas.
-> - ¿Base que no es 1?::Base en n₀ y conclusión ∀n ≥ n₀.
-> - ¿Cuándo la forma fuerte?::Cuando S(n) necesita varios predecesores (recursiones); son equivalentes.
-> - ¿Error típico del paso inductivo?::Probar S(n+1) sin usar la hipótesis S(n).
-> - ¿Guía 1 por caso?::16/17/21 sumatorias, 18/19 divisibilidad, 15/20 desigualdades, 22 polígono.
-> - ¿Lección 2026 qué pidió?::$2^n > n^2$ con base en $n_0 = 6$ + lema $k(k-2) \geq 24$.
-> - ¿Taller 2026 caso nuevo?::Producto telescópico: separar último factor + HI + álgebra.
+> - ¿Principio simple en 2 condiciones?::S(1) verdadera + (S(n) → S(n+1)) ∀n. <!--SR:!2027-02-15,1,250-->
+> - ¿4 casos de inducción simple?::Sumatorias, divisibilidad, desigualdades y fórmulas cerradas. <!--SR:!2027-02-15,1,250-->
+> - ¿Base que no es 1?::Base en n₀ y conclusión ∀n ≥ n₀. <!--SR:!2027-02-15,1,250-->
+> - ¿Cuándo la forma fuerte?::Cuando S(n) necesita varios predecesores (recursiones); son equivalentes. <!--SR:!2027-02-15,1,250-->
+> - ¿Error típico del paso inductivo?::Probar S(n+1) sin usar la hipótesis S(n). <!--SR:!2027-02-15,1,250-->
+> - ¿Guía 1 por caso?::16/17/21 sumatorias, 18/19 divisibilidad, 15/20 desigualdades, 22 polígono. <!--SR:!2027-02-15,1,250-->
+> - ¿Lección 2026 qué pidió?::$2^n > n^2$ con base en $n_0 = 6$ + lema $k(k-2) \geq 24$. <!--SR:!2027-02-15,1,250-->
+> - ¿Taller 2026 caso nuevo?::Producto telescópico: separar último factor + HI + álgebra. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -310,9 +310,9 @@ tags: [matematicas-discretas, induccion-matematica, induccion-fuerte, demostraci
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Matemáticas Discretas|Matemáticas Discretas]]
-> - Anterior: [[02 - Reglas de Inferencia para Afirmaciones Cuantificadas]]
-> - Lógica previa: [[03 - Demostraciones]]
+> - Mapa de contenido: [[../../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]]
+> - Anterior: [[02 - Reglas de Inferencia para Afirmaciones Cuantificadas|tipo:prerequisito|02 - Reglas de Inferencia para Afirmaciones Cuantificadas]]
+> - Lógica previa: [[03 - Demostraciones|tipo:prerequisito|03 - Demostraciones]]
 
 ---
 

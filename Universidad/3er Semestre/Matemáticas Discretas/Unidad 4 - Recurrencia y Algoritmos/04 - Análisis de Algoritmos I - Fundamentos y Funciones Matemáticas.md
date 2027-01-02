@@ -363,8 +363,8 @@ tags: [analisisdealgoritmos, notacionasintotica, bigO, complejidad, MATG1051, un
 
 > [!note] 📋 Temas relacionados
 > 
-> - [[05 - Análisis de Algoritmos II - Pseudocódigo y Tiempo Real]] — segunda parte de esta nota.
-> - [[03 - Pseudocódigo y Algoritmos]] — la sintaxis de los algoritmos que se analizan en la Nota II.
+> - [[05 - Análisis de Algoritmos II - Pseudocódigo y Tiempo Real|tipo:ver_también|05 - Análisis de Algoritmos II - Pseudocódigo y Tiempo Real]] — segunda parte de esta nota.
+> - [[03 - Pseudocódigo y Algoritmos|tipo:ver_también|03 - Pseudocódigo y Algoritmos]] — la sintaxis de los algoritmos que se analizan en la Nota II.
 
 ---
 
@@ -373,7 +373,7 @@ tags: [analisisdealgoritmos, notacionasintotica, bigO, complejidad, MATG1051, un
 > [!note] 🗺️ Chuleta — de la fórmula $f(n)$ a la cota asintótica
 > 
 > | Paso | Qué se hace | Con $f(n) = 2n^2 - 5n + 3$ |
-> |---|---|---|
+> |:---|:---|:---|
 > | 1. Dominante | Quedarse con la mayor potencia de $n$ | $n^2$ |
 > | 2. Cota superior ($\mathcal{O}$) | Buscar $c$ y $n_0$ con $f(n) \leq c\,n^2$ para todo $n \geq n_0$ | $c = 2$, $n_0 = 3$ |
 > | 3. Cota inferior ($\Omega$) | Buscar $c$ y $n_0$ con $f(n) \geq c\,n^2$ para todo $n \geq n_0$ | $c = 1$, $n_0 = 5$ |

@@ -27,7 +27,7 @@ tags: [matematicas-discretas, algebra-proposicional, demostraciones, prueba-dire
 > **Se lee así:** la tabla es una jerarquía de confianza: el **axioma** se asume sin probar, el **teorema** ya se probó, el **lema** existe solo como andamio de otro teorema y el **corolario** cae solo; una **demostración** es el argumento, no el enunciado.
 > 
 > | Término | Definición |
-> |---|---|
+> |:---|:---|
 > | **Axioma** | Resultado que se supone **verdadero sin necesidad de demostrarlo**. Es el punto de partida de toda la teoría. |
 > | **Teorema** | Proposición que se ha **probado que es verdadera** a partir de axiomas y resultados previos. |
 > | **Lema** | Teorema auxiliar que **por sí mismo no es interesante**, pero resulta útil para probar otro teorema más importante. |
@@ -314,7 +314,7 @@ tags: [matematicas-discretas, algebra-proposicional, demostraciones, prueba-dire
 > [!success] 🗂️ ¿Cuándo usar cada técnica?
 > 
 > | Técnica | ¿Cuándo usarla? | Estructura |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Prueba Directa** | La conclusión fluye naturalmente de la hipótesis | $p \Rightarrow \cdots \Rightarrow q$ |
 > | **Por Contradicción** | Difícil trabajar directo; útil con "no existe" | Suponer $p \wedge \neg q$, llegar a $r \wedge \neg r$ |
 > | **Por Contrarrecíproco** | Más fácil probar $\neg q \to \neg p$ que $p \to q$ | Suponer $\neg q$, demostrar $\neg p$ |
@@ -329,7 +329,7 @@ tags: [matematicas-discretas, algebra-proposicional, demostraciones, prueba-dire
 > Cada técnica se apoya en una equivalencia lógica ya demostrada:
 > 
 > | Técnica | Equivalencia que la justifica |
-> |---|---|
+> |:---|:---|
 > | Prueba directa | El condicional es vacuamente V cuando $p$ es F |
 > | Por contradicción | $(p \to q) \equiv \neg(p \wedge \neg q)$ |
 > | Por contrarrecíproco | $(p \to q) \equiv (\neg q \to \neg p)$ |
@@ -452,10 +452,10 @@ tags: [matematicas-discretas, algebra-proposicional, demostraciones, prueba-dire
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Axioma vs teorema vs lema vs corolario?::Asumido / probado / auxiliar / consecuencia inmediata.
-> - ¿4 técnicas y cuándo?::Directa (P→Q), contradicción (¬Q→absurdo), contrapositiva, casos.
-> - ¿"Existe x" se prueba cómo?::Constructiva: exhibiendo el x.
-> - ¿Lección 2026 conjuntos?::$A \subseteq B \cap C$ con $x = 12k+4$: factoriza $4$ (B) y $3$ de $x+2$ (C).
+> - ¿Axioma vs teorema vs lema vs corolario?::Asumido / probado / auxiliar / consecuencia inmediata. <!--SR:!2027-02-15,1,250-->
+> - ¿4 técnicas y cuándo?::Directa (P→Q), contradicción (¬Q→absurdo), contrapositiva, casos. <!--SR:!2027-02-15,1,250-->
+> - ¿"Existe x" se prueba cómo?::Constructiva: exhibiendo el x. <!--SR:!2027-02-15,1,250-->
+> - ¿Lección 2026 conjuntos?::$A \subseteq B \cap C$ con $x = 12k+4$: factoriza $4$ (B) y $3$ de $x+2$ (C). <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -463,9 +463,9 @@ tags: [matematicas-discretas, algebra-proposicional, demostraciones, prueba-dire
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Matemáticas Discretas|Matemáticas Discretas]]
-> - Anterior: [[02 - Cuantificadores]] · Inducción: [[03 - Inducción Matemática]]
-> - Reglas: [[01 - Reglas de Inferencia]]
+> - Mapa de contenido: [[../../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]]
+> - Anterior: [[02 - Cuantificadores|tipo:prerequisito|02 - Cuantificadores]] · Inducción: [[03 - Inducción Matemática|tipo:ver_también|03 - Inducción Matemática]]
+> - Reglas: [[01 - Reglas de Inferencia|tipo:ver_también|01 - Reglas de Inferencia]]
 
 ---
 

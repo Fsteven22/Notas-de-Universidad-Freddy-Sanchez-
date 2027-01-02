@@ -14,7 +14,7 @@ tags: [matematicas-discretas, conjuntos, union, interseccion, diferencia, comple
 > ![[../../Unidad 0 - Guias y Ejercicios/Diagramas/dis-u1-12-01-graph.svg]]
 >
 > | Operación | Símbolo | Descripción breve |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Unión** | $A \cup B$ | Elementos que están en $A$, en $B$, o en ambos |
 > | **Intersección** | $A \cap B$ | Elementos que están en $A$ **y** en $B$ |
 > | **Diferencia** | $A - B$ | Elementos de $A$ que **no** están en $B$ |
@@ -146,7 +146,7 @@ tags: [matematicas-discretas, conjuntos, union, interseccion, diferencia, comple
 > **Se lee así:** el lienzo base para sombrear operaciones: el rectángulo es el universo $U$ y los dos círculos superpuestos son $A$ y $B$; la tabla de abajo dice qué región pintar para $A \cup B$ (todo), $A \cap B$ (la lenteja central), $A - B$ (la luna de A) y $A^c$ (fuera de A dentro de U).
 >
 > | Operación | Región sombreada |
-> |---|---|
+> |:---|:---|
 > | $A \cup B$ | Todo lo que está dentro de $A$ o $B$ |
 > | $A \cap B$ | Solo la zona central donde se superponen |
 > | $A - B$ | Solo la parte de $A$ que no toca $B$ |
@@ -158,7 +158,7 @@ tags: [matematicas-discretas, conjuntos, union, interseccion, diferencia, comple
 > Con tres conjuntos $A$, $B$ y $C$ se generan hasta **8 regiones** distintas:
 >
 > | Región | Descripción |
-> |---|---|
+> |:---|:---|
 > | Solo $A$ | $A - B - C$ |
 > | Solo $B$ | $B - A - C$ |
 > | Solo $C$ | $C - A - B$ |
@@ -339,12 +339,12 @@ tags: [matematicas-discretas, conjuntos, union, interseccion, diferencia, comple
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿$A \cup B$ en una línea?::$\{x : x \in A \lor x \in B\}$.
-> - ¿$A - B$ reescrito con complemento?::$A \cap B^c$.
-> - ¿$A^c$ depende de qué?::Del universo $U$: $A^c = U - A$.
-> - ¿$|A \times B|$?::$|A|\cdot|B|$.
-> - ¿$A \times B = B \times A$?::No en general — el orden del par importa.
-> - ¿Conjuntos disjuntos cuándo?::$A \cap B = \emptyset$.
+> - ¿$A \cup B$ en una línea?::$\{x : x \in A \lor x \in B\}$. <!--SR:!2027-02-15,1,250-->
+> - ¿$A - B$ reescrito con complemento?::$A \cap B^c$. <!--SR:!2027-02-15,1,250-->
+> - ¿$A^c$ depende de qué?::Del universo $U$: $A^c = U - A$. <!--SR:!2027-02-15,1,250-->
+> - ¿$|A \times B|$?::$|A|\cdot|B|$. <!--SR:!2027-02-15,1,250-->
+> - ¿$A \times B = B \times A$?::No en general — el orden del par importa. <!--SR:!2027-02-15,1,250-->
+> - ¿Conjuntos disjuntos cuándo?::$A \cap B = \emptyset$. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -352,9 +352,9 @@ tags: [matematicas-discretas, conjuntos, union, interseccion, diferencia, comple
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Matemáticas Discretas|Matemáticas Discretas]]
-> - Anterior: [[01 - Conjuntos, Cardinalidad y Subconjuntos]]
-> - Siguiente: [[03 - Leyes de Conjuntos]]
+> - Mapa de contenido: [[../../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]]
+> - Anterior: [[01 - Conjuntos, Cardinalidad y Subconjuntos|tipo:prerequisito|01 - Conjuntos, Cardinalidad y Subconjuntos]]
+> - Siguiente: [[03 - Leyes de Conjuntos|tipo:ver_también|03 - Leyes de Conjuntos]]
 
 ---
 

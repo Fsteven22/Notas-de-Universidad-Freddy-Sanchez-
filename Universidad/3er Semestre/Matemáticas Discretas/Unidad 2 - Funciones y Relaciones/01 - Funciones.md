@@ -185,7 +185,7 @@ tags: [matematicas-discretas, funciones, inyectiva, sobreyectiva, biyectiva, com
 > Hallar el gráfico de f(x) = x² y g(x) = x para X = {−2, −1, 0, 1, 2, 3}.
 > 
 > | x | f(x) = x² | g(x) = x |
-> |---|---|---|
+> |:---|:---|:---|
 > | −2 | 4 | −2 |
 > | −1 | 1 | −1 |
 > | 0 | 0 | 0 |
@@ -281,7 +281,7 @@ tags: [matematicas-discretas, funciones, inyectiva, sobreyectiva, biyectiva, com
 > [!example] 📝 Ejemplo 9 — Piso y Techo
 > 
 > | Piso | Resultado | Techo | Resultado |
-> |------|-----------|-------|-----------|
+> |:---|:---|:---|:---|
 > | ⌊8.3⌋ | 8 | ⌈9.1⌉ | 10 |
 > | ⌊−8.7⌋ | −9 | ⌈−11.3⌉ | −11 |
 > | ⌊6⌋ | 6 | ⌈−8⌉ | −8 |
@@ -297,7 +297,7 @@ tags: [matematicas-discretas, funciones, inyectiva, sobreyectiva, biyectiva, com
 > El esquema estándar para un argumento $\frac{n}{2}$ con $n \in \mathbb{N}$ es:
 > 
 > | Caso | Condición | Consecuencia |
-> |---|---|---|
+> |:---|:---|:---|
 > | $n$ par | $n = 2m$ para algún $m \in \mathbb{N}$ | $\frac{n}{2} = m$ es entero |
 > | $n$ impar | $n = 2m+1$ para algún $m \in \mathbb{N}$ | $\frac{n}{2} = m + \frac{1}{2}$ no es entero |
 > 
@@ -450,10 +450,10 @@ tags: [matematicas-discretas, funciones, inyectiva, sobreyectiva, biyectiva, com
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Función en 2 condiciones?::Totalidad (todo $x$ tiene imagen) + unicidad (una sola).
-> - ¿Inyectiva vs sobreyectiva vs biyectiva?::$x_1 \neq x_2 \Rightarrow$ imágenes distintas / todo $y$ tiene preimagen / ambas.
-> - ¿Piso vs techo?::$\lfloor x \rfloor$ mayor entero $\leq x$; $\lceil x \rceil$ menor entero $\geq x$.
-> - ¿Inversa de $f(x) = \frac{-2x+1}{x-3}$?::$g(y) = \frac{1+3y}{y+2}$ con dominios restringidos.
+> - ¿Función en 2 condiciones?::Totalidad (todo $x$ tiene imagen) + unicidad (una sola). <!--SR:!2027-02-15,1,250-->
+> - ¿Inyectiva vs sobreyectiva vs biyectiva?::$x_1 \neq x_2 \Rightarrow$ imágenes distintas / todo $y$ tiene preimagen / ambas. <!--SR:!2027-02-15,1,250-->
+> - ¿Piso vs techo?::$\lfloor x \rfloor$ mayor entero $\leq x$; $\lceil x \rceil$ menor entero $\geq x$. <!--SR:!2027-02-15,1,250-->
+> - ¿Inversa de $f(x) = \frac{-2x+1}{x-3}$?::$g(y) = \frac{1+3y}{y+2}$ con dominios restringidos. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -461,8 +461,8 @@ tags: [matematicas-discretas, funciones, inyectiva, sobreyectiva, biyectiva, com
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Matemáticas Discretas|Matemáticas Discretas]]
-> - Siguiente: [[02 - Relaciones]] · Guía: [[Guía de Problemas 2 - Ejercicios Resueltos]]
+> - Mapa de contenido: [[../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]]
+> - Siguiente: [[02 - Relaciones|tipo:ver_también|02 - Relaciones]] · Guía: [[Guía de Problemas 2 - Ejercicios Resueltos|tipo:ejercicio|Guía de Problemas 2 - Ejercicios Resueltos]]
 
 ---
 

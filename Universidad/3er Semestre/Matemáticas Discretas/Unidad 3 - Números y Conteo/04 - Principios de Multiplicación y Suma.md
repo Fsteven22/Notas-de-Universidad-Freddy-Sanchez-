@@ -47,7 +47,7 @@ tags: [MATG1051, unidad3, conteo, multiplicacion, suma]
 > Construimos la [[04 - Sucesiones y Cadenas|cadena]] en 4 pasos sucesivos:
 > 
 > |Posición|Opciones disponibles|Razón|
-> |---|---|---|
+> |:---|:---|:---|
 > |1ª letra|5|Cualquiera de ABCDE|
 > |2ª letra|4|Una ya fue usada|
 > |3ª letra|3|Dos ya fueron usadas|
@@ -119,7 +119,7 @@ tags: [MATG1051, unidad3, conteo, multiplicacion, suma]
 > Dividimos según **qué puesto** ocupa Eduardo (tres casos disjuntos):
 > 
 > |Caso|Eduardo como...|Opciones para los otros 2 puestos|Total|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |A|Presidente|$5 \cdot 4$|20|
 > |B|Secretario|$5 \cdot 4$|20|
 > |C|Tesorero|$5 \cdot 4$|20|
@@ -167,7 +167,7 @@ tags: [MATG1051, unidad3, conteo, multiplicacion, suma]
 > [!note] 📊 Multiplicación vs. Suma
 > 
 > | | Multiplicación | Suma |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Palabra clave** | "y" | "o" |
 > | **Estructura** | Pasos sucesivos | Casos excluyentes |
 > | **Operación** | $n_1 \cdot n_2 \cdots n_t$ | $n_1 + n_2 + \cdots + n_t$ |
@@ -231,11 +231,14 @@ tags: [MATG1051, unidad3, conteo, multiplicacion, suma]
 > - [ ] Aplico principios a problemas de programación (backtracking).
 > - [ ] Analizo la relación entre conteo y probabilidad.
 
+---
+
+## 🔗 Conexiones
 
 > [!quote] 🔗 Conexiones
 > 
-> - Previo: [[03 - Criterios de Divisibilidad y Sistemas de Numeración]]
-> - Siguiente: [[05 - Permutaciones y Combinaciones]] — conteo avanzado
-> - Relacionado: [[04 - Cardinalidad y Leyes de Cardinalidad]] — inclusión-exclusión
+> - Previo: [[03 - Criterios de Divisibilidad y Sistemas de Numeración|tipo:prerequisito|03 - Criterios de Divisibilidad y Sistemas de Numeración]]
+> - Siguiente: [[05 - Permutaciones y Combinaciones|tipo:ver_también|05 - Permutaciones y Combinaciones]] — conteo avanzado
+> - Relacionado: [[04 - Cardinalidad y Leyes de Cardinalidad|tipo:ver_también|04 - Cardinalidad y Leyes de Cardinalidad]] — inclusión-exclusión
 
 **Tags:** #matematicas-discretas #conteo #combinatoria #principio-multiplicacion #principio-suma #MATG1051

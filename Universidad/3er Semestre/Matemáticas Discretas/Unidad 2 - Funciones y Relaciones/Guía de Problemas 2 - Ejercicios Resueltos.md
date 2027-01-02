@@ -10,7 +10,7 @@ tags: [matematicas-discretas, guia-problemas, funciones, relaciones, sucesiones,
 > Ejercicios resueltos de la **Guía de Problemas 2** — Matemáticas Discretas (MATG1051). Autores de la guía: Cristhian Hernández, Ebner Pineda, Liliana Pérez, Jennifer Avilés.
 > 
 > |Sección|Tema|Ejercicios|
-> |---|---|---|
+> |:---|:---|:---|
 > |2.1|Funciones inyectiva, sobreyectiva, composición e inversa|1–8|
 > |2.2|Relaciones, representación, matriz y digrafo|9–14|
 > |2.3|Propiedades, equivalencia y orden parcial|15–21|
@@ -229,7 +229,7 @@ tags: [matematicas-discretas, guia-problemas, funciones, relaciones, sucesiones,
 > Primero determinamos los pares de $R$:
 > 
 > | $x$ | Múltiplos de $x$ en $A$ | Pares |
-> |---|---|---|
+> |:---|:---|:---|
 > | 2 | 2, 6 | (2,2), (2,6) |
 > | 3 | 3, 6, 9, 15 | (3,3), (3,6), (3,9), (3,15) |
 > | 5 | 5, 15 | (5,5), (5,15) |
@@ -269,7 +269,7 @@ tags: [matematicas-discretas, guia-problemas, funciones, relaciones, sucesiones,
 > **(a) Todos los pares $(a,b)$:**
 > 
 > | $a$ | Valores de $b$ válidos | Pares |
-> |---|---|---|
+> |:---|:---|:---|
 > | 1 | 1,2,3,4 | (1,1),(1,2),(1,3),(1,4) |
 > | 2 | 2,3,4,5 | (2,2),(2,3),(2,4),(2,5) |
 > | 3 | 3,4,5,6 | (3,3),(3,4),(3,5),(3,6) |
@@ -290,7 +290,7 @@ tags: [matematicas-discretas, guia-problemas, funciones, relaciones, sucesiones,
 > **(a) Cálculo de todos los pares:** Evaluamos $3y \bmod x$ para cada [[05 - Permutaciones y Combinaciones|combinación]]:
 > 
 > | $(x,y)$ | $3y$ | $3y \bmod x$ | $> 1$? |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | (4,4) | 12 | $12 \bmod 4 = 0$ | No |
 > | (4,5) | 15 | $15 \bmod 4 = 3$ | **Sí** |
 > | (4,7) | 21 | $21 \bmod 4 = 1$ | No |
@@ -349,7 +349,7 @@ tags: [matematicas-discretas, guia-problemas, funciones, relaciones, sucesiones,
 > Calculamos $8 - 3x$ para cada $x$:
 > 
 > | $x$ | $8-3x$ |
-> |---|---|
+> |:---|:---|
 > | -2 | 14 |
 > | 3 | -1 |
 > | 4 | -4 |
@@ -386,7 +386,7 @@ tags: [matematicas-discretas, guia-problemas, funciones, relaciones, sucesiones,
 > **1. $R_1 \circ R_2$** (primero aplica $R_2$, luego $R_1$): $(a,c) \in R_1 \circ R_2 \iff \exists b: (a,b)\in R_2 \land (b,c)\in R_1$.
 > 
 > | $a$ | $b$ (de $R_2$) | $c$ (de $R_1$) | Par resultante |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | 1 | 1 ($1R_2 1$) | 1,2 ($1R_1 1$ y $1R_1 2$) | (1,1),(1,2) |
 > | 2 | 1 ($2R_2 1$) | 1,2 ($1R_1 1$ y $1R_1 2$) | (2,1),(2,2) |
 > | 2 | 2 ($2R_2 2$) | — ($2$ no tiene imagen en $R_1$) | — |
@@ -398,7 +398,7 @@ tags: [matematicas-discretas, guia-problemas, funciones, relaciones, sucesiones,
 > **2. $R_2 \circ R_1$** (primero aplica $R_1$, luego $R_2$): $(a,c) \in R_2 \circ R_1 \iff \exists b: (a,b)\in R_1 \land (b,c)\in R_2$.
 > 
 > | $a$ | $b$ (de $R_1$) | $c$ (de $R_2$) | Par resultante |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | 1 | 1 | 1 ($1R_2 1$) | (1,1) |
 > | 1 | 2 | 1,2 ($2R_2 1$ y $2R_2 2$) | (1,1),(1,2) |
 > | 3 | 4 | 4 ($4R_2 4$) | (3,4) |
@@ -490,7 +490,7 @@ tags: [matematicas-discretas, guia-problemas, funciones, relaciones, sucesiones,
 > **(a) Clases por producto:**
 > 
 > | Producto | Cadenas |
-> |---|---|
+> |:---|:---|
 > | 8 | {222} |
 > | 12 | {223, 232, 322} |
 > | 18 | {233, 323, 332} |
@@ -524,7 +524,7 @@ tags: [matematicas-discretas, guia-problemas, funciones, relaciones, sucesiones,
 > $\alpha R \beta$ cuando $|\alpha| \geq |\beta|$. Agrupando por longitud:
 > 
 > | Longitud | Países |
-> |---|---|
+> |:---|:---|
 > | 13 | Estados Unidos |
 > | 9 | Argentina, Costa Rica |
 > | 7 | Uruguay, Ecuador |
@@ -810,14 +810,18 @@ tags: [matematicas-discretas, guia-problemas, funciones, relaciones, sucesiones,
 > - K. H. Rosen, _Discrete Mathematics and Its Applications_, 8th ed., McGraw-Hill, 2019.
 > - R. Johnsonbaugh, _Discrete Mathematics_, 8th ed., Pearson, 2017.
 
+---
+
+## 🔗 Conexiones
+
 > [!quote] 🔗 Conexiones
 > 
-> - Funciones: [[01 - Funciones]] — base de los Ej. 1–8.
-> - Relaciones: [[02 - Relaciones]] — base de los Ej. 9–14.
-> - Equivalencia y orden: [[03 - Propiedades y Equivalencia]] — base de los Ej. 15–21.
-> - Sucesiones: [[04 - Sucesiones y Cadenas]] — base de los Ej. 22–28.
-> - Conteo: [[05 - Permutaciones y Combinaciones]] — técnica afín al conteo de pares en Ej. 11.
-> - Divisibilidad: [[01 - Divisibilidad y Números Primos]] — base del criterio del Ej. 28.
-> - Anterior: [[Guía de Problemas 1 - Ejercicios Resueltos]] — lógica, conjuntos e inducción.
+> - Funciones: [[01 - Funciones|tipo:ver_también|01 - Funciones]] — base de los Ej. 1–8.
+> - Relaciones: [[02 - Relaciones|tipo:ver_también|02 - Relaciones]] — base de los Ej. 9–14.
+> - Equivalencia y orden: [[03 - Propiedades y Equivalencia|tipo:ver_también|03 - Propiedades y Equivalencia]] — base de los Ej. 15–21.
+> - Sucesiones: [[04 - Sucesiones y Cadenas|tipo:ver_también|04 - Sucesiones y Cadenas]] — base de los Ej. 22–28.
+> - Conteo: [[05 - Permutaciones y Combinaciones|tipo:ver_también|05 - Permutaciones y Combinaciones]] — técnica afín al conteo de pares en Ej. 11.
+> - Divisibilidad: [[01 - Divisibilidad y Números Primos|tipo:ver_también|01 - Divisibilidad y Números Primos]] — base del criterio del Ej. 28.
+> - Anterior: [[Guía de Problemas 1 - Ejercicios Resueltos|tipo:prerequisito|Guía de Problemas 1 - Ejercicios Resueltos]] — lógica, conjuntos e inducción.
 
 **Tags:** #matematicas-discretas #guia-problemas #funciones #relaciones #sucesiones #induccion #demostraciones #MATG1051

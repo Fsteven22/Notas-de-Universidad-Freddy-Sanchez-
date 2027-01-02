@@ -130,7 +130,7 @@ tags: [matematicas-discretas, arboles, arboles-binarios, huffman, recorridos, MA
 
 > [!example] 📝 Ejemplo 4 — Ordenando palabras alfabéticamente
 > 
-> Las palabras de la frase "OTRA PERSONA NO DIRÍA TODO JUNTO LO TENDRÍA MEMORIZADO" se insertan en un árbol de búsqueda binaria en el orden en que aparecen. Para cualquier vértice $v$, cada palabra en su subárbol izquierdo precede alfabéticamente a la palabra en $v$, y cada palabra en su subárbol derecho la sucede alfabéticamente.
+> Las palabras de la frase "Otra persona no diría todo junto lo tendría memorizado" se insertan en un árbol de búsqueda binaria en el orden en que aparecen. Para cualquier vértice $v$, cada palabra en su subárbol izquierdo precede alfabéticamente a la palabra en $v$, y cada palabra en su subárbol derecho la sucede alfabéticamente.
 > 
 > Esto permite **buscar una palabra** recorriendo el árbol: en cada vértice, comparas alfabéticamente y decides si ir a la izquierda, a la derecha, o si ya la encontraste — el mismo principio que una búsqueda binaria en un arreglo ordenado, pero en forma de árbol.
 > 
@@ -179,7 +179,7 @@ tags: [matematicas-discretas, arboles, arboles-binarios, huffman, recorridos, MA
 > [!note] 📋 Comparación de los tres recorridos
 > 
 > |Recorrido|Orden de visita|Posición de la raíz|Uso típico|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**Preorden**|Raíz, Izq, Der|Primero|Copiar/serializar un árbol; notación prefija (polaca)|
 > |**Entreorden**|Izq, Raíz, Der|En medio|Recuperar datos ordenados de un árbol de búsqueda binaria; notación infija|
 > |**Postorden**|Izq, Der, Raíz|Al final|Eliminar/liberar un árbol de forma segura; notación postfija (polaca inversa)|
@@ -302,7 +302,7 @@ tags: [matematicas-discretas, arboles, arboles-binarios, huffman, recorridos, MA
 
 > [!quote] 🔗 Notas relacionadas
 > 
-> - [[04 - Árboles I - Conceptos Básicos y Árboles de Expansión]] — fundamentos de árboles, terminología, árboles de expansión y algoritmos BFS/DFS/Prim que preceden a esta nota.
+> - [[04 - Árboles I - Conceptos Básicos y Árboles de Expansión|tipo:ver_también|04 - Árboles I - Conceptos Básicos y Árboles de Expansión]] — fundamentos de árboles, terminología, árboles de expansión y algoritmos BFS/DFS/Prim que preceden a esta nota.
 > - 04 - Códigos Prefijos y Huffman Encoding — la nota de Computación y Sociedad donde viste Huffman por primera vez, desde la perspectiva de compresión de datos. Vale la pena revisarlas juntas.
 > - 03 - Run Length Encoding — otra técnica de compresión de la misma unidad de Computación y Sociedad, útil para contrastar con Huffman (RLE comprime por repetición, Huffman por frecuencia).
 

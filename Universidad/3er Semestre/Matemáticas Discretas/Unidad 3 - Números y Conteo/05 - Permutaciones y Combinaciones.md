@@ -119,7 +119,7 @@ tags: [MATG1051, unidad3, permutaciones, combinaciones]
 > **Estrategia:** primero colocar a los ingleses, luego intercalar a los franceses en los huecos.
 > 
 > |Paso|Descripción|Formas|
-> |---|---|---|
+> |:---|:---|:---|
 > |1|Ordenar los 6 ingleses entre sí|$6! = 720$|
 > |2|Hay 7 huecos disponibles (antes, entre y después)|—|
 > |3|Elegir 3 huecos para los franceses (orden importa)|$P(7,3) = 7\cdot6\cdot5 = 210$|
@@ -158,7 +158,7 @@ tags: [MATG1051, unidad3, permutaciones, combinaciones]
 > MATEMATICA tiene 10 letras. Contamos las repeticiones:
 > 
 > |Letra|Apariciones|
-> |---|---|
+> |:---|:---|
 > |M|2|
 > |A|3|
 > |T|2|
@@ -196,7 +196,7 @@ tags: [MATG1051, unidad3, permutaciones, combinaciones]
 > [!tip] 💡 La diferencia clave
 > 
 > ||Permutación|Combinación|
-> |---|---|---|
+> |:---|:---|:---|
 > |¿Importa el orden?|✅ Sí|❌ No|
 > |${a,b}$ vs ${b,a}$|Son **distintos**|Son lo **mismo**|
 > |Fórmula|$\dfrac{n!}{(n-r)!}$|$\dfrac{n!}{(n-r)!,r!}$|
@@ -303,7 +303,7 @@ tags: [MATG1051, unidad3, permutaciones, combinaciones]
 > [!note] 📊 Resumen general
 > 
 > | | **Sin repetición** | **Con repetición** |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Selección ordenada** (permutación) | $\dfrac{n!}{(n-r)!}$ | $\dfrac{n!}{k_1!\cdots k_r!}$ |
 > | **Selección no ordenada** (combinación) | $\dbinom{n}{r}$ | $\dbinom{n+r-1}{r}$ |
 
@@ -365,11 +365,14 @@ tags: [MATG1051, unidad3, permutaciones, combinaciones]
 > - [ ] Aplico el principio de inclusión-exclusión a permutaciones con restricciones.
 > - [ ] Conecto combinaciones con el triángulo de Pascal y el teorema del binomio.
 
+---
+
+## 🔗 Conexiones
 
 > [!quote] 🔗 Conexiones
 > 
-> - Previo: [[04 - Principios de Multiplicación y Suma]] — fundamentos
-> - Siguiente: [[06 - Teorema del Binomio y Principio del Palomar]]
-> - Relacionado: [[04 - Cardinalidad y Leyes de Cardinalidad]]
+> - Previo: [[04 - Principios de Multiplicación y Suma|tipo:prerequisito|04 - Principios de Multiplicación y Suma]] — fundamentos
+> - Siguiente: [[06 - Teorema del Binomio y Principio del Palomar|tipo:ver_también|06 - Teorema del Binomio y Principio del Palomar]]
+> - Relacionado: [[04 - Cardinalidad y Leyes de Cardinalidad|tipo:ver_también|04 - Cardinalidad y Leyes de Cardinalidad]]
 
 **Tags:** #matematicas-discretas #conteo #permutaciones #combinaciones #combinatoria #MATG1051

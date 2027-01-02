@@ -14,7 +14,7 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, subconjuntos, conjunto-po
 > ![[../../Unidad 0 - Guias y Ejercicios/Diagramas/dis-u1-11-01-graph.svg]]
 >
 > | Concepto | Descripción breve |
-> |---|---|
+> |:---|:---|
 > | **Conjunto** | Colección de objetos llamados elementos |
 > | **Cardinal** | Número de elementos de un conjunto finito |
 > | **Subconjunto** | Conjunto cuyos elementos pertenecen todos a otro |
@@ -46,7 +46,7 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, subconjuntos, conjunto-po
 > ### Notación de pertenencia
 >
 > | Símbolo | Significado | Ejemplo |
-> |---|---|---|
+> |:---|:---|:---|
 > | $x \in X$ | x pertenece al conjunto X | $3 \in \{1, 3, 5\}$ |
 > | $x \notin X$ | x no pertenece al conjunto X | $4 \notin \{1, 3, 5\}$ |
 >
@@ -76,7 +76,7 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, subconjuntos, conjunto-po
 > **Observación importante:** El conjunto vacío $\emptyset$ **no es lo mismo** que el conjunto {0}. El primero no tiene elementos; el segundo tiene exactamente un elemento (el cero).
 >
 > | Conjunto | Cardinal |
-> |---|---|
+> |:---|:---|
 > | $\emptyset$ | 0 |
 > | {0} | 1 |
 > | {$\emptyset$} | 1 |
@@ -90,7 +90,7 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, subconjuntos, conjunto-po
 > En Matemáticas Discretas trabajamos frecuentemente con los siguientes conjuntos:
 >
 > | Símbolo | Nombre | Descripción |
-> |---|---|---|
+> |:---|:---|:---|
 > | $\mathbb{N}$ | Naturales | {0, 1, 2, 3, ...} |
 > | $\mathbb{Z}$ | Enteros | {..., -2, -1, 0, 1, 2, ...} |
 > | $\mathbb{Q}$ | Racionales | Números expresables como p/q, con q ≠ 0 |
@@ -177,7 +177,7 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, subconjuntos, conjunto-po
 > **Fórmula del cardinal del conjunto potencia:** Si |A| = n, entonces |P(A)| = 2^n.
 >
 > | \|A\| | \|P(A)\| |
-> |---|---|
+> |:---|:---|
 > | 0 | 2^0 = 1 |
 > | 1 | 2^1 = 2 |
 > | 2 | 2^2 = 4 |
@@ -203,7 +203,7 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, subconjuntos, conjunto-po
 > [!success] ✅ Respuestas
 >
 > | # | Respuesta | Justificación |
-> |---|---|---|
+> |:---|:---|:---|
 > | **1** | A ⊆ B ✅, B ⊄ A, A ≠ B | 4, 5 ∈ B pero 4, 5 ∉ A |
 > | **2** | P(A) = {∅, {a}, {b}, {a,b}}, con 4 elementos | 2^2 = 4 |
 > | **3** | ∅ ⊆ U ✅ y U ⊆ U ✅ | Propiedades fundamentales de subconjuntos |
@@ -234,7 +234,7 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, subconjuntos, conjunto-po
 > Encontramos todos los enteros que satisfacen x² ≤ 4:
 >
 > | x | x² | ¿x² ≤ 4? |
-> |---|---|---|
+> |:---|:---|:---|
 > | -3 | 9 | ❌ |
 > | -2 | 4 | ✅ |
 > | -1 | 1 | ✅ |
@@ -319,12 +319,12 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, subconjuntos, conjunto-po
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Cardinal de $\emptyset$, $\{0\}$ y $\{\emptyset\}$?::0, 1 y 1 — el vacío como elemento cuenta.
-> - ¿$|P(A)|$ si $|A| = n$?::$2^n$ (incluye $\emptyset$ y el propio $A$).
-> - ¿$\emptyset \subseteq X$ siempre?::Sí, por contradicción (no hay contraejemplo posible).
-> - ¿$A \subset B$ exige qué además de $A \subseteq B$?::Que $A \neq B$.
-> - ¿$\{1\} \in A$ implica $\{1\} \subseteq A$?::No — pide que el elemento $1$ esté en $A$.
-> - ¿$A = B$ cuándo?::Mismos elementos, sin importar orden ni repeticiones.
+> - ¿Cardinal de $\emptyset$, $\{0\}$ y $\{\emptyset\}$?::0, 1 y 1 — el vacío como elemento cuenta. <!--SR:!2027-02-15,1,250-->
+> - ¿$|P(A)|$ si $|A| = n$?::$2^n$ (incluye $\emptyset$ y el propio $A$). <!--SR:!2027-02-15,1,250-->
+> - ¿$\emptyset \subseteq X$ siempre?::Sí, por contradicción (no hay contraejemplo posible). <!--SR:!2027-02-15,1,250-->
+> - ¿$A \subset B$ exige qué además de $A \subseteq B$?::Que $A \neq B$. <!--SR:!2027-02-15,1,250-->
+> - ¿$\{1\} \in A$ implica $\{1\} \subseteq A$?::No — pide que el elemento $1$ esté en $A$. <!--SR:!2027-02-15,1,250-->
+> - ¿$A = B$ cuándo?::Mismos elementos, sin importar orden ni repeticiones. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -332,9 +332,9 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, subconjuntos, conjunto-po
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Matemáticas Discretas|Matemáticas Discretas]]
-> - Anterior: [[03 - Inducción Matemática]]
-> - Siguiente: [[02 - Operaciones y Diagramas de Venn]]
+> - Mapa de contenido: [[../../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]]
+> - Anterior: [[03 - Inducción Matemática|tipo:prerequisito|03 - Inducción Matemática]]
+> - Siguiente: [[02 - Operaciones y Diagramas de Venn|tipo:ver_también|02 - Operaciones y Diagramas de Venn]]
 
 ---
 

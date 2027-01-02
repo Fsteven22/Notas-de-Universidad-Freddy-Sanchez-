@@ -97,7 +97,7 @@ tags: [matematicas-discretas, conjuntos, leyes-de-conjuntos, de-morgan, inclusio
 > > Estas leyes son exactamente las leyes de De Morgan de la lógica, con la correspondencia:
 > >
 > > | Lógica | Conjuntos |
-> > |---|---|
+> > |:---|:---|
 > > | $\lor$ (disyunción) | $\cup$ (unión) |
 > > | $\land$ (conjunción) | $\cap$ (intersección) |
 > > | $\neg$ (negación) | $^c$ (complemento) |
@@ -329,12 +329,12 @@ tags: [matematicas-discretas, conjuntos, leyes-de-conjuntos, de-morgan, inclusio
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿De Morgan 1 (conjuntos)?::$(A \cup B)^c = A^c \cap B^c$.
-> - ¿De Morgan 2 (conjuntos)?::$(A \cap B)^c = A^c \cup B^c$.
-> - ¿Distributiva de $\cap$ sobre $\cup$?::$A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$.
-> - ¿Absorción?::$A \cup (A \cap B) = A$ y $A \cap (A \cup B) = A$.
-> - ¿Método de doble contención para $A = B$?::Probar $A \subseteq B$ y $B \subseteq A$.
-> - ¿Espejo lógico de $^c$?::La negación $\neg$ (con $\cup$/$\lor$ y $\cap$/$\land$).
+> - ¿De Morgan 1 (conjuntos)?::$(A \cup B)^c = A^c \cap B^c$. <!--SR:!2027-02-15,1,250-->
+> - ¿De Morgan 2 (conjuntos)?::$(A \cap B)^c = A^c \cup B^c$. <!--SR:!2027-02-15,1,250-->
+> - ¿Distributiva de $\cap$ sobre $\cup$?::$A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$. <!--SR:!2027-02-15,1,250-->
+> - ¿Absorción?::$A \cup (A \cap B) = A$ y $A \cap (A \cup B) = A$. <!--SR:!2027-02-15,1,250-->
+> - ¿Método de doble contención para $A = B$?::Probar $A \subseteq B$ y $B \subseteq A$. <!--SR:!2027-02-15,1,250-->
+> - ¿Espejo lógico de $^c$?::La negación $\neg$ (con $\cup$/$\lor$ y $\cap$/$\land$). <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -342,9 +342,9 @@ tags: [matematicas-discretas, conjuntos, leyes-de-conjuntos, de-morgan, inclusio
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Matemáticas Discretas|Matemáticas Discretas]]
-> - Anterior: [[02 - Operaciones y Diagramas de Venn]]
-> - Siguiente: [[04 - Cardinalidad y Leyes de Cardinalidad]]
+> - Mapa de contenido: [[../../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]]
+> - Anterior: [[02 - Operaciones y Diagramas de Venn|tipo:prerequisito|02 - Operaciones y Diagramas de Venn]]
+> - Siguiente: [[04 - Cardinalidad y Leyes de Cardinalidad|tipo:ver_también|04 - Cardinalidad y Leyes de Cardinalidad]]
 
 ---
 

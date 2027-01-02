@@ -26,7 +26,7 @@ tags: [matematicas-discretas, logica-predicados, cuantificadores, particularizac
 > **Se lee así:** las cuatro filas cubren las dos direcciones (bajar del cuantificador a un caso $P(d)$ y subir de un caso al cuantificador): la trampa está en las condiciones — $d$ debe pertenecer al dominio $D$, y para la generalización universal el caso debe ser arbitrario.
 > 
 > | Regla | Nombre |
-> |---|---|
+> |:---|:---|
 > | $\forall x \in D : P(x) \Rightarrow P(d),\ \text{si } d \in D$ | **Particularización Universal** |
 > | $P(d),\ \text{para toda } d \in D \Rightarrow \forall x \in D : P(x)$ | **Generalización Universal** |
 > | $\exists x \in D : P(x) \Rightarrow P(d),\ \text{para alguna } d \in D$ | **Particularización Existencial** |
@@ -124,7 +124,7 @@ tags: [matematicas-discretas, logica-predicados, cuantificadores, particularizac
 > **Demostración paso a paso:**
 > 
 > | Paso | Proposición | Justificación |
-> |:---:|---|---|
+> |:---:|:---|:---|
 > | 1 | $Q(d) \to R(d)$ | Particularización Universal sobre $\forall x : Q(x) \to R(x)$ |
 > | 2 | $Q(d)$ | Simplificación de $P(d) \wedge Q(d)$ |
 > | 3 | $R(d)$ | Modus Ponens (pasos 1, 2) |
@@ -155,7 +155,7 @@ tags: [matematicas-discretas, logica-predicados, cuantificadores, particularizac
 > [!success] 🗂️ Resumen rápido
 > 
 > | Regla | Dirección | Cuantificador | Uso típico |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | **Particularización Universal** | $\forall \to$ particular | $\forall$ | Aplicar una propiedad a un elemento concreto |
 > | **Generalización Universal** | particular $\to \forall$ | $\forall$ | Concluir que algo vale para todos |
 > | **Particularización Existencial** | $\exists \to$ particular | $\exists$ | Nombrar un elemento que sabemos que existe |
@@ -223,9 +223,9 @@ tags: [matematicas-discretas, logica-predicados, cuantificadores, particularizac
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿4 reglas cuantificadas?::PU, GU, PE, GE (universal/existencial × particular/general).
-> - ¿Testigo nuevo por qué?::Si ya se usó, la prueba colapsa (particularización existencial).
-> - ¿Error típico?::Generalizar $\forall$ desde un solo caso.
+> - ¿4 reglas cuantificadas?::PU, GU, PE, GE (universal/existencial × particular/general). <!--SR:!2027-02-15,1,250-->
+> - ¿Testigo nuevo por qué?::Si ya se usó, la prueba colapsa (particularización existencial). <!--SR:!2027-02-15,1,250-->
+> - ¿Error típico?::Generalizar $\forall$ desde un solo caso. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -233,9 +233,9 @@ tags: [matematicas-discretas, logica-predicados, cuantificadores, particularizac
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Matemáticas Discretas|Matemáticas Discretas]]
-> - Anterior: [[01 - Reglas de Inferencia]] · Siguiente: [[03 - Inducción Matemática]]
-> - Base: [[02 - Cuantificadores]]
+> - Mapa de contenido: [[../../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]]
+> - Anterior: [[01 - Reglas de Inferencia|tipo:prerequisito|01 - Reglas de Inferencia]] · Siguiente: [[03 - Inducción Matemática|tipo:ver_también|03 - Inducción Matemática]]
+> - Base: [[02 - Cuantificadores|tipo:prerequisito|02 - Cuantificadores]]
 
 ---
 

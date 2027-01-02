@@ -195,7 +195,7 @@ tags: [matematicas-discretas, relaciones, producto-cartesiano, par-ordenado, dom
 > > Puedes leer las propiedades directamente desde el digrafo:
 > > 
 > > | Propiedad | Lo que ves en el digrafo |
-> > |---|---|
+> > |:---|:---|
 > > | Reflexiva | Todos los vértices tienen lazo |
 > > | Simétrica | Toda flecha entre distintos tiene su opuesta |
 > > | Antisimétrica | No hay flechas de ida y vuelta entre distintos |
@@ -218,7 +218,7 @@ tags: [matematicas-discretas, relaciones, producto-cartesiano, par-ordenado, dom
 > Sea R una relación **sobre X** (es decir, R ⊆ X × X). Diremos que:
 > 
 > |Propiedad|Definición formal|
-> |---|---|
+> |:---|:---|
 > |**Reflexiva**|xRx, ∀x ∈ X|
 > |**Simétrica**|xRy ⟹ yRx|
 > |**Antisimétrica**|xRy ∧ yRx ⟹ x = y|
@@ -304,7 +304,7 @@ tags: [matematicas-discretas, relaciones, producto-cartesiano, par-ordenado, dom
 > - R₃ = {(1,1),(3,3),(4,4)}
 > 
 > ||Reflexiva|Simétrica|Antisimétrica|Transitiva|
-> |---|---|---|---|---|
+> |:---|:---|:---|:---|:---|
 > |**R₁**|✅|✅|❌|✅|
 > |**R₂**|❌|❌|✅|✅|
 > |**R₃**|✅|✅|✅|✅|
@@ -376,9 +376,9 @@ tags: [matematicas-discretas, relaciones, producto-cartesiano, par-ordenado, dom
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Dominio vs rango?::$\text{dom}$ = $x$ con pareja; $\text{rang}$ = $y$ con pareja.
-> - ¿Inversa y composición?::$R^{-1}$ voltea pares; $R_2 \circ R_1$ aplica $R_1$ primero (busca $y$ intermedio).
-> - ¿Matriz: qué fija primero?::El orden de X (filas) e Y (columnas).
+> - ¿Dominio vs rango?::$\text{dom}$ = $x$ con pareja; $\text{rang}$ = $y$ con pareja. <!--SR:!2027-02-15,1,250-->
+> - ¿Inversa y composición?::$R^{-1}$ voltea pares; $R_2 \circ R_1$ aplica $R_1$ primero (busca $y$ intermedio). <!--SR:!2027-02-15,1,250-->
+> - ¿Matriz: qué fija primero?::El orden de X (filas) e Y (columnas). <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -386,8 +386,8 @@ tags: [matematicas-discretas, relaciones, producto-cartesiano, par-ordenado, dom
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Matemáticas Discretas|Matemáticas Discretas]]
-> - Anterior: [[01 - Funciones]] · Siguiente: [[03 - Propiedades y Equivalencia]]
+> - Mapa de contenido: [[../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]]
+> - Anterior: [[01 - Funciones|tipo:prerequisito|01 - Funciones]] · Siguiente: [[03 - Propiedades y Equivalencia|tipo:ver_también|03 - Propiedades y Equivalencia]]
 
 ---
 

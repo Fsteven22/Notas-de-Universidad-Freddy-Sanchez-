@@ -62,7 +62,7 @@ tags: [matematicas-discretas, maquinas-estado-finito, sistemas-secuenciales, sum
 > Si inicialmente no hay bit almacenado, tomamos $x_{-1} = 0$.
 >
 > | $t$ | 0 | 1 | 2 | 3 | 4 |
-> |---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|
 > | Entrada $x_t$ | 1 | 0 | 1 | 1 | 0 |
 > | Salida $x_{t-1}$ | 0 | 1 | 0 | 1 | 1 |
 >
@@ -99,7 +99,7 @@ tags: [matematicas-discretas, maquinas-estado-finito, sistemas-secuenciales, sum
 > $$c_t = 1 \iff x_t + y_t + c_{t-1} \geq 2$$
 >
 > | $x_t$ | $y_t$ | $c_{t-1}$ | $z_t$ | $c_t$ |
-> |---|---|---|---|---|
+> |:---|:---|:---|:---|:---|
 > | 0 | 0 | 0 | 0 | 0 |
 > | 0 | 0 | 1 | 1 | 0 |
 > | 0 | 1 | 0 | 1 | 0 |
@@ -116,7 +116,7 @@ tags: [matematicas-discretas, maquinas-estado-finito, sistemas-secuenciales, sum
 > $$(x_0,y_0)=(0,1), \quad (x_1,y_1)=(1,1), \quad (x_2,y_2)=(0,0)$$
 >
 > | $t$ | $x_t$ | $y_t$ | $c_{t-1}$ | $z_t$ | $c_t$ |
-> |---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|
 > | 0 | 0 | 1 | 0 | 1 | 0 |
 > | 1 | 1 | 1 | 0 | 0 | 1 |
 > | 2 | 0 | 0 | 1 | 1 | 0 |
@@ -148,7 +148,7 @@ tags: [matematicas-discretas, maquinas-estado-finito, sistemas-secuenciales, sum
 > [!note] 📋 Interpretación de los componentes
 >
 > | Componente | Interpretación |
-> |---|---|
+> |:---|:---|
 > | $I$ | símbolos que la máquina puede leer |
 > | $O$ | símbolos que la máquina puede producir |
 > | $S$ | memoria finita del sistema |
@@ -163,7 +163,7 @@ tags: [matematicas-discretas, maquinas-estado-finito, sistemas-secuenciales, sum
 > Sea $I=\{a,b\}$, $O=\{0,1\}$, $S=\{\sigma_0,\sigma_1\}$, con:
 >
 > | $S\backslash I$ | $f(\cdot,a)$ | $f(\cdot,b)$ | $g(\cdot,a)$ | $g(\cdot,b)$ |
-> |---|---|---|---|---|
+> |:---|:---|:---|:---|:---|
 > | $\sigma_0$ | $\sigma_0$ | $\sigma_1$ | 0 | 1 |
 > | $\sigma_1$ | $\sigma_1$ | $\sigma_1$ | 1 | 0 |
 >
@@ -216,7 +216,7 @@ tags: [matematicas-discretas, maquinas-estado-finito, sistemas-secuenciales, sum
 > Usando la máquina de dos estados anterior:
 >
 > | Paso | Estado actual | Entrada | Salida / Nuevo estado |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | 1 | $\sigma_0$ | $a$ | $0/\sigma_0$ |
 > | 2 | $\sigma_0$ | $a$ | $0/\sigma_0$ |
 > | 3 | $\sigma_0$ | $b$ | $1/\sigma_1$ |
@@ -250,7 +250,7 @@ tags: [matematicas-discretas, maquinas-estado-finito, sistemas-secuenciales, sum
 > [!note] 📋 Comparación entre modelos
 >
 > | Modelo | ¿Tiene memoria? | Salida depende de | Ejemplo típico |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | **Circuito combinacional** | No | Solo la entrada actual | Compuerta lógica, sumador de 1 bit sin acarreo |
 > | **Retraso unitario** | Sí (1 instante) | Entrada del instante anterior | Registro de 1 bit |
 > | **Máquina de estado finito (Mealy)** | Sí (finita) | Estado actual **y** entrada actual | Sumador en serie |
@@ -324,7 +324,7 @@ tags: [matematicas-discretas, maquinas-estado-finito, sistemas-secuenciales, sum
 > **4.** $x=101$, $y=110$ (leídos de derecha a izquierda): $(x_0,y_0)=(1,0)$, $(x_1,y_1)=(0,1)$, $(x_2,y_2)=(1,1)$, $(0,0)$ final.
 >
 > | $t$ | $x_t$ | $y_t$ | $c_{t-1}$ | $z_t$ | $c_t$ |
-> |---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|
 > | 0 | 1 | 0 | 0 | 1 | 0 |
 > | 1 | 0 | 1 | 0 | 1 | 0 |
 > | 2 | 1 | 1 | 0 | 0 | 1 |
@@ -384,7 +384,7 @@ tags: [matematicas-discretas, maquinas-estado-finito, sistemas-secuenciales, sum
 > [!note] 🗺️ Chuleta — la MEF $M = (I, O, S, f, g, \sigma)$ en una tabla
 > 
 > | Componente | Símbolo | Papel | En el ejemplo de dos estados |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | Entradas | $I$ | símbolos que la máquina puede leer | $\{a, b\}$ |
 > | Salidas | $O$ | símbolos que la máquina puede producir | $\{0, 1\}$ |
 > | Estados | $S$ | memoria finita del sistema | $\{\sigma_0, \sigma_1\}$ |
@@ -412,8 +412,8 @@ tags: [matematicas-discretas, maquinas-estado-finito, sistemas-secuenciales, sum
 
 > [!quote] 🔗 Notas relacionadas
 >
-> - [[02 - Autómatas de Estado Finito - Diseño y Aceptación de Cadenas]] — continuación directa: la máquina de estado finito se especializa en autómata cuando $O=\{0,1\}$ y el interés es aceptar o rechazar cadenas.
-> - [[04 - Sucesiones y Cadenas]] — las cadenas de entrada/salida de una MEF son cadenas en el sentido formal definido en esa nota ($X^*$, concatenación, longitud).
+> - [[02 - Autómatas de Estado Finito - Diseño y Aceptación de Cadenas|tipo:ver_también|02 - Autómatas de Estado Finito - Diseño y Aceptación de Cadenas]] — continuación directa: la máquina de estado finito se especializa en autómata cuando $O=\{0,1\}$ y el interés es aceptar o rechazar cadenas.
+> - [[04 - Sucesiones y Cadenas|tipo:ver_también|04 - Sucesiones y Cadenas]] — las cadenas de entrada/salida de una MEF son cadenas en el sentido formal definido en esa nota ($X^*$, concatenación, longitud).
 > - Ver también la nota de **Karnaugh maps / Sistemas Digitales (FESD, Unidad 4)** para la implementación física de circuitos secuenciales con memoria.
 
 ---

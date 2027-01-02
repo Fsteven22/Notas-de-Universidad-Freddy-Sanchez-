@@ -15,12 +15,12 @@ tags: [matematicas, discretas, ESPOL, MATG1051, logica, grafos, algoritmos, seme
 > Todo lo que una computadora hace — algoritmos, grafos de redes, estructuras de datos, lenguajes de programación — tiene sus fundamentos en las Matemáticas Discretas. No es solo teoría: es el lenguaje que está detrás de cada línea de código.
 >
 > | Dato | Detalle |
-> |---|---|
+> |:---|:---|
 > | **Materia** | Matemáticas Discretas |
 > | **Código** | MATG1051 |
 > | **Institución** | ESPOL — Facultad de Ciencias Naturales y Matemáticas |
 > | **Idioma** | Español |
-> | **Syllabus oficial** | 📎 [Ver PDF completo](Syllabus_MATG1051.pdf) |
+> | **Syllabus oficial** | 📎 [Ver PDF completo](Unidad 0 - Guias y Ejercicios/Guías/Syllabus_MATG1051.pdf) |
 
 ---
 
@@ -33,8 +33,8 @@ tags: [matematicas, discretas, ESPOL, MATG1051, logica, grafos, algoritmos, seme
 > **Resultados de aprendizaje al finalizar el curso:**
 >
 > | # | Capacidad |
-> |---|---|
-> | 1 | Utilizar [[01 - Reglas de Inferencia\|reglas de inferencia]] y métodos de demostración para validar argumentos |
+> |:---|:---|
+> | 1 | Utilizar [[01 - Reglas de Inferencia]] y métodos de demostración para validar argumentos |
 > | 2 | Aplicar técnicas de conteo para resolver problemas de naturaleza discreta |
 > | 3 | Aplicar conceptos de teoría de conjuntos, grafos y números en estructuras discretas |
 > | 4 | Utilizar algoritmos, grafos y redes para la resolución de problemas discretos |
@@ -46,7 +46,7 @@ tags: [matematicas, discretas, ESPOL, MATG1051, logica, grafos, algoritmos, seme
 > [!warning] 📊 ¿Cómo se evalúa?
 >
 > | Actividad | ¿Aplica? |
-> |---|---|
+> |:---|:---|
 > | Exámenes | ✅ |
 > | Lecciones | ✅ |
 > | Tareas | ✅ |
@@ -66,7 +66,7 @@ tags: [matematicas, discretas, ESPOL, MATG1051, logica, grafos, algoritmos, seme
 > ![[Unidad 0 - Guias y Ejercicios/Diagramas/Bienvenida_y_Syllabus_Matemáticas_Discretas_01.svg]]
 >
 > | Unidad | Tema | Horas |
-> |---|---|---|
+> |:---|:---|:---|
 > | **I** | Conjunto, lógica, demostraciones y circuitos combinatorios | 6h |
 > | **II** | Funciones, sucesiones y relaciones | 5h |
 > | **III** | Introducción a la teoría de números y técnicas de conteo | 8h |
@@ -83,17 +83,17 @@ tags: [matematicas, discretas, ESPOL, MATG1051, logica, grafos, algoritmos, seme
 > [!example] 🔵 Unidad I — Conjunto, Lógica, Demostraciones y Circuitos Combinatorios *(6h)*
 >
 > | # | Subunidad |
-> |---|---|
+> |:---|:---|
 > | 1.1 | Proposiciones, conectivos lógicos, tablas de verdad, propiedades y circuitos combinatorios |
 > | 1.2 | Proposiciones condicionales y equivalencia lógica |
-> | 1.3 | Demostraciones por métodos directo, indirecto, resolución e [[12 - Inducción matemática\|inducción matemática]] |
-> | 1.4 | Conjunto, subconjunto, [[01 - Conjuntos, Cardinalidad y Subconjuntos\|producto cartesiano]], conjunto potencia, cardinalidad y operaciones |
+> | 1.3 | Demostraciones por métodos directo, indirecto, resolución e [[03 - Inducción Matemática]] |
+> | 1.4 | Conjunto, subconjunto, [[01 - Conjuntos, Cardinalidad y Subconjuntos]] (producto cartesiano), conjunto potencia, cardinalidad y operaciones |
 
 > [!example] 🟢 Unidad II — Funciones, Sucesiones y Relaciones *(5h)*
 >
 > | # | Subunidad |
-> |---|---|
-> | 2.1 | Funciones inyectiva, sobreyectiva, [[01 - Funciones\|composición de funciones]] e inversa, aplicaciones |
+> |:---|:---|
+> | 2.1 | Funciones inyectiva, sobreyectiva, [[01 - Funciones]] (composición de funciones) e inversa, aplicaciones |
 > | 2.2 | Relaciones, representación, matriz y digrafo de una relación |
 > | 2.3 | Propiedades, relaciones de equivalencia y de orden parcial |
 > | 2.4 | Sucesiones y cadenas, representación y tipos de sucesiones, notación sigma y producto |
@@ -101,36 +101,36 @@ tags: [matematicas, discretas, ESPOL, MATG1051, logica, grafos, algoritmos, seme
 > [!example] 🟡 Unidad III — Introducción a la Teoría de Números y Técnicas de Conteo *(8h)*
 >
 > | # | Subunidad |
-> |---|---|
+> |:---|:---|
 > | 3.1 | Divisibilidad, algoritmo de la división, números primos y [[01 - Divisibilidad y Números Primos]] |
-> | 3.2 | [[02 - MCD, MCM y Algoritmo de Euclides\|Máximo común divisor]] (mcd) y mínimo común múltiplo (mcm), sistemas de numeración |
+> | 3.2 | [[02 - MCD, MCM y Algoritmo de Euclides]] — máximo común divisor (mcd) y mínimo común múltiplo (mcm), sistemas de numeración |
 > | 3.3 | Principios de la multiplicación y de la suma |
 > | 3.4 | Principio de las casillas, permutaciones y combinaciones |
-> | 3.5 | Combinaciones generalizadas y [[06 - Teorema del Binomio y Principio del Palomar\|teorema del binomio]] |
+> | 3.5 | Combinaciones generalizadas y [[06 - Teorema del Binomio y Principio del Palomar]] (teorema del binomio) |
 
 > [!example] 🔴 Unidad IV — Relaciones de Recurrencia y Algoritmos *(7h)*
 >
 > | # | Subunidad |
-> |---|---|
+> |:---|:---|
 > | 4.1 | Pseudocódigo, algoritmos numéricos simples, promedio, mínimo y máximo |
-> | 4.2 | Análisis de algoritmos, tiempo del mejor caso, [[04 - Análisis de Algoritmos I - Fundamentos y Funciones Matemáticas\|peor caso]] y caso promedio |
+> | 4.2 | Análisis de algoritmos, tiempo del mejor caso, [[04 - Análisis de Algoritmos I - Fundamentos y Funciones Matemáticas]] (peor caso) y caso promedio |
 > | 4.3 | Relaciones de recurrencia, aplicaciones a problemas discretos |
-> | 4.4 | Resolución de relaciones de [[02 - Recurrencia Homogénea\|recurrencia homogénea]] de segundo orden |
+> | 4.4 | Resolución de relaciones de [[02 - Recurrencia Homogénea]] (recurrencia homogénea) de segundo orden |
 
 > [!example] 🟣 Unidad V — Teoría de Grafos, Árboles y Aplicaciones *(12h)*
 >
 > | # | Subunidad |
-> |---|---|
-> | 5.1 | Grafos, subgrafos, [[03 - Grafos III - Isomorfismo\|isomorfismo de grafos]], rutas y ciclos de Euler y Hamilton, grafos ponderados |
+> |:---|:---|
+> | 5.1 | Grafos, subgrafos, [[03 - Grafos III - Isomorfismo]] (isomorfismo de grafos), rutas y ciclos de Euler y Hamilton, grafos ponderados |
 > | 5.2 | Árboles y caracterización, árboles de expansión mínima y binarios, recorridos |
 > | 5.3 | Algoritmo de la ruta más corta, algoritmo del mínimo peso |
 
 > [!example] 🩵 Unidad VI — Lenguajes, Gramáticas y Autómatas de Estado Finito *(4h)*
 >
 > | # | Subunidad |
-> |---|---|
+> |:---|:---|
 > | 6.1 | Circuitos secuenciales y máquinas de estado finito |
-> | 6.2 | [[02 - Autómatas de Estado Finito - Diseño y Aceptación de Cadenas\|Autómata de estado finito]], [[01 - Máquinas de Estado Finito - Definición y Estructura\|diagrama de transición]], cadena de aceptación |
+> | 6.2 | [[02 - Autómatas de Estado Finito - Diseño y Aceptación de Cadenas]] (autómata de estado finito), [[01 - Máquinas de Estado Finito - Definición y Estructura]] (diagrama de transición), cadena de aceptación |
 > | 6.3 | Lenguaje, gramáticas, notación Backus-Naur Form (BNF) |
 
 ---
@@ -140,7 +140,7 @@ tags: [matematicas, discretas, ESPOL, MATG1051, logica, grafos, algoritmos, seme
 > [!info] 👥 Responsables de la asignatura
 >
 > | Profesor | Correo | Rol |
-> |---|---|---|
+> |:---|:---|:---|
 > | Martínez Jara Margarita Helena | mmartin@espol.edu.ec | Responsable del contenido |
 > | Pineda Mogollón Ebner Alexander | epineda@espol.edu.ec | Colaborador |
 > | Quiroz Rodríguez Domingo Alberto | daquiroz@espol.edu.ec | Colaborador |

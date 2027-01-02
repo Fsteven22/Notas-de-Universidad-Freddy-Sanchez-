@@ -21,7 +21,7 @@ tags: [recurrencia, relacionesderecurrencia, fibonacci, interescompuesto, torred
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dis-u4-02-01-graph.svg]]
 > 
 > |Tema|Idea central|
-> |---|---|
+> |:---|:---|
 > |**Definición**|$a_n$ se expresa en función de términos anteriores, más condiciones iniciales|
 > |**Fibonacci**|$f_n = f_{n-1} + f_{n-2}$, con $f_0=0,\ f_1=1$|
 > |**Interés compuesto**|$A_n = (1{,}12)A_{n-1}$|
@@ -61,7 +61,7 @@ tags: [recurrencia, relacionesderecurrencia, fibonacci, interescompuesto, torred
 > $$f_n = f_{n-1} + f_{n-2}, \qquad f_0 = 0,\ f_1 = 1$$
 > 
 > |$n$|0|1|2|3|4|5|6|
-> |---|---|---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|:---|:---|
 > |$f_n$|0|1|1|2|3|5|8|
 > 
 > ---
@@ -121,7 +121,7 @@ tags: [recurrencia, relacionesderecurrencia, fibonacci, interescompuesto, torred
 > ### 🧮 Verificación
 > 
 > |$n$ (discos)|$c_n$ (movimientos)|
-> |---|---|
+> |:---|:---|
 > |1|1|
 > |2|3|
 > |3|7|
@@ -179,11 +179,14 @@ tags: [recurrencia, relacionesderecurrencia, fibonacci, interescompuesto, torred
 > - [ ] Aplico el método generador de funciones a recurrencias complejas.
 > - [ ] Analizo el comportamiento asintótico de recurrencias.
 
+---
+
+## 🔗 Conexiones
 
 > [!quote] 🔗 Conexiones
 > 
-> - Previo: [[03 - Inducción Matemática]] — inducción para probar recurrencias
-> - Siguiente: [[02 - Recurrencia Homogénea]] — solución por ecuaciones características
-> - Relacionado: [[03 - Pseudocódigo y Algoritmos]] — recursión en algoritmos
+> - Previo: [[03 - Inducción Matemática|tipo:prerequisito|03 - Inducción Matemática]] — inducción para probar recurrencias
+> - Siguiente: [[02 - Recurrencia Homogénea|tipo:ver_también|02 - Recurrencia Homogénea]] — solución por ecuaciones características
+> - Relacionado: [[03 - Pseudocódigo y Algoritmos|tipo:ver_también|03 - Pseudocódigo y Algoritmos]] — recursión en algoritmos
 
 **Tags:** #recurrencia #relacionesderecurrencia #fibonacci #interescompuesto #torredehanoi #metodoiterativo #MATG1051 #unidad4 #ESPOL

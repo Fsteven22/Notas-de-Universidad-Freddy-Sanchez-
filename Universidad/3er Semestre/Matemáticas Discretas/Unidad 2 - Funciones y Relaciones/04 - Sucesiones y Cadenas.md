@@ -207,7 +207,7 @@ tags: [matematicas-discretas, conjuntos, sucesiones, cadenas, notacion-suma, MAT
 > Dado $s_n$ definido por una fórmula explícita, hay tres operaciones frecuentes:
 > 
 > | Operación | Qué hacer |
-> |---|---|
+> |:---|:---|
 > | Encontrar $s_i$ | Sustituir $n$ por $i$ en la fórmula |
 > | Encontrar $s_{n-1}$ | Sustituir $n$ por $n-1$ en la fórmula |
 > | Encontrar $s_{n-2}$ | Sustituir $n$ por $n-2$ en la fórmula |
@@ -408,10 +408,10 @@ tags: [matematicas-discretas, conjuntos, sucesiones, cadenas, notacion-suma, MAT
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Recurrencia completa?::Ecuación + condiciones iniciales (sin iniciales, infinitas soluciones).
-> - ¿Orden de recurrencia?::Diferencia mayor−menor de índices ($s_n = 5s_{n-1} - 6s_{n-2}$ es orden 2).
-> - ¿Truco de verificación?::Factorizar la potencia de menor exponente en cada grupo.
-> - ¿Subcadena vs subsecuencia?::Subcadena = bloque contiguo; $ab$ en $ba$ no vale.
+> - ¿Recurrencia completa?::Ecuación + condiciones iniciales (sin iniciales, infinitas soluciones). <!--SR:!2027-02-15,1,250-->
+> - ¿Orden de recurrencia?::Diferencia mayor−menor de índices ($s_n = 5s_{n-1} - 6s_{n-2}$ es orden 2). <!--SR:!2027-02-15,1,250-->
+> - ¿Truco de verificación?::Factorizar la potencia de menor exponente en cada grupo. <!--SR:!2027-02-15,1,250-->
+> - ¿Subcadena vs subsecuencia?::Subcadena = bloque contiguo; $ab$ en $ba$ no vale. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -419,8 +419,8 @@ tags: [matematicas-discretas, conjuntos, sucesiones, cadenas, notacion-suma, MAT
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Matemáticas Discretas|Matemáticas Discretas]]
-> - Anterior: [[03 - Propiedades y Equivalencia]] · Guía: [[Guía de Problemas 2 - Ejercicios Resueltos]]
+> - Mapa de contenido: [[../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]]
+> - Anterior: [[03 - Propiedades y Equivalencia|tipo:prerequisito|03 - Propiedades y Equivalencia]] · Guía: [[Guía de Problemas 2 - Ejercicios Resueltos|tipo:ejercicio|Guía de Problemas 2 - Ejercicios Resueltos]]
 
 ---
 

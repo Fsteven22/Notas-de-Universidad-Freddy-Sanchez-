@@ -183,7 +183,7 @@ tags: [analisisdealgoritmos, notacionasintotica, recursion, tiemporeal, MATG1051
 > Lo único que hay que identificar es **cuál de los tres patrones** aplica:
 > 
 > |Patrón|¿Cómo es el ciclo interno?|Resultado|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Patrón A** (como el Ejemplo III)|Corre un rango **fijo**, independiente de la variable que se reduce|$t(n) = (\text{rango fijo})\times\log(\text{valor inicial})$|
 > |**Patrón B** (como el Ejemplo II)|Corre **hasta la misma variable** que se está reduciendo|$t(n) = \Theta(\text{valor inicial})$ (suma geométrica)|
 > |**Patrón C** (nuevo)|**No hay** ciclo interno — solo una instrucción suelta dentro del `while`|$t(n) = \Theta(\log(\text{valor inicial}))$ (el número de iteraciones del `while`, sin multiplicar por nada)|
@@ -468,7 +468,7 @@ tags: [analisisdealgoritmos, notacionasintotica, recursion, tiemporeal, MATG1051
 > Aquí también hay dos llamadas recursivas (como en el caso c), pero con una diferencia clave: el trabajo local **no es constante**, es $n$ (por ejemplo, combinar dos mitades ordenadas). Conviene pensar por **niveles del árbol de recursión** en vez de desenrollar término a término:
 > 
 > |Nivel|Nº de subproblemas|Tamaño de cada uno|Trabajo local por subproblema|Trabajo total del nivel|
-> |---|---|---|---|---|
+> |:---|:---|:---|:---|:---|
 > |$0$|$1$|$n$|$n$|$n$|
 > |$1$|$2$|$n/2$|$n/2$|$2\cdot\frac{n}{2}=n$|
 > |$2$|$4$|$n/4$|$n/4$|$4\cdot\frac{n}{4}=n$|
@@ -481,7 +481,7 @@ tags: [analisisdealgoritmos, notacionasintotica, recursion, tiemporeal, MATG1051
 > > [!tip]- 💡 Tabla resumen: las cuatro formas de recursión de esta sección
 > > 
 > > |Recurrencia|Llamadas por nivel|Trabajo local|Resultado|Ejemplo|
-> > |---|---|---|---|---|
+> > |:---|:---|:---|:---|:---|
 > > |$T(n)=T(n-1)+c$|1|$\Theta(1)$|$\Theta(n)$|factorial (a)|
 > > |$T(n)=T(n/2)+c$|1|$\Theta(1)$|$\Theta(\log n)$|búsqueda binaria (b)|
 > > |$T(n)=2T(n-1)+c$|2 (misma escala)|$\Theta(1)$|exponencial|caminatas/Fibonacci (c)|
@@ -496,7 +496,7 @@ tags: [analisisdealgoritmos, notacionasintotica, recursion, tiemporeal, MATG1051
 > [!note] 📋 Número de operaciones según Θ, para distintos $n$
 > 
 > |Complejidad|$n=10$|$n=100$|$n=1000$|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |$\Theta(1)$|1|1|1|
 > |$\Theta(\log n)$|3,32|6,64|9,97|
 > |$\Theta(n)$|10|100|1000|
@@ -507,7 +507,7 @@ tags: [analisisdealgoritmos, notacionasintotica, recursion, tiemporeal, MATG1051
 > [!tip] 📌 Unidades de tiempo
 > 
 > |Símbolo|Nombre|Equivalencia|
-> |---|---|---|
+> |:---|:---|:---|
 > |ns|nanosegundo|$10^{-9}$ s|
 > |µs|microsegundo|$10^{-6}$ s $=10^3$ ns|
 > |ms|milisegundo|$10^{-3}$ s $=10^3$ µs|
@@ -518,14 +518,14 @@ tags: [analisisdealgoritmos, notacionasintotica, recursion, tiemporeal, MATG1051
 > [!warning] ⚠️ Por qué importa: crecimiento exponencial y factorial
 > 
 > |$n$|$2^n$ (operaciones)|Tiempo aprox.|
-> |---|---|---|
+> |:---|:---|:---|
 > |20|1 048 576|≈ 1 ms|
 > |30|≈ $1{,}07\times10^9$|≈ 1 s|
 > |40|≈ $1{,}10\times10^{12}$|≈ 18 min|
 > |50|≈ $1{,}13\times10^{15}$|≈ 13 días|
 > 
 > |$n$|$n!$ (operaciones)|Tiempo aprox.|
-> |---|---|---|
+> |:---|:---|:---|
 > |10|$3{,}63\times10^6$|≈ 3,6 ms|
 > |15|≈ $1{,}31\times10^{12}$|≈ 22 min|
 > |20|≈ $2{,}43\times10^{18}$|≈ 77 años|
@@ -544,9 +544,9 @@ tags: [analisisdealgoritmos, notacionasintotica, recursion, tiemporeal, MATG1051
 
 > [!note] 📋 Temas relacionados
 > 
-> - [[04 - Análisis de Algoritmos I - Fundamentos y Funciones Matemáticas]] — primera parte: cómo obtener las cotas a partir de una fórmula $f(n)$ ya dada.
-> - [[03 - Pseudocódigo y Algoritmos]] — la sintaxis de los algoritmos analizados aquí.
-> - [[01 - Relaciones de Recurrencia]] — la recurrencia de Fibonacci reaparece en el ejemplo de la caminata del robot.
+> - [[04 - Análisis de Algoritmos I - Fundamentos y Funciones Matemáticas|tipo:ver_también|04 - Análisis de Algoritmos I - Fundamentos y Funciones Matemáticas]] — primera parte: cómo obtener las cotas a partir de una fórmula $f(n)$ ya dada.
+> - [[03 - Pseudocódigo y Algoritmos|tipo:ver_también|03 - Pseudocódigo y Algoritmos]] — la sintaxis de los algoritmos analizados aquí.
+> - [[01 - Relaciones de Recurrencia|tipo:ver_también|01 - Relaciones de Recurrencia]] — la recurrencia de Fibonacci reaparece en el ejemplo de la caminata del robot.
 
 ---
 
@@ -555,7 +555,7 @@ tags: [analisisdealgoritmos, notacionasintotica, recursion, tiemporeal, MATG1051
 > [!note] 🗺️ Chuleta — cómo contar el tiempo de ejecución
 > 
 > | Tipo de bloque | Regla de conteo | Ejemplo de la nota |
-> |---|---|---|
+> |:---|:---|:---|
 > | Bucles anidados | producto de los tamaños: $\Theta(n \cdot m)$ | `for i` con `for j` de tamaño $j$ |
 > | Bloques en secuencia | suma de los tiempos: $T_1(n) + T_2(n)$ | tres bloques distintos seguidos |
 > | `if` / `else` | solo corre **una** rama: peor caso $= \max(T_1, T_2)$ | dos niveles de decisión |

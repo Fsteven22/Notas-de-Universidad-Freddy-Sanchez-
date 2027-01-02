@@ -16,7 +16,7 @@ tags: [recursos-visuales, matematicas-discretas]
 > [!info] 🎬 Videos de la unidad
 > 
 > | Video | Enlace | Autor y duración | Para qué sirve |
-> | --- | --- | --- | --- |
+> |:---|:---|:---|:---|
 > | El principio del palomar explicado en 3 minutos | [Link](https://www.youtube.com/watch?v=4iUoYylC8lU) | QuantumPatch, 3:19 | la idea en corto para arrancar los ejercicios. |
 > | Matemáticas discretas II: principio del palomar | [Link](https://www.youtube.com/watch?v=58tBNVrfPHw) | Carlos Delgado - Computación, 31:19 | clase completa con ejercicios. |
 > | Tablas de verdad, ejemplo 1 | [Link](https://www.youtube.com/watch?v=ZK8QUphO4MA) | Matemáticas profe Alex, 12:30 | para la guía didáctica de lógica y demostraciones. |
@@ -31,7 +31,7 @@ tags: [recursos-visuales, matematicas-discretas]
 > [!info] 🎬 Videos de la unidad
 > 
 > | Video | Enlace | Autor y duración | Para qué sirve |
-> | --- | --- | --- | --- |
+> |:---|:---|:---|:---|
 > | Función inyectiva, sobreyectiva y biyectiva | [Link](https://www.youtube.com/watch?v=xhBWUbY1VrM) | Matemáticas profe Alex, 20:35 | los tres tipos con su definición formal. |
 > | QUÉ ES UNA FUNCIÓN, sobreyectiva, inyectiva, biyectiva | [Link](https://www.youtube.com/watch?v=vCcpGaOmrO0) | Matemáticas con Juan, 5:54 | versión corta. |
 > | TRUCO para saber si una FUNCIÓN es inyectiva, sobreyectiva o biyectiva | [Link](https://www.youtube.com/watch?v=xxp0pHIyAeI) | Aprendiendo Matemática, 3:10 | el truco gráfico. |
@@ -45,7 +45,7 @@ tags: [recursos-visuales, matematicas-discretas]
 > [!info] 🎬 Videos de la unidad
 > 
 > | Video | Enlace | Autor y duración | Para qué sirve |
-> | --- | --- | --- | --- |
+> |:---|:---|:---|:---|
 > | Principio fundamental del conteo - Principio de la multiplicación | [Link](https://www.youtube.com/watch?v=nz0dpuQP5xc) | Matemáticas profe Alex, 13:57 | la base de todo el conteo. |
 > | Técnicas de Conteo: principio multiplicativo y aditivo, ejercicios resueltos | [Link](https://www.youtube.com/watch?v=fsgzhAtw8r8) | FiAsMat, 4:33 | con ejercicios. |
 > | Cómo contar bien: principio fundamental del conteo | [Link](https://www.youtube.com/watch?v=lL2l8uLSNB0) | Matemáticas con Juan, 4:00 | la versión más clara del principio. |
@@ -59,7 +59,7 @@ tags: [recursos-visuales, matematicas-discretas]
 > [!info] 🎬 Videos de la unidad
 > 
 > | Video | Enlace | Autor y duración | Para qué sirve |
-> | --- | --- | --- | --- |
+> |:---|:---|:---|:---|
 > | Sucesión recurrente o recursiva | [Link](https://www.youtube.com/watch?v=kzMurQ2H4oc) | Pi-ensa Matematik, 8:45 | Fibonacci y sucesiones recursivas. |
 > | Relaciones de recurrencia, ejercicio 1 | [Link](https://www.youtube.com/watch?v=6Nn4ALsmH8U) | Joel Alvarado, 13:44 | el método iterativo paso a paso. |
 
@@ -70,7 +70,7 @@ tags: [recursos-visuales, matematicas-discretas]
 > [!info] 🎬 Videos de la unidad
 > 
 > | Video | Enlace | Autor y duración | Para qué sirve |
-> | --- | --- | --- | --- |
+> |:---|:---|:---|:---|
 > | Aprende grafos desde cero | [Link](https://www.youtube.com/watch?v=vnNFiNVy9KM) | BitBoss, 5:54 | lista y matriz de adyacencia. |
 > | Matemáticas Discretas: teoría de grafos | [Link](https://www.youtube.com/watch?v=PdA1Jz6iEWQ) | PassItEDU, 13:25 | clase completa de la unidad. |
 
@@ -81,7 +81,7 @@ tags: [recursos-visuales, matematicas-discretas]
 > [!info] 🎬 Videos de la unidad
 > 
 > | Video | Enlace | Autor y duración | Para qué sirve |
-> | --- | --- | --- | --- |
+> |:---|:---|:---|:---|
 > | ¿Qué es un autómata finito determinista? | [Link](https://www.youtube.com/watch?v=d9aEE-uLmNE) | Codemath, 8:02 | entrada a la unidad. |
 > | Definición formal de un AFD | [Link](https://www.youtube.com/watch?v=P0AxQvJcN2Q) | Juancar Molinero, 5:38 | para las notas de máquinas automáticas. |
 > | ¿Qué es un autómata finito no determinista? | [Link](https://www.youtube.com/watch?v=dIgKBNuaglE) | Codemath, 5:25 | el AFND para comparar. |
@@ -96,7 +96,7 @@ tags: [recursos-visuales, matematicas-discretas]
 
 > [!note] 💡 Ver también
 >
-> https://drive.google.com/drive/folders/1HyhhdEIVPhcZNs1u3AJrfGdDKZ35f44p EXAMENES ANTERIORES MATDIS
-> https://workdrive.zohoexternal.com/folder/73t6j666a8a75fe5c4eeaa4cafa4d06a6352c?layout=list Clases virtuales grabadas
+> - [Exámenes anteriores MATDIS](https://drive.google.com/drive/folders/1HyhhdEIVPhcZNs1u3AJrfGdDKZ35f44p)
+> - [Clases virtuales grabadas](https://workdrive.zohoexternal.com/folder/73t6j666a8a75fe5c4eeaa4cafa4d06a6352c?layout=list)
 
 **Tags:** MATG1051

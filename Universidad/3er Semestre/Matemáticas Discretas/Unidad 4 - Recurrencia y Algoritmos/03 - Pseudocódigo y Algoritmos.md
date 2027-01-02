@@ -32,7 +32,7 @@ tags: [pseudocodigo, algoritmos, estructurasdecontrol, MATG1051, unidad4, ESPOL]
 > **Operadores disponibles:**
 > 
 > |Tipo|Operadores|
-> |---|---|
+> |:---|:---|
 > |Aritméticos|$+,\ -,\ *,\ /$|
 > |Relacionales|$==$ (igual a), $\neq$ (no igual a), $<, >, \leq, \geq$|
 > |Lógicos|$\land$ (y), $\lor$ (o), $\neg$ (no)|
@@ -92,14 +92,14 @@ tags: [pseudocodigo, algoritmos, estructurasdecontrol, MATG1051, unidad4, ESPOL]
 > **Características típicas:**
 > 
 > |Característica|Significado|
-> |---|---|
+> |:---|:---|
 > |**Entrada**|Recibe datos de entrada|
 > |**Salida**|Produce una salida|
 > |**Precisión**|Los pasos están establecidos con precisión|
 > |**Determinismo**|Cada resultado intermedio depende únicamente de la entrada y de los pasos anteriores|
 > |**Carácter finito**|Termina tras un número finito de instrucciones|
 > |**Corrección**|La salida producida es correcta — resuelve el problema sin errores|
-> |**Generalidad**|Se aplica a un [[04 - Cardinalidad y Leyes de Cardinalidad\|Cardinalidad]] de entradas, no a un solo caso|
+> |**Generalidad**|Se aplica a un conjunto de entradas, no a un solo caso|
 > 
 > **Se lee así:** un algoritmo se interpreta como una secuencia ordenada y finita de pasos: recibe una entrada, la transforma mediante instrucciones precisas y produce una salida.
 > 
@@ -116,7 +116,7 @@ tags: [pseudocodigo, algoritmos, estructurasdecontrol, MATG1051, unidad4, ESPOL]
 > **Rastreo** con $a=1,\ b=5,\ c=3$:
 > 
 > |Línea|Acción|Valor de `grande`|
-> |---|---|---|
+> |:---|:---|:---|
 > |1|`grande = a`|1|
 > |2|$5>1$ es verdadero → `grande = b`|5|
 > |3|$3>5$ es falso → sin cambio|5|
@@ -300,8 +300,8 @@ tags: [pseudocodigo, algoritmos, estructurasdecontrol, MATG1051, unidad4, ESPOL]
 
 > [!note] 📋 Temas relacionados
 > 
-> - [[04 - Análisis de Algoritmos I - Fundamentos y Funciones Matemáticas]] — cómo obtener cotas asintóticas a partir de una fórmula ya dada.
-> - [[05 - Análisis de Algoritmos II - Pseudocódigo y Tiempo Real]] — cómo obtener esas mismas cotas contando operaciones directamente sobre este seudocódigo, incluyendo los algoritmos recursivos.
+> - [[04 - Análisis de Algoritmos I - Fundamentos y Funciones Matemáticas|tipo:ver_también|04 - Análisis de Algoritmos I - Fundamentos y Funciones Matemáticas]] — cómo obtener cotas asintóticas a partir de una fórmula ya dada.
+> - [[05 - Análisis de Algoritmos II - Pseudocódigo y Tiempo Real|tipo:ver_también|05 - Análisis de Algoritmos II - Pseudocódigo y Tiempo Real]] — cómo obtener esas mismas cotas contando operaciones directamente sobre este seudocódigo, incluyendo los algoritmos recursivos.
 
 ---
 
@@ -310,7 +310,7 @@ tags: [pseudocodigo, algoritmos, estructurasdecontrol, MATG1051, unidad4, ESPOL]
 > [!note] 🗺️ Chuleta — sintaxis de seudocódigo y sus trampas
 > 
 > | Elemento | Regla | Trampa típica |
-> |---|---|---|
+> |:---|:---|:---|
 > | Asignación | `x = expr` | Leer `=` como igualdad (la igualdad es `==`) |
 > | Decisión | `if cond:` … `else:` … | Creer que se ejecutan ambas ramas: corre **una sola** |
 > | Ciclo `while` | la condición se reevalúa en cada vuelta | Olvidar actualizar el contador → bucle infinito |

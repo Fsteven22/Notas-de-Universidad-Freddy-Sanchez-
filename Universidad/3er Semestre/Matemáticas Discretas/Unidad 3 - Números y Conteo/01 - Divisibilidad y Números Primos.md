@@ -21,7 +21,7 @@ tags: [divisibilidad, primos, TFA, factorizacion, teoria-de-numeros, MATG1051, u
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dis-u3-02-01-graph.svg]]
 > 
 > |Concepto|Fórmula clave|
-> |---|---|
+> |:---|:---|
 > |**Divisibilidad**|$d \mid n \iff n = d \cdot q,\ q \in \mathbb{Z}$|
 > |**Primo**|Divisores de $m > 1$: solo $1$ y $m$|
 > |**Test primalidad**|Probar divisores hasta $\lfloor\sqrt{n}\rfloor$|
@@ -71,7 +71,7 @@ tags: [divisibilidad, primos, TFA, factorizacion, teoria-de-numeros, MATG1051, u
 > ### 📌 Ejemplos
 > 
 > > |Operación|¿Divide?|Razón|
-> > |---|---|---|
+> > |:---|:---|:---|
 > > |$6 \mid 72$|✅|$72 = 6 \cdot 12$|
 > > |$-8 \mid 24$|✅|$24 = (-8) \cdot (-3)$|
 > > |$6 \mid 21$|❌|$21 = 6 \cdot 3 + 3$ (residuo ≠ 0)|
@@ -113,7 +113,7 @@ tags: [divisibilidad, primos, TFA, factorizacion, teoria-de-numeros, MATG1051, u
 > ### 📌 Ejemplos
 > 
 > > |Número|Clasificación|Razón|
-> > |---|---|---|
+> > |:---|:---|:---|
 > > |$2$|Primo|El único primo par|
 > > |$17$|Primo|Sus únicos divisores positivos son $1$ y $17$|
 > > |$72$|Compuesto|Divisores: $2,3,4,6,8,9,12,18,24,36,72$|
@@ -183,7 +183,7 @@ tags: [divisibilidad, primos, TFA, factorizacion, teoria-de-numeros, MATG1051, u
 
 ## ♾️ Infinitud de los Primos
 
-> [!abstract] 📋 Teorema
+> [!note] 📋 Teorema
 > 
 > **Teorema.** El conjunto de números primos es infinito.
 > 
@@ -241,10 +241,12 @@ tags: [divisibilidad, primos, TFA, factorizacion, teoria-de-numeros, MATG1051, u
 
 ---
 
+## 🔗 Conexiones
+
 > [!quote] 🔗 Conexiones
 > 
-> - Siguiente: [[02 - MCD, MCM y Algoritmo de Euclides]] — divisores comunes
-> - Relacionado: [[03 - Criterios de Divisibilidad y Sistemas de Numeración]]
-> - Aplicación: [[06 - Teorema del Binomio y Principio del Palomar]]
+> - Siguiente: [[02 - MCD, MCM y Algoritmo de Euclides|tipo:ver_también|02 - MCD, MCM y Algoritmo de Euclides]] — divisores comunes
+> - Relacionado: [[03 - Criterios de Divisibilidad y Sistemas de Numeración|tipo:ver_también|03 - Criterios de Divisibilidad y Sistemas de Numeración]]
+> - Aplicación: [[06 - Teorema del Binomio y Principio del Palomar|tipo:ver_también|06 - Teorema del Binomio y Principio del Palomar]]
 
 **Tags:** #divisibilidad #primos #TFA #factorizacion #teoria-de-numeros #MATG1051 #unidad3

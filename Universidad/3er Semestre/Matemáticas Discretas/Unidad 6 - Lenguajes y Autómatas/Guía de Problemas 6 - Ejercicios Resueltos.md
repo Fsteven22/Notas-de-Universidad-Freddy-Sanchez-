@@ -12,7 +12,7 @@ tags: [discretas, unidad6, guia-problemas]
 > Ejercicios resueltos de la **Guía de Problemas 6** — Matemáticas Discretas (MATG 1051). Fuente: notas de clase MATG 1051, Ebner Pineda — Actividades en clase 1–3 + 5 Ejercicios propuestos + 4 Complementarios.
 >
 > |Sección|Tema|Ejercicios|
-> |---|---|---|
+> |:---|:---|:---|
 > |6.1|Actividades en clase (notas MATG 1051)|1–3|
 > |6.2|Ejercicios propuestos|4–8|
 > |6.3|Complementarios|9–12|
@@ -41,7 +41,7 @@ tags: [discretas, unidad6, guia-problemas]
 > Leyenda: $s_0$ representa $\sigma_0$ (par), $s_1$ representa $\sigma_1$ (impar).
 >
 > | $S \backslash I$ | $a$ | $b$ |
-> |---|---|---|
+> |:---|:---|:---|
 > | $s_0$ | $s_1$ | $s_0$ |
 > | $s_1$ | $s_0$ | $s_1$ |
 >
@@ -56,7 +56,7 @@ tags: [discretas, unidad6, guia-problemas]
 > **Paso 3 — Trazas símbolo por símbolo:**
 >
 > | Cadena | $a$'s contadas | Trayectoria | Estado final | Veredicto |
-> |---|---|---|---|---|
+> |:---|:---|:---|:---|:---|
 > | $\varepsilon$ | 0 (par) | $s_0$ | $s_0 \notin \mathcal{A}$ | Rechazada |
 > | $a$ | 1 (impar) | $s_0 \to s_1$ | $s_1 \in \mathcal{A}$ | Aceptada |
 > | $bba$ | 1 (impar) | $s_0 \to s_0 \to s_0 \to s_1$ | $s_1 \in \mathcal{A}$ | Aceptada |
@@ -80,7 +80,7 @@ tags: [discretas, unidad6, guia-problemas]
 > Leyenda: $s_0$ representa "termina en 0 o vacía", $s_1$ representa "termina en 1".
 >
 > | $S \backslash I$ | $0$ | $1$ |
-> |---|---|---|
+> |:---|:---|:---|
 > | $s_0$ | $s_0$ | $s_1$ |
 > | $s_1$ | $s_0$ | $s_1$ |
 >
@@ -93,7 +93,7 @@ tags: [discretas, unidad6, guia-problemas]
 > **Paso 2 — Trazas de prueba:**
 >
 > | Cadena | Trayectoria | Estado final | Veredicto |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | $1$ | $s_0 \to s_1$ | $s_1 \in \mathcal{A}$ | Aceptada |
 > | $0$ | $s_0 \to s_0$ | $s_0 \notin \mathcal{A}$ | Rechazada |
 > | $101$ | $s_0 \to s_1 \to s_0 \to s_1$ | $s_1 \in \mathcal{A}$ | Aceptada |
@@ -117,7 +117,7 @@ tags: [discretas, unidad6, guia-problemas]
 > Leyenda: $s_0$ representa "no-a", $s_1$ representa "sí-a".
 >
 > | $S \backslash I$ | $a$ | $b$ |
-> |---|---|---|
+> |:---|:---|:---|
 > | $s_0$ | $s_1$ | $s_0$ |
 > | $s_1$ | $s_1$ | $s_1$ |
 >
@@ -147,7 +147,7 @@ tags: [discretas, unidad6, guia-problemas]
 > **Paso 1 — Tabla $S \backslash I$ (función de transición $f$ y salida $g$):**
 >
 > | $S \backslash I$ | $f(\cdot, a)$ | $f(\cdot, b)$ | $g(\cdot, a)$ | $g(\cdot, b)$ |
-> |---|---|---|---|---|
+> |:---|:---|:---|:---|:---|
 > | $\sigma_0$ | $\sigma_0$ | $\sigma_1$ | 0 | 1 |
 > | $\sigma_1$ | $\sigma_1$ | $\sigma_1$ | 1 | 0 |
 >
@@ -158,7 +158,7 @@ tags: [discretas, unidad6, guia-problemas]
 > **Paso 2 — Tabla paso a paso para $\alpha = bbaba$:**
 >
 > | Paso | Estado actual | Entrada | Salida $g$ / Nuevo estado $f$ |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | 1 | $\sigma_0$ | $b$ | $1 / \sigma_1$ |
 > | 2 | $\sigma_1$ | $b$ | $0 / \sigma_1$ |
 > | 3 | $\sigma_1$ | $a$ | $1 / \sigma_1$ |
@@ -183,7 +183,7 @@ tags: [discretas, unidad6, guia-problemas]
 > Leyenda: $s_0$ representa paridad par, $s_1$ representa paridad impar.
 >
 > | $S \backslash I$ | $0$ | $1$ |
-> |---|---|---|
+> |:---|:---|:---|
 > | $s_0$ | $s_0$ | $s_1$ |
 > | $s_1$ | $s_1$ | $s_0$ |
 >
@@ -194,7 +194,7 @@ tags: [discretas, unidad6, guia-problemas]
 > **Paso 2 — Trazas:**
 >
 > | Cadena | Unos contados | Trayectoria | Estado final | Veredicto |
-> |---|---|---|---|---|
+> |:---|:---|:---|:---|:---|
 > | $\varepsilon$ | 0 (par) | $s_0$ | $s_0 \in \mathcal{A}$ | Aceptada |
 > | $1$ | 1 (impar) | $s_0 \to s_1$ | $s_1 \notin \mathcal{A}$ | Rechazada |
 > | $101$ | 2 (par) | $s_0 \to s_1 \to s_1 \to s_0$ | $s_0 \in \mathcal{A}$ | Aceptada |
@@ -219,7 +219,7 @@ tags: [discretas, unidad6, guia-problemas]
 > Leyenda: $q_0$ representa "nada útil", $q_1$ representa "termina en a", $q_2$ representa "termina en ab".
 >
 > | $S \backslash I$ | $a$ | $b$ |
-> |---|---|---|
+> |:---|:---|:---|
 > | $q_0$ | $q_1$ | $q_0$ |
 > | $q_1$ | $q_1$ | $q_2$ |
 > | $q_2$ | $q_1$ | $q_0$ |
@@ -231,7 +231,7 @@ tags: [discretas, unidad6, guia-problemas]
 > **Paso 2 — Trazas:**
 >
 > | Cadena | Trayectoria | Estado final | Veredicto |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | $ab$ | $q_0 \to q_1 \to q_2$ | $q_2 \in \mathcal{A}$ | Aceptada |
 > | $aab$ | $q_0 \to q_1 \to q_1 \to q_2$ | $q_2 \in \mathcal{A}$ | Aceptada |
 > | $aba$ | $q_0 \to q_1 \to q_2 \to q_1$ | $q_1 \notin \mathcal{A}$ | Rechazada |
@@ -254,7 +254,7 @@ tags: [discretas, unidad6, guia-problemas]
 > Leyenda: $s_0$ representa "limpio", $s_1$ representa "contaminado".
 >
 > | $S \backslash I$ | $a$ | $b$ |
-> |---|---|---|
+> |:---|:---|:---|
 > | $s_0$ | $s_1$ | $s_0$ |
 > | $s_1$ | $s_1$ | $s_1$ |
 >
@@ -265,7 +265,7 @@ tags: [discretas, unidad6, guia-problemas]
 > **Paso 2 — Trazas y argumento:**
 >
 > | Cadena | Trayectoria | Estado final | Veredicto |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | $\varepsilon$ | $s_0$ | $s_0 \in \mathcal{A}$ | Aceptada |
 > | $bbb$ | $s_0 \to s_0 \to s_0 \to s_0$ | $s_0 \in \mathcal{A}$ | Aceptada |
 > | $bba$ | $s_0 \to s_0 \to s_0 \to s_1$ | $s_1 \notin \mathcal{A}$ | Rechazada |
@@ -292,7 +292,7 @@ tags: [discretas, unidad6, guia-problemas]
 > Como $x_t, y_t, c_{t-1} \in \{0, 1\}$, la suma $x_t + y_t + c_{t-1}$ vale como máximo $1 + 1 + 1 = 3 = 11_2$. Las 8 posibilidades son:
 >
 > | $x_t$ | $y_t$ | $c_{t-1}$ | Suma | $z_t$ | $c_t$ |
-> |---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|
 > | 0 | 0 | 0 | 0 | 0 | 0 |
 > | 0 | 0 | 1 | 1 | 1 | 0 |
 > | 0 | 1 | 0 | 1 | 1 | 0 |
@@ -323,7 +323,7 @@ tags: [discretas, unidad6, guia-problemas]
 > **Paso 2 — Traza completa:**
 >
 > | $t$ | $x_t$ | $y_t$ | $c_{t-1}$ | Suma $x_t + y_t + c_{t-1}$ | $z_t$ | $c_t$ |
-> |---|---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|:---|
 > | 0 | 1 | 1 | 0 | 2 | 0 | 1 |
 > | 1 | 0 | 1 | 1 | 2 | 0 | 1 |
 > | 2 | 1 | 0 | 1 | 2 | 0 | 1 |
@@ -344,14 +344,14 @@ tags: [discretas, unidad6, guia-problemas]
 > **Paso 1 — Recordar la tabla:**
 >
 > | $S \backslash I$ | $f(\cdot, a)$ | $f(\cdot, b)$ | $g(\cdot, a)$ | $g(\cdot, b)$ |
-> |---|---|---|---|---|
+> |:---|:---|:---|:---|:---|
 > | $\sigma_0$ | $\sigma_0$ | $\sigma_1$ | 0 | 1 |
 > | $\sigma_1$ | $\sigma_1$ | $\sigma_1$ | 1 | 0 |
 >
 > **Paso 2 — Tabla paso a paso:**
 >
 > | Paso | Estado actual | Entrada | Salida $g$ / Nuevo estado $f$ |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | 1 | $\sigma_0$ | $a$ | $0 / \sigma_0$ |
 > | 2 | $\sigma_0$ | $a$ | $0 / \sigma_0$ |
 > | 3 | $\sigma_0$ | $b$ | $1 / \sigma_1$ |
@@ -372,7 +372,7 @@ tags: [discretas, unidad6, guia-problemas]
 > **Paso 1 — Tabla y diagrama:**
 >
 > | $S \backslash I$ | $a$ | $b$ |
-> |---|---|---|
+> |:---|:---|:---|
 > | $\sigma_0$ | $\sigma_0$ | $\sigma_1$ |
 > | $\sigma_1$ | $\sigma_0$ | $\sigma_2$ |
 > | $\sigma_2$ | $\sigma_0$ | $\sigma_2$ |
@@ -384,7 +384,7 @@ tags: [discretas, unidad6, guia-problemas]
 > **Paso 2 — Trazas pedidas:**
 >
 > | Cadena | Trayectoria | Estado final | Veredicto |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | $abb$ | $\sigma_0 \xrightarrow{a} \sigma_0 \xrightarrow{b} \sigma_1 \xrightarrow{b} \sigma_2$ | $\sigma_2 \in \mathcal{A}$ | SÍ |
 > | $ab$ | $\sigma_0 \xrightarrow{a} \sigma_0 \xrightarrow{b} \sigma_1$ | $\sigma_1 \notin \mathcal{A}$ | NO |
 > | $babb$ | $\sigma_0 \xrightarrow{b} \sigma_1 \xrightarrow{a} \sigma_0 \xrightarrow{b} \sigma_1 \xrightarrow{b} \sigma_2$ | $\sigma_2 \in \mathcal{A}$ | SÍ |
@@ -415,7 +415,7 @@ tags: [discretas, unidad6, guia-problemas]
 > Leyenda: $q_0$ representa "nada", $q_1$ representa "llevo a", $q_2$ representa "llevo ab", $q_3$ representa "visto abb".
 >
 > | $S \backslash I$ | $a$ | $b$ |
-> |---|---|---|
+> |:---|:---|:---|
 > | $q_0$ | $q_1$ | $q_0$ |
 > | $q_1$ | $q_1$ | $q_2$ |
 > | $q_2$ | $q_1$ | $q_3$ |
@@ -428,7 +428,7 @@ tags: [discretas, unidad6, guia-problemas]
 > **Paso 2 — Dos trazas de verificación:**
 >
 > | Cadena | Trayectoria | Estado final | Veredicto |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | $aabb$ | $q_0 \xrightarrow{a} q_1 \xrightarrow{a} q_1 \xrightarrow{b} q_2 \xrightarrow{b} q_3$ | $q_3 \in \mathcal{A}$ | Aceptada |
 > | $abab$ | $q_0 \xrightarrow{a} q_1 \xrightarrow{b} q_2 \xrightarrow{a} q_1 \xrightarrow{b} q_2$ | $q_2 \notin \mathcal{A}$ | Rechazada |
 >
@@ -476,11 +476,17 @@ tags: [discretas, unidad6, guia-problemas]
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dis-u6-04-10-graph.svg]]
+>
+> **Se lee así:** el mapa de la Guía 6 organiza los ejercicios en actividades (paridad de $a$, termina en 1 y al menos una $a$), propuestos (MEF de salida `bbaba`, paridad de unos, termina en `ab`, limpio o contaminado y los dos estados del sumador) y complementarios (suma `101` más `011`, MEF de salida `aababb`, último bloque `bb` y subcadena `abb`).
+
+---
+
+## 🔗 Conexiones
 
 > [!quote] 🔗 Conexiones
 > 
-> - MEF, tabla $S \backslash I$ y sumador en serie: [[01 - Máquinas de Estado Finito - Definición y Estructura]] — base de los Ej. 4, 8, 9 y 10.
-> - Diseño de autómatas, trayectorias y aceptación: [[02 - Autómatas de Estado Finito - Diseño y Aceptación de Cadenas]] — base de los Ej. 1, 2, 3, 5, 6, 7, 11 y 12.
-> - Índice y mapa de la unidad: [[../Matemáticas Discretas|Matemáticas Discretas]] — panorama de la Unidad 6.
+> - MEF, tabla $S \backslash I$ y sumador en serie: [[01 - Máquinas de Estado Finito - Definición y Estructura|tipo:ver_también|01 - Máquinas de Estado Finito - Definición y Estructura]] — base de los Ej. 4, 8, 9 y 10.
+> - Diseño de autómatas, trayectorias y aceptación: [[02 - Autómatas de Estado Finito - Diseño y Aceptación de Cadenas|tipo:ver_también|02 - Autómatas de Estado Finito - Diseño y Aceptación de Cadenas]] — base de los Ej. 1, 2, 3, 5, 6, 7, 11 y 12.
+> - Índice y mapa de la unidad: [[../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]] — panorama de la Unidad 6.
 
 **Tags:** #discretas #unidad6 #guia-problemas

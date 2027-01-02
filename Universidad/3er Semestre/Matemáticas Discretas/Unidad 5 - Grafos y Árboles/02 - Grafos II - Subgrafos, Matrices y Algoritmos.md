@@ -221,7 +221,7 @@ tags: [matematicas-discretas, grafos, matrices, dijkstra, agente-viajero, algori
 > [!note] 📊 Comparación de herramientas
 > 
 > |Herramienta|Qué representa|Tamaño|Cuándo usarla|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |Matriz de adyacencia|Relación vértice-vértice|$m \times m$|Consultas rápidas de adyacencia, grafos densos|
 > |Matriz de incidencia|Relación vértice-arista|$m \times n$|Análisis de aristas individuales, grafos con muchas aristas paralelas|
 > |Algoritmo de Dijkstra|Ruta más corta desde un origen|—|Un solo origen, pesos positivos (ej. GPS)|
@@ -332,10 +332,14 @@ tags: [matematicas-discretas, grafos, matrices, dijkstra, agente-viajero, algori
 > 
 > [3] R. Johnsonbaugh, _Discrete Mathematics_, 8th ed. Hoboken, NJ, USA: Pearson, 2018, sec. 8.4 «A Shortest-Path Algorithm», p. 405; sec. 8.5 «Representations of Graphs», p. 410.
 
+---
+
+## 🔗 Conexiones
+
 > [!quote] 🔗 Conexiones
 > 
-> - [[01 - Grafos I - Conceptos Básicos y Recorridos]] — fundamentos previos: definiciones, tipos de grafos, Euler y Hamilton
-> - [[03 - Grafos III - Isomorfismo]] — usa la matriz de adyacencia definida aquí para caracterizar isomorfismo
+> - [[01 - Grafos I - Conceptos Básicos y Recorridos|tipo:ver_también|01 - Grafos I - Conceptos Básicos y Recorridos]] — fundamentos previos: definiciones, tipos de grafos, Euler y Hamilton
+> - [[03 - Grafos III - Isomorfismo|tipo:ver_también|03 - Grafos III - Isomorfismo]] — usa la matriz de adyacencia definida aquí para caracterizar isomorfismo
 > - Sucesiones y Cadenas — la notación de sumatoria $\sum$ se reutiliza en el Teorema de suma de grados
 
 ---

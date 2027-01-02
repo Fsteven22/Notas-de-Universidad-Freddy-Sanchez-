@@ -128,21 +128,21 @@ tags: [unidad0, indice, recursos]
 
 > [!note] 📊 Tabla — Unidad 0 — Material integrado desde Recursos Unidad 0
 >
-> | Video | Enlace | Autor y duración | Para qué sirve |
-> | --- | --- | --- | --- |
-> |  | [Link](El principio del palomar explicado en 3 minutos) | [Link](https://www.youtube.com/watch?v=4iUoYylC8lU) | QuantumPatch, 3:19 |
-> |  | [Link](Matemáticas discretas II: principio del palomar) | [Link](https://www.youtube.com/watch?v=58tBNVrfPHw) | Carlos Delgado - Computación, 31:19 |
-> |  | [Link](Tablas de verdad, ejemplo 1) | [Link](https://www.youtube.com/watch?v=ZK8QUphO4MA) | Matemáticas profe Alex, 12:30 |
-> |  | [Link](Tablas de verdad, lógica proposicional) | [Link](https://www.youtube.com/watch?v=n_t1f0xa3D0) | ProfeGuille Matemática, 17:33 |
-> |  | [Link](El principio de inducción matemática) | [Link](https://www.youtube.com/watch?v=5HuMMTTfAGs) | Derivando, 3:15 |
-> |  | [Link](Qué es la inducción matemática, ejercicios resueltos) | [Link](https://www.youtube.com/watch?v=qJLUuLEqfS8) | Matemáticas con Juan, 23:17 |
-> |  | [Link](Sucesión recurrente o recursiva) | [Link](https://www.youtube.com/watch?v=kzMurQ2H4oc) | Pi-ensa Matematik, 8:45 |
-> |  | [Link](Relaciones de recurrencia, ejercicio 1) | [Link](https://www.youtube.com/watch?v=6Nn4ALsmH8U) | Joel Alvarado, 13:44 |
-> |  | [Link](Aprende grafos desde cero) | [Link](https://www.youtube.com/watch?v=vnNFiNVy9KM) | BitBoss, 5:54 |
-> |  | [Link](Matemáticas Discretas: teoría de grafos) | [Link](https://www.youtube.com/watch?v=PdA1Jz6iEWQ) | PassItEDU, 13:25 |
-> |  | [Link](Qué es un autómata finito determinista) | [Link](https://www.youtube.com/watch?v=d9aEE-uLmNE) | Codemath, 8:02 |
-> |  | [Link](Definición formal de un AFD) | [Link](https://www.youtube.com/watch?v=P0AxQvJcN2Q) | Juancar Molinero, 5:38 |
-> |  | [Link](Qué es un autómata finito no determinista) | [Link](https://www.youtube.com/watch?v=dIgKBNuaglE) | Codemath, 5:25 |
+> | Video | Enlace | Autor y duración |
+> |:---|:---|:---|
+> | El principio del palomar explicado en 3 minutos | [Ver video](https://www.youtube.com/watch?v=4iUoYylC8lU) | QuantumPatch, 3:19 |
+> | Matemáticas discretas II: principio del palomar | [Ver video](https://www.youtube.com/watch?v=58tBNVrfPHw) | Carlos Delgado - Computación, 31:19 |
+> | Tablas de verdad, ejemplo 1 | [Ver video](https://www.youtube.com/watch?v=ZK8QUphO4MA) | Matemáticas profe Alex, 12:30 |
+> | Tablas de verdad, lógica proposicional | [Ver video](https://www.youtube.com/watch?v=n_t1f0xa3D0) | ProfeGuille Matemática, 17:33 |
+> | El principio de inducción matemática | [Ver video](https://www.youtube.com/watch?v=5HuMMTTfAGs) | Derivando, 3:15 |
+> | Qué es la inducción matemática, ejercicios resueltos | [Ver video](https://www.youtube.com/watch?v=qJLUuLEqfS8) | Matemáticas con Juan, 23:17 |
+> | Sucesión recurrente o recursiva | [Ver video](https://www.youtube.com/watch?v=kzMurQ2H4oc) | Pi-ensa Matematik, 8:45 |
+> | Relaciones de recurrencia, ejercicio 1 | [Ver video](https://www.youtube.com/watch?v=6Nn4ALsmH8U) | Joel Alvarado, 13:44 |
+> | Aprende grafos desde cero | [Ver video](https://www.youtube.com/watch?v=vnNFiNVy9KM) | BitBoss, 5:54 |
+> | Matemáticas Discretas: teoría de grafos | [Ver video](https://www.youtube.com/watch?v=PdA1Jz6iEWQ) | PassItEDU, 13:25 |
+> | Qué es un autómata finito determinista | [Ver video](https://www.youtube.com/watch?v=d9aEE-uLmNE) | Codemath, 8:02 |
+> | Definición formal de un AFD | [Ver video](https://www.youtube.com/watch?v=P0AxQvJcN2Q) | Juancar Molinero, 5:38 |
+> | Qué es un autómata finito no determinista | [Ver video](https://www.youtube.com/watch?v=dIgKBNuaglE) | Codemath, 5:25 |
 
 ---
 

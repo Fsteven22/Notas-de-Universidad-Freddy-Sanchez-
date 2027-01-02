@@ -31,7 +31,7 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, inclusion-exclusion, venn
 > ### Casos especiales
 >
 > | Conjunto | Cardinal | Observación |
-> |---|---|---|
+> |:---|:---|:---|
 > | $\emptyset$ | 0 | El único conjunto de cardinal 0 |
 > | $\{0\}$ | 1 | Distinto del vacío — contiene el número cero |
 > | $\{\emptyset\}$ | 1 | El vacío usado como elemento |
@@ -92,7 +92,7 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, inclusion-exclusion, venn
 > > Pero al restarlas, los elementos en los **tres** conjuntos quedan con cuenta 0 (se sumaron 3 veces y se restaron 3 veces) → se suma $|A \cap B \cap C|$ una vez más.
 > >
 > > | Elemento en... | Veces sumado | Veces restado | Veces sumado al final | Total |
-> > |---|---|---|---|---|
+> > |:---|:---|:---|:---|:---|
 > > | Solo 1 conjunto | 1 | 0 | 0 | **1** ✅ |
 > > | Exactamente 2 conjuntos | 2 | 1 | 0 | **1** ✅ |
 > > | Los 3 conjuntos | 3 | 3 | 1 | **1** ✅ |
@@ -105,7 +105,7 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, inclusion-exclusion, venn
 > Con dos conjuntos $A$, $B$ dentro de un universo $U$, se generan **4 regiones** disjuntas.
 >
 > | Región | Expresión | Descripción | Cálculo |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | **Solo A** | $A \cap B^c$ | En A, no en B | $\lvert A\rvert - \lvert A \cap B\rvert$ |
 > | **Solo B** | $B \cap A^c$ | En B, no en A | $\lvert B\rvert - \lvert A \cap B\rvert$ |
 > | **A y B** | $A \cap B$ | En ambos | $\lvert A \cap B\rvert$ |
@@ -135,7 +135,7 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, inclusion-exclusion, venn
 > Con tres conjuntos $A$, $B$, $C$ dentro de un universo $U$, se generan **8 regiones** disjuntas. Conocer cómo expresar y calcular cada región es clave para resolver ejercicios.
 > 
 > |Región|Expresión|Descripción|Cálculo|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**Solo A**|$A \cap B^c \cap C^c$|En A, no en B ni C|$\lvert A\rvert - \lvert A \cap B\rvert - \lvert A \cap C\rvert + \lvert A \cap B \cap C\rvert$|
 > |**Solo B**|$B \cap A^c \cap C^c$|En B, no en A ni C|$\lvert B\rvert - \lvert A \cap B\rvert - \lvert B \cap C\rvert + \lvert A \cap B \cap C\rvert$|
 > |**Solo C**|$C \cap A^c \cap B^c$|En C, no en A ni B|$\lvert C\rvert - \lvert A \cap C\rvert - \lvert B \cap C\rvert + \lvert A \cap B \cap C\rvert$|
@@ -213,7 +213,7 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, inclusion-exclusion, venn
 > **Verificación con diagrama de Venn:**
 >
 > | Región | Cálculo | Valor |
-> |---|---|---|
+> |:---|:---|:---|
 > | Solo M | $30 - 8 = 22$ | 22 |
 > | Solo F | $22 - 8 = 14$ | 14 |
 > | M y F | $8$ | 8 |
@@ -242,7 +242,7 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, inclusion-exclusion, venn
 > **Datos:**
 >
 > | Dato | Valor |
-> |---|---|
+> |:---|:---|
 > | $\lvert U \rvert$ | 100 |
 > | $\lvert F \rvert$ | 45 |
 > | $\lvert B \rvert$ | 38 |
@@ -272,7 +272,7 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, inclusion-exclusion, venn
 > **Tabla resumen del diagrama:**
 >
 > | Región | Expresión | Valor |
-> |---|---|---|
+> |:---|:---|:---|
 > | Solo F | $\lvert\text{solo } F\rvert$ | 23 |
 > | Solo B | $\lvert\text{solo } B\rvert$ | 18 |
 > | Solo N | $\lvert\text{solo } N\rvert$ | 13 |
@@ -402,10 +402,10 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, inclusion-exclusion, venn
 
 ## 📊 Resumen de Fórmulas
 
-> [!abstract] 📋 Hoja de fórmulas — Cardinalidad
+> [!note] 📋 Hoja de fórmulas — Cardinalidad
 >
 > | Fórmula | Expresión |
-> |---|---|
+> |:---|:---|
 > | Cardinal del complemento | $\lvert A^c\rvert = \lvert U\rvert - \lvert A\rvert$ |
 > | Ley de la diferencia | $\lvert A - B\rvert = \lvert A\rvert - \lvert A \cap B\rvert$ |
 > | Unión disjunta | $\lvert A \cup B\rvert = \lvert A\rvert + \lvert B\rvert$ (si $A \cap B = \emptyset$) |
@@ -443,12 +443,15 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, inclusion-exclusion, venn
 > - [ ] Aplico el principio de inclusión-exclusión a problemas de probabilidad.
 > - [ ] Combino cardinalidad con principios de multiplicación y suma.
 
+---
+
+## 🔗 Conexiones
 
 > [!quote] 🔗 Conexiones
 > 
-> - Previo: [[03 - Leyes de Conjuntos]] — leyes
-> - Relacionado: [[04 - Principios de Multiplicación y Suma]] — principios de conteo
-> - Relacionado: [[05 - Permutaciones y Combinaciones]] — conteo avanzado
+> - Previo: [[03 - Leyes de Conjuntos|tipo:prerequisito|03 - Leyes de Conjuntos]] — leyes
+> - Relacionado: [[04 - Principios de Multiplicación y Suma|tipo:ver_también|04 - Principios de Multiplicación y Suma]] — principios de conteo
+> - Relacionado: [[05 - Permutaciones y Combinaciones|tipo:ver_también|05 - Permutaciones y Combinaciones]] — conteo avanzado
 
 ---
 
@@ -477,12 +480,12 @@ tags: [matematicas-discretas, conjuntos, cardinalidad, inclusion-exclusion, venn
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Inclusión-exclusión con 2 conjuntos?::$|A \cup B| = |A| + |B| - |A \cap B|$.
-> - ¿Región "A y B solo" (3 conjuntos)?::$|A \cap B| - |A \cap B \cap C|$.
-> - ¿Región "ninguno"?::$|U| - |A \cup B \cup C|$.
-> - ¿Estrategia de llenado del Venn?::De adentro hacia afuera: centro → pares → solos → ninguno.
-> - ¿Verificación obligatoria del conteo?::Las 8 (o 4) regiones deben sumar $|U|$.
-> - ¿$|A - B|$ en una fórmula?::$|A| - |A \cap B|$.
+> - ¿Inclusión-exclusión con 2 conjuntos?::$|A \cup B| = |A| + |B| - |A \cap B|$. <!--SR:!2027-02-15,1,250-->
+> - ¿Región "A y B solo" (3 conjuntos)?::$|A \cap B| - |A \cap B \cap C|$. <!--SR:!2027-02-15,1,250-->
+> - ¿Región "ninguno"?::$|U| - |A \cup B \cup C|$. <!--SR:!2027-02-15,1,250-->
+> - ¿Estrategia de llenado del Venn?::De adentro hacia afuera: centro → pares → solos → ninguno. <!--SR:!2027-02-15,1,250-->
+> - ¿Verificación obligatoria del conteo?::Las 8 (o 4) regiones deben sumar $|U|$. <!--SR:!2027-02-15,1,250-->
+> - ¿$|A - B|$ en una fórmula?::$|A| - |A \cap B|$. <!--SR:!2027-02-15,1,250-->
 
 ---
 

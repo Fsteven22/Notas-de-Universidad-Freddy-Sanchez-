@@ -17,7 +17,7 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-condicional.png]]
 > 
 > |$p$|$q$|$p \rightarrow q$|
-> |:-:|:-:|:-:|
+> |:---:|:---:|:---:|
 > |V|V|V|
 > |V|F|**F**|
 > |F|V|V|
@@ -42,7 +42,7 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > En el lenguaje natural existen muchas formas de expresar un condicional. Todas las siguientes son equivalentes a $p \rightarrow q$:
 > 
 > |Forma lingüística|Ejemplo concreto|
-> |---|---|
+> |:---|:---|
 > |**si** $p$, **entonces** $q$|Si estudias, entonces apruebas.|
 > |$q$ **si** $p$|Apruebas si estudias.|
 > |$p$ **solo si** $q$|Estudias solo si apruebas.|
@@ -63,7 +63,7 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > Escriba en la forma **"si $p$ entonces $q$"** cada proposición:
 > 
 > |Proposición|Identificación|Forma estándar|
-> |---|---|---|
+> |:---|:---|:---|
 > |Una condición necesaria para que comience el verano es que termine el calor.|$p$: comienza el verano; $q$: termina el calor|Si comienza el verano, entonces termina el calor.|
 > |Alan aprobó el examen de Álgebra si estudió todos los temas.|$p$: estudió todos los temas; $q$: aprobó el examen|Si Alan estudió todos los temas, entonces aprobó el examen de Álgebra.|
 > |Hace calor solo si está lloviendo.|$p$: hace calor; $q$: está lloviendo|Si hace calor, entonces está lloviendo.|
@@ -89,7 +89,7 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > Dado el condicional $p \rightarrow q$, se definen tres proposiciones relacionadas:
 > 
 > |Proposición|Simbología|Nombre|
-> |---|---|---|
+> |:---|:---|:---|
 > |$p \rightarrow q$|—|**Original**|
 > |$q \rightarrow p$|—|**Recíproco** (conversa)|
 > |$\neg p \rightarrow \neg q$|—|**Inverso**|
@@ -112,7 +112,7 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-condicional-contrapositiva.png]]
 > 
 > |$p$|$q$|$\neg p$|$\neg q$|$p \rightarrow q$|$\neg q \rightarrow \neg p$|
-> |:-:|:-:|:-:|:-:|:-:|:-:|
+> |:---:|:---:|:---:|:---:|:---:|:---:|
 > |V|V|F|F|**V**|**V**|
 > |V|F|F|V|**F**|**F**|
 > |F|V|V|F|**V**|**V**|
@@ -125,7 +125,7 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-condicional-reciproco.png]]
 > 
 > |$p$|$q$|$p \rightarrow q$|$q \rightarrow p$|
-> |:-:|:-:|:-:|:-:|
+> |:---:|:---:|:---:|:---:|
 > |V|V|V|V|
 > |V|F|**F**|**V**|
 > |F|V|**V**|**F**|
@@ -138,7 +138,7 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > Sea la proposición: **"Si nieva, entonces hace frío."**
 > 
 > |Tipo|Enunciado|Equivalente al original|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Original**|Si nieva, entonces hace frío.|—|
 > |**Recíproco**|Si hace frío, entonces nieva.|❌ No|
 > |**Inverso**|Si no nieva, entonces no hace frío.|❌ No|
@@ -155,7 +155,7 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > **Ejemplos:**
 > 
 > |Condicional|$VL(p)$|$VL(q)$|$VL(p \rightarrow q)$|Tipo|
-> |---|:-:|:-:|:-:|---|
+> |:---|:---:|:---:|:---:|:---|
 > |Si $2 + 2 = 5$ entonces el sol es frío.|F|F|**V**|Vacuamente verdadera|
 > |Si $2 + 2 = 5$ entonces el sol es caliente.|F|V|**V**|Vacuamente verdadera|
 > |Si $2 + 2 = 4$ entonces el sol es caliente.|V|V|**V**|Verdadera normalmente|
@@ -189,7 +189,7 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-negacion-condicional.png]]
 > 
 > |$p$|$q$|$\neg q$|$p \rightarrow q$|$\neg(p \rightarrow q)$|$p \wedge \neg q$|
-> |:-:|:-:|:-:|:-:|:-:|:-:|
+> |:---:|:---:|:---:|:---:|:---:|:---:|
 > |V|V|F|V|F|F|
 > |V|F|V|**F**|**V**|**V**|
 > |F|V|F|V|F|F|
@@ -214,28 +214,28 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > ### Leyes de Identidad
 > 
 > |Ley|Expresión|
-> |---|---|
+> |:---|:---|
 > |Identidad $\vee$|$p \vee F \equiv p$|
 > |Identidad $\wedge$|$p \wedge V \equiv p$|
 > 
 > ### Leyes de Dominación
 > 
 > |Ley|Expresión|
-> |---|---|
+> |:---|:---|
 > |Dominación $\vee$|$p \vee V \equiv V$|
 > |Dominación $\wedge$|$p \wedge F \equiv F$|
 > 
 > ### Leyes de Idempotencia
 > 
 > |Ley|Expresión|
-> |---|---|
+> |:---|:---|
 > |Idempotencia $\vee$|$p \vee p \equiv p$|
 > |Idempotencia $\wedge$|$p \wedge p \equiv p$|
 > 
 > ### Leyes de Complemento
 > 
 > |Ley|Expresión|Tipo|
-> |---|---|---|
+> |:---|:---|:---|
 > |Complemento $\vee$|$p \vee \neg p \equiv V$|Tautología|
 > |Complemento $\wedge$|$p \wedge \neg p \equiv F$|Contradicción|
 > |Doble negación|$\neg(\neg p) \equiv p$|—|
@@ -243,42 +243,42 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > ### Leyes Conmutativas
 > 
 > |Ley|Expresión|
-> |---|---|
+> |:---|:---|
 > |Conmutativa $\vee$|$p \vee q \equiv q \vee p$|
 > |Conmutativa $\wedge$|$p \wedge q \equiv q \wedge p$|
 > 
 > ### Leyes Asociativas
 > 
 > |Ley|Expresión|
-> |---|---|
+> |:---|:---|
 > |Asociativa $\vee$|$(p \vee q) \vee r \equiv p \vee (q \vee r)$|
 > |Asociativa $\wedge$|$(p \wedge q) \wedge r \equiv p \wedge (q \wedge r)$|
 > 
 > ### Leyes Distributivas
 > 
 > |Ley|Expresión|
-> |---|---|
+> |:---|:---|
 > |Distributiva $\vee$ sobre $\wedge$|$p \vee (q \wedge r) \equiv (p \vee q) \wedge (p \vee r)$|
 > |Distributiva $\wedge$ sobre $\vee$|$p \wedge (q \vee r) \equiv (p \wedge q) \vee (p \wedge r)$|
 > 
 > ### [[01 - Algebra de Proposiciones|Leyes de De Morgan]]
 > 
 > |Ley|Expresión|
-> |---|---|
+> |:---|:---|
 > |De Morgan 1|$\neg(p \vee q) \equiv \neg p \wedge \neg q$|
 > |De Morgan 2|$\neg(p \wedge q) \equiv \neg p \vee \neg q$|
 > 
 > ### Leyes de Absorción
 > 
 > |Ley|Expresión|
-> |---|---|
+> |:---|:---|
 > |Absorción $\vee$|$p \vee (p \wedge q) \equiv p$|
 > |Absorción $\wedge$|$p \wedge (p \vee q) \equiv p$|
 > 
 > ### Equivalencias con el Condicional
 > 
 > |Nombre|Expresión|
-> |---|---|
+> |:---|:---|
 > |Condicional como disyunción|$p \rightarrow q \equiv \neg p \vee q$|
 > |Negación del condicional|$\neg(p \rightarrow q) \equiv p \wedge \neg q$|
 > |Contrarrecíproco|$p \rightarrow q \equiv \neg q \rightarrow \neg p$|
@@ -294,7 +294,7 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-condicional-disjuncion.png]]
 > 
 > |$p$|$q$|$\neg p$|$p \rightarrow q$|$\neg p \vee q$|
-> |:-:|:-:|:-:|:-:|:-:|
+> |:---:|:---:|:---:|:---:|:---:|
 > |V|V|F|V|V|
 > |V|F|F|**F**|**F**|
 > |F|V|V|V|V|
@@ -307,7 +307,7 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-bicondicional-equivalencia.png]]
 > 
 > |$p$|$q$|$p \leftrightarrow q$|$p \rightarrow q$|$q \rightarrow p$|$(p \rightarrow q) \wedge (q \rightarrow p)$|
-> |:-:|:-:|:-:|:-:|:-:|:-:|
+> |:---:|:---:|:---:|:---:|:---:|:---:|
 > |V|V|V|V|V|V|
 > |V|F|F|F|V|F|
 > |F|V|F|V|F|F|
@@ -320,7 +320,7 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-disjuncion-exclusiva-equivalencia.png]]
 > 
 > |$p$|$q$|$\neg p$|$\neg q$|$p \veebar q$|$p \wedge \neg q$|$q \wedge \neg p$|$(p \wedge \neg q) \vee (q \wedge \neg p)$|
-> |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+> |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 > |V|V|F|F|F|F|F|F|
 > |V|F|F|V|V|V|F|V|
 > |F|V|V|F|V|F|V|V|
@@ -333,7 +333,7 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-tres-proposiciones.png]]
 > 
 > |$p$|$q$|$r$|$p \rightarrow q$|$(p \rightarrow q) \rightarrow r$|$q \rightarrow r$|$p \rightarrow (q \rightarrow r)$|
-> |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+> |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 > |V|V|V|V|V|V|V|
 > |V|V|F|V|**F**|F|**F**|
 > |V|F|V|F|V|V|V|
@@ -357,9 +357,9 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > **Ejemplos de tautologías clásicas:**
 > 
 > |Nombre|Expresión|
-> |---|---|
+> |:---|:---|
 > |Tercio excluido|$p \vee \neg p$|
-> |[[01 - Reglas de Inferencia\|Modus Ponens]]|$(p \wedge (p \rightarrow q)) \rightarrow q$|
+> |[[01 - Reglas de Inferencia]] — Modus Ponens|$(p \wedge (p \rightarrow q)) \rightarrow q$|
 > |Modus Tollens|$(\neg q \wedge (p \rightarrow q)) \rightarrow \neg p$|
 > |Silogismo hipotético|$((p \rightarrow q) \wedge (q \rightarrow r)) \rightarrow (p \rightarrow r)$|
 > |Adición|$p \rightarrow (p \vee q)$|
@@ -368,7 +368,7 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > **Ejemplo de contradicción:**
 > 
 > |Nombre|Expresión|
-> |---|---|
+> |:---|:---|
 > |Contradicción|$p \wedge \neg p$|
 
 > [!example] 🧮 Verificación: $p \vee \neg p$ es tautología
@@ -376,7 +376,7 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-tautologia.png]]
 > 
 > |$p$|$\neg p$|$p \vee \neg p$|
-> |:-:|:-:|:-:|
+> |:---:|:---:|:---:|
 > |V|F|**V**|
 > |F|V|**V**|
 > 
@@ -387,7 +387,7 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-modus-ponens.png]]
 > 
 > |$p$|$q$|$p \rightarrow q$|$p \wedge (p \rightarrow q)$|$(p \wedge (p \rightarrow q)) \rightarrow q$|
-> |:-:|:-:|:-:|:-:|:-:|
+> |:---:|:---:|:---:|:---:|:---:|
 > |V|V|V|V|**V**|
 > |V|F|F|F|**V**|
 > |F|V|V|F|**V**|
@@ -487,12 +487,12 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Variante equivalente al condicional?::Solo la contrarrecíproca $\neg q \to \neg p$.
-> - ¿"$p$ solo si $q$" es…?::$p \to q$ (q es necesaria para p).
-> - ¿Recíproca de $p \to q$?::$q \to p$ — NO equivalente.
-> - ¿Tautología exige qué?::Toda la columna $V$ en las $2^n$ filas.
-> - ¿$VL(p \to q)$ con la fórmula max?::$\max(1 - VL(p), VL(q))$.
-> - ¿Guía 1 ej. 7–9 qué evalúan?::Traducción del condicional y validez de argumentos.
+> - ¿Variante equivalente al condicional?::Solo la contrarrecíproca $\neg q \to \neg p$. <!--SR:!2027-02-15,1,250-->
+> - ¿"$p$ solo si $q$" es…?::$p \to q$ (q es necesaria para p). <!--SR:!2027-02-15,1,250-->
+> - ¿Recíproca de $p \to q$?::$q \to p$ — NO equivalente. <!--SR:!2027-02-15,1,250-->
+> - ¿Tautología exige qué?::Toda la columna $V$ en las $2^n$ filas. <!--SR:!2027-02-15,1,250-->
+> - ¿$VL(p \to q)$ con la fórmula max?::$\max(1 - VL(p), VL(q))$. <!--SR:!2027-02-15,1,250-->
+> - ¿Guía 1 ej. 7–9 qué evalúan?::Traducción del condicional y validez de argumentos. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -500,9 +500,9 @@ tags: [matematicas-discretas, logica-proposicional, condicional, equivalencia-lo
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Matemáticas Discretas|Matemáticas Discretas]]
-> - Anterior: [[01 - Proposiciones y conectivos]]
-> - Siguiente: [[01 - Algebra de Proposiciones]]
+> - Mapa de contenido: [[../../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]]
+> - Anterior: [[01 - Proposiciones y conectivos|tipo:prerequisito|01 - Proposiciones y conectivos]]
+> - Siguiente: [[01 - Algebra de Proposiciones|tipo:ver_también|01 - Algebra de Proposiciones]]
 
 ---
 

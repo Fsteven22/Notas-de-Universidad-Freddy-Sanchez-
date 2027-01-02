@@ -63,7 +63,7 @@ tags: [matematicas-discretas, automatas-estado-finito, teoria-de-la-computacion,
 > Sea $I=\{a,b\}$, $S=\{\sigma_0,\sigma_1,\sigma_2\}$, con:
 >
 > | $S\backslash I$ | $f(\cdot,a)$ | $f(\cdot,b)$ |
-> |---|---|---|
+> |:---|:---|:---|
 > | $\sigma_0$ | $\sigma_1$ | $\sigma_0$ |
 > | $\sigma_1$ | $\sigma_2$ | $\sigma_0$ |
 > | $\sigma_2$ | $\sigma_2$ | $\sigma_0$ |
@@ -117,7 +117,7 @@ tags: [matematicas-discretas, automatas-estado-finito, teoria-de-la-computacion,
 > Sea $I=\{a,b\}$, $S=\{\sigma_0,\sigma_1,\sigma_2\}$, $\mathcal{A}=\{\sigma_2\}$, $\sigma=\sigma_0$, con:
 >
 > | $S\backslash I$ | $a$ | $b$ |
-> |---|---|---|
+> |:---|:---|:---|
 > | $\sigma_0$ | $\sigma_0$ | $\sigma_1$ |
 > | $\sigma_1$ | $\sigma_0$ | $\sigma_2$ |
 > | $\sigma_2$ | $\sigma_0$ | $\sigma_2$ |
@@ -125,7 +125,7 @@ tags: [matematicas-discretas, automatas-estado-finito, teoria-de-la-computacion,
 > **¿Se acepta $\alpha = abaa$?**
 >
 > | Símbolo leído | Estado actual | Nuevo estado |
-> |---|---|---|
+> |:---|:---|:---|
 > | Inicio | — | $\sigma_0$ |
 > | $a$ | $\sigma_0$ | $\sigma_0$ |
 > | $b$ | $\sigma_0$ | $\sigma_1$ |
@@ -137,7 +137,7 @@ tags: [matematicas-discretas, automatas-estado-finito, teoria-de-la-computacion,
 > **¿Se acepta $\alpha = abbabba$?**
 >
 > | Símbolo leído | Estado actual | Nuevo estado |
-> |---|---|---|
+> |:---|:---|:---|
 > | Inicio | — | $\sigma_0$ |
 > | $a$ | $\sigma_0$ | $\sigma_0$ |
 > | $b$ | $\sigma_0$ | $\sigma_1$ |
@@ -193,12 +193,12 @@ tags: [matematicas-discretas, automatas-estado-finito, teoria-de-la-computacion,
 > [!note] 📋 Diferencias clave
 >
 > | Aspecto | Máquina de Estado Finito (Mealy) | Autómata de Estado Finito |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Notación** | $M=(I,O,S,f,g,\sigma)$ | $A=(I,S,f,\mathcal{A},\sigma)$ o $A=(I,O,S,f,g,\sigma)$ con $O=\{0,1\}$ |
 > | **Conjunto de salida $O$** | Cualquier conjunto finito | Restringido a $\{0,1\}$ (o se omite) |
 > | **Pregunta que responde** | ¿Qué salida se produce en cada paso? | ¿Se acepta o rechaza la cadena completa? |
 > | **Elemento distintivo** | Función de salida $g$ | Conjunto de estados aceptantes $\mathcal{A}$ |
-> | **Diagrama** | Etiquetas $i/o$ en cada [[01 - Grafos I - Conceptos Básicos y Recorridos\|arista]] | Solo etiqueta $i$; aceptantes con doble círculo |
+> | **Diagrama** | Etiquetas $i/o$ en cada arista ([[01 - Grafos I - Conceptos Básicos y Recorridos]]) | Solo etiqueta $i$; aceptantes con doble círculo |
 > | **Ejemplo típico** | Sumador en serie | Validador de patrones (regex) |
 
 ---
@@ -318,7 +318,7 @@ tags: [matematicas-discretas, automatas-estado-finito, teoria-de-la-computacion,
 > [!note] 🗺️ Chuleta — el autómata $A = (I, S, f, \mathcal{A}, \sigma)$ en una tabla
 > 
 > | Componente | Símbolo | Papel | En el ejemplo de tres estados |
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > | Entradas | $I$ | símbolos que el autómata puede leer | $\{a, b\}$ |
 > | Estados | $S$ | memoria finita del sistema | $\{\sigma_0, \sigma_1, \sigma_2\}$ |
 > | Transición | $f: S \times I \to S$ | siguiente estado al leer un símbolo | $f(\sigma_0, a) = \sigma_1$ |
@@ -345,8 +345,8 @@ tags: [matematicas-discretas, automatas-estado-finito, teoria-de-la-computacion,
 
 > [!quote] 🔗 Notas relacionadas
 >
-> - [[01 - Máquinas de Estado Finito - Definición y Estructura]] — el autómata es un caso particular de máquina de estado finito con $O=\{0,1\}$; comparte diagrama de transición, tabla de $f$, y el mismo método de "información mínima relevante".
-> - [[04 - Sucesiones y Cadenas]] — las cadenas $\alpha=x_1x_2\cdots x_n$ leídas por un autómata son cadenas en el sentido formal de esa nota; el concepto de **subcadena** es útil para razonar sobre patrones como "termina en $ab$".
+> - [[01 - Máquinas de Estado Finito - Definición y Estructura|tipo:ver_también|01 - Máquinas de Estado Finito - Definición y Estructura]] — el autómata es un caso particular de máquina de estado finito con $O=\{0,1\}$; comparte diagrama de transición, tabla de $f$, y el mismo método de "información mínima relevante".
+> - [[04 - Sucesiones y Cadenas|tipo:ver_también|04 - Sucesiones y Cadenas]] — las cadenas $\alpha=x_1x_2\cdots x_n$ leídas por un autómata son cadenas en el sentido formal de esa nota; el concepto de **subcadena** es útil para razonar sobre patrones como "termina en $ab$".
 > - Ver también las notas de **Árboles** para comparar cómo distintas estructuras discretas (árboles vs. autómatas) modelan decisiones y trayectorias.
 
 ---

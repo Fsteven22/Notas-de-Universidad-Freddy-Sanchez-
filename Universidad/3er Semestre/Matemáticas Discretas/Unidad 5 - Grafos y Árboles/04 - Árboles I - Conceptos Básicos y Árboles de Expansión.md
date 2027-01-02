@@ -96,6 +96,7 @@ tags: [matematicas-discretas, grafos, arboles, arbol-expansion, algoritmo-prim, 
 > 
 > **Ejemplo:** en el árbol genealógico del Ejemplo 3, Afrodita es la madre de Eros y Eros es un vértice terminal.
 > 
+
 > [!example] 📝 Ejemplo 3 — Árbol genealógico de los dioses griegos
 > 
 > En el árbol con raíz Urano → {Afrodita, Cronos, Atlas, Prometeo} → ... → {Apolo, Atenea, Hermes, Heracles}:
@@ -120,7 +121,7 @@ tags: [matematicas-discretas, grafos, arboles, arbol-expansion, algoritmo-prim, 
 > [!note] 📋 Las cuatro condiciones equivalentes
 > 
 > |Condición|Descripción|
-> |---|---|
+> |:---|:---|
 > |**a)**|$T$ es un árbol|
 > |**b)**|$T$ es conexo y acíclico|
 > |**c)**|$T$ es conexo y tiene $n-1$ aristas|
@@ -206,7 +207,7 @@ tags: [matematicas-discretas, grafos, arboles, arbol-expansion, algoritmo-prim, 
 > [!warning] ⚠️ BFS vs. DFS — no los confundas
 > 
 > |Aspecto|BFS (a lo ancho)|DFS (a profundidad)|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Estrategia**|Explora nivel por nivel|Avanza lo más posible por una rama antes de retroceder|
 > |**Estructura de datos típica**|Cola (FIFO)|Pila (LIFO) — o recursión|
 > |**Forma del árbol resultante**|Tiende a ser más "ancho" y de menor altura|Tiende a ser más "profundo" y angosto|
@@ -367,9 +368,9 @@ tags: [matematicas-discretas, grafos, arboles, arbol-expansion, algoritmo-prim, 
 
 > [!quote] 🔗 Notas relacionadas
 > 
-> - [[03 - Grafos III - Isomorfismo]] — un árbol es, en particular, un grafo simple conexo y acíclico; los conceptos de isomorfismo de grafos aplican igual a árboles.
-> - [[02 - Grafos II - Subgrafos, Matrices y Algoritmos]] — un árbol de expansión es un caso particular de subgrafo generador.
-> - [[05 - Árboles II - Árboles Binarios, Recorridos y Códigos Huffman]] — continúa con árboles binarios, sus teoremas, recorridos, y la conexión directa con los códigos Huffman de Computación y Sociedad.
+> - [[03 - Grafos III - Isomorfismo|tipo:ver_también|03 - Grafos III - Isomorfismo]] — un árbol es, en particular, un grafo simple conexo y acíclico; los conceptos de isomorfismo de grafos aplican igual a árboles.
+> - [[02 - Grafos II - Subgrafos, Matrices y Algoritmos|tipo:ver_también|02 - Grafos II - Subgrafos, Matrices y Algoritmos]] — un árbol de expansión es un caso particular de subgrafo generador.
+> - [[05 - Árboles II - Árboles Binarios, Recorridos y Códigos Huffman|tipo:ver_también|05 - Árboles II - Árboles Binarios, Recorridos y Códigos Huffman]] — continúa con árboles binarios, sus teoremas, recorridos, y la conexión directa con los códigos Huffman de Computación y Sociedad.
 
 ---
 

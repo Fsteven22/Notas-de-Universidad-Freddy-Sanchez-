@@ -52,7 +52,7 @@ tags: [matematicas-discretas, cuantificadores, cuantificador-universal, cuantifi
 > Los siguientes enunciados son funciones proposicionales:
 > 
 > | Función | Enunciado | Dominio |
-> |---|---|---|
+> |:---|:---|:---|
 > | $P(x)$ | $-7x^5 + 3x^2 - 8 = 0$ | $D = \mathbb{R}$ |
 > | $Q(n)$ | $6n^2 - 7n + 1$ es un número primo | $D = \mathbb{N}$ |
 > | $R(x)$ | $x$ rendirá el examen de Matemáticas Discretas | $D$ =  Estudiantes de ESPOL |
@@ -79,7 +79,7 @@ tags: [matematicas-discretas, cuantificadores, cuantificador-universal, cuantifi
 > [!tip] ⚙️ Valor de Verdad
 > 
 > | Condición | Valor de la proposición |
-> |---|---|
+> |:---|:---|
 > | $P(x)$ es verdadera **para toda** $x \in D$ | $\forall x \in D : P(x)$ es **verdadera** |
 > | $P(x)$ es falsa **para al menos un** $x \in D$ | $\forall x \in D : P(x)$ es **falsa** |
 > 
@@ -135,7 +135,7 @@ tags: [matematicas-discretas, cuantificadores, cuantificador-universal, cuantifi
 > [!tip] ⚙️ Valor de Verdad
 > 
 > | Condición | Valor de la proposición |
-> |---|---|
+> |:---|:---|
 > | $P(x)$ es verdadera **para al menos un** $x \in D$ | $\exists x \in D : P(x)$ es **verdadera** |
 > | $P(x)$ es falsa **para todo** $x \in D$ | $\exists x \in D : P(x)$ es **falsa** |
 
@@ -192,7 +192,7 @@ tags: [matematicas-discretas, cuantificadores, cuantificador-universal, cuantifi
 > [!tip] ⚙️ Valor de Verdad
 >
 > | Condición | Valor de la proposición |
-> |---|---|
+> |:---|:---|
 > | $P(x)$ es verdadera para **exactamente un** $x \in D$ | $\exists! x \in D : P(x)$ es **verdadera** |
 > | $P(x)$ es falsa para **todo** $x \in D$ | $\exists! x \in D : P(x)$ es **falsa** |
 > | $P(x)$ es verdadera para **dos o más** $x \in D$ | $\exists! x \in D : P(x)$ es **falsa** |
@@ -246,7 +246,7 @@ tags: [matematicas-discretas, cuantificadores, cuantificador-universal, cuantifi
 > [!tip] ⚙️ Tabla de Negaciones
 > 
 > | Proposición original | Negación equivalente |
-> |---|---|
+> |:---|:---|
 > | $\forall x \in D : P(x)$ | $\exists x \in D : \neg P(x)$ |
 > | $\exists x \in D : P(x)$ | $\forall x \in D : \neg P(x)$ |
 
@@ -306,7 +306,7 @@ tags: [matematicas-discretas, cuantificadores, cuantificador-universal, cuantifi
 > [!success] 🗂️ Resumen rápido
 > 
 > | Forma | Verdadera cuando... | Falsa cuando... |
-> |---|---|---|
+> |:---|:---|:---|
 > | $\forall x, \forall y : P(x,y)$ | $P(x,y)$ es V para todos los pares | Existe un par que hace $P$ falsa |
 > | $\forall x, \exists y : P(x,y)$ | Para cada $x$ hay algún $y$ que satisface $P$ | Algún $x$ no tiene $y$ que satisfaga $P$ |
 > | $\exists x, \forall y : P(x,y)$ | Hay un $x$ que satisface $P$ para todo $y$ | Ningún $x$ satisface $P$ para todo $y$ |
@@ -484,9 +484,9 @@ tags: [matematicas-discretas, cuantificadores, cuantificador-universal, cuantifi
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿$\forall$ vs $\exists$ vs $\exists!$?::Para todo / existe al menos uno / existe exactamente uno.
-> - ¿Negar $\forall x P(x)$?::$\exists x \neg P(x)$ (y dual).
-> - ¿Orden $\forall\exists$ vs $\exists\forall$?::Distinto: el segundo da un $y$ único que sirve para todo $x$.
+> - ¿$\forall$ vs $\exists$ vs $\exists!$?::Para todo / existe al menos uno / existe exactamente uno. <!--SR:!2027-02-15,1,250-->
+> - ¿Negar $\forall x P(x)$?::$\exists x \neg P(x)$ (y dual). <!--SR:!2027-02-15,1,250-->
+> - ¿Orden $\forall\exists$ vs $\exists\forall$?::Distinto: el segundo da un $y$ único que sirve para todo $x$. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -494,9 +494,9 @@ tags: [matematicas-discretas, cuantificadores, cuantificador-universal, cuantifi
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Matemáticas Discretas|Matemáticas Discretas]]
-> - Anterior: [[01 - Algebra de Proposiciones]] · Siguiente: [[03 - Demostraciones]]
-> - Reglas con cuantificadores: [[02 - Reglas de Inferencia para Afirmaciones Cuantificadas]]
+> - Mapa de contenido: [[../../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]]
+> - Anterior: [[01 - Algebra de Proposiciones|tipo:prerequisito|01 - Algebra de Proposiciones]] · Siguiente: [[03 - Demostraciones|tipo:ver_también|03 - Demostraciones]]
+> - Reglas con cuantificadores: [[02 - Reglas de Inferencia para Afirmaciones Cuantificadas|tipo:ver_también|02 - Reglas de Inferencia para Afirmaciones Cuantificadas]]
 
 ---
 

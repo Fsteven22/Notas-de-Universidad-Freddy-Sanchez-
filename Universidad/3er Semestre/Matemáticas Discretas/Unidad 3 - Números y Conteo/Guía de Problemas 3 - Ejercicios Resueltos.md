@@ -12,7 +12,7 @@ tags: [discretas, unidad3, guia-problemas]
 > Ejercicios resueltos de la **Guía de Problemas 3** — Matemáticas Discretas (MATG1051). Autores de la guía: Cristhian Hernández, Ebner Pineda, Liliana Pérez, Jennifer Avilés.
 >
 > |Sección|Tema|Ejercicios|
-> |---|---|---|
+> |:---|:---|:---|
 > |3.1|Divisibilidad y números primos|1–6|
 > |3.2|MCD, MCM y sistemas de numeración|7–13|
 > |3.3|Principios de conteo|14–18|
@@ -123,7 +123,7 @@ tags: [discretas, unidad3, guia-problemas]
 > **Paso 3 — Enumerar pares:**
 >
 > |Suma|Pares $(a, b)$|Cantidad|
-> |---|---|---|
+> |:---|:---|:---|
 > |$a+b=1$|$(0,1), (1,0)$|2|
 > |$a+b=4$|$(0,4), (1,3), (2,2), (3,1), (4,0)$|5|
 > |$a+b=10$|$(1,9), (2,8), (3,7), (4,6), (5,5), (6,4), (7,3), (8,2), (9,1)$|9|
@@ -274,7 +274,7 @@ tags: [discretas, unidad3, guia-problemas]
 > **Paso 1 — Divisiones sucesivas:**
 >
 > |Dividendo|Divisor|Cociente|Resto|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |4368|3553|1|815|
 > |3553|815|4|293|
 > |815|293|2|229|
@@ -483,7 +483,7 @@ tags: [discretas, unidad3, guia-problemas]
 > **(b) 2 libros de distinto idioma (selección no ordenada):**
 >
 > |Par de idiomas|Formas|
-> |---|---|
+> |:---|:---|
 > |Alemán–Español|$5 \cdot 7 = 35$|
 > |Alemán–Francés|$5 \cdot 8 = 40$|
 > |Español–Francés|$7 \cdot 8 = 56$|
@@ -547,7 +547,7 @@ tags: [discretas, unidad3, guia-problemas]
 > **(b) Al menos 1 de cada (distribuciones $2$-$1$-$1$):**
 >
 > |Distribución (L–E–C)|Formas|
-> |---|---|
+> |:---|:---|
 > |$(2,1,1)$|$C(7,2)\cdot 6 \cdot 5 = 630$|
 > |$(1,2,1)$|$7 \cdot C(6,2)\cdot 5 = 525$|
 > |$(1,1,2)$|$7 \cdot 6 \cdot C(5,2) = 420$|
@@ -757,15 +757,21 @@ tags: [discretas, unidad3, guia-problemas]
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dis-u3-08-03-graph.svg]]
+>
+> **Se lee así:** el mapa de la Guía 3 reparte los ejercicios en cinco ramas — divisibilidad (módulo 3, inducción y criterios del 3 y 9), MCD y MCM (factorización, Euclides y bases), conteo (suma y producto, divisores y dígitos), permutaciones (comités, bloques y casillas) y binomio (Pascal, estrellas y barras y término general).
+
+---
+
+## 🔗 Conexiones
 
 > [!quote] 🔗 Conexiones
 >
-> - [[01 - Divisibilidad y Números Primos]] — base de 3.1 (Ej. 1–6) y 3.2.
-> - [[02 - MCD, MCM y Algoritmo de Euclides]] — base de 3.2 (Ej. 7–8, 11–13).
-> - [[03 - Criterios de Divisibilidad y Sistemas de Numeración]] — Ej. 4, 9–10.
-> - [[04 - Principios de Multiplicación y Suma]] — base de 3.3 (Ej. 14–18).
-> - [[05 - Permutaciones y Combinaciones]] — base de 3.4 (Ej. 19–23).
-> - [[06 - Teorema del Binomio y Principio del Palomar]] — base de 3.5 (Ej. 24–27, 30–32).
-> - [[../Matemáticas Discretas|Matemáticas Discretas]] — volver al índice de la unidad.
+> - [[01 - Divisibilidad y Números Primos|tipo:ver_también|01 - Divisibilidad y Números Primos]] — base de 3.1 (Ej. 1–6) y 3.2.
+> - [[02 - MCD, MCM y Algoritmo de Euclides|tipo:ver_también|02 - MCD, MCM y Algoritmo de Euclides]] — base de 3.2 (Ej. 7–8, 11–13).
+> - [[03 - Criterios de Divisibilidad y Sistemas de Numeración|tipo:ver_también|03 - Criterios de Divisibilidad y Sistemas de Numeración]] — Ej. 4, 9–10.
+> - [[04 - Principios de Multiplicación y Suma|tipo:ver_también|04 - Principios de Multiplicación y Suma]] — base de 3.3 (Ej. 14–18).
+> - [[05 - Permutaciones y Combinaciones|tipo:ver_también|05 - Permutaciones y Combinaciones]] — base de 3.4 (Ej. 19–23).
+> - [[06 - Teorema del Binomio y Principio del Palomar|tipo:ver_también|06 - Teorema del Binomio y Principio del Palomar]] — base de 3.5 (Ej. 24–27, 30–32).
+> - [[../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]] — volver al índice de la unidad.
 
 **Tags:** #discretas #unidad3 #guia-problemas

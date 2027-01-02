@@ -21,7 +21,7 @@ tags: [MCD, MCM, euclides, algoritmo, division, modulo, factorizacion, teoria-de
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dis-u3-03-01-graph.svg]]
 > 
 > |Concepto|Fórmula clave|
-> |---|---|
+> |:---|:---|
 > |**MCD via factorización**|$\text{mcd}(m,n) = \prod p_i^{\min{a_i,b_i}}$|
 > |**MCM via factorización**|$\text{mcm}(m,n) = \prod p_i^{\max{a_i,b_i}}$|
 > |**Relación MCD–MCM**|$\text{mcd}(m,n) \cdot \text{mcm}(m,n) = m \cdot n$|
@@ -88,7 +88,7 @@ tags: [MCD, MCM, euclides, algoritmo, division, modulo, factorizacion, teoria-de
 > > $$82320 = 2^4 \cdot 3^1 \cdot 5^1 \cdot 7^3 \cdot 11^0$$ $$950796 = 2^2 \cdot 3^2 \cdot 5^0 \cdot 7^4 \cdot 11^1$$
 > > 
 > > |primo $p_i$|exp. en $m\ (a_i)$|exp. en $n\ (b_i)$|$\min{a_i,b_i}$|
-> > |---|---|---|---|
+> > |:---|:---|:---|:---|
 > > |$2$|$4$|$2$|$2$|
 > > |$3$|$1$|$2$|$1$|
 > > |$5$|$1$|$0$|$0$|
@@ -142,7 +142,7 @@ tags: [MCD, MCM, euclides, algoritmo, division, modulo, factorizacion, teoria-de
 > > $$30 = 2^1 \cdot 3^1 \cdot 5^1 \cdot 7^0 \qquad 105 = 2^0 \cdot 3^1 \cdot 5^1 \cdot 7^1$$
 > > 
 > > |primo $p_i$|exp. en $30$|exp. en $105$|$\max$|
-> > |---|---|---|---|
+> > |:---|:---|:---|:---|
 > > |$2$|$1$|$0$|$1$|
 > > |$3$|$1$|$1$|$1$|
 > > |$5$|$1$|$1$|$1$|
@@ -194,7 +194,8 @@ tags: [MCD, MCM, euclides, algoritmo, division, modulo, factorizacion, teoria-de
 > 
 > Esto es solo el nombre elegante de la "división con residuo" que aprendiste en la primaria: cuando divides $n \div d$, siempre obtienes un cociente $q$ (cuántas veces cabe) y un residuo $r$ (lo que sobra, siempre menor que $d$). El "teorema" de abajo solo demuestra formalmente que $q$ y $r$ son únicos — es decir, que no hay dos formas distintas de hacer la misma división.
 >
-> [!abstract] 🏛️ Principio del Buen Orden y Teorema del Cociente-Residuo
+
+> [!note] 🏛️ Principio del Buen Orden y Teorema del Cociente-Residuo
 > 
 > ### Principio del Buen Orden
 > 
@@ -223,7 +224,7 @@ tags: [MCD, MCM, euclides, algoritmo, division, modulo, factorizacion, teoria-de
 > > Si $d \mid n$, entonces $n \bmod d = 0$
 > 
 > |Expresión|Cálculo|Resultado|
-> |---|---|---|
+> |:---|:---|:---|
 > |$14 \bmod 3$|$14 = 3 \cdot 4 + 2$|$2$|
 > |$29 \bmod 5$|$29 = 5 \cdot 5 + 4$|$4$|
 > |$-19 \bmod 4$|$-19 = 4 \cdot (-5) + 1$|$1$|
@@ -251,7 +252,7 @@ tags: [MCD, MCM, euclides, algoritmo, division, modulo, factorizacion, teoria-de
 > ### 🧮 Ejemplo resuelto — mcd(360, 156)
 > 
 > > |Paso|División|Residuo|Nuevo par|
-> > |---|---|---|---|
+> > |:---|:---|:---|:---|
 > > |1|$360 = 156 \cdot 2 + 48$|$r = 48$|$\text{mcd}(156,\ 48)$|
 > > |2|$156 = 48 \cdot 3 + 12$|$r = 12$|$\text{mcd}(48,\ 12)$|
 > > |3|$48 = 12 \cdot 4 + 0$|$r = 0$|$\text{mcd}(12,\ 0) = 12$|
@@ -267,7 +268,7 @@ tags: [MCD, MCM, euclides, algoritmo, division, modulo, factorizacion, teoria-de
 > [!success] 📊 ¿Cuándo usar cada método?
 > 
 > |Método|Procedimiento|Ideal cuando…|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Inspección directa**|Listar divisores de ambos, tomar el mayor común|Números pequeños|
 > |**Factorización prima**|Factorizar ambos, tomar mínimos exponentes|Se necesita también el MCM|
 > |**Algoritmo de Euclides**|Divisiones sucesivas hasta residuo $0$|Números grandes, solo se necesita el MCD|
@@ -340,11 +341,14 @@ tags: [MCD, MCM, euclides, algoritmo, division, modulo, factorizacion, teoria-de
 > - [ ] Resuelvo sistemas de congruencias usando el teorema chino del residuo.
 > - [ ] Analizo la complejidad temporal del algoritmo de Euclides.
 
+---
+
+## 🔗 Conexiones
 
 > [!quote] 🔗 Conexiones
 > 
-> - Previo: [[01 - Divisibilidad y Números Primos]] — divisibilidad
-> - Siguiente: [[03 - Criterios de Divisibilidad y Sistemas de Numeración]]
-> - Relacionado: [[04 - Principios de Multiplicación y Suma]] — conteo
+> - Previo: [[01 - Divisibilidad y Números Primos|tipo:prerequisito|01 - Divisibilidad y Números Primos]] — divisibilidad
+> - Siguiente: [[03 - Criterios de Divisibilidad y Sistemas de Numeración|tipo:ver_también|03 - Criterios de Divisibilidad y Sistemas de Numeración]]
+> - Relacionado: [[04 - Principios de Multiplicación y Suma|tipo:ver_también|04 - Principios de Multiplicación y Suma]] — conteo
 
 **Tags:** #MCD #MCM #euclides #algoritmo #division #modulo #factorizacion #teoria-de-numeros #MATG1051 #unidad3 #ESPOL

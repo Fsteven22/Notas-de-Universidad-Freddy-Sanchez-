@@ -20,7 +20,7 @@ tags: [divisibilidad, criterios, binario, hexadecimal, decimal, bases, numeracio
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dis-u3-04-01-graph.svg]]
 > 
 > |Tema|Idea central|
-> |---|---|
+> |:---|:---|
 > |**Criterio del 3 y del 9**|$n$ divisible por $3$ (o $9$) $\iff$ suma de sus dígitos divisible por $3$ (o $9$)|
 > |**Sistema binario**|Base $2$, dígitos ${0,1}$, potencias de $2$|
 > |**Sistema hexadecimal**|Base $16$, dígitos ${0,\ldots,9,A,\ldots,F}$, potencias de $16$|
@@ -72,7 +72,7 @@ tags: [divisibilidad, criterios, binario, hexadecimal, decimal, bases, numeracio
 > ### 📌 Resumen de criterios comunes
 > 
 > |Divisor|Criterio|
-> |---|---|
+> |:---|:---|
 > |$2$|El último dígito es par ($0,2,4,6,8$)|
 > |$3$|La suma de los dígitos es divisible por $3$|
 > |$5$|El último dígito es $0$ o $5$|
@@ -90,7 +90,7 @@ tags: [divisibilidad, criterios, binario, hexadecimal, decimal, bases, numeracio
 > Este principio se generaliza a cualquier base $b$: cada posición representa una potencia de $b$, y los dígitos permitidos van de $0$ a $b-1$.
 > 
 > |Sistema|Base|Dígitos permitidos|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Binario**|$2$|${0,\ 1}$|
 > |**Decimal**|$10$|${0,\ 1,\ \ldots,\ 9}$|
 > |**Hexadecimal**|$16$|${0,\ldots,9,\ A,B,C,D,E,F}$|
@@ -142,7 +142,7 @@ tags: [divisibilidad, criterios, binario, hexadecimal, decimal, bases, numeracio
 > **Ejemplo — decimal 146 a binario:**
 > 
 > > |División|Cociente|Residuo|
-> > |---|---|---|
+> > |:---|:---|:---|
 > > |$146 \div 2$|$73$|$0$|
 > > |$73 \div 2$|$36$|$1$|
 > > |$36 \div 2$|$18$|$0$|
@@ -175,7 +175,7 @@ tags: [divisibilidad, criterios, binario, hexadecimal, decimal, bases, numeracio
 > ### 📌 Ejemplos
 > 
 > |$n$|$\lfloor\log_2 n\rfloor$|Bits necesarios|Representación|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |$7$|$2$|$3$|$111_2$|
 > |$8$|$3$|$4$|$1000_2$|
 > |$45$|$5$|$6$|$101101_2$|
@@ -188,7 +188,7 @@ tags: [divisibilidad, criterios, binario, hexadecimal, decimal, bases, numeracio
 > [!success] 📊 ¿Qué método usar según la situación?
 > 
 > |Conversión|Método|Proceso|
-> |---|---|---|
+> |:---|:---|:---|
 > |Base $b$ → decimal|Evaluación directa|Multiplicar dígitos por potencias de $b$ y sumar|
 > |Decimal → base $b$|Divisiones sucesivas|Dividir entre $b$, leer residuos de abajo hacia arriba|
 > |Binario → hexadecimal|Agrupar bits de 4 en 4|Cada grupo de 4 bits = 1 dígito hex|
@@ -241,11 +241,14 @@ tags: [divisibilidad, criterios, binario, hexadecimal, decimal, bases, numeracio
 > - [ ] Aplico aritmética modular a sistemas de numeración.
 > - [ ] Analizo el impacto de la precisión finita en computación.
 
+---
+
+## 🔗 Conexiones
 
 > [!quote] 🔗 Conexiones
 > 
-> - Previo: [[02 - MCD, MCM y Algoritmo de Euclides]]
-> - Relacionado: [[04 - Principios de Multiplicación y Suma]]
-> - Aplicación: [[03 - Pseudocódigo y Algoritmos]] — representación binaria
+> - Previo: [[02 - MCD, MCM y Algoritmo de Euclides|tipo:prerequisito|02 - MCD, MCM y Algoritmo de Euclides]]
+> - Relacionado: [[04 - Principios de Multiplicación y Suma|tipo:ver_también|04 - Principios de Multiplicación y Suma]]
+> - Aplicación: [[03 - Pseudocódigo y Algoritmos|tipo:ver_también|03 - Pseudocódigo y Algoritmos]] — representación binaria
 
 **Tags:** #divisibilidad #criterios #binario #hexadecimal #decimal #bases #numeracion #conversion #teoria-de-numeros #MATG1051 #unidad3 #ESPOL

@@ -36,7 +36,7 @@ tags: [matematicas-discretas, relaciones, equivalencia, orden-parcial, particion
 > **Comparación rápida:**
 >
 > | Propiedad | Equivalencia | Orden Parcial |
-> |---|---|---|
+> |:---|:---|:---|
 > | Reflexiva | ✅ | ✅ |
 > | Simétrica | ✅ | ❌ |
 > | Antisimétrica | ❌ | ✅ |
@@ -113,7 +113,7 @@ tags: [matematicas-discretas, relaciones, equivalencia, orden-parcial, particion
 > Si **todo** par de elementos es comparable, el orden se llama **total**. Por ejemplo, $\leq$ en $\mathbb{R}$ es un orden total.
 > 
 > | | Todo par comparable | Pares incomparables posibles |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Orden total** | ✅ | ❌ |
 > | **Orden parcial** | no necesariamente | ✅ |
 
@@ -148,7 +148,7 @@ tags: [matematicas-discretas, relaciones, equivalencia, orden-parcial, particion
 > 
 > Sin embargo, {{1,2},{2,3}} **no** es partición porque los conjuntos no son disjuntos (el 2 aparece en ambos).
 
-> [!abstract] 📐 Teorema 2 — Partición ⟹ Equivalencia
+> [!note] 📐 Teorema 2 — Partición ⟹ Equivalencia
 > 
 > Sea 𝒮 una partición de X. Definamos una relación R sobre X por:
 > 
@@ -176,7 +176,7 @@ tags: [matematicas-discretas, relaciones, equivalencia, orden-parcial, particion
 >
 > **Ejemplo:** para $R_1=\{(1,1),(1,3),(3,1),(3,3),(4,4)\}$ se tiene $[1]=\{1,3\}$ y $[4]=\{4\}$.
 
-> [!abstract] 📐 Teorema 3 — Equivalencia ⟹ Partición (Conjunto Cociente)
+> [!note] 📐 Teorema 3 — Equivalencia ⟹ Partición (Conjunto Cociente)
 > 
 > Si R es una relación de equivalencia sobre X, entonces la familia:
 > 
@@ -281,10 +281,10 @@ tags: [matematicas-discretas, relaciones, equivalencia, orden-parcial, particion
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Orden parcial (3)?::Reflexiva + antisimétrica + transitiva (verificar una por una).
-> - ¿Antisimétrica en 1 línea?::$xRy \land yRx \Rightarrow x=y$ (¡no es simetría!).
-> - ¿Partición (2)?::Disjuntos dos a dos + unión $= X$; equivale a clases de equivalencia.
-> - ¿Parcial vs total?::Total = todo par comparable; parcial admite incomparables (2,3 en $\mid$).
+> - ¿Orden parcial (3)?::Reflexiva + antisimétrica + transitiva (verificar una por una). <!--SR:!2027-02-15,1,250-->
+> - ¿Antisimétrica en 1 línea?::$xRy \land yRx \Rightarrow x=y$ (¡no es simetría!). <!--SR:!2027-02-15,1,250-->
+> - ¿Partición (2)?::Disjuntos dos a dos + unión $= X$; equivale a clases de equivalencia. <!--SR:!2027-02-15,1,250-->
+> - ¿Parcial vs total?::Total = todo par comparable; parcial admite incomparables (2,3 en $\mid$). <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -292,8 +292,8 @@ tags: [matematicas-discretas, relaciones, equivalencia, orden-parcial, particion
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../Matemáticas Discretas|Matemáticas Discretas]]
-> - Anterior: [[02 - Relaciones]] · Siguiente: [[04 - Sucesiones y Cadenas]]
+> - Mapa de contenido: [[../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]]
+> - Anterior: [[02 - Relaciones|tipo:prerequisito|02 - Relaciones]] · Siguiente: [[04 - Sucesiones y Cadenas|tipo:ver_también|04 - Sucesiones y Cadenas]]
 
 ---
 

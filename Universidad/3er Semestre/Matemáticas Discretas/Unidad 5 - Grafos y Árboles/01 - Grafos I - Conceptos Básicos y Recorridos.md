@@ -320,7 +320,7 @@ tags: [matematicas-discretas, grafos, teoria-de-grafos, euler, hamilton, konigsb
 > [!note] 📊 Comparación de recorridos
 > 
 > |Aspecto|Ciclo de Euler|Ciclo de Hamilton|
-> |---|---|---|
+> |:---|:---|:---|
 > |Qué recorre|**Todas las aristas** una vez|**Todos los vértices** una vez|
 > |Puede repetir vértices|Sí (varias veces)|No (excepto inicio = fin)|
 > |Condición necesaria y suficiente|Sí: conexo + todos los grados pares|No existe una única condición N y S|
@@ -433,10 +433,14 @@ tags: [matematicas-discretas, grafos, teoria-de-grafos, euler, hamilton, konigsb
 > 
 > [3] R. Johnsonbaugh, _Discrete Mathematics_, 8th ed. Hoboken, NJ, USA: Pearson, 2018, sec. 8.1 «Introduction», p. 373; sec. 8.2 «Paths and Cycles», p. 384.
 
+---
+
+## 🔗 Conexiones
+
 > [!quote] 🔗 Conexiones
 > 
-> - [[02 - Grafos II - Subgrafos, Matrices y Algoritmos]] — continuación: subgrafos, componentes, matrices y algoritmos de rutas
-> - [[03 - Grafos III - Isomorfismo]] — cuándo dos grafos comparten exactamente la misma estructura
+> - [[02 - Grafos II - Subgrafos, Matrices y Algoritmos|tipo:ver_también|02 - Grafos II - Subgrafos, Matrices y Algoritmos]] — continuación: subgrafos, componentes, matrices y algoritmos de rutas
+> - [[03 - Grafos III - Isomorfismo|tipo:ver_también|03 - Grafos III - Isomorfismo]] — cuándo dos grafos comparten exactamente la misma estructura
 > - Sucesiones y Cadenas — la notación de sucesiones se usa para indexar vértices y aristas
 
 ---

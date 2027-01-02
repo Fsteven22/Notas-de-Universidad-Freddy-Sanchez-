@@ -11,7 +11,7 @@ tags: [discretas, unidad5, guia-problemas]
 > Ejercicios resueltos de la **Guía de Problemas 5** — Matemáticas Discretas (MATG1051). Autores de la guía: Cristhian Hernández, Ebner Pineda, Liliana Pérez, Jennifer Avilés.
 >
 > |Sección|Tema|Ejercicios|
-> |---|---|---|
+> |:---|:---|:---|
 > |5.1|Grafos: grados, ciclos de Hamilton y Euler, handshake|1–4|
 > |5.2|Árboles de expansión: DFS, BFS, TSP y Prim|5–7|
 > |5.3|Caminos mínimos: algoritmo de Dijkstra|8–11|
@@ -65,7 +65,7 @@ tags: [discretas, unidad5, guia-problemas]
 > Sea $G = C_3 \cup C_3$: seis vértices $\{a,b,c\} \cup \{d,e,f\}$ con aristas $ab, bc, ca$ y $de, ef, fd$.
 >
 > |Vértice|$a$|$b$|$c$|$d$|$e$|$f$|
-> |---|---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|:---|
 > |Grado|2|2|2|2|2|2|
 >
 > Todos los grados son pares, pero $G$ es **disconexo** (dos componentes). Ningún recorrido cerrado puede saltar de $\{a,b,c\}$ a $\{d,e,f\}$.
@@ -88,7 +88,7 @@ tags: [discretas, unidad5, guia-problemas]
 > **(a) Grados y propiedades básicas:**
 >
 > |Vértice|$v_1$|$v_2$|$v_3$|$v_4$|$v_5$|$v_6$|$v_7$|$v_8$|$v_9$|$v_{10}$|
-> |---|---|---|---|---|---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 > |Grado|2|4|2|3|3|3|2|4|4|3|
 >
 > Suma $= 30$, luego $|E| = 15$. ✅
@@ -133,7 +133,7 @@ tags: [discretas, unidad5, guia-problemas]
 > Entonces $M = \{U, B\}$ más $2$ de $\{C, D, E\}$, y $N = \{U, B\}$ más $2$ de $\{C, D, E\}$. Sea $E$ el de grado $2$ ($E = U$ más un amigo $F$). Casos según $F$:
 >
 > |Amigo $F$ de $E$|Contradicción|
-> |---|---|
+> |:---|:---|
 > |$B$|$M, N$ necesitan $4$ incidencias en $\{C,D\}$; $D$ aporta $\leq 1$ ($D = U,B$ + una) y $C \leq 2$: imposible|
 > |$M$ (o $N$)|$N$ conoce a $U,B,C,D$; $D = U,N,B$ queda lleno, luego $C = U,M,N,B$ tiene $4 < 5$: imposible|
 > |$C$|$M, N$ necesitan $4$ incidencias en $\{C,D\}$ pero $D$ aporta $\leq 1$ y $C \leq 2$: imposible|
@@ -158,7 +158,7 @@ tags: [discretas, unidad5, guia-problemas]
 > **Paso 1 — Ejecutar DFS desde $h$:**
 >
 > |Orden|Vértice|Arista de descubrimiento|
-> |---|---|---|
+> |:---|:---|:---|
 > |1|$h$|raíz|
 > |2|$l$|$h-l$|
 > |3|$k$|$l-k$ ($h-k$ queda de retroceso)|
@@ -188,7 +188,7 @@ tags: [discretas, unidad5, guia-problemas]
 > **1) BFS desde $a$ (cola FIFO, prioridad del orden dado):**
 >
 > |Nivel|Vértices descubiertos|Aristas del árbol|
-> |---|---|---|
+> |:---|:---|:---|
 > |0|$a$|—|
 > |1|$c, e$|$a-c$, $a-e$|
 > |2|$b, f$ (vía $c$), $d, h$ (vía $e$)|$c-b$, $c-f$, $e-d$, $e-h$|
@@ -229,7 +229,7 @@ tags: [discretas, unidad5, guia-problemas]
 > **2) Prim desde $A$:**
 >
 > |Paso|$T$|Candidatas mínimas|Elegida|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |1|$\{A\}$|$A$-$C$ $3$, $A$-$B$ $4$, $A$-$F$ $10$|$A$-$C$ ($3$)|
 > |2|$\{A,C\}$|$C$-$B$ $2$, $C$-$D$ $6$, $C$-$E$ $7$|$C$-$B$ ($2$)|
 > |3|$\{A,B,C\}$|$B$-$D$ $5$, $C$-$D$ $6$, $B$-$F$ $9$|$B$-$D$ ($5$)|
@@ -255,7 +255,7 @@ tags: [discretas, unidad5, guia-problemas]
 > **Paso 1 — Tabla de Dijkstra desde $A$ ($*$ = finalizado):**
 >
 > |Paso|Actual|$A$|$B$|$C$|$D$|$E$|$F$|$G$|$H$|$I$|$J$|
-> |---|---|---|---|---|---|---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 > |0|—|0|inf|inf|inf|inf|inf|inf|inf|inf|inf|
 > |1|$A$|0*|4|2|inf|inf|inf|inf|inf|inf|inf|
 > |2|$C$|0*|3|2*|10|12|inf|inf|inf|inf|inf|
@@ -293,7 +293,7 @@ tags: [discretas, unidad5, guia-problemas]
 > **Paso 3 — Dijkstra desde $h$:** $(h,d) = 8$ vía $h$-$g$-$f$-$e$-$d$ $= 2+3+2+1$.
 >
 > |Par|Camino mínimo|Longitud|
-> |---|---|---|
+> |:---|:---|:---|
 > |$(a,f)$|$a$-$b$-$c$-$e$-$f$ ($3+2+4+2$)|11|
 > |$(a,g)$|$a$-$b$-$c$-$e$-$f$-$g$ ($11+3$)|14|
 > |$(a,z)$|$a$-$c$-$z$ ($5+12$)|17|
@@ -313,7 +313,7 @@ tags: [discretas, unidad5, guia-problemas]
 > **Paso 1 — Tabla de Dijkstra desde $A$ ($*$ = finalizado):**
 >
 > |Paso|Actual|$A$|$B$|$C$|$D$|$E$|$F$|$G$|$H$|$I$|$J$|
-> |---|---|---|---|---|---|---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
 > |0|—|0|inf|inf|inf|inf|inf|inf|inf|inf|inf|
 > |1|$A$|0*|2|inf|7|inf|inf|inf|inf|inf|inf|
 > |2|$B$|0*|2*|5|7|7|inf|inf|inf|inf|inf|
@@ -341,7 +341,7 @@ tags: [discretas, unidad5, guia-problemas]
 > **Paso 1 — Tabla de Dijkstra desde $v_4$ ($*$ = finalizado):**
 >
 > |Paso|Actual|$v_4$|$v_1$|$v_2$|$v_3$|$v_5$|$v_6$|$v_7$|
-> |---|---|---|---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|:---|:---|:---|
 > |0|—|0|inf|inf|inf|inf|inf|inf|
 > |1|$v_4$|0*|3|6|inf|inf|inf|inf|
 > |2|$v_1$|0*|3*|5|11|13|inf|inf|
@@ -365,7 +365,7 @@ tags: [discretas, unidad5, guia-problemas]
 > [!summary] 📝 Resumen de la guía
 >
 > |Ejercicio|Resultado clave|
-> |---|---|
+> |:---|:---|
 > |1|$K_{m,m}$ tiene ciclo de Hamilton por Dirac (grado $m = N/2$)|
 > |2|Grado par no basta: $C_3 \cup C_3$ es contraejemplo (disconexo)|
 > |3|Conexo, no bipartito (triángulo $v_8v_9v_{10}$), no completo; sin ciclo de Hamilton pero con camino; $4$ impares: sin Euler|
@@ -407,15 +407,21 @@ tags: [discretas, unidad5, guia-problemas]
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dis-u5-07-01-graph.svg]]
+>
+> **Se lee así:** el mapa de la Guía 5 divide la materia en grafos (Hamilton, Euler y grados), árboles (BFS, DFS y Prim) y caminos (Dijkstra y TSP), que son los tres bloques de algoritmos de la unidad.
+
+---
+
+## 🔗 Conexiones
 
 > [!quote] 🔗 Conexiones
 >
-> - [[01 - Grafos I - Conceptos Básicos y Recorridos]] — grados, Hamilton, Euler y recorridos base
-> - [[02 - Grafos II - Subgrafos, Matrices y Algoritmos]] — matriz de adyacencia, Dijkstra, Prim y TSP
-> - [[03 - Grafos III - Isomorfismo]] — estructura y comparación de grafos
-> - [[04 - Árboles I - Conceptos Básicos y Árboles de Expansión]] — BFS, DFS y árboles de expansión
-> - [[05 - Árboles II - Árboles Binarios, Recorridos y Códigos Huffman]] — recorridos y optimización en árboles
-> - [[../Matemáticas Discretas|Matemáticas Discretas]] — volver al índice de la unidad
+> - [[01 - Grafos I - Conceptos Básicos y Recorridos|tipo:ver_también|01 - Grafos I - Conceptos Básicos y Recorridos]] — grados, Hamilton, Euler y recorridos base
+> - [[02 - Grafos II - Subgrafos, Matrices y Algoritmos|tipo:ver_también|02 - Grafos II - Subgrafos, Matrices y Algoritmos]] — matriz de adyacencia, Dijkstra, Prim y TSP
+> - [[03 - Grafos III - Isomorfismo|tipo:ver_también|03 - Grafos III - Isomorfismo]] — estructura y comparación de grafos
+> - [[04 - Árboles I - Conceptos Básicos y Árboles de Expansión|tipo:ver_también|04 - Árboles I - Conceptos Básicos y Árboles de Expansión]] — BFS, DFS y árboles de expansión
+> - [[05 - Árboles II - Árboles Binarios, Recorridos y Códigos Huffman|tipo:ver_también|05 - Árboles II - Árboles Binarios, Recorridos y Códigos Huffman]] — recorridos y optimización en árboles
+> - [[../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]] — volver al índice de la unidad
 
 ---
 

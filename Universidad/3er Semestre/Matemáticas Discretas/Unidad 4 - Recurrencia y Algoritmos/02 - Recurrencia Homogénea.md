@@ -21,7 +21,7 @@ tags: [recurrencia, recurrenciahomogenea, ecuacioncaracteristica, raicesdistinta
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dis-u4-03-01-graph.svg]]
 > 
 > |Tema|Idea central|
-> |---|---|
+> |:---|:---|
 > |**Homogénea vs no homogénea**|Homogénea: sin término independiente $f(n)$|
 > |**Ecuación característica**|$t^2 - c_1 t - c_2 = 0$, asociada a $a_n = c_1 a_{n-1} + c_2 a_{n-2}$|
 > |**Raíces distintas**|$a_n = b\cdot r_1^n + c\cdot r_2^n$|
@@ -174,11 +174,14 @@ tags: [recurrencia, recurrenciahomogenea, ecuacioncaracteristica, raicesdistinta
 > - [ ] Aplico transformadas Z a recurrencias lineales.
 > - [ ] Analizo estabilidad de recurrencias según las raíces características.
 
+---
+
+## 🔗 Conexiones
 
 > [!quote] 🔗 Conexiones
 > 
-> - Previo: [[01 - Relaciones de Recurrencia]] — definición
-> - Relacionado: [[04 - Análisis de Algoritmos I - Fundamentos y Funciones Matemáticas]] — complejidad
-> - Aplicación: [[05 - Análisis de Algoritmos II - Pseudocódigo y Tiempo Real]]
+> - Previo: [[01 - Relaciones de Recurrencia|tipo:prerequisito|01 - Relaciones de Recurrencia]] — definición
+> - Relacionado: [[04 - Análisis de Algoritmos I - Fundamentos y Funciones Matemáticas|tipo:ver_también|04 - Análisis de Algoritmos I - Fundamentos y Funciones Matemáticas]] — complejidad
+> - Aplicación: [[05 - Análisis de Algoritmos II - Pseudocódigo y Tiempo Real|tipo:ver_también|05 - Análisis de Algoritmos II - Pseudocódigo y Tiempo Real]]
 
 **Tags:** #recurrencia #recurrenciahomogenea #ecuacioncaracteristica #raicesdistintas #raizdoble #MATG1051 #unidad4 #ESPOL

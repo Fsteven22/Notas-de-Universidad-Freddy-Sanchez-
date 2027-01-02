@@ -170,7 +170,7 @@ tags: [matematicas-discretas, grafos, isomorfismo, invariantes, relacion-de-equi
 > [!note] 📊 Comparación de técnicas
 > 
 > |Técnica|Sirve para|Certeza que da|
-> |---|---|---|
+> |:---|:---|:---|
 > |Comparar $\lvert V\rvert$, $\lvert E\rvert$|Descartar rápido|Total si difieren|
 > |Comparar secuencia de grados|Descartar rápido|Total si difieren|
 > |Buscar ciclos de longitud $k$|Descartar con invariantes finos|Total si difieren|
@@ -282,10 +282,14 @@ tags: [matematicas-discretas, grafos, isomorfismo, invariantes, relacion-de-equi
 > 
 > [3] R. Johnsonbaugh, _Discrete Mathematics_, 8th ed. Hoboken, NJ, USA: Pearson, 2018, sec. 8.6 «Isomorphisms of Graphs», p. 415.
 
+---
+
+## 🔗 Conexiones
+
 > [!quote] 🔗 Conexiones
 > 
-> - [[01 - Grafos I - Conceptos Básicos y Recorridos]] — fundamentos previos: definiciones, tipos de grafos, Euler y Hamilton
-> - [[02 - Grafos II - Subgrafos, Matrices y Algoritmos]] — matriz de adyacencia, base para el Teorema de isomorfismo por matrices
+> - [[01 - Grafos I - Conceptos Básicos y Recorridos|tipo:ver_también|01 - Grafos I - Conceptos Básicos y Recorridos]] — fundamentos previos: definiciones, tipos de grafos, Euler y Hamilton
+> - [[02 - Grafos II - Subgrafos, Matrices y Algoritmos|tipo:ver_también|02 - Grafos II - Subgrafos, Matrices y Algoritmos]] — matriz de adyacencia, base para el Teorema de isomorfismo por matrices
 
 ---
 

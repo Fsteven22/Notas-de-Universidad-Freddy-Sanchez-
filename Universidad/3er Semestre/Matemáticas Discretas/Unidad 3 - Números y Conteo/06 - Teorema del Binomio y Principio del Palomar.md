@@ -50,7 +50,7 @@ tags: [matematicas-discretas, conteo, teorema-binomial, identidades, pascal, pal
 > $$(2x - 5y)^6 = \sum_{k=0}^{6} \binom{6}{k} (2x)^{6-k}(-5y)^k$$
 > 
 > |$k$|$\binom{6}{k}$|$(2x)^{6-k}$|$(-5y)^k$|Término|
-> |---|---|---|---|---|
+> |:---|:---|:---|:---|:---|
 > |0|1|$64x^6$|$1$|$64x^6$|
 > |1|6|$32x^5$|$-5y$|$-960x^5y$|
 > |2|15|$16x^4$|$25y^2$|$6000x^4y^2$|
@@ -73,7 +73,7 @@ tags: [matematicas-discretas, conteo, teorema-binomial, identidades, pascal, pal
 > 
 > $$\sum_{k=0}^{n}\binom{n}{k} = 2^n$$
 > 
-> > [!abstract]- Demostración Aplicamos el teorema binomial con $a = b = 1$: $$2^n = (1+1)^n = \sum_{k=0}^{n}\binom{n}{k} 1^{n-k} 1^k = \sum_{k=0}^{n}\binom{n}{k} \quad \blacksquare$$
+> > [!note]- Demostración Aplicamos el teorema binomial con $a = b = 1$: $$2^n = (1+1)^n = \sum_{k=0}^{n}\binom{n}{k} 1^{n-k} 1^k = \sum_{k=0}^{n}\binom{n}{k} \quad \blacksquare$$
 > 
 > **Interpretación:** La suma de los subconjuntos de tamaño 0, 1, 2, ..., $n$ de un [[04 - Cardinalidad y Leyes de Cardinalidad|Cardinalidad]] de $n$ elementos es igual al total de subconjuntos: $2^n$. Esto es consistente con lo visto en el principio de la multiplicación.
 
@@ -83,7 +83,7 @@ tags: [matematicas-discretas, conteo, teorema-binomial, identidades, pascal, pal
 > 
 > $$\binom{n+1}{k} = \binom{n}{k-1} + \binom{n}{k}$$
 > 
-> > [!abstract]- Demostración algebraica
+> > [!note]- Demostración algebraica
 > > 
 > > $$\binom{n}{k-1} + \binom{n}{k} = \frac{n!}{(n-k+1)!(k-1)!} + \frac{n!}{(n-k)!,k!}$$
 > > 
@@ -224,7 +224,7 @@ tags: [matematicas-discretas, conteo, teorema-binomial, identidades, pascal, pal
 > [!note] 📋 Técnica — Cómo identificar palomas y palomares
 > 
 > |Elemento|Papel|Pregunta a hacerse|
-> |---|---|---|
+> |:---|:---|:---|
 > |El conjunto más grande|**Palomas**|¿Qué objetos quiero "meter" en categorías?|
 > |Las categorías|**Palomares**|¿Cuántas categorías distintas hay?|
 > |La conclusión|**Colisión**|¿Cuántos objetos caen en la misma categoría?|
@@ -263,7 +263,7 @@ tags: [matematicas-discretas, conteo, teorema-binomial, identidades, pascal, pal
 > [!note] 🗺️ Chuleta — binomio y palomar en una tabla
 > 
 > | Herramienta | Fórmula o condición | Disparador: cuándo usarla |
-> |---|---|---|
+> |:---|:---|:---|
 > | Coeficiente binomial | $\binom{n}{k} = \dfrac{n!}{k!(n-k)!}$ | ¿Cuántos subconjuntos de $k$ elementos hay? |
 > | Teorema binomial | $(a+b)^n = \sum_{k=0}^{n}\binom{n}{k}a^{n-k}b^k$ | Expandir una suma elevada a $n$ |
 > | Identidad de Pascal | $\binom{n}{k} + \binom{n}{k+1} = \binom{n+1}{k+1}$ | Recorrer el triángulo sin factoriales |
@@ -310,11 +310,14 @@ tags: [matematicas-discretas, conteo, teorema-binomial, identidades, pascal, pal
 > - [ ] Aplico el principio del palomar a problemas de complejidad computacional.
 > - [ ] Conecto el teorema del binomio con distribuciones de probabilidad.
 
+---
+
+## 🔗 Conexiones
 
 > [!quote] 🔗 Conexiones
 > 
-> - Previo: [[05 - Permutaciones y Combinaciones]] — combinaciones
+> - Previo: [[05 - Permutaciones y Combinaciones|tipo:prerequisito|05 - Permutaciones y Combinaciones]] — combinaciones
 > - Relacionado: 04 - Recurrencia y Algoritmos — relación con recurrencias
-> - Aplicación: [[01 - Grafos I - Conceptos Básicos y Recorridos]]
+> - Aplicación: [[01 - Grafos I - Conceptos Básicos y Recorridos|tipo:ver_también|01 - Grafos I - Conceptos Básicos y Recorridos]]
 
 **Tags:** #matematicas-discretas #conteo #teorema-binomial #identidades #pascal #palomar #combinatoria #MATG1051

@@ -12,7 +12,7 @@ tags: [discretas, unidad4, guia-problemas]
 > Ejercicios resueltos de la **Guía de Problemas 4** — Matemáticas Discretas (MATG1051). Autores de la guía: Cristhian Hernández, Ebner Pineda, Liliana Pérez, Jennifer Avilés.
 >
 > |Sección|Tema|Ejercicios|
-> |---|---|---|
+> |:---|:---|:---|
 > |4.1|Pseudocódigo y algoritmos básicos|1–3|
 > |4.2|Notación asintótica: $O$ y $\Theta$|4–6|
 > |4.3|Modelado con recurrencias y método iterativo|7–9|
@@ -55,7 +55,7 @@ tags: [discretas, unidad4, guia-problemas]
 > **Paso 3 — Verificación con tabla:**
 >
 > |$n$|Divisores propios|Suma|¿Perfecto?|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |$6$|$1, 2, 3$|$6$|Verdadero|
 > |$12$|$1, 2, 3, 4, 6$|$16$|Falso|
 > |$28$|$1, 2, 4, 7, 14$|$28$|Verdadero|
@@ -100,7 +100,7 @@ tags: [discretas, unidad4, guia-problemas]
 > **Paso 4 — Traza:**
 >
 > |$i$|$s_i$|clave = $b$|ultimo|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |$1$|$a$|$a \ne b$|$0$|
 > |$2$|$b$|$b = b$|$2$|
 > |$3$|$a$|$a \ne b$|$2$|
@@ -150,7 +150,7 @@ tags: [discretas, unidad4, guia-problemas]
 > **Paso 3 — Análisis de comparaciones:** Cada fase recorre la matriz completa una vez: $n^2$ comparaciones $A[i][j] = 1$ en la fase de función y $n^2$ en la fase de sobreyectividad. Total $2n^2$ comparaciones en el peor caso.
 >
 > |Fase|Comparaciones|Orden|
-> |---|---|---|
+> |:---|:---|:---|
 > |Filas: exactamente un 1|$n^2$|$\Theta(n^2)$|
 > |Columnas: al menos un 1|$n^2$|$\Theta(n^2)$|
 > |Total peor caso|$2n^2$|$\Theta(n^2)$|
@@ -174,7 +174,7 @@ tags: [discretas, unidad4, guia-problemas]
 > **Paso 3 — Constantes testigo:**
 >
 > |Testigo|Valor|
-> |---|---|
+> |:---|:---|
 > |$C$|$28$|
 > |$k_0$|$1$|
 >
@@ -199,7 +199,7 @@ tags: [discretas, unidad4, guia-problemas]
 > **Paso 3 — Testigos:**
 >
 > |Cota|Constante|$k_0$|
-> |---|---|---|
+> |:---|:---|:---|
 > |Superior $f(n) \le 2n^3$|$c_2 = 2$|$1$|
 > |Inferior $f(n) \ge 1 \cdot n^3$|$c_1 = 1$|$3$|
 >
@@ -224,7 +224,7 @@ tags: [discretas, unidad4, guia-problemas]
 > **Paso 3 — Testigos:**
 >
 > |Cota|Constante|$k_0$|
-> |---|---|---|
+> |:---|:---|:---|
 > |Superior|$c_2 = 5/7$|$1$|
 > |Inferior|$c_1 = 1/2$|$50$|
 >
@@ -243,7 +243,7 @@ tags: [discretas, unidad4, guia-problemas]
 > $$a_n = a_{n-1} + a_{n-2}, \qquad a_1 = 1,\ a_2 = 2$$
 >
 > |$n$|$1$|$2$|$3$|$4$|$5$|$6$|
-> |---|---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|:---|
 > |$a_n$|$1$|$2$|$3$|$5$|$8$|$13$|
 >
 > **Paso 2 — Conexión con Fibonacci:** Con $F_1 = 1$, $F_2 = 1$, $F_{k} = F_{k-1} + F_{k-2}$, se tiene $a_n = F_{n+1}$.
@@ -263,7 +263,7 @@ tags: [discretas, unidad4, guia-problemas]
 > **Paso 1 — Calcular términos para conjeturar:**
 >
 > |$n$|$1$|$2$|$3$|$4$|$5$|
-> |---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|
 > |$x_n$|$1$|$3$|$5$|$7$|$9$|
 >
 > Conjetura: $x_n = 2n - 1$.
@@ -423,7 +423,7 @@ tags: [discretas, unidad4, guia-problemas]
 > **Paso 2 — Total:** $T(n) = 2n \cdot k(n)$. Como $k(n) = \Theta(\log n)$ (pues $\log_2 \sqrt{n} = \frac{1}{2}\log_2 n$), se tiene:
 >
 > |Cantidad|Valor|Orden|
-> |---|---|---|
+> |:---|:---|:---|
 > |Vueltas externas|$k(n) = \Theta(\log n)$|$\Theta(\log n)$|
 > |Incrementos por vuelta|$2n$|$\Theta(n)$|
 > |Total|$2n \cdot k(n)$|$\Theta(n \log n)$|
@@ -459,7 +459,7 @@ tags: [discretas, unidad4, guia-problemas]
 > Con $N = n^2$: $\frac{2}{3}(n^3-1) \le \sum \sqrt{i} \le n^3$. Restando $N = n^2$ abajo: $T(n) \ge \frac{2}{3}(n^3-1) - n^2 \ge \frac{1}{3}n^3$ para $n \ge 4$, y $T(n) \le n^3$.
 >
 > |Cota|Testigo|
-> |---|---|
+> |:---|:---|
 > |$T(n) \le 1 \cdot n^3$|$c_2 = 1$|
 > |$T(n) \ge \frac{1}{3}n^3\ (n \ge 4)$|$c_1 = 1/3$|
 >
@@ -472,7 +472,7 @@ tags: [discretas, unidad4, guia-problemas]
 > Ideas que debes llevarte: el pseudocódigo se analiza contando comparaciones u operaciones dominantes; $O$ acota por arriba y $\Theta$ encierra entre dos múltiplos; toda recurrencia necesita condiciones iniciales; la ecuación característica convierte recurrencias de orden 2 en una cuadrática; los términos no homogéneos agregan una solución particular; los lazos con división entre 2 producen $\log n$ y los lazos con raíz producen potencias fraccionarias que al sumarse dan $\Theta(n^3)$.
 >
 > |Técnica|Cuándo usarla|
-> |---|---|
+> |:---|:---|
 > |Conteo directo de vueltas|Pseudocódigo con for y while|
 > |Definición de $O$ / $\Theta$ con $C$ y $k_0$|Pruebas de complejidad polinómica|
 > |Iteración y detección de patrón|Recurrencias de primer orden y modelado|
@@ -508,14 +508,20 @@ tags: [discretas, unidad4, guia-problemas]
 > [!note] 🗺️ Diagrama — Resumen Visual
 >
 > ![[../Unidad 0 - Guias y Ejercicios/Diagramas/dis-u4-07-02-graph.svg]]
+>
+> **Se lee así:** el mapa de la Guía 4 agrupa los ejercicios en pseudocódigo (número perfecto, última ocurrencia y función sobreyectiva), asintótica (prueba $O(n^3)$ y $\Theta$ cúbica), recurrencias (escalera de Fibonacci, mitades $2n-1$ y Galápagos $1{,}3$), lineales (promedio y fracciones, orden 2 con 21 y 2, no homogénea más 4) y conteo ($n \log n$, $\log n$ y $n^3$ con raíz).
+
+---
+
+## 🔗 Conexiones
 
 > [!quote] 🔗 Conexiones
 > 
-> - Previo: [[01 - Relaciones de Recurrencia]] — definición y método iterativo
-> - Método: [[02 - Recurrencia Homogénea]] — ecuación característica
-> - Base: [[03 - Pseudocódigo y Algoritmos]] — escritura de pseudocódigo
-> - Análisis: [[04 - Análisis de Algoritmos I - Fundamentos y Funciones Matemáticas]] — notación $O$ y $\Theta$
-> - Aplicación: [[05 - Análisis de Algoritmos II - Pseudocódigo y Tiempo Real]] — conteo en código real
-> - Índice: [[../Matemáticas Discretas|Matemáticas Discretas]] — volver al índice de la unidad
+> - Previo: [[01 - Relaciones de Recurrencia|tipo:prerequisito|01 - Relaciones de Recurrencia]] — definición y método iterativo
+> - Método: [[02 - Recurrencia Homogénea|tipo:ver_también|02 - Recurrencia Homogénea]] — ecuación característica
+> - Base: [[03 - Pseudocódigo y Algoritmos|tipo:prerequisito|03 - Pseudocódigo y Algoritmos]] — escritura de pseudocódigo
+> - Análisis: [[04 - Análisis de Algoritmos I - Fundamentos y Funciones Matemáticas|tipo:ver_también|04 - Análisis de Algoritmos I - Fundamentos y Funciones Matemáticas]] — notación $O$ y $\Theta$
+> - Aplicación: [[05 - Análisis de Algoritmos II - Pseudocódigo y Tiempo Real|tipo:ver_también|05 - Análisis de Algoritmos II - Pseudocódigo y Tiempo Real]] — conteo en código real
+> - Índice: [[../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]] — volver al índice de la unidad
 
 **Tags:** #discretas #unidad4 #guia-problemas

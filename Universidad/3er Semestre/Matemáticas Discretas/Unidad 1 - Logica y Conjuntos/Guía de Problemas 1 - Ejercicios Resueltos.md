@@ -10,10 +10,10 @@ tags: [matematicas-discretas, guia-problemas, logica, conjuntos, induccion, demo
 > Ejercicios resueltos de la **Guía de Problemas 1** — Matemáticas Discretas (MATG1051). Autores de la guía: Cristhian Hernández, Ebner Pineda, Liliana Pérez, Jennifer Avilés.
 > 
 > |Sección|Tema|Ejercicios|
-> |---|---|---|
+> |:---|:---|:---|
 > |1.1|Proposiciones, tablas de verdad y circuitos|1–6|
 > |1.2|Condicionales y equivalencia lógica|7–12|
-> |1.3|Demostraciones e [[12 - Inducción matemática\|inducción matemática]]|15–22|
+> |1.3|Demostraciones e inducción matemática ([[03 - Inducción Matemática]])|15–22|
 > |1.4|Conjuntos, operaciones y demostraciones|23–28|
 
 ---
@@ -121,7 +121,7 @@ tags: [matematicas-discretas, guia-problemas, logica, conjuntos, induccion, demo
 > **Tabla de verdad:**
 > 
 > |$x_1$|$x_2$|$x_3$|$S = \neg x_3$|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |0|0|0|**1**|
 > |0|0|1|0|
 > |0|1|0|**1**|
@@ -144,7 +144,7 @@ tags: [matematicas-discretas, guia-problemas, logica, conjuntos, induccion, demo
 > ![[../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-ejercicio-guia1.png]]
 > 
 > |$p$|$q$|$r$|$p \to q$|$\neg r \lor p$|$(p\to q)\land(\neg r\lor p)$|$q \lor r$|$s$|
-> |---|---|---|---|---|---|---|---|
+> |:---|:---|:---|:---|:---|:---|:---|:---|
 > |V|V|V|V|V|V|V|**V**|
 > |V|V|F|V|V|V|V|**V**|
 > |V|F|V|F|V|F|V|**V**|
@@ -206,7 +206,7 @@ tags: [matematicas-discretas, guia-problemas, logica, conjuntos, induccion, demo
 > **Paso 1 — Calcular cada parte:**
 > 
 > |Subexpresión|Sustitución|Valor|
-> |---|---|---|
+> |:---|:---|:---|
 > |$\neg p$|$\neg V$|$F$|
 > |$\neg r$|$\neg F$|$V$|
 > |$\neg s$|$\neg F$|$V$|
@@ -234,7 +234,7 @@ tags: [matematicas-discretas, guia-problemas, logica, conjuntos, induccion, demo
 > **(a) Tabla de verdad:**
 > 
 > |$A$|$B$|$C$|$Y$|Motivo|
-> |---|---|---|---|---|
+> |:---|:---|:---|:---|:---|
 > |0|0|0|0|Ninguno autoriza|
 > |0|0|1|0|Solo C|
 > |0|1|0|0|Solo B|
@@ -308,7 +308,7 @@ tags: [matematicas-discretas, guia-problemas, logica, conjuntos, induccion, demo
 > **Verificación rápida con la tabla:**
 > 
 > |Fila|$A \lor (B \land C)$|$\neg(A \land B \land C)$|$Y$|Tabla|
-> |---|---|---|---|---|
+> |:---|:---|:---|:---|:---|
 > |$(0,1,1)$|$0 \lor 1 = 1$|$\neg 0 = 1$|**1**|1 ✅|
 > |$(1,1,1)$|$1 \lor 1 = 1$|$\neg 1 = 0$|**0**|0 ✅|
 > |$(1,0,0)$|$1 \lor 0 = 1$|$\neg 0 = 1$|**1**|1 ✅|
@@ -347,7 +347,7 @@ tags: [matematicas-discretas, guia-problemas, logica, conjuntos, induccion, demo
 > $$q \to p$$
 > 
 > |Nombre|Formal|En lenguaje común|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Original**|$q \to p$|Si cancelo en enero, obtengo el 10% de descuento.|
 > |**Recíproca**|$p \to q$|Si obtengo el 10% de descuento, entonces cancelé en enero.|
 > |**Inversa**|$\neg q \to \neg p$|Si no cancelo en enero, no obtengo el 10% de descuento.|
@@ -372,7 +372,7 @@ tags: [matematicas-discretas, guia-problemas, logica, conjuntos, induccion, demo
 > **Demostración:**
 > 
 > |Paso|Expresión|Justificación|
-> |---|---|---|
+> |:---|:---|:---|
 > |1|$r \to t$|Premisa 2|
 > |2|$\neg t$|Premisa 3|
 > |3|$\neg r$|Modus Tollens (1, 2)|
@@ -403,10 +403,10 @@ tags: [matematicas-discretas, guia-problemas, logica, conjuntos, induccion, demo
 > **Demostración:**
 > 
 > |Paso|Expresión|Justificación|
-> |---|---|---|
+> |:---|:---|:---|
 > |1|$e$|Premisa 4|
 > |2|$e \to \neg p$|Premisa 3|
-> |3|$\neg p$|[[01 - Reglas de Inferencia\|Modus Ponens]] (1, 2)|
+> |3|$\neg p$|[[01 - Reglas de Inferencia]] — Modus Ponens (1, 2)|
 > |4|$\neg b \lor p$|Premisa 5|
 > |5|$\neg b$|Resolución (3, 4): de $\neg p$ y $\neg b \lor p$ → $\neg b$|
 > |6|$v \to b$|Premisa 2|
@@ -435,7 +435,7 @@ tags: [matematicas-discretas, guia-problemas, logica, conjuntos, induccion, demo
 > **Demostración:**
 > 
 > |Paso|Expresión|Justificación|
-> |---|---|---|
+> |:---|:---|:---|
 > |1|$d(j)$|Premisa 4|
 > |2|$d(j) \to r(j)$|Instanciación Universal (IU) en Premisa 1|
 > |3|$r(j)$|Modus Ponens (1, 2)|
@@ -461,7 +461,7 @@ tags: [matematicas-discretas, guia-problemas, logica, conjuntos, induccion, demo
 > **Demostración:**
 > 
 > |Paso|Expresión|Justificación|
-> |---|---|---|
+> |:---|:---|:---|
 > |1|$u$|Premisa 2|
 > |2|$t \to \neg u$|Premisa 3|
 > |3|$\neg t$|Modus Tollens (1, 2): $u$ y $t \to \neg u$ → $\neg t$|
@@ -495,7 +495,7 @@ tags: [matematicas-discretas, guia-problemas, logica, conjuntos, induccion, demo
 > Trabajamos con esta hipótesis y las premisas para derivar una contradicción.
 > 
 > |Paso|Expresión|Justificación|
-> |---|---|---|
+> |:---|:---|:---|
 > |1|$p \land q \to r$|Premisa 1|
 > |2|$(p \to r) \to s$|Premisa 2|
 > |3|$t \lor \neg q$|Premisa 3|
@@ -933,14 +933,18 @@ tags: [matematicas-discretas, guia-problemas, logica, conjuntos, induccion, demo
 > - K. H. Rosen, _Discrete Mathematics and Its Applications_, 8th ed., McGraw-Hill, 2019.
 > - R. Johnsonbaugh, _Discrete Mathematics_, 8th ed., Pearson, 2017.
 
+---
+
+## 🔗 Conexiones
+
 > [!quote] 🔗 Conexiones
 > 
-> - Lógica proposicional: [[01 - Proposiciones y conectivos|Proposiciones y circuitos]] — base de los Ej. 1–6.
-> - Condicionales: [[02 - Proposiciones Condicionales y Equivalencia Lógica]] — base de los Ej. 7–12.
-> - Inferencia: [[01 - Reglas de Inferencia]] y [[02 - Reglas de Inferencia para Afirmaciones Cuantificadas]] — reglas usadas en Ej. 8–12.
-> - Cuantificadores: [[02 - Cuantificadores]] — base de los Ej. 13–14.
-> - Demostraciones e inducción: [[03 - Demostraciones]] y [[03 - Inducción Matemática]] — métodos de los Ej. 15–22.
-> - Conjuntos: [[01 - Conjuntos, Cardinalidad y Subconjuntos]], [[02 - Operaciones y Diagramas de Venn]] y [[03 - Leyes de Conjuntos]] — base de los Ej. 23–28.
-> - Siguiente: [[Guía de Problemas 2 - Ejercicios Resueltos]] — funciones, relaciones y sucesiones.
+> - Lógica proposicional: [[01 - Proposiciones y conectivos|tipo:ver_también|Proposiciones y circuitos]] — base de los Ej. 1–6.
+> - Condicionales: [[02 - Proposiciones Condicionales y Equivalencia Lógica|tipo:ver_también|02 - Proposiciones Condicionales y Equivalencia Lógica]] — base de los Ej. 7–12.
+> - Inferencia: [[01 - Reglas de Inferencia|tipo:ver_también|01 - Reglas de Inferencia]] y [[02 - Reglas de Inferencia para Afirmaciones Cuantificadas|tipo:ver_también|02 - Reglas de Inferencia para Afirmaciones Cuantificadas]] — reglas usadas en Ej. 8–12.
+> - Cuantificadores: [[02 - Cuantificadores|tipo:ver_también|02 - Cuantificadores]] — base de los Ej. 13–14.
+> - Demostraciones e inducción: [[03 - Demostraciones|tipo:ver_también|03 - Demostraciones]] y [[03 - Inducción Matemática|tipo:ver_también|03 - Inducción Matemática]] — métodos de los Ej. 15–22.
+> - Conjuntos: [[01 - Conjuntos, Cardinalidad y Subconjuntos|tipo:ver_también|01 - Conjuntos, Cardinalidad y Subconjuntos]], [[02 - Operaciones y Diagramas de Venn|tipo:ver_también|02 - Operaciones y Diagramas de Venn]] y [[03 - Leyes de Conjuntos|tipo:ver_también|03 - Leyes de Conjuntos]] — base de los Ej. 23–28.
+> - Siguiente: [[Guía de Problemas 2 - Ejercicios Resueltos|tipo:ver_también|Guía de Problemas 2 - Ejercicios Resueltos]] — funciones, relaciones y sucesiones.
 
 **Tags:** #matematicas-discretas #guia-problemas #logica #conjuntos #induccion #demostraciones #MATG1051

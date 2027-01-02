@@ -68,7 +68,7 @@ tags: [matematicas-discretas, logica-proposicional, reglas-de-inferencia, modus-
 > **Se lee así:** cada fila escribe "premisas $\Rightarrow$ conclusión" y el nombre de la regla: $p \to q,\ p \Rightarrow q$ es Modus Ponens (afirmar el antecedente), $p \to q,\ \neg q \Rightarrow \neg p$ es Modus Tollens (negar el consecuente), y conjunción, silogismo hipotético/disyuntivo, adición y simplificación son el resto de piezas.
 > 
 > | Regla de inferencia | Nombre |
-> |---|---|
+> |:---|:---|
 > | $p \to q,\ p \Rightarrow q$ | **Modus Ponens** |
 > | $p,\ q \Rightarrow p \wedge q$ | **Conjunción** |
 > | $p \to q,\ \neg q \Rightarrow \neg p$ | **Modus Tollens** |
@@ -214,7 +214,7 @@ tags: [matematicas-discretas, logica-proposicional, reglas-de-inferencia, modus-
 > $$\frac{p \wedge q \to r \qquad r \to s \qquad \neg s}{\therefore\ \neg p \vee \neg q}$$
 > 
 > | Paso | Proposición | Justificación |
-> |:---:|---|---|
+> |:---:|:---|:---|
 > | 1 | $r \to s,\ \neg s \Rightarrow \neg r$ | Modus Tollens |
 > | 2 | $p \wedge q \to r,\ \neg r \Rightarrow \neg(p \wedge q)$ | Modus Tollens |
 > | 3 | $\neg(p \wedge q) \equiv \neg p \vee \neg q$ | De Morgan |
@@ -279,7 +279,7 @@ tags: [matematicas-discretas, logica-proposicional, reglas-de-inferencia, modus-
 > Las siguientes **no son** reglas de inferencia válidas:
 > 
 > | Falacia | Forma inválida | ¿Por qué es incorrecta? |
-> |---|---|---|
+> |:---|:---|:---|
 > | **Afirmación del consecuente** | $q,\ p \to q \;\therefore p$ | $q$ puede ser verdadera por otras razones distintas a $p$ |
 > | **Negación del antecedente** | $\neg p,\ p \to q \;\therefore \neg q$ | Cuando $p$ es falsa, el condicional no dice nada sobre $q$ |
 
@@ -327,9 +327,9 @@ tags: [matematicas-discretas, logica-proposicional, reglas-de-inferencia, modus-
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Modus Ponens vs Tollens?::$p \to q, p \vdash q$ vs $p \to q, \neg q \vdash \neg p$.
-> - ¿Afirmar el consecuente?::Falacia: $p \to q, q \not\vdash p$.
-> - ¿Argumento válido?::Hipótesis verdaderas ⇒ conclusión verdadera, siempre.
+> - ¿Modus Ponens vs Tollens?::$p \to q, p \vdash q$ vs $p \to q, \neg q \vdash \neg p$. <!--SR:!2027-02-15,1,250-->
+> - ¿Afirmar el consecuente?::Falacia: $p \to q, q \not\vdash p$. <!--SR:!2027-02-15,1,250-->
+> - ¿Argumento válido?::Hipótesis verdaderas ⇒ conclusión verdadera, siempre. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -337,9 +337,9 @@ tags: [matematicas-discretas, logica-proposicional, reglas-de-inferencia, modus-
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Matemáticas Discretas|Matemáticas Discretas]]
-> - Siguiente: [[02 - Reglas de Inferencia para Afirmaciones Cuantificadas]] · Inducción: [[03 - Inducción Matemática]]
-> - Base: [[03 - Demostraciones]]
+> - Mapa de contenido: [[../../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]]
+> - Siguiente: [[02 - Reglas de Inferencia para Afirmaciones Cuantificadas|tipo:ver_también|02 - Reglas de Inferencia para Afirmaciones Cuantificadas]] · Inducción: [[03 - Inducción Matemática|tipo:ver_también|03 - Inducción Matemática]]
+> - Base: [[03 - Demostraciones|tipo:prerequisito|03 - Demostraciones]]
 
 ---
 

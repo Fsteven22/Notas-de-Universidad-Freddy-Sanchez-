@@ -14,7 +14,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > **Diferencia con el Cálculo:**
 > 
 > |Área|Tipo|Ejemplos|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Cálculo / Análisis**|Continuo|Funciones reales, límites, derivadas, integrales|
 > |**Matemática Discreta**|Discreto|Números enteros, grafos, proposiciones lógicas|
 > 
@@ -27,7 +27,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > **Algunas aplicaciones:**
 > 
 > |Área|Aplicación|
-> |---|---|
+> |:---|:---|
 > |**Teoría de Grafos**|Redes de computadoras, diseño de circuitos, GPS, redes de transporte|
 > |**Criptografía**|Seguridad de la información, algoritmos RSA y AES|
 > |**Teoría de Juegos**|Inteligencia artificial, toma de decisiones en sistemas multiagente|
@@ -56,7 +56,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > Analicemos los siguientes enunciados:
 > 
 > |#|Enunciado|¿Es proposición?|¿Por qué?|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |1|Ninguna persona estudia Arqueología.|✅ Sí|Puede ser V o F|
 > |2|¿Mariana revisó el aula virtual?|❌ No|Es una pregunta|
 > |3|La tierra es el único planeta con árboles.|✅ Sí|Puede ser V o F|
@@ -113,7 +113,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-negacion.png]]
 >
 > |$p$|$\neg p$|
-> |:-:|:-:|
+> |:---:|:---:|
 > |V|F|
 > |F|V|
 >
@@ -137,7 +137,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-disjuncion.png]]
 >
 > |$p$|$q$|$p \vee q$|
-> |:-:|:-:|:-:|
+> |:---:|:---:|:---:|
 > |V|V|V|
 > |V|F|V|
 > |F|V|V|
@@ -160,7 +160,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-conjuncion.png]]
 >
 > |$p$|$q$|$p \wedge q$|
-> |:-:|:-:|:-:|
+> |:---:|:---:|:---:|
 > |V|V|**V**|
 > |V|F|F|
 > |F|V|F|
@@ -183,7 +183,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-disjuncion-exclusiva.png]]
 >
 > |$p$|$q$|$p \veebar q$|
-> |:-:|:-:|:-:|
+> |:---:|:---:|:---:|
 > |V|V|F|
 > |V|F|**V**|
 > |F|V|**V**|
@@ -210,7 +210,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-condicional.png]]
 >
 > |$p$|$q$|$p \rightarrow q$|
-> |:-:|:-:|:-:|
+> |:---:|:---:|:---:|
 > |V|V|V|
 > |V|F|**F**|
 > |F|V|V|
@@ -229,7 +229,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > Todas las siguientes expresiones son equivalentes a "$si\ p\ entonces\ q$":
 > 
 > |Forma|Ejemplo|
-> |---|---|
+> |:---|:---|
 > |$q$ **si** $p$|Laura está en forma si va al gym|
 > |$p$ **solo si** $q$|Hace calor solo si está lloviendo|
 > |$q$ **es necesario para** $p$|Terminar el calor es necesario para que comience el verano|
@@ -240,7 +240,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > [!example] ✏️ Reescribir en forma "si p entonces q"
 > 
 > |Proposición original|Forma estándar|
-> |---|---|
+> |:---|:---|
 > |Una condición necesaria para que comience el verano es que termine el calor.|Si comienza el verano, entonces termina el calor.|
 > |Alan aprobó el examen de Álgebra si estudió todos los temas.|Si Alan estudió todos los temas, entonces aprobó el examen de Álgebra.|
 > |Hace calor solo si está lloviendo.|Si hace calor, entonces está lloviendo.|
@@ -253,7 +253,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > Dado el condicional $p \rightarrow q$:
 > 
 > |Proposición|Definición|Equivalencia|
-> |---|---|---|
+> |:---|:---|:---|
 > |**Original**|$p \rightarrow q$|—|
 > |**Recíproco**|$q \rightarrow p$|No equivalente al original|
 > |**Contrarrecíproco**|$\neg q \rightarrow \neg p$|✅ Equivalente al original|
@@ -271,7 +271,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-bicondicional.png]]
 >
 > |$p$|$q$|$p \leftrightarrow q$|
-> |:-:|:-:|:-:|
+> |:---:|:---:|:---:|
 > |V|V|**V**|
 > |V|F|F|
 > |F|V|F|
@@ -290,7 +290,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > ![[../../Unidad 0 - Guias y Ejercicios/Diagramas/dis-u1-03-03-graph.svg]]
 > 
 > | Conectivo            | Símbolo               | Nombre               | Falso cuando...              |
-> | -------------------- | --------------------- | -------------------- | ---------------------------- |
+> |:---|:---|:---|:---|
 > | Negación             | $\neg p$              | NO $p$               | $p$ es verdadero             |
 > | Disyunción           | $p \vee q$            | $p$ O $q$            | Ambas son falsas             |
 > | Conjunción           | $p \wedge q$          | $p$ Y $q$            | Al menos una es falsa        |
@@ -319,7 +319,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > Por precedencia: $\neg p \vee q \wedge r \equiv ((\neg p) \vee (q \wedge r))$
 > 
 > |Paso|Operación|Resultado|
-> |---|---|---|
+> |:---|:---|:---|
 > |1|$VL(\neg p) = 1 - 0 = 1$|$V$|
 > |2|$VL(q \wedge r) = \min{1, 0}$|$F$|
 > |3|$VL((\neg p) \vee (q \wedge r)) = \max{1, 0}$|**V**|
@@ -329,7 +329,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > **Dado:** $VL(q) = VL(r) = F,\ VL(p) = V$.
 > 
 > |Expresión|Desarrollo|Resultado|
-> |---|---|---|
+> |:---|:---|:---|
 > |$p \wedge q \rightarrow r$|$VL(p \wedge q) = F$, luego $F \rightarrow F$|**V**|
 > |$p \vee \neg q \rightarrow r$|$VL(\neg q) = V$, $VL(p \vee V) = V$, luego $V \rightarrow F$|**F**|
 > |$p \rightarrow (q \rightarrow r)$|$VL(q \rightarrow r) = V$ (antecedente falso), luego $V \rightarrow V$|**V**|
@@ -339,7 +339,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-negacion-condicional.png]]
 > 
 > |$p$|$q$|$\neg q$|$p \rightarrow q$|$\neg(p \rightarrow q)$|$p \wedge \neg q$|
-> |:-:|:-:|:-:|:-:|:-:|:-:|
+> |:---:|:---:|:---:|:---:|:---:|:---:|
 > |V|V|F|V|F|F|
 > |V|F|V|**F**|**V**|**V**|
 > |F|V|F|V|F|F|
@@ -369,28 +369,28 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > **Leyes de identidad:**
 > 
 > |Ley|Expresión|
-> |---|---|
+> |:---|:---|
 > |Identidad $\vee$|$p \vee F \equiv p$|
 > |Identidad $\wedge$|$p \wedge V \equiv p$|
 > 
 > **Leyes de dominación:**
 > 
 > |Ley|Expresión|
-> |---|---|
+> |:---|:---|
 > |Dominación $\vee$|$p \vee V \equiv V$|
 > |Dominación $\wedge$|$p \wedge F \equiv F$|
 > 
 > **Leyes de idempotencia:**
 > 
 > |Ley|Expresión|
-> |---|---|
+> |:---|:---|
 > |Idempotencia $\vee$|$p \vee p \equiv p$|
 > |Idempotencia $\wedge$|$p \wedge p \equiv p$|
 > 
 > **Leyes de complemento:**
 > 
 > |Ley|Expresión|
-> |---|---|
+> |:---|:---|
 > |Complemento $\vee$|$p \vee \neg p \equiv V$ (tautología)|
 > |Complemento $\wedge$|$p \wedge \neg p \equiv F$ (contradicción)|
 > |Doble negación|$\neg(\neg p) \equiv p$|
@@ -398,35 +398,35 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > **Leyes conmutativas:**
 > 
 > |Ley|Expresión|
-> |---|---|
+> |:---|:---|
 > |Conmutativa $\vee$|$p \vee q \equiv q \vee p$|
 > |Conmutativa $\wedge$|$p \wedge q \equiv q \wedge p$|
 > 
 > **Leyes asociativas:**
 > 
 > |Ley|Expresión|
-> |---|---|
+> |:---|:---|
 > |Asociativa $\vee$|$(p \vee q) \vee r \equiv p \vee (q \vee r)$|
 > |Asociativa $\wedge$|$(p \wedge q) \wedge r \equiv p \wedge (q \wedge r)$|
 > 
 > **Leyes distributivas:**
 > 
 > |Ley|Expresión|
-> |---|---|
+> |:---|:---|
 > |Distributiva $\vee$ sobre $\wedge$|$p \vee (q \wedge r) \equiv (p \vee q) \wedge (p \vee r)$|
 > |Distributiva $\wedge$ sobre $\vee$|$p \wedge (q \vee r) \equiv (p \wedge q) \vee (p \wedge r)$|
 > 
 > **[[01 - Algebra de Proposiciones|Leyes de De Morgan]]:**
 > 
 > |Ley|Expresión|
-> |---|---|
+> |:---|:---|
 > |De Morgan 1|$\neg(p \vee q) \equiv \neg p \wedge \neg q$|
 > |De Morgan 2|$\neg(p \wedge q) \equiv \neg p \vee \neg q$|
 > 
 > **Equivalencias con el condicional:**
 > 
 > |Equivalencia|Expresión|
-> |---|---|
+> |:---|:---|
 > |Condicional|$p \rightarrow q \equiv \neg p \vee q$|
 > |Negación del condicional|$\neg(p \rightarrow q) \equiv p \wedge \neg q$|
 > |Contrarrecíproco|$p \rightarrow q \equiv \neg q \rightarrow \neg p$|
@@ -462,7 +462,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > Cada conectivo lógico se corresponde con una **compuerta** en circuitos digitales:
 > 
 > |Compuerta|Conectivo|Símbolo|Comportamiento|
-> |---|---|---|---|
+> |:---|:---|:---|:---|
 > |**NOT**|$\neg p$|Triángulo con círculo|Invierte la entrada|
 > |**AND**|$p \wedge q$|Forma D|Verdadero solo si ambas entradas son 1|
 > |**OR**|$p \vee q$|Forma curvada|Verdadero si al menos una entrada es 1|
@@ -482,14 +482,14 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > **Compuerta NOT:**
 > 
 > |$A$|$\neg A$|
-> |:-:|:-:|
+> |:---:|:---:|
 > |0|1|
 > |1|0|
 > 
 > **Compuerta AND:**
 > 
 > |$A$|$B$|$A \wedge B$|
-> |:-:|:-:|:-:|
+> |:---:|:---:|:---:|
 > |0|0|0|
 > |0|1|0|
 > |1|0|0|
@@ -498,7 +498,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > **Compuerta OR:**
 > 
 > |$A$|$B$|$A \vee B$|
-> |:-:|:-:|:-:|
+> |:---:|:---:|:---:|
 > |0|0|0|
 > |0|1|1|
 > |1|0|1|
@@ -507,7 +507,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > **Compuerta XOR:**
 > 
 > |$A$|$B$|$A \veebar B$|
-> |:-:|:-:|:-:|
+> |:---:|:---:|:---:|
 > |0|0|0|
 > |0|1|1|
 > |1|0|1|
@@ -538,7 +538,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > ![[../../Unidad 0 - Guias y Ejercicios/Figuras/ChatGPT Image 20 may 2026, 13_05_26.png]]
 > 
 > |$p$|$q$|$r$|$\neg p$|$\neg p \vee q$|$(\neg p \vee q) \wedge r$|
-> |:-:|:-:|:-:|:-:|:-:|:-:|
+> |:---:|:---:|:---:|:---:|:---:|:---:|
 > |0|0|0|1|1|0|
 > |0|0|1|1|1|1|
 > |0|1|0|1|1|0|
@@ -561,7 +561,7 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 > ```
 > 
 > |$A$|$B$|$S = A \veebar B$|$C = A \wedge B$|
-> |:-:|:-:|:-:|:-:|
+> |:---:|:---:|:---:|:---:|
 > |0|0|0|0|
 > |0|1|1|0|
 > |1|0|1|0|
@@ -692,12 +692,12 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Único caso donde $p \to q$ es $F$?::$p = V$, $q = F$ (fila 2); el resto es $V$.
-> - ¿$p \to q$ sin $\to$?::$\neg p \vee q$.
-> - ¿De Morgan para $\wedge$?::$\neg(p \wedge q) \equiv \neg p \vee \neg q$.
-> - ¿Tautología vs contingencia?::Tautología: toda la columna $V$; contingencia: mezcla $V$/$F$.
-> - ¿Serie y paralelo en circuitos?::Serie = AND ($\wedge$), paralelo = OR ($\vee$).
-> - ¿Guía 1 ej. 4–6 qué piden?::Tabla+clasificación, valor con asignación y circuito de la bóveda.
+> - ¿Único caso donde $p \to q$ es $F$?::$p = V$, $q = F$ (fila 2); el resto es $V$. <!--SR:!2027-02-15,1,250-->
+> - ¿$p \to q$ sin $\to$?::$\neg p \vee q$. <!--SR:!2027-02-15,1,250-->
+> - ¿De Morgan para $\wedge$?::$\neg(p \wedge q) \equiv \neg p \vee \neg q$. <!--SR:!2027-02-15,1,250-->
+> - ¿Tautología vs contingencia?::Tautología: toda la columna $V$; contingencia: mezcla $V$/$F$. <!--SR:!2027-02-15,1,250-->
+> - ¿Serie y paralelo en circuitos?::Serie = AND ($\wedge$), paralelo = OR ($\vee$). <!--SR:!2027-02-15,1,250-->
+> - ¿Guía 1 ej. 4–6 qué piden?::Tabla+clasificación, valor con asignación y circuito de la bóveda. <!--SR:!2027-02-15,1,250-->
 
 ---
 
@@ -705,8 +705,8 @@ tags: [matematicas-discretas, logica-proposicional, conectivos-logicos, tablas-d
 
 > [!info] 📚 Seguir estudiando
 >
-> - Mapa de contenido: [[../../Matemáticas Discretas|Matemáticas Discretas]]
-> - Siguiente: [[02 - Proposiciones Condicionales y Equivalencia Lógica]]
+> - Mapa de contenido: [[../../Matemáticas Discretas|tipo:referencia|Matemáticas Discretas]]
+> - Siguiente: [[02 - Proposiciones Condicionales y Equivalencia Lógica|tipo:ver_también|02 - Proposiciones Condicionales y Equivalencia Lógica]]
 
 ---
 
