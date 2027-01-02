@@ -2,314 +2,272 @@
 dg-publish: false
 ---
 
-# 📐 FORMATO-MATDISC — contrato de formato de las notas de Matemáticas Discretas
+# 🧮 FORMATO-MATDISC — Contrato de materia de Matemáticas Discretas
 
-> [!info] 📖 Fuente única de verdad
-> Este contrato vive en `Universidad/Herramientas/Mantenimiento/` (junto al validador que lo
-> aplica), **no** dentro de la carpeta de la materia: es una herramienta de auditoría, no una nota
-> que el sitio publique. Sus hermanos son `FORMATO-SBD.md` y `FORMATO-DISENO.md`, en la misma
-> carpeta.
+> [!info] 📖 Contrato que hereda del maestro y lo moldea
+> **Versión:** 2.0.0 (2027-01-01) · **Hereda de:** `FORMATO-MAESTRO.md` 4.0.0 (R1–R33, 12 módulos, 5 perfiles).
+> **Código de cátedra:** MATG1051 · **Perfil por defecto:** `clase` · **Módulos activos:** `M-TEORIA`, `M-MATEMATICAS`, `M-MERMAID`, `M-CODIGO`.
+> **Validador canónico:** `qa_formato_maestro.py --materia MATDISC` (alias `--materia MATDIS`).
 >
-> Las **34 notas de clase** de la materia ya comparten cuatro secciones núcleo y un estilo de
-> prosa propio (callouts, emojis, tabla resumen, metas por nivel). Este contrato lo fija por
-> escrito: cualquier sesión (humana o asistente) debe escribir notas de Matemáticas Discretas que
-> **pasen** `qa_formato_matdisc.py`.
+> Este archivo **no repite** las reglas R1–R33: las hereda del maestro y declara solo lo que MATDISC moldea para su propio contenido (**D1–D11**). Si una regla local y el maestro parecen chocar, manda el maestro. Vive en `Universidad/Herramientas/Mantenimiento/`, no dentro de la carpeta de la materia.
 >
-> La diferencia con los otros contratos: aquí **no hay decks de clase**. El material son guías de
-> problemas, lecciones, talleres y exámenes (43 PDF). Por eso **R15 no aplica** y las capturas son
-> figuras propias, no láminas.
+> **Nota de numeración:** la v1 llamaba R1–R17 a sus reglas locales y esas etiquetas chocaban con el maestro (por ejemplo, su R17 era el bloque de definición, mientras la R17 del maestro es la alineación de tablas). En la v2 las molduras locales se llaman **D1–D11**; al final hay un mapa de la v1 a la v2.
 
-## Las 17 reglas
-
-### R1 · Frontmatter
+```yaml
+extends: FORMATO-MAESTRO.md
+modulos: [M-TEORIA, M-MATEMATICAS, M-MERMAID, M-CODIGO]
+perfil_default: clase
+codigo_catedra: MATG1051
+flashcards_tag: discretas
 ```
----
-dg-publish: true
-tags: [MATG1051, unidadN, temas...]
----
-```
-Sin `dg-publish: true` la nota no se publica (`qa_omitidas.py` la detecta). El código de la
-cátedra es **MATG1051** (en SBD es TICG1018, en Diseño CCPG1042). Los `tags:` del frontmatter son
-los mismos hashtags que van al pie de la nota (R13), en forma de lista.
 
-### R2 · Título H1 con emoji
-`# 🧮 Divisibilidad y Números Primos`. Emoji visible + texto.
+## 1 · Qué hereda MATDISC del maestro
 
-### R3 · Secciones H2 con emoji, separadas por `---`
-Cada nota de clase arranca con `## 🎯 Introducción` y cierra con sus secciones de cierre. Las
-**cuatro secciones núcleo** que comparten las 34 notas de clase son:
+| Bloque | Reglas heredadas | Qué significa en MATDISC |
+|---|---|---|
+| Frontmatter y título | R1, R2, R23, R24 | `dg-publish: true`, `tags` con `MATG1051` + unidad + temas, un solo H1 con emoji; `version`, `changelog` y `quality` opcionales (recomendados, D9) |
+| Secciones y jerarquía | R3, R29 | H2 con emoji y `---` en raíz; H1 → H2 → H3 sin saltos; las 8 canónicas del maestro en las notas `clase` y el molde local de D1–D2 |
+| Callouts | R4–R9 | Todo el cuerpo dentro de callouts; título obligatorio; línea `>` en blanco tras el header; separadores internos; anidado plegable `> > [!success]-`; etiquetas en negrita |
+| Metas y repaso | R10, R11, R21 | Metas con checkboxes `- [ ]`; directiva `#flashcards/discretas-uN` en raíz; tarjetas dentro del callout `🧠` con metadata SR obligatoria |
+| Assets y rutas | R12, R15, R16 | Un `../` por nivel hasta `Unidad 0 - Guias y Ejercicios/…` (`../../` desde las subcarpetas de U1); PDF/PPTX **nunca** embebidos; SVG solo en `Diagramas/`; figuras PNG en `Figuras/`; nada de `_texto/`, `Contenido Extra/` ni `Herramientas/` |
+| Lectura visual | R14, R20 | Pie de imagen numerado en cada figura PNG/Tabla de verdad; etiquetas `**Se lee así:**`, `**Por qué importa:**`, `**Ejemplo:**` en diagramas y visuales no intuitivos; al menos una etiqueta en callouts 📖 que no sean bibliografía |
+| Tablas | R17 | Cabecera semántica, separador con alineación explícita (`:---`, `:---:`, `---:`), mínimo 2 columnas y 1 fila de datos, dentro de callout |
+| Diagramas | R18, R25–R28 | Solo SVG embebido (nunca mermaid crudo); `.mmd` con cabecera `%%` línea por campo; generado con `mmdc_ligero.py`, nunca a mano; `.mmd` y `.svg` hermanos; `SVG` no obsoleto; naming canónico (D5) |
+| Código y matemáticas | R19, R26, R32 | `M-MATEMATICAS` activo para LaTeX `$$ $$`; `M-CODIGO` activo para los bloques de seudocódigo de la Unidad 4; sin `M-PYTHON-IMG` (las gráficas de función van como asset matemático `.py` con `tipo: funcion-matematica`, R26) |
+| Enlaces | R22, R33 | Enlaces tipados en `Conexiones` y `Seguir estudiando`; todo wikilink resuelto; enlaces externos en Markdown, sin URLs desnudas |
+| Texto sano | R30, R31 | UTF-8 sin BOM, sin mojibake ni placeholders; sin HTML ni SVG inline (salvo `<!--SR:...-->`) |
+| Cierre | R13 | `**Tags:**` al pie en raíz, separado del último callout por `---` y línea en blanco |
 
-```
+## 2 · Molduras locales de MATDISC (D1–D11)
+
+### D1 · Esqueleto canónico de la materia (moldea R3)
+
+Las **notas de clase** de MATDISC comparten un esqueleto editorial flexible: el maestro exige 8 secciones canónicas y la materia añade 2 secciones históricas propias (`Resumen Visual` y `Errores Comunes y Principios Lógicos`) que se conservan cuando la nota ya las tiene. Orden recomendado:
+
+```markdown
 ## 🎯 Introducción
-## <secciones temáticas del tema>
+## 📐 Definiciones Formales
+## <secciones temáticas: 🔵 …, 🟢 …, 🟡 …, 🧮 …, 🏛️ … >
+## 📝 Ejercicios Propuestos
 ## 📊 Resumen Visual
+## ⚠️ Errores Comunes y Principios Lógicos
 ## 📚 Referencias
 ## ✅ Metas de Aprendizaje
+## 🔁 Repaso SR (flashcards)
+## 🔗 Conexiones
+## 🔗 Seguir estudiando
 ```
 
-> [!info] 📖 Qué cuenta como emoji
-> El validador acepta los bloques de emoji de Unicode: *Miscellaneous Symbols* (2600-27BF),
-> *Dingbats* (2B00-2BFF), *Supplemental Symbols* (1F000-1FAFF), flechas (2190-21FF) y
-> **Técnico (2300-23FF)** — este último cubre los emoji de reloj y cronómetro
-> (⏱️ U+23F1, ⌛ U+231B, ⏳ U+23F3), que antes se rechazaban por un hueco en el rango.
-> La misma regla se aplica en `qa_formato_diseno.py` y `qa_formato_sbd.py`.
+- **8 secciones canónicas obligatorias en `clase`:** `Introducción`, `Definiciones Formales`, `Ejercicios Propuestos`, `Metas de Aprendizaje`, `Referencias`, `Repaso SR`, `Conexiones`, `Seguir estudiando` (las exige el maestro R3 cuando `M-TEORIA` está activo).
+- **2 secciones locales recomendadas:** `Resumen Visual` (mapa/tabla de cierre) y `Errores Comunes y Principios Lógicos` (trampas típicas). Si existen, llevan emoji y `---`.
+- `Definiciones Formales` va **justo después** de `Introducción` con un callout de glosario (`> [!note] 📐 Definiciones clave`). Los títulos temáticos históricos como `📋 Definición Formal` **no** sustituyen la sección canónica: se conservan como sección temática y se añade la canónica.
+- Las secciones históricas de ejercicios (`Ejercicios Progresivos`, `Ejercicios Resueltos del Curso`, `Ejercicios de Clase — …`, `Ejercicios Propuestos (Guía 1)`) se renombran a `## 📝 Ejercicios Propuestos`; si la nota no trae ejercicios, se redacta la sección con problemas nuevos por nivel (D7).
+- `Repaso SR` va después de `Metas de Aprendizaje`; `Conexiones` y `Seguir estudiando` cierran el cuerpo; `Referencias` puede quedar antes de `Metas` (orden histórico de la materia) o al final, sin reordenar lo ya existente.
+- Cada H2 lleva emoji visible y se separa de la siguiente H2 con `---` en raíz.
+- No se renombran las secciones temáticas de cada lección (`🔵 Divisibilidad`, `🌉 Ciclos de Euler`, …): son propias del tema.
 
-Las secciones temáticas son variables (cada unidad tiene las suyas). Las secciones opcionales que
-ya usa parte de la materia y que **deben** llevar emoji si existen: `🔁 Repaso SR (flashcards)`,
-`🔗 Seguir estudiando`, `⚠️ Errores Comunes y Principios`, `📝 Ejercicios Propuestos`.
+### D2 · Perfiles que usa la materia (moldea R3)
 
-**Separador:** cada H2 va precedido de una línea `---` (salvo el primero de la nota).
-
-**Perfiles.** El validador distingue las notas por su ruta:
-
-| Perfil | Se aplica a | H2 requeridas |
+| Perfil | Dónde aplica en MATDISC | H2 requeridas |
 |---|---|---|
-| `clase` | `Unidad N - …/0X - …md` | las **4** núcleo |
-| `guia` | `Unidad N - …/Guía de Problemas N - Ejercicios Resueltos.md` | ninguna (**0**), pero todo H2 que exista lleva emoji |
-| `indice` | notas raíz (`Matemáticas Discretas.md`, `Índice de Contenido.md`, `Recursos Visuales.md`, `Bienvenida y Syllabus….md`) | ninguna (**0**), pero todo H2 que exista lleva emoji |
+| `clase` | Las 22 notas `Unidad 2…6 - …/NN - ….md` | Las 8 canónicas de D1 + temáticas |
+| `clase-anidada` | Las 12 notas de `Unidad 1 - Logica y Conjuntos/{I..IV} - …/NN - ….md` | El maestro las clasifica `indice` (0 requeridas) porque la carpeta inmediata no empieza por `Unidad N`; el estándar editorial de MATDISC es el mismo de D1 |
+| `guia` | Las 6 `Unidad N - …/Guía de Problemas N - Ejercicios Resueltos.md` | El maestro las clasifica `indice` y `qa_formato_matdisc.py` las trata como `guia`: conservan su esqueleto de bloques de ejercicios + `Metas de Aprendizaje` + `Resumen Visual`; no exigen las 8 canónicas |
+| `indice` | Las 4 raíces (`Matemáticas Discretas.md`, `Índice de Contenido.md`, `Recursos Visuales.md`, `Bienvenida y Syllabus Matemáticas Discretas.md`) | 0; todo H2 que exista lleva emoji |
 
-> [!tip] 💡 Por qué solo cuatro secciones y no doce
-> La materia **no** tiene un esqueleto único: las unidades 1 y 2 (lógica) son más extensas
-> (Repaso SR, Seguir estudiando, Errores Comunes) y las unidades 3–6 son más compactas. El
-> contrato fija el mínimo común —Introducción, Resumen Visual, Referencias, Metas— y deja las
-> secciones extra a criterio del tema. Copiar el esqueleto de otra materia sería inventar
-> secciones que nadie pidió.
+- `qa_formato_maestro.py` solo reconoce `clase` cuando la carpeta inmediata empieza por `Unidad N - ` y el archivo por `NN - `; por eso las 12 notas de U1 y las 6 guías cuentan como `indice` en el maestro.
+- `qa_formato_matdisc.py` es el validador histórico de la materia (perfiles `clase` / `guia` / `indice`); sigue en 0 hallazgos y no sustituye al maestro.
 
-### R4 · TODO el contenido dentro de callouts
-Ningún bloque de prosa, tabla, lista, embed o fórmula vive fuera de un callout. Si un diagrama
-va suelto, se envuelve en un callout con título.
+### D3 · Módulos activos y lo que implican (moldea R32)
 
-### R5 · Callout con título siempre
-`> [!note] 📋 Definición — Divisibilidad`: tipo + emoji + texto. Nunca un callout sin título.
+- **Activos:** `M-TEORIA` (definiciones, tablas de verdad, ejercicios, metas, flashcards), `M-MATEMATICAS` (LaTeX `$$ $$` en 854 bloques), `M-MERMAID` (152 `.mmd` → 148 `.svg`), `M-CODIGO` (seudocódigo de `Unidad 4` y de las guías).
+- **Inactivos:** `M-CIRCUITOS`, `M-PYTHON-IMG`, `M-DATOS-VISUALES`, `M-PROYECTOS`, `M-DOCUMENTACION`, `M-IDIOMAS`, `M-VOCABULARIO`, `M-ETICA-PENSAMIENTO`.
+- Los bloques de seudocódigo y las trazas van en fences `text` (o sin lenguaje) con `title="…"` cuando el bloque tenga etiqueta; si se usa un lenguaje real (`python`, `java`, …), R19 exige `title` y coherencia con `lang`.
+- Las definiciones, leyes y tablas de verdad van en prosa, LaTeX y tablas Markdown dentro de callouts, nunca como fence de código.
+- Las gráficas de función (si aparecen) usan asset `.py` con metadata R26 y `tipo: funcion-matematica`; `M-MATEMATICAS` las habilita.
 
-### R6 · Línea en blanco `>` después del encabezado del callout
-El callout arranca con una línea `>` sola, salvo los callouts 📖 de bibliografía, que pueden
-arrancar con prosa directo.
+### D4 · Lecturas visuales, pies de imagen y bloque de definición (moldea R14, R15 y R20)
 
-### R7 · Separadores internos dentro de un callout
-- Antes de un embed `> ![[...]]`: línea `>` vacía.
-- Antes de una tabla `> |...`: línea `>` vacía.
-- Entre dos párrafos de prosa: una línea `>` vacía entre medio.
-- Los items del mismo punto/lista van pegados.
+1. **Pie de imagen numerado** (R20): toda figura rastreable (PNG de `Figuras/`, tablas de verdad generadas) lleva inmediatamente después del embed `**Pie de imagen:**` con lista `1. **Elemento:** …`.
+2. **Etiquetas de lectura** (R14):
+   - Diagrama SVG (nuevo o no intuitivo): `**Se lee así:**`, `**Por qué importa:**` y `**Ejemplo:**`.
+   - Figura PNG didáctica o tabla de verdad: `**Se lee así:**` + `**Por qué importa:**` (el Pie de imagen no exime de la lectura).
+   - Callout 📖 que no sea bibliografía: al menos una etiqueta de lectura; los callouts `> [!quote] 📖 Fuentes consultadas` son bibliografía y no la necesitan.
+3. **Bloque de definición canónico** (hereda la R17 local de la v1): un callout cuyo título empieza por `Definición`/`Definiciones`:
+   - nombra el objeto (`Definición — Negación`, no `Definición` a secas);
+   - si hay fórmula, va **arriba** (`**Fórmula:**` o `$$`);
+   - toda tabla de verdad lleva su **figura PNG encima** (generada con `gen_tablas_verdad.py`, sin editar a mano) y la tabla Markdown debajo como respaldo;
+   - incluye lectura y ejemplo (`**Ejemplo:**`);
+   - no contiene callouts anidados (se aplanan a texto o se eliminan).
+   - La excepción de R20 para callouts 📖 con emoji aplica solo a capturas de material de clase, que en MATDISC no existen: aquí toda figura se lee.
+4. **Renumeración de tablas de verdad:** si se edita una tabla, se regenera su figura (`gen_tablas_verdad.py`) y se valida con `qa_figuras_tabla_verdad.py`; el PNG debe coincidir píxel a píxel.
 
-### R8 · Callout anidado plegado en las guías de ejercicios
+### D5 · Naming y catálogo de diagramas de MATDISC (moldea R27 y R28)
+
+Patrón canónico para diagramas:
+
+```text
+dis-uX-YY-NN-<tipo>.mmd
+dis-uX-YY-NN-<tipo>.svg
 ```
-> [!example] 📋 Ejercicio 3
->
-> Enunciado...
->
-> > [!success]- ✅ Solución
-> >
-> > Respuesta...
-```
-Prefijo `> >` en dos niveles.
 
-### R9 · Ejemplos con etiqueta en negrita
-Dentro del callout: `> **Ejemplo:**`, `> **Se lee así:**`, `> **Por qué importa:**`.
+- `dis` = Matemáticas Discretas · `uX` = unidad 1–6 · `YY` = **número de la nota** (`01`, `02`, …) · `NN` = correlativo del diagrama según su orden de aparición en la nota (`01`, `02`, …).
+- `YY` debe coincidir con el número del archivo de nota y `uX` con la unidad; el validador reporta `R27-naming-nota` cuando no coincide.
+- Los diagramas de notas raíz o material general usan `dis-u0-00-NN-<tipo>`.
+- La fuente `.mmd` lleva la cabecera obligatoria R18 (`version`, `author`, `date`, `description`, `generator`) con una línea `%%` por campo; `generator: "mmdc_ligero.py"` y `date` en `YYYY-MM-DD`.
+- Render y verificación: `mmdc_ligero.py` → re-render y comparación con `verifica_mmd.py`; el `.svg` debe ser más reciente que su `.mmd` (R28).
 
-### R10 · Metas de Aprendizaje con checkboxes
-```
-> [!note] 📋 Nivel Básico
->
-> - [ ] Distingo divisibilidad de divisibilidad exacta.
-```
-Un callout por nivel, contenido como checkboxes.
+| Sufijo | Qué es | Mermaid |
+|---|---|---|
+| `-graph` | panorama, cadena de pasos, comparación o mapa conceptual | `flowchart` |
+| `-flow` | algoritmo, procedimiento o decisión | `flowchart` |
 
-### R11 · Flashcards SR dentro de la sección Repaso
-```
-#flashcards/matdisc-uN
+- En MATDISC los diagramas son **flowcharts** (no se usan `mindmap`, `classDiagram` ni `sequenceDiagram`).
+- Migración pendiente: los 148 SVG actuales numeran `YY` con la secuencia histórica de lecciones (u1-03 en la nota 01, p. ej.); al migrar se renumeran por nota y se actualizan los embeds de cada `.md` en el mismo commit.
+
+### D6 · Flashcards SR de la materia (moldea R11 y R21)
+
+```markdown
+## 🔁 Repaso SR (flashcards)
+
+#flashcards/discretas-uN
 
 > [!note] 🧠 Repasa con el plugin Spaced Repetition
 >
-> - ¿Pregunta?::Respuesta.
+> - ¿Pregunta?::Respuesta. <!--SR:!2027-02-15,1,250-->
 ```
-La línea `#flashcards/matdisc-uN` queda **fuera** del callout (es una directive del plugin), pero
-**todas** las líneas `- Q::A` van dentro del `> [!note] 🧠`.
 
-### R12 · Rutas de assets correctas y existentes
-- Diagramas: `../Unidad 0 - Guias y Ejercicios/Diagramas/…` (o `../../…` si la nota vive un nivel
-  más hondo, como las subcarpetas `I - …`, `II - …`).
-- Figuras raster: `../Unidad 0 - Guias y Ejercicios/Figuras/…`.
-- El archivo referenciado **debe existir**: un embed con nombre suelto (`![[Pasted image….png]]`)
-  no resuelve aunque el archivo esté en otra carpeta.
-- **Todo SVG embebido tiene su `.mmd` fuente al lado** (`R12-svg-sin-mmd`).
-- **Todo SVG de diagrama vive en `Unidad 0 - Guias y Ejercicios/Diagramas/`** (`R12-diagrama-fuera`).
-- **Un PDF solo se embebe en el índice de la materia y en las guías de problemas** (son el material
-  que el estudiante abre). En una nota de clase el PDF se **cita**, no se embebe
-  (`R12-clase-embebida`).
+- Directiva local: `#flashcards/discretas-uN` (`u1`…`u6`) fuera del callout, **una sola vez** por nota. Es el tag real que ya usan las 16 notas con repaso (`discretas-u1` en U1, `discretas-u2` en U2); el `matdisc-uN` que mencionaba la v1 queda superado.
+- Cada tarjeta: `- Pregunta::Respuesta` dentro del callout `🧠` con metadata SR `<!--SR:!YYYY-MM-DD,intervalo,facilidad-->` obligatoria (R21; 75 tarjetas existentes aún sin metadata).
+- Volumen sugerido: 6–10 tarjetas por nota de clase, centradas en definiciones, propiedades y criterios de decisión.
 
-### R13 · Tags al pie
-`**Tags:** #MATG1051 #unidad3 #...` al final de la nota.
+### D7 · Ejercicios y metas por nivel (moldea R8 y R10)
 
-### R14 · Todo lo visual se explica (no se transcribe)
-> [!warning] 🚨 La regla que separa "leer la nota" de "leer la guía"
-> Un embed sin lectura propia es una transcripción: es tan difícil de entender como el material
-> original. Cada pieza visual lleva, **en las líneas siguientes**, una interpretación propia.
+- **Ejercicios:** los `## 📝 Ejercicios Propuestos` de cada nota agrupan problemas por nivel (`Nivel 1 — Básico`, `Nivel 2 — Intermedio`, `Nivel 3 — Avanzado`) y cada ejercicio con su solución en callout anidado plegable `> > [!success]- ✅ Solución`.
+- **Guías de Problemas:** conservan su formato de cuaderno resuelto `> [!example] ✏️ Ejercicio N` + `> > [!success]- ✅ Solución`; en las notas, los `> >` sueltos sin callout (`R8-doble-gt-sin-callout`, estado actual 129 en 4 notas) se convierten en contenido plano o en callout anidado según corresponda.
+- **Metas:** tres callouts `> [!note] Nivel Básico`, `Nivel Intermedio` y `Nivel Avanzado` dentro de `## ✅ Metas de Aprendizaje`, cada meta como checkbox `- [ ]` en primera persona (`Explico…`, `Clasifico…`, `Resuelvo…`).
+- Los bloques de conexiones (`> [!quote] 🔗 Conexiones`, `Previo/Siguiente`) van bajo su H2 `## 🔗 Conexiones` o `## 🔗 Seguir estudiando`, nunca colgados dentro de `Metas` (si no, R10 los lee como metas sin checkbox).
 
-**Qué exige R14:**
-1. **Cada PNG de figura** va seguido de una de estas etiquetas:
-   `**Se lee así:**` · `**Por qué importa:**` · `**Ejemplos:**` / `**Ejemplo:**` · `**Nota:**`
-   — o de prosa propia de **≥ 60 caracteres** que no sea la ruta del embed.
-   La ruta del propio embed **no cuenta** como explicación.
-2. **Cada SVG (mermaid)** va seguido de la misma lectura.
-3. **Cada callout 📖** lleva **al menos una** de esas etiquetas en su interior.
-   Excepción: los callouts 📖 de "Fuentes consultadas" son bibliografía y no necesitan lectura.
+### D8 · Material de clase en PDF y figuras (moldea R12 y R15)
 
-**Etiquetas aceptadas (case-insensitive):** `Se lee así` · `Por qué importa` · `Ejemplo(s)` ·
-`Nota` · `Cómo se lee` · `Verificación` · `Analogía` · `Resumen` · `Para qué sirve` ·
-`Qué notas` · `Pista` · `Cómo se aplica` · `Truco`.
+- Los **43 PDF** de la materia (14 guías, 6 lecciones, 5 talleres, 17 exámenes, 1 material de clase) y el DOCX de guía se **enlazan** con alias legible y emoji 📎 (`[[…/Guía de problemas 2.pdf|📎 Guía 2]]`), nunca se embeben: el maestro R12 marca cualquier embed `.pdf/.docx/.pptx` como `R12-clase-embebida` (H).
+- La excepción histórica de la v1 (permitir embed de PDF en el índice y en las guías) queda **anulada** por el maestro; afecta a 40 embeds en 7 archivos.
+- Rutas: desde una nota de unidad `../Unidad 0 - Guias y Ejercicios/...`; desde una nota de U1 en subcarpeta o desde una guía `../../Unidad 0 - Guias y Ejercicios/...`.
+- Figuras raster en `Unidad 0 - Guias y Ejercicios/Figuras/` con nombre temático (`venn-2-conjuntos.png`, `tabla-verdad-….png`); diagramas en `.../Diagramas/`.
+- Nunca se referencian `_texto/`, `Contenido Extra/`, `Herramientas/`, `site/`, `Reportes/` ni `SVG-Pipeline/`.
 
-**Cómo se escribe una buena lectura** (3 párrafos, en este orden):
+### D9 · Frontmatter de calidad y versionado (moldea R23 y R24)
 
-| Etiqueta | Qué responde | Mínimo |
+Aunque el maestro los declara opcionales, en MATDISC se recomienda adoptarlos al revisar una nota:
+
+```yaml
+version: "1.2.0"
+changelog:
+  - v: "1.2.0"
+    date: "2027-01-01"
+    changes: "Qué cambió en esta versión."
+quality:
+  read_time_min: 18
+  difficulty: 3
+  completeness: 1.00
+  prerequisites:
+    - Lógica proposicional básica
+```
+
+- `version` SemVer; `changelog` con `v`, `date` y `changes`; `quality` con `read_time_min` (minutos), `difficulty` (1–5), `completeness` (0.00–1.00) y `prerequisites` (lista).
+
+### D10 · Figuras y assets matemáticos (moldea R25 y R26)
+
+- Todo SVG embebido tiene fuente hermana: `.mmd` (Mermaid) o `.py` con metadata R26 solo si es gráfica de función matemática.
+- Las tablas de verdad se generan con `Universidad/Herramientas/Mantenimiento/gen_tablas_verdad.py` y se auditan con `qa_figuras_tabla_verdad.py`; la tabla Markdown de la nota es la fuente única de verdad.
+- Prohibido SVG dibujado a mano o por script ad hoc sin fuente y metadata.
+
+### D11 · Referencias, enlaces y cierre (moldea R22, R33 y R13)
+
+- `## 📚 Referencias` reúne las fuentes en callout `> [!quote] 📖 Fuentes consultadas` con numeración IEEE; puede ir antes de `Metas` (orden histórico de la materia).
+- Todos los wikilinks de `Conexiones` y `Seguir estudiando` llevan tipo: `[[destino|tipo:referencia|Alias]]`. Tipos válidos (R22): `definición`, `ejemplo`, `ejercicio`, `referencia`, `prerequisito`, `ver_también`, `ampliación` (y sus variantes sin tilde).
+- Enlaces internos de las guías y del índice también se validan (R33): deben resolver a una nota o asset existente o ser URL Markdown; nada de URLs desnudas.
+- `**Tags:** #MATG1051 #unidadN …` al pie en raíz, separado del último callout por `---` y línea en blanco (R13).
+
+## 3 · Trazabilidad de las molduras
+
+| Moldura | Regla del maestro que moldea | Verificación |
 |---|---|---|
-| `**Se lee así:**` | ¿Qué dice la imagen **en su propia forma**? (qué cajas hay, qué flechas, qué filas) | 2–4 frases |
-| `**Por qué importa:**` | ¿Qué **consecuencia** tiene? ¿Qué error evita? | 1–3 frases |
-| `**Ejemplo:**` | ¿Cómo se aplica a **un caso propio** del curso? | 1 frase con caso concreto |
+| D1 | R3 | `R3-seccion-falta`, `R3-sin-separador`, `R3-h2-emoji` |
+| D2 | R3 | `perfil_nota` en `qa_formato_maestro.py` + `qa_formato_matdisc.py` histórico |
+| D3 | R19, R26, R32 | `R19-snippet-sin-title`, `R19-lang-incoherente`, `MOD-*` |
+| D4 | R14, R17, R20 | `R14-embed-sin-explicacion`, `R20-falta`, `R20-formato` + `qa_formato_matdisc.py` (bloque de definición) + `qa_figuras_tabla_verdad.py` |
+| D5 | R18, R27, R28 | `R27-naming`, `R27-naming-nota`, `R18-campos-faltantes`, `R28-svg-obsoleto`, `R25-*` |
+| D6 | R11, R21 | `R11-sin-directiva`, `R21-sr-metadata` |
+| D7 | R8, R10 | `R8-doble-gt-sin-callout`, `R10-metas-checkbox` |
+| D8 | R12, R15, R16 | `R12-clase-embebida`, `R12-ruta-profundidad`, `R12-embed-rota`, `R12-ajeno` |
+| D9 | R23, R24 | informativo (sin hallazgo) |
+| D10 | R25, R26 | `R25-*`, `R26-*` |
+| D11 | R13, R22, R33 | `R13-tags-final`, `R22-sin-tipo`, `R22-tipo-invalido`, `R33-*` |
 
-### R15 · No aplica en esta materia
-No hay decks de clase: el material son guías de problemas, lecciones, talleres y exámenes. No
-hay láminas que capturar ni "deck + página" que citar. Si algún día la cátedra sube diapositivas,
-esta regla se reactiva como en `FORMATO-DISENO.md`.
+## 4 · Mapa de la v1 (R1–R17) a la v2 (D1–D11)
 
-### R16 · Nada de material ajeno
-`_texto/`, `Contenido Extra/`, docs de `Herramientas/` — no se referencian ni se embeben
-(`R12-ajeno`).
-
-### R17 · Bloque de definición canónico
-> [!info] 📖 El orden en que el cerebro procesa una definición
-> Primero la **fórmula** (es lo que se memoriza), después el **visual** (es lo que se ve),
-> luego la **lectura** (es lo que se entiende) y al final el **ejemplo** (es lo que se aplica).
-> Un bloque de definición que empieza con un párrafo y esconde la fórmula al final obliga a leer
-> dos veces.
-
-Todo callout cuyo título es una definición (`Definición`, `Definición N — Objeto`, `Definiciones…`,
-`Recordatorio: Definición de X`) sigue este bloque:
-
-```markdown
-> [!info] 📋 Definición — Negación
->
-> **Fórmula:** $\neg p$
->
-> Sea $p$ una proposición. La **negación** de $p$ es la proposición que dice que $p$ es falsa.
->
-> ![[../../Unidad 0 - Guias y Ejercicios/Figuras/tabla-verdad-negacion.png]]
->
-> |$p$|$\neg p$|
-> |:-:|:-:|
-> |V|F|
-> |F|V|
->
-> **Se lee así:** una sola columna de entrada y una de salida: el valor de la derecha es el
-> contrario del de la izquierda, fila a fila.
->
-> **Ejemplo:** Si $p$ es «llueve», entonces $\neg p$ es «no llueve».
-```
-
-**Dentro de una definición no hay callouts anidados.** La caja exterior ya dice «esto es una
-definición»; meterle dentro otra caja con icono y título (un `[!example]`, un `[!tip]`, un
-`[!warning]`…) compite con ella y se ve como **caja dentro de caja**: el lector no sabe si lo
-que ve es parte de la definición u otra cosa.
-
-- Si el contenido aporta, se **aplana a texto plano** conservando su rótulo:
-  `> **Observación:** el conjunto vacío no es lo mismo que el conjunto {0}.`
-- Si solo **repite** lo que ya dice la lectura, se **elimina**: sobra.
-- Las tablas markdown y las listas necesitan su línea en blanco (`>`) para renderizarse.
-
-> [!warning] ⚠️ Esto solo aplica a las definiciones
-> En los **ejercicios** el callout anidado sí significa algo: es la solución del enunciado
-> (`✏️ Ejercicio N` → `✅ Solución guiada`). Ese patrón se conserva intacto.
-
-**Qué exige R17 (lo comprueba `qa_formato_matdisc.py`):**
-
-| # | Exigencia | Código del validador |
+| v1 | Regla local | Dónde vive en la v2 |
 |---|---|---|
-| 1 | El título **nombra el objeto**: vale `Definición — Negación`, no `Definición` a secas | `R17-titulo-generico` |
-| 2 | Si hay fórmula (`**Fórmula:**` o `$$`), va **arriba**: es el primer contenido del bloque | `R17-formula-no-arriba` |
-| 3 | Toda **tabla de verdad** lleva su **figura PNG encima** (la tabla markdown queda debajo, como respaldo textual copiable) | `R17-tv-sin-figura` |
-| 4 | El bloque tiene **lectura** (`**Se lee así:**` u otra etiqueta de R14) | `R17-sin-lectura` |
-| 5 | El bloque tiene **ejemplo** (`**Ejemplo:**`) | `R17-sin-ejemplo` |
-| 6 | El bloque **no tiene callouts anidados**: todo su contenido va en texto plano | `R17-callout-anidado` |
+| R1 | Frontmatter | Heredada (maestro R1) |
+| R2 | H1 con emoji | Heredada (maestro R2) |
+| R3 | Secciones, emoji, `---` y perfiles | D1 y D2 (más las 8 canónicas del maestro) |
+| R4–R9 | Callouts, título, `>`, separadores, anidado, etiquetas | Heredadas (maestro R4–R9) |
+| R10 | Metas con checkboxes | D7 |
+| R11 | Flashcards SR | D6 |
+| R12 | Rutas, `.mmd` hermano, PDF y material ajeno | D8 y D10 (PDF ya no se embebe) |
+| R13 | Tags al pie | D11 |
+| R14 | Lecturas visuales | D4 |
+| R15 | No aplica (no hay decks) | D8 (material de clase enlazado) |
+| R16 | Nada de material ajeno | D8 |
+| R17 | Bloque de definición canónico | D4.3 |
+| — | Tablas de verdad (figura + tabla) | D4.3 y D10 |
+| — | Naming de diagramas (`dis-uX-YY-NN-tipo`) | D5 |
 
-**Quién es un callout de definición:** el título empieza por `Definición`/`Definiciones` (con o sin
-número) o por `Recordatorio: Definición`. **No** son definiciones los callouts de error
-(`❌ Error 2: … (viola **definición**)`).
+## 5 · Receta de producción para una nota de MATDISC
 
-**Las figuras de tabla de verdad** no se dibujan a mano: las genera
-`Universidad/Herramientas/Mantenimiento/gen_tablas_verdad.py`, que **lee las tablas de las notas**
-(fuente única de verdad), las deduplica y dibuja un PNG por tabla distinta. Si editas una tabla,
-regenera las figuras:
+1. **Esqueleto** de D1 con `---` entre H2 (R2, R3).
+2. **Callouts** con título y línea `>` en blanco; contenido dentro de callouts (R4–R9).
+3. **Definiciones y temáticas**: LaTeX `$$ $$`, tablas con alineación explícita, bloque de definición canónico (D4, R17).
+4. **Diagramas**: `.mmd` con cabecera `%%` → `mmdc_ligero.py` → verificación → embed SVG + etiquetas de lectura (R14, R18, R25–R28, D5).
+5. **Figuras PNG y tablas de verdad**: `gen_tablas_verdad.py` / figuras temáticas → embed + `**Se lee así:**` + `**Pie de imagen:**` numerado (D4, R14, R20).
+6. **Ejercicios y metas** por nivel (R8, R10, D7).
+7. **Repaso SR**: directiva `#flashcards/discretas-uN` + callout `🧠` con metadata (R11, R21, D6).
+8. **Cierre**: `Conexiones` y `Seguir estudiando` tipados (R22, D11), `Referencias`, `**Tags:**` al pie (R13).
+9. **Material de clase**: enlazar PDF con alias 📎, nunca embeber (D8).
+10. **Auditar** hasta 0 hallazgos con `qa_formato_maestro.py --materia MATDISC` y `qa_formato_matdisc.py`; confirmar UTF-8 sin BOM (R30).
 
-```
+## 6 · Cómo se audita
+
+```bash
+# Materia completa (carga este contrato: módulos, perfil y código de cátedra)
+py -3.12 "Universidad/Herramientas/Mantenimiento/qa_formato_maestro.py" --materia MATDISC --detalle
+
+# Nota única con detalle y modo estricto
+py -3.12 "Universidad/Herramientas/Mantenimiento/qa_formato_maestro.py" \
+  --solo "Universidad/3er Semestre/Matemáticas Discretas/Unidad 3 - Números y Conteo/01 - Divisibilidad y Números Primos.md" \
+  --detalle --estricto
+
+# Validador histórico de la materia (perfiles propios y bloque de definición)
+py -3.12 "Universidad/Herramientas/Mantenimiento/qa_formato_matdisc.py"
+
+# Figuras de tablas de verdad
 py -3.12 "Universidad/Herramientas/Mantenimiento/gen_tablas_verdad.py"
 py -3.12 "Universidad/Herramientas/Mantenimiento/qa_figuras_tabla_verdad.py"
 ```
 
-El QA de figuras comprueba que el PNG en disco es **pixel a pixel** el que produce el script: una
-figura desfasada (tabla editada sin regenerar) falla.
+- **Validador canónico:** `qa_formato_maestro.py` (R1–R33 + molduras que tienen verificación automática).
+- `qa_formato_matdisc.py` es el validador histórico de la materia: comprueba el estándar previo de 17 reglas locales y sigue en 0 hallazgos; no sustituye al maestro.
+- Severidades: **H** (rompe lectura/publicación), **W** (desviación de formato), **I** (informativa). `--estricto` hace fallar también los W.
 
-## Material que NO entra
-`_texto/` (extracciones de texto de los libros, solo local), `Contenido Extra/`,
-docs de `Herramientas/`.
+## 7 · Estado actual (2027-01-01)
 
-## Receta de producción
+> [!info] 🧭 Punto de partida de la migración a maestro v4
+> La auditoría canónica de la materia (44 `.md`) reporta **1226 hallazgos**: **H = 169**, **W = 1057**. Histograma: R17 alineación 234 · R18 campos `.mmd` 149 · R28 SVG obsoleto 148 · R8 `> >` suelto 129 (H) · R27 naming-nota 112 · R3 secciones canónicas 88 · R17 separador 75 · R21 metadata SR 75 · R22 enlaces sin tipo 65 · R20 Pie de imagen 50 · R12 PDF embebido 40 (H) · R33 wikilink roto 16 · R33 enlace roto 14 · R10 metas checkbox 9 · R14 embed sin lectura 9 · R5 tipo de callout inválido 5 · R27 naming 3 · R33 URL desnuda 2 · R7 callouts pegados 2 · R30 placeholder 1.
 
-### Diagramas (SVG)
-Todos los diagramas viven en `Unidad 0 - Guias y Ejercicios/Diagramas/` y son **mermaid**, con su
-fuente `.mmd` **al lado** (R12-svg-sin-mmd). En esta materia son **flowcharts** (nada de mindmap,
-classDiagram ni sequenceDiagram).
-
-**Naming:** `dis-uX-YY-NN-tipo.svg` / `dis-uX-YY-NN-tipo.mmd`
-- `dis` Discretas · `uX` unidad · `YY` nota · `NN` correlativo del diagrama en esa nota.
-- `tipo` ∈ {-graph (panorama/comparación), -flow (procedimiento con decisiones)}.
-
-**Render:**
-```
-py -3.12 Herramientas/SVG-Pipeline/mmdc_ligero.py -i X.mmd -o X.svg -b white
-$env:PUPPETEER_EXECUTABLE_PATH="C:\Program Files\Google\Chrome\Application\chrome.exe"
-```
-
-**Reglas de sintaxis mermaid (las que fallan sin avisar):**
-- Un SVG **siempre** necesita su `.mmd`. Si falta, se reconstruye desde el SVG y se valida
-  re-renderizando y comparando texto visible + viewBox. **Nunca** se sobrescribe un `.mmd` que ya
-  está en git.
-- La dirección del flowchart se deduce del **eje por el que todas las aristas avanzan** (abajo =
-  TB, derecha = LR); sumar desplazamientos se anula con las aristas de retroceso.
-- El rombo de mermaid no está centrado en el origen: se reconoce por la forma del polígono, no
-  por su centro.
-
-### Figuras raster (PNG)
-1. Viven en `Unidad 0 - Guias y Ejercicios/Figuras/`.
-2. Nombre **temático**: `venn-2-conjuntos.png`, `demo-grafo-euler.png` — nunca `Pasted image
-   20260613145551.png`.
-3. El contenido se extrae **por herramienta** (OCR del PNG o texto del PDF de origen), no a ojo.
-4. En la nota se embeben y se **leen** (R14).
-
-### Nota nueva: orden de trabajo
-1. Esqueleto con los H2 del perfil y `---` entre ellos.
-2. Callouts con definiciones y ejemplos (**R4**, **R5**, **R6**, **R9**).
-3. Diagramas: escribir el `.mmd`, renderizar, embeber dentro de un callout, y **leerlo** (**R14**).
-4. Metas con checkboxes (**R10**) y flashcards dentro del callout 🧠 (**R11**).
-5. `**Tags:**` al pie (**R13**) y los mismos tags en el frontmatter (**R1**).
-6. Auditar y corregir hasta 0 hallazgos.
-
-## Cómo se audita
-```
-py -3.12 "Universidad/Herramientas/Mantenimiento/qa_formato_matdisc.py" --solo "3er Semestre/Matemáticas Discretas"
-```
-Severidades: **H** (error duro, rompe lectura o el sitio) y **W** (desviación de formato).
-`--estricto` también hace fallar los W. `--fix-rutas` repara automáticamente los embeds con
-profundidad incorrecta cuando la profundidad correcta sí existe.
-
-> [!success] ✅ Estado actual
-> _Línea base de la auditoría de arranque (2026-11-10): **670 hallazgos** en las 44 notas_
-> (150 SVG sin `.mmd`, 100 callouts sin línea en blanco, 90 embeds sin lectura, 69 embeds fuera de
-> callout, 51 prosa fuera de callout, 40 frontmatters sin `tags:`, 32 embeds rotos, 32 H2 sin
-> emoji, 25 callouts 📖 sin lectura, 18 secciones núcleo faltantes).
-> Se cierra por bloques: assets → `.mmd` → formato mecánico → lecturas.
+> [!warning] ⏳ Deuda heredada de la etapa anterior al maestro v4
+> `qa_formato_matdisc.py` (histórico) permanece en **0 hallazgos** en las 44 notas. La migración al maestro v4 se cierra por bloques: contrato → pase mecánico (R17 alineación/separadores, R5, R7, R8, R22, R30, R33, R10) → assets (R18 cabeceras, R27 renumeración por nota, R28 regeneración, R20 pies, R12 PDF a enlaces) → R3 secciones canónicas en las 22 notas `clase` (y las 12 de U1) → R14 lecturas faltantes y R21 metadata SR → validación final a 0 en ambos validadores.
 
 ## Nota de ubicación
-Este contrato **no** vive en `3er Semestre/Matemáticas Discretas/`: es una herramienta, y el sitio
-publica la carpeta de la materia. Vive en `Universidad/Herramientas/Mantenimiento/`, junto al
-validador que lo aplica (`qa_formato_matdisc.py`) y a sus hermanos (`FORMATO-SBD.md`,
-`FORMATO-DISENO.md`).
+
+Este contrato **no** vive en `3er Semestre/Matemáticas Discretas/`: es una herramienta de auditoría y el sitio no publica la carpeta `Mantenimiento/`. Vive en `Universidad/Herramientas/Mantenimiento/`, junto a `FORMATO-MAESTRO.md`, `qa_formato_maestro.py` y su hermano histórico `qa_formato_matdisc.py`.
