@@ -175,7 +175,7 @@ dg-publish: true
 > **3.** ¿Qué portadores son mayoritarios en silicio tipo N y en silicio tipo P?
 >
 
-> [!success]- ✅ Respuestas — Nivel 1 — Básico
+> [!success]- ✅ Respuestas · Nivel 1 — Básico
 >
 > **1.** Cobre $\sim10^{-6}\,\Omega\cdot\text{cm}$ < silicio $50$ a $50\times10^3\,\Omega\cdot\text{cm}$ < mica $\sim10^{12}\,\Omega\cdot\text{cm}$.
 >
@@ -193,7 +193,7 @@ dg-publish: true
 > **3.** Explica por qué aumenta la conductividad de un semiconductor al iluminarlo.
 >
 
-> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+> [!success]- ✅ Respuestas · Nivel 2 — Intermedio
 >
 > **1.** Tipo N: el átomo pentavalente tiene un electrón extra que queda libre como portador mayoritario.
 >
@@ -211,7 +211,7 @@ dg-publish: true
 > **3.** Un material disminuye rápidamente su resistividad al aumentar la temperatura. ¿Es conductor, semiconductor o aislante?
 >
 
-> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+> [!success]- ✅ Respuestas · Nivel 3 — Avanzado
 >
 > **1.** $\lambda = hc/E_g = 1240/1.1 \approx 1127\,\text{nm}$, en el infrarrojo cercano.
 >

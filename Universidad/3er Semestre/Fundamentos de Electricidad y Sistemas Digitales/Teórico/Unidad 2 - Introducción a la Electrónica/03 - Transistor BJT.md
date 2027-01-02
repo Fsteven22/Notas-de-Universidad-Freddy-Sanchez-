@@ -190,7 +190,7 @@ dg-publish: true
 > **3.** ¿En qué región está el BJT si $I_B=0$ y $V_{CE}\approx V_{CC}$?
 >
 
-> [!success]- ✅ Respuestas — Nivel 1 — Básico
+> [!success]- ✅ Respuestas · Nivel 1 — Básico
 >
 > **1.** $I_C=\beta I_B = 100\times20\,\mu\text{A}=2\,\text{mA}$; $I_E=I_C+I_B=2.02\,\text{mA}$.
 >
@@ -208,7 +208,7 @@ dg-publish: true
 > **3.** Si $I_B=0$ y la carga está conectada al colector, ¿qué región y estado (abierto/cerrado) corresponde?
 >
 
-> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+> [!success]- ✅ Respuestas · Nivel 2 — Intermedio
 >
 > **1.** $I_B \ge I_{C(sat)}/\beta_{forzada} = 50\,\text{mA}/10 = 5\,\text{mA}$.
 >
@@ -226,7 +226,7 @@ dg-publish: true
 > **3.** Explica por qué un amplificador lineal no debe entrar en corte ni en saturación.
 >
 
-> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+> [!success]- ✅ Respuestas · Nivel 3 — Avanzado
 >
 > **1.** $I_{C(sat)}\approx12/100=120\,\text{mA}$; $I_B\ge120/20=6\,\text{mA}$; $R_B=(5-0.7)/0.006\approx717\,\Omega$ (valor comercial cercano: $680$–$720\,\Omega$).
 >

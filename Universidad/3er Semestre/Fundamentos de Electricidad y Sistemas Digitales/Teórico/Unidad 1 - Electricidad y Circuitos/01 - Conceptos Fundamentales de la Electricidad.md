@@ -270,7 +270,7 @@ dg-publish: true
 > **3.** Por un conductor pasan $12\,\text{C}$ en $4\,\text{s}$. ¿Cuál es la corriente?
 >
 
-> [!success]- ✅ Respuestas — Nivel 1 — Básico
+> [!success]- ✅ Respuestas · Nivel 1 — Básico
 >
 > **1.** $Q = n\cdot e = 5\times10^{15}\times1.60\times10^{-19} = 8\times10^{-4}\,\text{C} = 0.8\,\text{mC}$ (negativa si se cuenta la carga del electrón).
 >
@@ -288,7 +288,7 @@ dg-publish: true
 > **3.** Para mover una carga de $2\,\text{C}$ se realiza un trabajo de $6\,\text{J}$. ¿Qué diferencia de potencial hay?
 >
 
-> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+> [!success]- ✅ Respuestas · Nivel 2 — Intermedio
 >
 > **1.** $F = 9\times10^9\cdot\dfrac{2\times10^{-6}\times3\times10^{-6}}{0.30^2} = 9\times10^9\cdot\dfrac{6\times10^{-12}}{0.09} = 0.6\,\text{N}$, repulsiva.
 >
@@ -306,7 +306,7 @@ dg-publish: true
 > **3.** Clasifica como electrónica o electricidad: (a) diseñar un amplificador con transistores, (b) instalar la acometida de una vivienda.
 >
 
-> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+> [!success]- ✅ Respuestas · Nivel 3 — Avanzado
 >
 > **1.** $F = 9\times10^9\cdot\dfrac{4\times10^{-6}\times1\times10^{-6}}{0.20^2} = 0.9\,\text{N}$; por tener signos opuestos, es atractiva.
 >

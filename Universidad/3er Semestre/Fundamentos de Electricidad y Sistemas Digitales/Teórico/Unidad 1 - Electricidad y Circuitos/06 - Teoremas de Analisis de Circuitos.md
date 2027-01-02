@@ -600,7 +600,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **3.** Convierte a equivalente Norton: $V_{Th}=12\,\text{V}$ y $R_{Th}=4\,\Omega$.
 >
 
-> [!success]- ✅ Respuestas — Nivel 1 — Básico
+> [!success]- ✅ Respuestas · Nivel 1 — Básico
 >
 > **1.** $R_{eq}=12\,\Omega$; $V_4=12\cdot4/12=4\,\text{V}$ y $V_8=12\cdot8/12=8\,\text{V}$.
 >
@@ -618,7 +618,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **3.** Dos fuentes de $12\,\text{V}$ y $6\,\text{V}$ opuestas alimentan una resistencia de $2\,\Omega$ en serie. Halla la corriente por superposición.
 >
 
-> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+> [!success]- ✅ Respuestas · Nivel 2 — Intermedio
 >
 > **1.** $V_{Th}=24\cdot\dfrac{3}{6+3}=8\,\text{V}$; $R_{Th}=6\parallel3=2\,\Omega$.
 >
@@ -636,7 +636,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **3.** ¿Qué eficiencia tiene el circuito del ejercicio 5 en condición de máxima transferencia?
 >
 
-> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+> [!success]- ✅ Respuestas · Nivel 3 — Avanzado
 >
 > **1.** $I_L=10/(5+5)=1\,\text{A}$; $P_L=I_L^2R_L=5\,\text{W}$.
 >

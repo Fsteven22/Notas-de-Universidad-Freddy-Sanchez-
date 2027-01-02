@@ -311,7 +311,7 @@ dg-publish: true
 > **3.** ¿Qué condición permiten aplicar $V_+\approx V_-$ e $I\approx0$?
 >
 
-> [!success]- ✅ Respuestas — Nivel 1 — Básico
+> [!success]- ✅ Respuestas · Nivel 1 — Básico
 >
 > **1.** $v_o=-(R_2/R_1)v_i=-(10/2)\times0.2=-1\,\text{V}$.
 >
@@ -329,7 +329,7 @@ dg-publish: true
 > **3.** Una fuente de $9\,\text{V}$ con $R_s=3\,\text{k}\Omega$ alimenta un nodo con $6\,\text{k}\Omega$ a tierra. Calcula $v_{nodo}$, la corriente de la fuente y $R_{in}$.
 >
 
-> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+> [!success]- ✅ Respuestas · Nivel 2 — Intermedio
 >
 > **1.** Ganancia total $=(-2)(-3)=6$; $v_o=6\times0.1=0.6\,\text{V}$.
 >
@@ -347,7 +347,7 @@ dg-publish: true
 > **3.** Un OPAM con alimentaciones $\pm12\,\text{V}$ debería entregar $v_o=20\,\text{V}$ según el cálculo lineal. ¿Cuál es la salida real?
 >
 
-> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+> [!success]- ✅ Respuestas · Nivel 3 — Avanzado
 >
 > **1.** $10=1+R_2/R_1 \Rightarrow R_2=9R_1=9\,\text{k}\Omega$.
 >

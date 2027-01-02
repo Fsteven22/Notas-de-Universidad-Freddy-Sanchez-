@@ -264,7 +264,7 @@ dg-publish: true
 > **3.** Completa la tabla de verdad de una compuerta AND de 2 entradas.
 >
 
-> [!success]- ✅ Respuestas — Nivel 1
+> [!success]- ✅ Respuestas · Nivel 1
 >
 > **1.** $58 = (111010)_2$ (58÷2=29 r0 LSB; 29÷2=14 r1; 14÷2=7 r0; 7÷2=3 r1; 3÷2=1 r1; 1÷2=0 r1 MSB → leyendo de MSB a LSB: 111010).
 >
@@ -282,7 +282,7 @@ dg-publish: true
 > **6.** Reescribe la señal $B.H$ como su equivalente en lógica negativa.
 >
 
-> [!success]- ✅ Respuestas — Nivel 2
+> [!success]- ✅ Respuestas · Nivel 2
 >
 > **4.** $0.375 \times 2 = 0.75 \to 0$; $0.75\times2=1.5\to1$; $0.5\times2=1.0\to1$. Resultado: $(0.375)_{10} = (0.011)_2$ exacto.
 >
@@ -300,7 +300,7 @@ dg-publish: true
 > **9.** Un circuito mezcla una entrada en lógica positiva ($A.H$) con otra en lógica negativa ($B.L$) hacia una misma compuerta AND. ¿Qué transformación aplicarías antes de conectarlas, y por qué?
 >
 
-> [!success]- ✅ Respuestas — Nivel 3
+> [!success]- ✅ Respuestas · Nivel 3
 >
 > **7.** $F = N_1 + N_4 = A\cdot B + \overline{C}\cdot N_3 = A\cdot B + \overline{C}\cdot\overline{(A+B)}$. Evaluando en $A=1,B=0,C=1$: $N_1 = 1\cdot0=0$; $N_2=\overline{1}=0$; $N_3=\overline{1+0}=\overline{1}=0$; $N_4=0\cdot0=0$; $F=0+0=0$.
 >

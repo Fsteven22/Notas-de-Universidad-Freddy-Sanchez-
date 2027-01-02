@@ -363,7 +363,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **3.** ¿Qué significa que una fuente de energía sea renovable?
 >
 
-> [!success]- ✅ Respuestas — Nivel 1 — Básico
+> [!success]- ✅ Respuestas · Nivel 1 — Básico
 >
 > **1.** La fuerza electromotriz en voltios (V) y el flujo magnético en webers (Wb).
 >
@@ -381,7 +381,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **3.** ¿Qué etapa del sistema eléctrico trabaja a $230$–$500\,\text{kV}$ y por qué?
 >
 
-> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+> [!success]- ✅ Respuestas · Nivel 2 — Intermedio
 >
 > **1.** $|\mathcal{E}| = N\,\dfrac{d\Phi}{dt} = 200\times0.02 = 4\,\text{V}$.
 >
@@ -399,7 +399,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **3.** Compara hidroeléctrica, solar y nuclear en renovabilidad, emisiones y disponibilidad.
 >
 
-> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+> [!success]- ✅ Respuestas · Nivel 3 — Avanzado
 >
 > **1.** $P = \dot{m}gh = 1000\times9.81\times50 \approx 490.5\,\text{kW}$ antes de considerar la eficiencia de la turbina.
 >

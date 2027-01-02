@@ -215,7 +215,7 @@ dg-publish: true
 > **3.** Escribe la expresión SOP directa (sin minimizar) de una función de 2 variables que vale 1 únicamente cuando $A=1,B=0$.
 >
 
-> [!success]- ✅ Respuestas — Nivel 1
+> [!success]- ✅ Respuestas · Nivel 1
 > 
 > **1.** $m = \overline{A}BC$; $M = A+\overline{B}+\overline{C}$.
 > 
@@ -233,7 +233,7 @@ dg-publish: true
 > **6.** Implementa una compuerta OR de 2 entradas usando únicamente compuertas NOR (usa la tabla de equivalencias).
 >
 
-> [!success]- ✅ Respuestas — Nivel 2
+> [!success]- ✅ Respuestas · Nivel 2
 > 
 > **4.** En $A=1,B=1,C=0$: $\overline{A},\overline{B}C=0$, $\overline{A}B\overline{C}=0$, $AB\overline{C}=1\cdot1\cdot1=1$, $ABC=0$. Suma total $=1$, que coincide con $F_1=1$ en la fila $A=1,B=1,C=0$ (minterm 6) de la tabla. ✅
 > 
@@ -251,7 +251,7 @@ dg-publish: true
 > **9.** Retoma el circuito de la nota anterior ($N_1=A\cdot B$, $N_2=\overline{C}$, $N_3=\overline{A+B}$, $N_4=N_2\cdot N_3$, $F=N_1+N_4$) y describe, usando la tabla de equivalencias, cómo reimplementarlo empleando **únicamente** compuertas NAND.
 >
 
-> [!success]- ✅ Respuestas — Nivel 3
+> [!success]- ✅ Respuestas · Nivel 3
 > 
 > **7.** Ubicando los minterms 1, 2, 4, 6, 9 en el mapa de 4 variables se forman tres parejas primas (ninguna se puede agrandar a grupo de 4):
 > 

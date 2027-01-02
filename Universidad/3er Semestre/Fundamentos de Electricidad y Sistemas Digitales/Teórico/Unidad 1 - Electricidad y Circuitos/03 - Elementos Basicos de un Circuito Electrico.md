@@ -458,7 +458,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **3.** Clasifica el tipo de fuente dependiente asociada a: transistor BJT, MOSFET y amplificador operacional.
 >
 
-> [!success]- ✅ Respuestas — Nivel 1 — Básico
+> [!success]- ✅ Respuestas · Nivel 1 — Básico
 >
 > **1.** $R = \rho l/A = 1.72\times10^{-8}\times100/(2\times10^{-6}) = 0.86\,\Omega$.
 >
@@ -476,7 +476,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **3.** Explica por qué un capacitor bloquea la DC y un inductor se comporta como cortocircuito en DC.
 >
 
-> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+> [!success]- ✅ Respuestas · Nivel 2 — Intermedio
 >
 > **1.** $Q = CV = 4\times10^{-6}\times50 = 200\,\mu\text{C}$; $E = \tfrac12 CV^2 = 0.5\times4\times10^{-6}\times2500 = 5\,\text{mJ}$.
 >
@@ -494,7 +494,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **3.** Una fuente dependiente entrega $3I_x$ y su salida está controlada por una corriente. ¿Qué tipo de fuente es y qué representa su ganancia?
 >
 
-> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+> [!success]- ✅ Respuestas · Nivel 3 — Avanzado
 >
 > **1.** $E = \tfrac12 CV^2 = 0.5\times100\times10^{-6}\times12^2 = 7.2\,\text{mJ}$.
 >

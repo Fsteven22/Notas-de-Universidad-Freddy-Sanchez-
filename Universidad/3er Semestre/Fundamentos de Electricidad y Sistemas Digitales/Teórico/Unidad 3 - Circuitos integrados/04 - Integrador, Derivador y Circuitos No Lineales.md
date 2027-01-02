@@ -286,7 +286,7 @@ dg-publish: true
 > **3.** En un integrador inversor, ¿qué forma tiene la salida ante una entrada de tensión constante positiva?
 >
 
-> [!success]- ✅ Respuestas — Nivel 1 — Básico
+> [!success]- ✅ Respuestas · Nivel 1 — Básico
 >
 > **1.** Es un integrador inversor.
 >
@@ -304,7 +304,7 @@ dg-publish: true
 > **3.** Un OPAM ideal ($A_{OL}=100\,000$) en lazo abierto recibe $1\,\text{mV}$ entre sus entradas y se alimenta con $\pm12\,\text{V}$. ¿Cuál es la salida real?
 >
 
-> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+> [!success]- ✅ Respuestas · Nivel 2 — Intermedio
 >
 > **1.** $RC=0.1\,\text{s}$; pendiente $=-v_i/(RC)=-20\,\text{V/s}$; $v_o(0.05)=-20\times0.05=-1\,\text{V}$.
 >
@@ -322,7 +322,7 @@ dg-publish: true
 > **3.** ¿Qué circuito genera una salida proporcional a la derivada de la entrada y cuál a su integral?
 >
 
-> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+> [!success]- ✅ Respuestas · Nivel 3 — Avanzado
 >
 > **1.** $|V_o|=\dfrac{5}{\omega RC}=\dfrac{5}{2\pi\cdot1000\cdot10^{-3}}\approx0.796\,\text{V}$; está lejos de saturar.
 >

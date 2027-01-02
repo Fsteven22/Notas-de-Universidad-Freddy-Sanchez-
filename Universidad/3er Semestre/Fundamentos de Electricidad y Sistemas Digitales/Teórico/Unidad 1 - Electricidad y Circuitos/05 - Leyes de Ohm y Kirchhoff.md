@@ -557,7 +557,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **3.** En una malla hay una fuente de $12\,\text{V}$ y caídas de $4\,\text{V}$ y $3\,\text{V}$. ¿Cuánto cae en la resistencia restante?
 >
 
-> [!success]- ✅ Respuestas — Nivel 1 — Básico
+> [!success]- ✅ Respuestas · Nivel 1 — Básico
 >
 > **1.** $V = IR = 2\times15 = 30\,\text{V}$.
 >
@@ -575,7 +575,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **3.** Una malla tiene fuentes de $24\,\text{V}$ y $8\,\text{V}$ opuestas, con resistencias de $4\,\Omega$ y $6\,\Omega$ en serie. Calcula la corriente.
 >
 
-> [!success]- ✅ Respuestas — Nivel 2 — Intermedio
+> [!success]- ✅ Respuestas · Nivel 2 — Intermedio
 >
 > **1.** $R_{eq}=10+20+30=60\,\Omega$; $I=120/60=2\,\text{A}$; caídas: $20\,\text{V}$, $40\,\text{V}$ y $60\,\text{V}$.
 >
@@ -593,7 +593,7 @@ tags: [EYAG1037, unidad1, electricidad]
 > **3.** Verifica el balance de potencia del ejercicio anterior.
 >
 
-> [!success]- ✅ Respuestas — Nivel 3 — Avanzado
+> [!success]- ✅ Respuestas · Nivel 3 — Avanzado
 >
 > **1.** Determinante $= 80-36 = 44$; $I_1 = 160/44 \approx 3.64\,\text{A}$ e $I_2 = 120/44 \approx 2.73\,\text{A}$.
 >
