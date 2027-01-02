@@ -41,7 +41,10 @@ dg-publish: true
 > 
 > ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260525231332.png]]
 > 
-> **Se lee así:** La foto muestra el tablero universal real («Figura 1»): una placa azul con una rejilla de puntos negros de conexión y el rótulo «Universal Assembly Board», con las filas de los extremos marcadas para VCC y GND.
+> **Pie de imagen:**
+>
+> 1. La foto muestra el tablero universal real («Figura 1»).
+> 2. Una placa azul con una rejilla de puntos negros de conexión y el rótulo «Universal Assembly Board», con las filas de los extremos marcadas para VCC y GND.
 > 
 > **Por qué importa:** Reconocer el tablero real (y no confundirlo con el protoboard, del apartado siguiente) es lo que te permite planificar dónde irá cada nodo antes de insertar componentes.
 
@@ -69,7 +72,10 @@ dg-publish: true
 > 
 > ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260525231403.png]]
 > 
-> **Se lee así:** La foto muestra el protoboard del laboratorio («Figura 3: Protoboard»): el Proto-Board PB-105 de Global Specialties, con las regletas blancas de 5 puntos al centro y las borneras de alimentación V1–V4 con tierra al medio en el borde superior.
+> **Pie de imagen:**
+>
+> 1. La foto muestra el protoboard del laboratorio («Figura 3: Protoboard»).
+> 2. El Proto-Board PB-105 de Global Specialties, con las regletas blancas de 5 puntos al centro y las borneras de alimentación V1–V4 con tierra al medio en el borde superior.
 > 
 > **Por qué importa:** Ver el instrumento real te ayuda a no confundir las regletas centrales con las laterales de alimentación — el error clásico de este equipo, que ya advierte la tabla de conexiones correctas/incorrectas.
 
@@ -81,7 +87,10 @@ dg-publish: true
 > 
 > ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260525231457.png]]
 > 
-> **Se lee así:** La foto muestra el panel frontal de la fuente DC GW INSTEK GPS-4303 («Figura 6»): el visor doble A/V en la parte superior, las perillas de CURRENT y VOLTAGE por canal, el botón rectangular de OUTPUT y las borneras de cada uno de sus 4 canales en la parte inferior.
+> **Pie de imagen:**
+>
+> 1. La foto muestra el panel frontal de la fuente DC GW INSTEK GPS-4303 («Figura 6»).
+> 2. El visor doble A/V en la parte superior, las perillas de CURRENT y VOLTAGE por canal, el botón rectangular de OUTPUT y las borneras de cada uno de sus 4 canales en la parte inferior.
 > 
 > **Por qué importa:** Localizar de un vistazo el botón de OUTPUT, el selector de canal y las borneras es el prerrequisito de la secuencia de encendido (calibrar sin conectar → conectar → OUTPUT) que evita energizar el circuito antes de tiempo.
 > La fuente DC (modelo **GW INSTEK GPS-4303**) entrega corriente continua para alimentar circuitos. Tiene **4 canales** independientes:
@@ -124,7 +133,10 @@ dg-publish: true
 >
 > ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260525231619.png]]
 > 
-> **Se lee así:** La figura muestra el cableado sobre la fuente GPS-4303 para obtener salidas duales e independientes («Figura 7»): los visores marcan el voltaje/corriente de los canales y los cables de colores van de las borneras a +Vcc1 (rojo, CH1(+)), 0V de referencia (verde, nodo común CH3(+)–CH1(−)) y −Vcc1 (azul, CH3(−)), además de las salidas independientes +Vcc2 (rojo) y 0V ref.2 (negro).
+> **Pie de imagen:**
+>
+> 1. La figura muestra el cableado sobre la fuente GPS-4303 para obtener salidas duales e independientes («Figura 7»).
+> 2. Los visores marcan el voltaje/corriente de los canales y los cables de colores van de las borneras a +Vcc1 (rojo, CH1(+)), 0V de referencia (verde, nodo común CH3(+)–CH1(−)) y −Vcc1 (azul, CH3(−)), además de las salidas independientes +Vcc2 (rojo) y 0V ref.2 (negro).
 > 
 > **Por qué importa:** Es el montaje en el que está basada la tabla de colores verde/rojo/azul del modo dual (+15 V / −15 V): usar la bornera GND como referencia en vez de ese nodo común entrega un ±Vcc equivocado y el circuito no arranca como esperas.
 
@@ -136,7 +148,10 @@ dg-publish: true
 > 
 > ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260525231710.png]]
 > 
-> **Se lee así:** La foto muestra el medidor LCR GW INSTEK LCR-816 («Figura 9: LCR»): pantalla LCD a la izquierda, teclado numérico y de funciones a la derecha, y las borneras para las pinzas de conexión en la parte inferior derecha.
+> **Pie de imagen:**
+>
+> 1. La foto muestra el medidor LCR GW INSTEK LCR-816 («Figura 9: LCR»).
+> 2. Pantalla LCD a la izquierda, teclado numérico y de funciones a la derecha, y las borneras para las pinzas de conexión en la parte inferior derecha.
 > 
 > **Por qué importa:** Identificar el equipo y sus borneras de pinzas es lo que permite medir inductancia de bobinas (su uso principal en el curso) sin dudar en el momento de conectarlo.
 > El **LCR** (modelo GW INSTEK) es un medidor de impedancias de alta precisión. Mide:
@@ -168,7 +183,10 @@ dg-publish: true
 > 
 > ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260525231749.png]]
 > 
-> **Se lee así:** La foto muestra el multímetro FLUKE 179 de frente («Figura 10»): perilla selectora central con las posiciones de V, mV, Ω/capacitancia, continuidad, prueba de diodos y mA/A, los botones HOLD / MIN MAX / RANGE y las borneras inferiores (400 mA, 10 A, V/Ω y COM).
+> **Pie de imagen:**
+>
+> 1. La foto muestra el multímetro FLUKE 179 de frente («Figura 10»).
+> 2. Perilla selectora central con las posiciones de V, mV, Ω/capacitancia, continuidad, prueba de diodos y mA/A, los botones HOLD / MIN MAX / RANGE y las borneras inferiores (400 mA, 10 A, V/Ω y COM).
 > 
 > **Por qué importa:** Saber qué bornera corresponde a cada medición (mA o 10 A según la corriente, COM siempre como retorno) es lo que evita quemar el fusible interno — o el equipo — antes de conectarlo al circuito.
 > El **multímetro FLUKE 179** mide múltiples variables eléctricas. Se opera con una **perilla selectora** y las borneras correctas según la medición.
@@ -209,7 +227,10 @@ dg-publish: true
 > 
 > ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260525231848.png]]
 > 
-> **Se lee así:** La tabla reproduce las posiciones del selector del FLUKE 179 y su función de medición con rangos: V~/Hz (tensión CA), V—/Hz (tensión CC), m—V/temperatura, Ω/capacitancia, continuidad y prueba de diodos, mA y A con sus topes, y la nota al pie de que la CA se acopla en valor eficaz (RMS) hasta 1 kHz.
+> **Pie de imagen:**
+>
+> 1. La tabla reproduce las posiciones del selector del FLUKE 179 y su función de medición con rangos.
+> 2. V~/Hz (tensión CA), V—/Hz (tensión CC), m—V/temperatura, Ω/capacitancia, continuidad y prueba de diodos, mA y A con sus topes, y la nota al pie de que la CA se acopla en valor eficaz (RMS) hasta 1 kHz.
 > 
 > **Por qué importa:** Comparar esta tabla con la del apartado es el chequeo rápido para saber exactamente qué mide cada posición de la perilla antes de conectar — e interiorizar que los valores de CA son RMS.
 
@@ -221,7 +242,10 @@ dg-publish: true
 > 
 > ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260525231935.png]]
 > 
-> **Se lee así:** La foto muestra el generador de funciones METERMAN FG2C («Figura 92»): pantalla digital verde a la izquierda, teclado de frecuencias (×100, 10, 1K, 100, 10, 1) y perillas de FREQUENCY, SWEEP/RATE, MODULATION, DUTY/CMOD, OFFSET y AMPL, con la salida OUTPUT de 50 Ω al lado derecho.
+> **Pie de imagen:**
+>
+> 1. La foto muestra el generador de funciones METERMAN FG2C («Figura 92»).
+> 2. Pantalla digital verde a la izquierda, teclado de frecuencias (×100, 10, 1K, 100, 10, 1) y perillas de FREQUENCY, SWEEP/RATE, MODULATION, DUTY/CMOD, OFFSET y AMPL, con la salida OUTPUT de 50 Ω al lado derecho.
 > 
 > **Por qué importa:** Identificar la salida de 50 Ω y la perilla AMPL (cuya atenuación se ajusta presionando o halando) es lo que permite sacar una señal con la amplitud correcta en vez de pelear con un nivel que no corresponde a lo esperado.
 > El generador de funciones produce señales AC de distintas formas. Disponibles en el lab:
@@ -265,7 +289,10 @@ dg-publish: true
 > 
 > ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260525232051.png]]
 > 
-> **Se lee así:** La foto muestra el panel frontal del osciloscopio GW INSTEK GDS-820C («Figura 15»): pantalla a la izquierda con las teclas F1–F5 al lado derecho, controles de VERTICAL (POSITION, VOLTS/DIV y MATH) y HORIZONTAL (POSITION, TIME/DIV), y las entradas CH1 y CH2 en la parte inferior.
+> **Pie de imagen:**
+>
+> 1. La foto muestra el panel frontal del osciloscopio GW INSTEK GDS-820C («Figura 15»).
+> 2. Pantalla a la izquierda con las teclas F1–F5 al lado derecho, controles de VERTICAL (POSITION, VOLTS/DIV y MATH) y HORIZONTAL (POSITION, TIME/DIV), y las entradas CH1 y CH2 en la parte inferior.
 > 
 > **Por qué importa:** Reconocer la ubicación de VOLTS/DIV, TIME/DIV y MATH te permite ajustar la escala de la señal y aplicar AUTOSET/MEASURE/CURSOR sin improvisar cuando la traza no se ve como esperabas.
 > El **osciloscopio GW INSTEK GDS-820C** es un instrumento de medición gráfico que muestra señales en el dominio del tiempo.

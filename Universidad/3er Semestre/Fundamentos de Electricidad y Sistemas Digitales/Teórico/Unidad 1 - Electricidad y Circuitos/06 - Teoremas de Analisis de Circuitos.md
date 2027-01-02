@@ -37,7 +37,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 17 jun 2026, 22_31_35.png]]
 > 
-> **Se lee así:** Infografía de ESPOL sobre el **método de tensiones de nodo**: parte de la KCL en cada nodo (tomando tierra como referencia), expresa las corrientes en resistencias como $(V_i - V_j)/R$ y organiza todo en el sistema matricial $G\,V = I$, con un ejemplo numérico de tres nodos. Aunque aparece en la introducción, su contenido es el método de nodos, no un teorema.
+> **Pie de imagen:**
+>
+> 1. Infografía de ESPOL sobre el **método de tensiones de nodo**: parte de la KCL en cada nodo (tomando tierra como referencia), expresa las corrientes en resistencias como $(V_i - V_j)/R$ y organiza todo en el sistema matricial $G\,V = I$, con un ejemplo numérico de tres nodos.
+> 2. Aunque aparece en la introducción, su contenido es el método de nodos, no un teorema.
 > 
 > **Por qué importa:** Los teoremas de análisis se apoyan en KCL/KVL y en sistemas de ecuaciones, no los reemplazan. Ver el método de nodos aquí evita tratar los teoremas como recetas memorizadas y recuerda que siempre hay una verificación sistemática disponible.
 
@@ -45,7 +48,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 17 jun 2026, 21_36_10.png]]
 > 
-> **Se lee así:** Infografía de la **forma matricial directa por inspección**: detalla las reglas para armar $[R]\cdot[I]=[V]$ por mallas (diagonal = suma de resistencias de la malla, fuera de diagonal = menos la compartida, vector $[V]$ con el signo según el sentido de recorrido) y $[G]\cdot[V]=[I]$ por nodos con conductancias, con ejemplos numéricos de dos mallas y dos nodos. Cierra con la nota de que en AC se usan $Z$ e $Y$ en lugar de $R$ y $G$.
+> **Pie de imagen:**
+>
+> 1. Infografía de la **forma matricial directa por inspección**: detalla las reglas para armar $[R]\cdot[I]=[V]$ por mallas (diagonal = suma de resistencias de la malla, fuera de diagonal = menos la compartida, vector $[V]$ con el signo según el sentido de recorrido) y $[G]\cdot[V]=[I]$ por nodos con conductancias, con ejemplos numéricos de dos mallas y dos nodos.
+> 2. Cierra con la nota de que en AC se usan $Z$ e $Y$ en lugar de $R$ y $G$.
 > 
 > **Por qué importa:** Es la base de la sección de métodos directos matriciales más adelante en la nota. Armar la matriz por inspección ahorra plantear KVL/KCL paso a paso y el error más caro que evita es equivocar el signo de los términos mutuos.
 
@@ -107,7 +113,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 17 jun 2026, 00_07_49.png]]
 > 
-> **Se lee así:** Infografía del **Teorema de Superposición**: enuncia $X = X_1 + X_2 + \cdots + X_n$ para voltajes o corrientes, muestra cómo desactivar cada tipo de fuente (voltaje → cortocircuito, corriente → circuito abierto, dependientes nunca se desactivan) y lo desarrolla paso a paso con un ejemplo de dos fuentes ($V_1 = 10\text{ V}$, $I_2 = 2\text{ A}$) que termina en $I_o \approx 1.889\text{ A}$. Incluye además las observaciones: aplica solo a circuitos lineales y a tensiones/corrientes, no a potencia.
+> **Pie de imagen:**
+>
+> 1. Infografía del **Teorema de Superposición**: enuncia $X = X_1 + X_2 + \cdots + X_n$ para voltajes o corrientes, muestra cómo desactivar cada tipo de fuente (voltaje → cortocircuito, corriente → circuito abierto, dependientes nunca se desactivan) y lo desarrolla paso a paso con un ejemplo de dos fuentes ($V_1 = 10\text{ V}$, $I_2 = 2\text{ A}$) que termina en $I_o \approx 1.889\text{ A}$.
+> 2. Incluye además las observaciones: aplica solo a circuitos lineales y a tensiones/corrientes, no a potencia.
 > 
 > **Por qué importa:** Es la versión en afiche de todo el procedimiento de la sección: apagar fuentes mal (o intentar sumar potencias parciales) es el error clásico de este teorema. Sirve de repaso visual antes del examen.
 
@@ -194,7 +203,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 17 jun 2026, 00_10_30.png]]
 > 
-> **Se lee así:** Infografía de los **divisores de voltaje y de corriente** lado a lado: a la izquierda el circuito en serie con $V_k = V_T \cdot R_k / (R_1 + \cdots + R_n)$ y su caso de dos resistencias (ejemplo $V_T = 12\text{ V}$, $4\ \Omega$ y $8\ \Omega$ → $4\text{ V}$ y $8\text{ V}$); a la derecha el circuito en paralelo con la corriente dividiéndose inversamente a las resistencias (ejemplo $I_T = 6\text{ A}$, $3\ \Omega$ y $6\ \Omega$ → $4\text{ A}$ y $2\text{ A}$). Cierra con las características de cada uno y la advertencia de no aplicarlos con fuentes dependientes o elementos no lineales.
+> **Pie de imagen:**
+>
+> 1. Infografía de los **divisores de voltaje y de corriente** lado a lado: a la izquierda el circuito en serie con $V_k = V_T \cdot R_k / (R_1 + \cdots + R_n)$ y su caso de dos resistencias (ejemplo $V_T = 12\text{ V}$, $4\ \Omega$ y $8\ \Omega$ → $4\text{ V}$ y $8\text{ V}$); a la derecha el circuito en paralelo con la corriente dividiéndose inversamente a las resistencias (ejemplo $I_T = 6\text{ A}$, $3\ \Omega$ y $6\ \Omega$ → $4\text{ A}$ y $2\text{ A}$).
+> 2. Cierra con las características de cada uno y la advertencia de no aplicarlos con fuentes dependientes o elementos no lineales.
 > 
 > **Por qué importa:** Refuerza la verificación de KCL/KVL ($V_T = V_1 + V_2 + \cdots$, $I_T = I_1 + I_2 + \cdots$) como control de sanidad del resultado. Evita el atajo de usar divisor de voltaje en un paralelo (o viceversa) solo porque "la fórmula se parece".
 
@@ -303,7 +315,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 17 jun 2026, 00_16_27.png]]
 > 
-> **Se lee así:** Infografía doble lado a lado de **Thévenin y Norton**: en cada mitad se muestra el enunciado (red lineal de dos terminales → fuente de voltaje con $R_{Th}$ en serie, o fuente de corriente con $R_N$ en paralelo), cómo obtener los parámetros ($V_{Th} = V_{AB}$ en abierto y $R_{Th} = R_{AB}$ con fuentes desactivadas; $I_N = I_{sc}$ en corto y $R_N = R_{AB}$), la conexión con la carga $R_L$ y un ejemplo numérico rápido con el mismo circuito ($12\text{ V}$, $4\ \Omega$, $6\ \Omega$ → $V_{Th} = 7.2\text{ V}$, $R_{Th} = R_N = 2.4\ \Omega$; Norton: $I_N = 3\text{ A}$).
+> **Pie de imagen:**
+>
+> 1. Infografía doble lado a lado de **Thévenin y Norton**.
+> 2. En cada mitad se muestra el enunciado (red lineal de dos terminales → fuente de voltaje con $R_{Th}$ en serie, o fuente de corriente con $R_N$ en paralelo), cómo obtener los parámetros ($V_{Th} = V_{AB}$ en abierto y $R_{Th} = R_{AB}$ con fuentes desactivadas; $I_N = I_{sc}$ en corto y $R_N = R_{AB}$), la conexión con la carga $R_L$ y un ejemplo numérico rápido con el mismo circuito ($12\text{ V}$, $4\ \Omega$, $6\ \Omega$ → $V_{Th} = 7.2\text{ V}$, $R_{Th} = R_N = 2.4\ \Omega$; Norton: $I_N = 3\text{ A}$).
 > 
 > **Por qué importa:** Ver ambos equivalentes del mismo circuito hace visible que son intercambiables ($V_{Th} = I_N \cdot R_N$) y que elegir uno u otro es cuestión de conveniencia. Evita el error de recalcular todo desde cero cuando basta con transformar de un equivalente al otro.
 
@@ -342,7 +357,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 17 jun 2026, 00_22_01.png]]
 > 
-> **Se lee así:** Infografía de la **transformación de fuentes**: presenta la equivalencia entre fuente de voltaje $V_s$ en serie con $R_s$ y fuente de corriente $I_s$ en paralelo con la misma $R_s$ ($I_s = V_s/R_s$; $V_s = I_s \cdot R_s$), con ejemplos numéricos en ambas direcciones ($12\text{ V}$/$6\ \Omega$ → $2\text{ A}$; $3\text{ A}$/$4\ \Omega$ → $12\text{ V}$), la verificación con una carga $R_L$ (mismo $V_{ab}$ en las dos configuraciones) y las condiciones de validez: fuentes ideales, resistencias lineales y equivalencia vista solo desde los terminales $a$-$b$.
+> **Pie de imagen:**
+>
+> 1. Infografía de la **transformación de fuentes**.
+> 2. Presenta la equivalencia entre fuente de voltaje $V_s$ en serie con $R_s$ y fuente de corriente $I_s$ en paralelo con la misma $R_s$ ($I_s = V_s/R_s$; $V_s = I_s \cdot R_s$), con ejemplos numéricos en ambas direcciones ($12\text{ V}$/$6\ \Omega$ → $2\text{ A}$; $3\text{ A}$/$4\ \Omega$ → $12\text{ V}$), la verificación con una carga $R_L$ (mismo $V_{ab}$ en las dos configuraciones) y las condiciones de validez: fuentes ideales, resistencias lineales y equivalencia vista solo desde los terminales $a$-$b$.
 > 
 > **Por qué importa:** Es la herramienta práctica que convierte un equivalente Thévenin en Norton y viceversa para simplificar mallas o nodos sucesivos. Olvidar que la $R_s$ cambia de serie a paralelo (o al revés) es el error típico que rompe toda la cadena de simplificación.
 
@@ -398,7 +416,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 17 jun 2026, 00_25_46.png]]
 > 
-> **Se lee así:** Infografía del **Teorema de Máxima Transferencia de Potencia** aplicada a ambos equivalentes: con Thévenin la condición es $R_L = R_{Th}$ y $P_{L,máx} = V_{Th}^2 / 4R_{Th}$; con Norton la condición es $R_L = R_N$ y $P_{L,máx} = I_N^2 R_N / 4$. Incluye los desarrollos de $I_L$ y $P_L$ paso a paso, ejemplos numéricos en ambas modalidades ($12\text{ V}$/$6\ \Omega$ → $6\text{ W}$; $2\text{ A}$/$4\ \Omega$ → $4\text{ W}$) y recuerda que en el punto óptimo solo se transfiere el 50 % de la potencia disponible.
+> **Pie de imagen:**
+>
+> 1. Infografía del **Teorema de Máxima Transferencia de Potencia** aplicada a ambos equivalentes: con Thévenin la condición es $R_L = R_{Th}$ y $P_{L,máx} = V_{Th}^2 / 4R_{Th}$; con Norton la condición es $R_L = R_N$ y $P_{L,máx} = I_N^2 R_N / 4$.
+> 2. Incluye los desarrollos de $I_L$ y $P_L$ paso a paso, ejemplos numéricos en ambas modalidades ($12\text{ V}$/$6\ \Omega$ → $6\text{ W}$; $2\text{ A}$/$4\ \Omega$ → $4\text{ W}$) y recuerda que en el punto óptimo solo se transfiere el 50 % de la potencia disponible.
 > 
 > **Por qué importa:** Condensa la deducción de la nota en afiche y deja claro que la condición aplica a **cargas resistivas** y que $R_L \neq R_{Th}$ entrega menos potencia. Evita confundir "máxima potencia" con "máxima eficiencia", que ocurren en puntos distintos.
 
@@ -524,7 +545,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 17 jun 2026, 00_30_37.png]]
 > 
-> **Se lee así:** Infografía comparativa de los **métodos directos matriciales**: a la izquierda el método de mallas ($[Z]\{I_m\} = \{V_m\}$, corrientes en sentido horario) con la construcción de la matriz de impedancias, el vector de fuentes y un ejemplo numérico ($R_1 = 4\ \Omega$, $R_2 = 2\ \Omega$, $R_3 = 6\ \Omega$, $R_4 = 3\ \Omega$, $V_{s1} = 12\text{ V}$, $V_{s2} = 6\text{ V}$ → $I_1 = 1.2\text{ A}$, $I_2 = -0.6\text{ A}$); a la derecha el método de nodos ($[G]\{V_n\} = \{I_n\}$, tensiones respecto a tierra) con su ejemplo numérico equivalente. Incluye procedimientos paso a paso, ventajas de cada método y las convenciones de color (voltaje/malla vs. corriente/nodo).
+> **Pie de imagen:**
+>
+> 1. Infografía comparativa de los **métodos directos matriciales**: a la izquierda el método de mallas ($[Z]\{I_m\} = \{V_m\}$, corrientes en sentido horario) con la construcción de la matriz de impedancias, el vector de fuentes y un ejemplo numérico ($R_1 = 4\ \Omega$, $R_2 = 2\ \Omega$, $R_3 = 6\ \Omega$, $R_4 = 3\ \Omega$, $V_{s1} = 12\text{ V}$, $V_{s2} = 6\text{ V}$ → $I_1 = 1.2\text{ A}$, $I_2 = -0.6\text{ A}$); a la derecha el método de nodos ($[G]\{V_n\} = \{I_n\}$, tensiones respecto a tierra) con su ejemplo numérico equivalente.
+> 2. Incluye procedimientos paso a paso, ventajas de cada método y las convenciones de color (voltaje/malla vs. corriente/nodo).
 > 
 > **Por qué importa:** Muestra que ambos métodos producen los mismos resultados y que la elección depende de la topología y de las fuentes presentes. Evita mezclar convenciones (mallas en una sección, nodos en otra) dentro del mismo desarrollo.
 

@@ -70,7 +70,10 @@ dg-publish: true
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 14 jul 2026, 21_37_00.png]]
 > 
-> **Se lee así:** el póster resume en una sola lámina la estructura atómica del silicio (4 electrones de valencia, enlace covalente, Z = 14), las bandas de energía de conductor, semiconductor y aislante con su banda gap (solapadas ≈ 0, ≈ 0.1–3 eV, > 3 eV) y cómo las impurezas N (P o Sb) y P (B o Ga) crean portadores libres o huecos. Es la versión visual completa de lo visto en las secciones previas.
+> **Pie de imagen:**
+>
+> 1. El póster resume en una sola lámina la estructura atómica del silicio (4 electrones de valencia, enlace covalente, Z = 14), las bandas de energía de conductor, semiconductor y aislante con su banda gap (solapadas ≈ 0, ≈ 0.1–3 eV, > 3 eV) y cómo las impurezas N (P o Sb) y P (B o Ga) crean portadores libres o huecos.
+> 2. Es la versión visual completa de lo visto en las secciones previas.
 > 
 > **Por qué importa:** fija la cadena átomo → cristal → bandas → dopaje que sostiene todo lo que sigue; sin ella, la unión P-N y el BJT se aprenden de memoria en lugar de entenderse.
 
@@ -124,7 +127,10 @@ dg-publish: true
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 20 jun 2026, 21_36_55.png]]
 > 
-> **Se lee así:** el póster desarrolla la clasificación completa del tema: silicio intrínseco (puro), tipo N dopado con pentavalentes (P, As, Sb — portadores mayoritarios electrones) y tipo P dopado con trivalentes (B, Ga, In — portadores mayoritarios huecos), con la analogía del bus, la tabla resumen comparativa y la nota sobre dopantes casi totalmente ionizados a temperatura ambiente.
+> **Pie de imagen:**
+>
+> 1. El póster desarrolla la clasificación completa del tema.
+> 2. Silicio intrínseco (puro), tipo N dopado con pentavalentes (P, As, Sb — portadores mayoritarios electrones) y tipo P dopado con trivalentes (B, Ga, In — portadores mayoritarios huecos), con la analogía del bus, la tabla resumen comparativa y la nota sobre dopantes casi totalmente ionizados a temperatura ambiente.
 > 
 > **Por qué importa:** es la referencia para no confundir dopante con portador ni mayoritario con minoritario — la base directa para predecir qué pasa al unir un material P con uno N.
 

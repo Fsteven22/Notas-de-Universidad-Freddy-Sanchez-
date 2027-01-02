@@ -108,7 +108,10 @@ tags: [recursos-visuales, fesd]
 >
 > ![[Teórico/Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260525231841.png]]
 > 
-> **Se lee así:** la imagen muestra la tabla de posiciones del selector de un multímetro digital con su función y rango: tensión CA y CC (hasta 1000 V), mV y temperatura (°C/°F), ohmios y capacitancia, continuidad y prueba de diodos, y mA y A en CA/CC junto con Hz.
+> **Pie de imagen:**
+>
+> 1. La imagen muestra la tabla de posiciones del selector de un multímetro digital con su función y rango.
+> 2. Tensión CA y CC (hasta 1000 V), mV y temperatura (°C/°F), ohmios y capacitancia, continuidad y prueba de diodos, y mA y A en CA/CC junto con Hz.
 > 
 > **Por qué importa:** es la referencia rápida para el laboratorio — ubicar la posición correcta del selector antes de medir evita lecturas erróneas y daños al equipo — y complementa los videos de instrumentos de esta misma nota.
 

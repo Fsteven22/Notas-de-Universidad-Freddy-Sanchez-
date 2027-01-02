@@ -44,7 +44,10 @@ dg-publish: true
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 18 ago 2026, 21_14_00.png]]
 > 
-> **Se lee así:** La infografía resume en tres paneles por qué todo se representa en binario: (1) el mundo analógico entrega una señal continua, (2) un ADC de 8 bits la discretiza (ej. Vin = 3.42 V → código de 8 bits, ≈256 niveles, 5 V/255 ≈ 19.6 mV por LSB), y (3) las compuertas solo entienden dos niveles de voltaje, H ≈ 5 V y L ≈ 0 V, con umbrales típicos TTL/CMOS. Abajo incluye además la conversión de (173)₁₀ a binario por divisiones sucesivas.
+> **Pie de imagen:**
+>
+> 1. La infografía resume en tres paneles por qué todo se representa en binario: (1) el mundo analógico entrega una señal continua, (2) un ADC de 8 bits la discretiza (ej. Vin = 3.42 V → código de 8 bits, ≈256 niveles, 5 V/255 ≈ 19.6 mV por LSB), y (3) las compuertas solo entienden dos niveles de voltaje, H ≈ 5 V y L ≈ 0 V, con umbrales típicos TTL/CMOS.
+> 2. Abajo incluye además la conversión de (173)₁₀ a binario por divisiones sucesivas.
 > 
 > **Por qué importa:** Cierra el círculo entre el voltaje físico y el bit que el circuito interpreta: por eso el sistema de esta unidad es el binario.
 

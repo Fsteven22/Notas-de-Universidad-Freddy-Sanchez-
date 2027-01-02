@@ -54,7 +54,10 @@ dg-publish: true
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260519222355.png]]
 > 
-> **Se lee así:** El dibujo presenta el modelo atómico clásico: un núcleo central formado por protones (rojos, carga +) y neutrones (azules, sin carga), rodeado de electrones en órbitas, con rótulos que identifican cada partícula. A la derecha resume las tres partículas subatómicas: el protón habita el núcleo, el neutrón lo acompaña sin carga, y el electrón es la única que puede encontrarse libre o ligada al átomo.
+> **Pie de imagen:**
+>
+> 1. El dibujo presenta el modelo atómico clásico: un núcleo central formado por protones (rojos, carga +) y neutrones (azules, sin carga), rodeado de electrones en órbitas, con rótulos que identifican cada partícula.
+> 2. A la derecha resume las tres partículas subatómicas: el protón habita el núcleo, el neutrón lo acompaña sin carga, y el electrón es la única que puede encontrarse libre o ligada al átomo.
 > 
 > **Por qué importa:** Ancla la cuantización de la carga ($Q = n \cdot e$) en algo concreto: como el electrón es la unidad elemental que se mueve, distinguir qué se mueve de qué permanece en el núcleo evita errores al calcular la carga neta de un cuerpo.
 
@@ -148,7 +151,10 @@ dg-publish: true
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260519222513.png]]
 > 
-> **Se lee así:** Muestra las líneas de campo para tres configuraciones de cargas puntuales: (a) dos cargas de signo opuesto, cuyas líneas salen del + y llegan al −; (b) dos cargas positivas, cuyas líneas se repelen y dejan una zona central sin campo; y (c) dos cargas de signo opuesto con patrón asimétrico. En los tres paneles las flechas siguen el sentido + → − y la densidad de líneas marca la intensidad de $E$.
+> **Pie de imagen:**
+>
+> 1. Muestra las líneas de campo para tres configuraciones de cargas puntuales: (a) dos cargas de signo opuesto, cuyas líneas salen del + y llegan al −; (b) dos cargas positivas, cuyas líneas se repelen y dejan una zona central sin campo; y (c) dos cargas de signo opuesto con patrón asimétrico.
+> 2. En los tres paneles las flechas siguen el sentido + → − y la densidad de líneas marca la intensidad de $E$.
 > 
 > **Por qué importa:** Convierte en imagen las reglas de la tabla (dirección + → −, densidad proporcional a $|E|$, líneas que no se cruzan): viendo dónde se amontonan las líneas sabes dónde el campo es más intenso y por dónde viajaría una carga de prueba positiva.
 

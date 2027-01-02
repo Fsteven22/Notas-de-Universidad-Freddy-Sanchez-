@@ -70,7 +70,10 @@ dg-publish: true
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 22 jul 2026, 12_37_04.png]]
 > 
-> **Se lee así:** el póster compara los dos mundos de la nota: fijos de tres terminales (series 78XX positivos y 79XX negativos, pinout TO-220, condiciones de operación con $V_{in} \geq V_{out} + 2$ V) y ajustables tipo LM317 (circuito con $R_1 = 240\ \Omega$, fórmula $V_{out} = 1.25 \cdot (1 + R_2/R_1)$ y un ejemplo numérico de diseño, con LM337/LM350 como equivalentes).
+> **Pie de imagen:**
+>
+> 1. El póster compara los dos mundos de la nota.
+> 2. Fijos de tres terminales (series 78XX positivos y 79XX negativos, pinout TO-220, condiciones de operación con $V_{in} \geq V_{out} + 2$ V) y ajustables tipo LM317 (circuito con $R_1 = 240\ \Omega$, fórmula $V_{out} = 1.25 \cdot (1 + R_2/R_1)$ y un ejemplo numérico de diseño, con LM337/LM350 como equivalentes).
 > 
 > **Por qué importa:** concentra la tabla comparativa y las condiciones de operación (diferencial mínimo, disipación $P_D = (V_{in} - V_{out}) \cdot I_{out}$) que exige cualquier diseño con reguladores; ignorarlas es el error típico del montaje real.
 

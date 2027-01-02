@@ -60,6 +60,12 @@ dg-publish: true
 > | $F = q\cdot E$ | Verificar el resultado relacionando fuerza y campo (chequeo final) |
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 20 jun 2026, 23_16_31.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Configuración:** tres cargas colineales: $q_1=+6\,\mu\text{C}$ a la izquierda, $q_2=+3\,\mu\text{C}$ en el punto P al centro y $q_3=-4\,\mu\text{C}$ a la derecha.
+> 2. **Distancias:** $r=0.2\,\text{m}$ entre cargas vecinas y $d=0.4\,\text{m}$ entre los extremos.
+> 3. **Convenciones:** rojo para carga positiva y azul para carga negativa, con los signos marcados en cada esfera.
 > 
 > ---
 > 
@@ -122,6 +128,12 @@ dg-publish: true
 > | $P = V \times I$ | Calcular la potencia entregada por la fuente dependiente (Paso 4) |
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 20 jun 2026, 23_19_46.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Red:** fuente $V_s=20\,\text{V}$, $R_1=4\,\Omega$ con corriente $I_x$ hacia la derecha, $R_2=6\,\Omega$ en la rama inferior y $R_3=10\,\Omega$ entre los nodos A y B.
+> 2. **Fuente dependiente:** fuente de corriente controlada por corriente (CCCS) de valor $3I_x$, orientada de B hacia A.
+> 3. **Salida:** voltaje $V_o = V_A - V_B$ marcado con + en A y − en B.
 > 
 > ---
 > 
@@ -178,6 +190,12 @@ dg-publish: true
 > | $P = I^2 R$ | Verificar que ninguna resistencia exceda su potencia máxima (Paso 4) |
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 20 jun 2026, 23_21_32.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Circuito serie:** fuente $V_s$ (valor a determinar) y tres resistencias en un solo camino: $R_1=100\,\Omega$, $R_2=150\,\Omega$ y $R_3=50\,\Omega$.
+> 2. **Restricciones de potencia:** $P_{1,máx}=2\,\text{W}$, $P_{2,máx}=1\,\text{W}$ y $P_{3,máx}=0.5\,\text{W}$.
+> 3. **Corriente:** $I$ circula en sentido horario y es la misma por ser un circuito serie.
 > 
 > ---
 > 
@@ -228,6 +246,12 @@ dg-publish: true
 > **Encontrar:** $V_A$, $V_B$ y todas las corrientes de rama.
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 21 jun 2026, 00_52_30.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Nodos:** A y B son las tensiones desconocidas respecto a tierra (0 V), con $R_1=8\,\Omega$ de tierra a A y $R_2=4\,\Omega$ entre A y B.
+> 2. **Fuentes:** $I_{s1}=5\,\text{A}$ entra al nodo A desde tierra y $I_{s2}=2\,\text{A}$ sale del nodo B hacia tierra.
+> 3. **Ramas a tierra:** $R_3=6\,\Omega$ y $R_4=12\,\Omega$ conectadas en paralelo del nodo B a tierra, con $I_{R3}$ e $I_{R4}$ hacia abajo.
 > 
 > **🔑 Fórmulas que vamos a usar:**
 > 
@@ -300,6 +324,12 @@ dg-publish: true
 > **Encontrar:** $I$, la potencia de cada fuente (¿entrega o absorbe?) y verificar balance.
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 20 jun 2026, 23_32_40.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Malla única:** corriente $I$ en sentido horario por $R_1=3\,\Omega$, $R_2=5\,\Omega$ y $R_3=2\,\Omega$.
+> 2. **Fuentes:** $V_{s1}=24\,\text{V}$ con + hacia arriba, $V_{s2}=8\,\text{V}$ con + hacia abajo y $V_{s3}=4\,\text{V}$ con + hacia la derecha.
+> 3. **Signos KVL:** las polaridades opuestas al recorrido horario restan; la figura resalta cada fuente y su orientación para evitar el error de signo.
 > 
 > **🔑 Fórmulas que vamos a usar:**
 > 
@@ -362,6 +392,12 @@ dg-publish: true
 > | Regla de Cramer: $I_k = \dfrac{\Delta_k}{\Delta}$ | Resolver el sistema 3×3 despejando cada corriente de malla (Paso 3) |
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 20 jun 2026, 23_38_28.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Circuito de tres mallas:** $V_{s1}=30\,\text{V}$ a la izquierda, $R_1=2\,\Omega$, $R_2=3\,\Omega$ (compartida entre mallas 1 y 2), $R_3=6\,\Omega$, $R_4=5\,\Omega$ (compartida entre mallas 2 y 3), $R_5=4\,\Omega$ y $V_{s2}=10\,\text{V}$ a la derecha.
+> 2. **Mallas:** $I_1$, $I_2$ e $I_3$ asignadas en sentido horario en las mallas izquierda, central y derecha.
+> 3. **Ramas compartidas:** $R_2$ conduce $I_1-I_2$ y $R_4$ conduce $I_2-I_3$.
 > 
 > ---
 > 
@@ -406,6 +442,12 @@ dg-publish: true
 > **🖊️ Cómo se ve el circuito:** Es el mismo circuito de S6. Este ejercicio muestra cómo construir la matriz directamente sin escribir KVL línea por línea.
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 20 jun 2026, 23_38_28.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Circuito:** el mismo de tres mallas con dos ramas compartidas del ejercicio S6: $V_{s1}=30\,\text{V}$, $V_{s2}=10\,\text{V}$, $R_1=2\,\Omega$, $R_2=3\,\Omega$, $R_3=6\,\Omega$, $R_4=5\,\Omega$ y $R_5=4\,\Omega$.
+> 2. **Mallas:** $I_1$, $I_2$ e $I_3$ en sentido horario, con $R_2$ compartida entre las mallas 1 y 2 y $R_4$ entre las mallas 2 y 3.
+> 3. **Uso en este ejercicio:** la imagen sirve de referencia para construir la matriz $[R][I]=[V]$ por inspección directa, sin escribir KVL línea por línea.
 > 
 > **🔑 Fórmulas que vamos a usar:**
 > 
@@ -460,6 +502,12 @@ dg-publish: true
 > | Regla de Cramer: $V_k = \dfrac{\Delta_k}{\Delta}$ | Resolver el sistema 3×3 para cada tensión de nodo |
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 20 jun 2026, 23_47_46.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Nodos:** $V_1$, $V_2$ y $V_3$ respecto a tierra, con conductancias $G_1=0.5\,\text{S}$, $G_2=0.25\,\text{S}$, $G_3=0.2\,\text{S}$, $G_4=0.1\,\text{S}$ y $G_5=0.4\,\text{S}$.
+> 2. **Fuentes de corriente:** $I_{s1}=4\,\text{A}$ entra a $V_1$, $I_{s2}=2\,\text{A}$ sale de $V_2$ e $I_{s3}=3\,\text{A}$ entra a $V_3$.
+> 3. **Topología:** $G_2$ entre $V_1$ y $V_2$, $G_4$ entre $V_2$ y $V_3$, y $G_1$, $G_3$, $G_5$ de cada nodo a tierra.
 > 
 > ---
 > 
@@ -516,6 +564,12 @@ dg-publish: true
 > | KVL: $\sum V = 0$ | Resolver la malla final ya simplificada (Paso 5) |
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 20 jun 2026, 23_50_21.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Fuentes de voltaje:** $V_{s1}=15\,\text{V}$, $V_{s2}=5\,\text{V}$ y $V_{s3}=8\,\text{V}$ en las ramas superiores, con sus flechas de polaridad.
+> 2. **Fuentes de corriente:** $I_{s1}=3\,\text{A}$ hacia arriba en la rama central izquierda e $I_{s2}=1\,\text{A}$ hacia abajo en la rama central derecha.
+> 3. **Resistencias:** $R_1=4\,\Omega$ a la izquierda, $R_2=6\,\Omega$ en la rama inferior central y $R_3=2\,\Omega$ a la derecha.
 > 
 > ---
 > 
@@ -565,6 +619,12 @@ dg-publish: true
 > | $P = V \times I$ y $P = I^2 R$ | Calcular potencia total y por elemento, y verificar con el teorema de Tellegen (Paso 7) |
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 21 jun 2026, 00_00_35.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Circuito mixto:** $V_s=48\,\text{V}$, $R_1=6\,\Omega$ en serie arriba y $R_5=3\,\Omega$ en serie abajo.
+> 2. **Grupo paralelo:** $R_2=12\,\Omega$ entre nodos, en paralelo con la rama derecha formada por $R_3=4\,\Omega$ y $R_4=8\,\Omega$ en serie.
+> 3. **Estructura:** el paralelo está incrustado entre las dos resistencias serie, por lo que se reduce primero la rama derecha y luego el paralelo.
 > 
 > ---
 > 
@@ -629,6 +689,12 @@ dg-publish: true
 > | $L_{paralelo} = \dfrac{L_a L_b}{L_a+L_b}$ | Combinar $L_1$ en paralelo con el grupo $L_{23}$ |
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 21 jun 2026, 00_06_46.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Sección capacitores:** $C_1=6\,\mu\text{F}$ en serie con el paralelo de $C_2=8\,\mu\text{F}$ y $C_3=4\,\mu\text{F}$.
+> 2. **Sección inductores:** $L_1=10\,\text{mH}$ en paralelo con la serie de $L_2=6\,\text{mH}$ y $L_3=6\,\text{mH}$.
+> 3. **Estructura:** ambas secciones se reducen en dos etapas, combinando primero el grupo interno y después la rama externa.
 > 
 > ---
 > 
@@ -667,6 +733,11 @@ dg-publish: true
 > | Divisor de voltaje: $V_k = V_s \cdot \dfrac{R_k}{R_{eq}}$ | Repartir el voltaje de la fuente entre cada elemento serie, incluidos los grupos reducidos (Paso 3) |
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 21 jun 2026, 00_11_05.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Tres etapas:** $V_s=60\,\text{V}$, $R_1=5\,\Omega$, grupo paralelo A ($R_2=20\,\Omega \parallel R_3=30\,\Omega$), $R_4=4\,\Omega$ y grupo paralelo B ($R_5=15\,\Omega \parallel R_6=10\,\Omega$).
+> 2. **Flujo:** los grupos paralelos A y B están entre resistencias serie, así que se reducen primero y luego se aplica el divisor de voltaje sobre la malla serie equivalente.
 > 
 > ---
 > 
@@ -704,6 +775,11 @@ dg-publish: true
 > | $P = I^2 R$ | Verificar la potencia de cada rama y la potencia total (Paso 4) |
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 21 jun 2026, 00_12_48.png]]
+>
+> **Pie de imagen:**
+>
+> 1. **Tres ramas en paralelo:** fuente $I_f=12\,\text{A}$ alimentando $R_1=2\,\Omega$, $R_2=3\,\Omega$ y $R_3=6\,\Omega$.
+> 2. **Corrientes:** $I_1$, $I_2$ e $I_3$ bajan por cada rama; la verificación es $I_f=I_1+I_2+I_3$ y $P_{fuente}=P_{R1}+P_{R2}+P_{R3}$.
 > 
 > **Paso 1 — $R_{eq}$:**
 > 

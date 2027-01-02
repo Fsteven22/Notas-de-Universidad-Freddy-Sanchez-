@@ -91,7 +91,11 @@ dg-publish: true
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 20 jun 2026, 21_58_10.png]]
 > 
-> **Se lee así:** el póster desarrolla la estructura física NPN vs PNP (tres capas y la flecha en el emisor), el dopado y funcionamiento básico (unión E-B en directa, B-C en inversa, $I_B$ controlando $I_C$), y las tres regiones de operación — corte (interruptor abierto), activa directa (amplificador) y saturación (interruptor cerrado) — con sus circuitos equivalentes y el resumen comparativo NPN vs PNP.
+> **Pie de imagen:**
+>
+> 1. **Estructura:** NPN vs PNP con tres capas y la flecha en el emisor.
+> 2. **Funcionamiento:** dopado y unión E-B en directa, B-C en inversa, con $I_B$ controlando $I_C$.
+> 3. **Regiones:** corte (interruptor abierto), activa directa (amplificador) y saturación (interruptor cerrado), con sus circuitos equivalentes y el resumen comparativo NPN vs PNP.
 > 
 > **Por qué importa:** concentra la decisión clave de cada ejercicio — identificar la región antes de aplicar $I_C = \beta \cdot I_B$, $I_C \approx 0$ o $I_{C(sat)}$ — y evita calcular sin verificar primero la región de operación.
 

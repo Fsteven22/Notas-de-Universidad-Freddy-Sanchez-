@@ -20,6 +20,12 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 19 may 2026, 22_52_00.png]]
 >
+> **Pie de imagen:**
+>
+> 1. **Cuatro etapas:** generación (hidroeléctrica, térmica, eólica, solar y nuclear), transmisión en alta tensión (230–500 kV), distribución en media tensión (13.8–33 kV) y usuario final (residencial, comercial, industrial y servicios).
+> 2. **Flujo de energía:** la energía viaja de las centrales al consumo y la tensión se reduce en cada etapa para diminuir pérdidas.
+> 3. **Resumen:** generación produce, transmisión transporta a larga distancia, distribución entrega en zonas locales y el usuario consume.
+>
 > **Principio universal:** Toda generación eléctrica se basa en la **Ley de Faraday** o en la **conversión directa de energía** (electroquímica, fotovoltaica).
 
 ---
@@ -53,7 +59,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 19 may 2026, 22_34_16.png]]
 > 
-> **Se lee así:** Infografía de la Ley de Faraday: muestra un imán acercándose a una bobina de $N$ espiras con un medidor que registra la FEM inducida, la ecuación $\mathcal{E} = -N \cdot d\Phi_B/dt$ con el significado de cada símbolo, el flujo $\Phi_B = \vec{B} \cdot \vec{A} = BA\cos\theta$ y los tres escenarios (imán que se acerca, que se aleja o que está quieto) con su efecto sobre la FEM. Cierra con la dirección de la FEM según la Ley de Lenz, aplicaciones (generadores, transformadores, micrófonos dinámicos, cargadores inalámbricos) y un resumen del proceso.
+> **Pie de imagen:**
+>
+> 1. Infografía de la Ley de Faraday: muestra un imán acercándose a una bobina de $N$ espiras con un medidor que registra la FEM inducida, la ecuación $\mathcal{E} = -N \cdot d\Phi_B/dt$ con el significado de cada símbolo, el flujo $\Phi_B = \vec{B} \cdot \vec{A} = BA\cos\theta$ y los tres escenarios (imán que se acerca, que se aleja o que está quieto) con su efecto sobre la FEM.
+> 2. Cierra con la dirección de la FEM según la Ley de Lenz, aplicaciones (generadores, transformadores, micrófonos dinámicos, cargadores inalámbricos) y un resumen del proceso.
 > 
 > **Por qué importa:** Condensa en una sola lámina todo el argumento de la nota: sin cambio de flujo no hay FEM y el signo negativo es la Ley de Lenz. Conviene usarla como verificación rápida antes de aplicar $\mathcal{E} = -N \cdot d\Phi/dt$ en un problema.
 
@@ -108,7 +117,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 19 may 2026, 22_41_47.png]]
 > 
-> **Se lee así:** Infografía de la Ley de Lenz: enuncia que la corriente inducida genera un campo magnético que se opone a la variación del flujo que la produce y lo liga al signo − de Faraday. Desarrolla los dos casos — flujo que aumenta (imán se acerca) y flujo que disminuye (imán se aleja) — mostrando en cada uno el sentido de $I$ y del campo inducido frente al externo, y cierra con la idea clave: es conservación de la energía, con una regla visual rápida para orientar el campo inducido.
+> **Pie de imagen:**
+>
+> 1. Infografía de la Ley de Lenz: enuncia que la corriente inducida genera un campo magnético que se opone a la variación del flujo que la produce y lo liga al signo − de Faraday.
+> 2. Desarrolla los dos casos — flujo que aumenta (imán se acerca) y flujo que disminuye (imán se aleja) — mostrando en cada uno el sentido de $I$ y del campo inducido frente al externo, y cierra con la idea clave: es conservación de la energía, con una regla visual rápida para orientar el campo inducido.
 > 
 > **Por qué importa:** Es el paso que más errores causa al resolver inducción: fijar el sentido de la corriente por "se opone al cambio" evita invertir el signo y fallar la dirección de la corriente inducida en los ejercicios de Lenz.
 
@@ -157,7 +169,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 19 may 2026, 22_46_01.png]]
 > 
-> **Se lee así:** Infografía comparativa de los dos tipos de generadores: el alternador (AC), con rotor imán que gira, forma de onda senoidal, frecuencia típica de 50/60 Hz y uso en redes, industrias y hogares; y el dínamo (DC), con conmutador rectificador, forma de onda constante y uso en baterías, cargadores y electrónica. Incluye fotografías, diagramas de funcionamiento, formas de onda y una comparación rápida AC vs DC.
+> **Pie de imagen:**
+>
+> 1. Infografía comparativa de los dos tipos de generadores: el alternador (AC), con rotor imán que gira, forma de onda senoidal, frecuencia típica de 50/60 Hz y uso en redes, industrias y hogares; y el dínamo (DC), con conmutador rectificador, forma de onda constante y uso en baterías, cargadores y electrónica.
+> 2. Incluye fotografías, diagramas de funcionamiento, formas de onda y una comparación rápida AC vs DC.
 > 
 > **Por qué importa:** Hace visible la diferencia que resume la tabla de la nota — senoidal vs constante y el papel del conmutador —, justo lo que evalúan las metas al pedir diferenciar alternador y dínamo.
 
@@ -192,7 +207,10 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260519224024.png]]
 > 
-> **Se lee así:** Esquema de una central hidroeléctrica con sus partes numeradas: el embalse (1) acumula el agua, la presa (2) la regula, la tubería forzada (3) la conduce a presión, la turbina (4) convierte la energía potencial/cinética en giro mecánico, el generador eléctrico (5) la convierte en electricidad y la red eléctrica (6) la transporta.
+> **Pie de imagen:**
+>
+> 1. Esquema de una central hidroeléctrica con sus partes numeradas.
+> 2. El embalse (1) acumula el agua, la presa (2) la regula, la tubería forzada (3) la conduce a presión, la turbina (4) convierte la energía potencial/cinética en giro mecánico, el generador eléctrico (5) la convierte en electricidad y la red eléctrica (6) la transporta.
 > 
 > **Por qué importa:** Ordena la cadena potencial → cinética → mecánica → eléctrica en pasos visibles, que es exactamente el principio de la tabla de la nota y la razón de que sea regulable pero dependiente de la lluvia.
 
@@ -213,7 +231,10 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260519224111.png]]
 > 
-> **Se lee así:** Esquema de una central termoeléctrica: el quemador calienta el agua en el generador de vapor (con chimenea y emisión de CO₂), el chorro de vapor mueve la turbina acoplada al alternador, el condensador enfría el vapor de nuevo a agua líquida usando agua del río, y el alternador entrega la energía a la red eléctrica.
+> **Pie de imagen:**
+>
+> 1. Esquema de una central termoeléctrica.
+> 2. El quemador calienta el agua en el generador de vapor (con chimenea y emisión de CO₂), el chorro de vapor mueve la turbina acoplada al alternador, el condensador enfría el vapor de nuevo a agua líquida usando agua del río, y el alternador entrega la energía a la red eléctrica.
 > 
 > **Por qué importa:** Muestra de dónde salen las emisiones y la dependencia de agua de una térmica convencional: el punto débil que señala la tabla (CO₂, recursos no renovables) está en la caldera, no en el generador.
 
@@ -234,7 +255,10 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260519224443.png]]
 > 
-> **Se lee así:** Infografía de una planta fotovoltaica que numera el recorrido de la energía: (1) el sol emite radiación electromagnética, (2) los paneles de celdas absorben los fotones y liberan electrones (corriente continua, efecto fotoeléctrico), (3) los inversores transforman la DC en AC, (4) los transformadores elevan la tensión a media tensión (hasta 36 kV) y (5) las líneas de transmisión la distribuyen para el consumo.
+> **Pie de imagen:**
+>
+> 1. Infografía de una planta fotovoltaica que numera el recorrido de la energía.
+> 2. (1) el sol emite radiación electromagnética, (2) los paneles de celdas absorben los fotones y liberan electrones (corriente continua, efecto fotoeléctrico), (3) los inversores transforman la DC en AC, (4) los transformadores elevan la tensión a media tensión (hasta 36 kV) y (5) las líneas de transmisión la distribuyen para el consumo.
 > 
 > **Por qué importa:** Aclara la cadena completa — DC en el panel, AC tras el inversor, media tensión tras el transformador — y por qué una instalación solar no puede verterse a la red sin inversores ni transformadores.
 
@@ -253,7 +277,10 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260519224744.png]]
 > 
-> **Se lee así:** Ilustración de un parque eólico: una hilera de aerogeneradores instalados sobre una cresta de colinas recogen el viento y su producción baja por una red eléctrica común hasta una subestación o punto de conexión, desde donde se inyecta a las torres de transmisión.
+> **Pie de imagen:**
+>
+> 1. Ilustración de un parque eólico.
+> 2. Una hilera de aerogeneradores instalados sobre una cresta de colinas recogen el viento y su producción baja por una red eléctrica común hasta una subestación o punto de conexión, desde donde se inyecta a las torres de transmisión.
 > 
 > **Por qué importa:** Representa el lado del recurso de $P = \frac{1}{2} \rho A v^3$: si el viento no es sostenido en el sitio, la potencia cae con el cubo de la velocidad y con ella la viabilidad del proyecto, la intermitencia que señala la tabla.
 
@@ -272,7 +299,10 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260519224818.png]]
 > 
-> **Se lee así:** Esquema (fuente: Foro Nuclear) del interior de una central nuclear: en el edificio de contención, el reactor calienta el agua y genera vapor en el generador de vapor; el vapor mueve la turbina acoplada al generador; el vapor se condensa en el condensador, enfriado por agua de refrigeración, y la torre de refrigeración expulsa el calor sobrante a la atmósfera.
+> **Pie de imagen:**
+>
+> 1. Esquema del interior de una central nuclear (fuente: Foro Nuclear).
+> 2. En el edificio de contención, el reactor calienta el agua y genera vapor en el generador de vapor; el vapor mueve la turbina acoplada al generador; el vapor se condensa en el condensador, enfriado por agua de refrigeración, y la torre de refrigeración expulsa el calor sobrante a la atmósfera.
 > 
 > **Por qué importa:** Muestra que la nuclear es otra termoeléctrica que solo cambia la fuente de calor — la fisión reemplaza a la caldera de combustible fósil —, lo que explica su alta densidad energética sin CO₂ y, a la vez, sus exigencias de contención y gestión de residuos.
 

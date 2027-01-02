@@ -185,7 +185,10 @@ dg-publish: true
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 22 jul 2026, 13_41_51.png]]
 > 
-> **Se lee así:** La infografía cubre las tres familias de la nota en un solo póster: el 555 con su pinout, sus bloques internos y sus tres modos, el ADC con sus pasos (muestreo, cuantización, codificación), sus tipos (Flash, SAR, Delta-Sigma, doble rampa) y parámetros (resolución, LSB, rango, interfaces), y el PWM con su ciclo de trabajo $D = T_{ON}/T \times 100\%$ y sus dos formas de generación. Cierra con la combinación 555 + ADC + PWM en una cadena de adquisición y control.
+> **Pie de imagen:**
+>
+> 1. La infografía cubre las tres familias de la nota en un solo póster: el 555 con su pinout, sus bloques internos y sus tres modos, el ADC con sus pasos (muestreo, cuantización, codificación), sus tipos (Flash, SAR, Delta-Sigma, doble rampa) y parámetros (resolución, LSB, rango, interfaces), y el PWM con su ciclo de trabajo $D = T_{ON}/T \times 100\%$ y sus dos formas de generación.
+> 2. Cierra con la combinación 555 + ADC + PWM en una cadena de adquisición y control.
 > 
 > **Por qué importa:** Es el resumen ejecutivo para repasar antes de los ejercicios: ver pinout, fórmulas y aplicaciones juntos evita memorizar el 555, el ADC y el PWM como temas separados cuando en un sistema real trabajan en cadena.
 

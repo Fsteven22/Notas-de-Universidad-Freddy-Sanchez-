@@ -117,7 +117,10 @@ dg-publish: true
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 22 jul 2026, 13_36_02.png]]
 > 
-> **Se lee así:** La infografía reúne las cinco aplicaciones de OPAMs de la nota en un solo póster: seguidor de tensión, amplificador diferencial, amplificador de instrumentación, filtros activos y comparador con histéresis, con el circuito típico y la ventaja frente al ruido de cada uno. Cierra con el porqué estos circuitos minimizan el ruido, recomendaciones prácticas de montaje y un resumen del flujo señal ruidosa → señal limpia.
+> **Pie de imagen:**
+>
+> 1. La infografía reúne las cinco aplicaciones de OPAMs de la nota en un solo póster: seguidor de tensión, amplificador diferencial, amplificador de instrumentación, filtros activos y comparador con histéresis, con el circuito típico y la ventaja frente al ruido de cada uno.
+> 2. Cierra con el porqué estos circuitos minimizan el ruido, recomendaciones prácticas de montaje y un resumen del flujo señal ruidosa → señal limpia.
 > 
 > **Por qué importa:** Es el mapa de decisión de la nota: frente a un problema de ruido concreto, te indica qué configuración revisar primero en lugar de probar topologías al azar.
 

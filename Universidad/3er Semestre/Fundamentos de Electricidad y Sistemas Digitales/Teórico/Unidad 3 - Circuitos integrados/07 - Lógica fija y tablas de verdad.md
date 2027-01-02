@@ -138,7 +138,10 @@ dg-publish: true
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 18 ago 2026, 21_08_17.png]]
 > 
-> **Se lee así:** La imagen trae dos recursos: arriba, los símbolos y tablas de verdad de las siete compuertas básicas (AND, OR, NOT, NAND, NOR, XOR, XNOR) con su convención de colores (1 en verde, 0 en gris); abajo, el circuito NAND-only del Ejercicio 2 que implementa $S = A + B$, con la propagación de valores para $A = 1$, $B = 0$ paso a paso hasta $S = 1$.
+> **Pie de imagen:**
+>
+> 1. La imagen trae dos recursos.
+> 2. Arriba, los símbolos y tablas de verdad de las siete compuertas básicas (AND, OR, NOT, NAND, NOR, XOR, XNOR) con su convención de colores (1 en verde, 0 en gris); abajo, el circuito NAND-only del Ejercicio 2 que implementa $S = A + B$, con la propagación de valores para $A = 1$, $B = 0$ paso a paso hasta $S = 1$.
 > 
 > **Por qué importa:** Es la referencia visual para resolver los ejercicios sin memorizar: la tabla de la primera mitad sirve para verificar cualquier función compuesta, y la segunda muestra el patrón exacto (inversores + NAND final) para construir cualquier función solo con NAND.
 

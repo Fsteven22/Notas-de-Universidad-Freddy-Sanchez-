@@ -29,7 +29,10 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260519225402.png]]
 >
-> **Se lee así:** la figura recoge los cinco elementos básicos del circuito (fuente, conductor, resistencia, capacitor, inductor) con el símbolo con que aparecerán en todos los diagramas de la materia.
+> **Pie de imagen:**
+>
+> 1. **Elementos:** fuente, conductor, resistencia, capacitor e inductor.
+> 2. **Símbolos:** aparecen con el símbolo con que se representarán en todos los diagramas de la materia.
 >
 > **Por qué importa:** reconocer cada símbolo de un vistazo es el prerrequisito de todo lo que sigue: serie, paralelo, teoremas de análisis y, más adelante, semiconductores.
 
@@ -37,7 +40,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260519230346.png]]
 >
-> **Se lee así:** la figura da la panorámica del tema: qué es un circuito (trayectoria cerrada), qué elementos lo forman y por qué debe cerrarse para que la corriente fluya.
+> **Pie de imagen:**
+>
+> 1. La figura da la panorámica del tema.
+> 2. Qué es un circuito (trayectoria cerrada), qué elementos lo forman y por qué debe cerrarse para que la corriente fluya.
 >
 > **Por qué importa:** fija el modelo mental antes de entrar al detalle de cada componente.
 
@@ -45,7 +51,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260519225934.png]]
 >
-> **Se lee así:** segunda figura de la introducción: la misma idea de circuito cerrado en una configuración concreta, para ver cómo se conectan en la práctica.
+> **Pie de imagen:**
+>
+> 1. Segunda figura de la introducción.
+> 2. La misma idea de circuito cerrado en una configuración concreta, para ver cómo se conectan en la práctica.
 >
 > **Por qué importa:** evita confundir una lista suelta de componentes con un circuito que de verdad conduce.
 
@@ -139,7 +148,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260519225615.png]]
 >
-> **Se lee así:** conductores físicos y su calibre AWG: la sección del cable define cuánta corriente admite, y los materiales (plata, cobre, oro, aluminio) se eligen por conductividad y uso.
+> **Pie de imagen:**
+>
+> 1. Conductores físicos y su calibre AWG.
+> 2. La sección del cable define cuánta corriente admite, y los materiales (plata, cobre, oro, aluminio) se eligen por conductividad y uso.
 >
 > **Por qué importa:** un calibre mal elegido se sobrecalienta; un material mal elegido encarece o degrada la unión.
 
@@ -205,7 +217,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260519222726.png]]
 > 
-> **Se lee así:** La figura compara "Potencia eléctrica vs energía": a la izquierda, la **potencia** (vatios, kilovatios) equiparada al caudal del agua que sale del tubo; a la derecha, la **energía** (horas watt, kilowatt horas) equiparada a la cantidad de agua que termina en el balde.
+> **Pie de imagen:**
+>
+> 1. La figura compara "Potencia eléctrica vs energía".
+> 2. A la izquierda, la **potencia** (vatios, kilovatios) equiparada al caudal del agua que sale del tubo; a la derecha, la **energía** (horas watt, kilowatt horas) equiparada a la cantidad de agua que termina en el balde.
 > 
 > **Por qué importa:** Separa dos magnitudes que la factura eléctrica confunde a diario — el ritmo de consumo (kW) y lo acumulado (kWh) — evitando el error de dimensionar medidores o planificar cargas creyendo que son lo mismo.
 
@@ -213,7 +228,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260519225108.png]]
 >
-> **Se lee así:** resistencias reales y su código de 4 bandas: las dos primeras dan dígitos, la tercera multiplica y la cuarta fija la tolerancia.
+> **Pie de imagen:**
+>
+> 1. Resistencias reales y su código de 4 bandas.
+> 2. Las dos primeras dan dígitos, la tercera multiplica y la cuarta fija la tolerancia.
 >
 > **Por qué importa:** leer las bandas de memoria es la verificación más rápida sin multímetro; una banda corrida es un factor 10 o 100 de error.
 
@@ -265,7 +283,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260519225814.png]]
 >
-> **Se lee así:** los cuatro tipos del cuadro (cerámico, poliéster, electrolítico, tántalo) en su encapsulamiento real, con la polaridad marcada en los electrolíticos.
+> **Pie de imagen:**
+>
+> 1. **Tipos:** cerámico, poliéster, electrolítico y tántalo en su encapsulamiento real.
+> 2. **Polaridad:** marcada en los electrolíticos.
 >
 > **Por qué importa:** electrolítico y tántalo son polarizados: invertirlos los daña; los no polarizados van a alta frecuencia sin miedo.
 
@@ -310,7 +331,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260519225956.png]]
 >
-> **Se lee así:** bobinas reales: espiras sobre núcleo de aire o ferrita, y cómo almacenan campo magnético mientras circula corriente por ellas.
+> **Pie de imagen:**
+>
+> 1. Bobinas reales.
+> 2. Espiras sobre núcleo de aire o ferrita, y cómo almacenan campo magnético mientras circula corriente por ellas.
 >
 > **Por qué importa:** el $dI/dt$ que manda $V_L$ explica por qué un relé chasquea y por qué las fuentes conmutadas necesitan bobinas de calidad.
 
@@ -366,7 +390,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 30 may 2026, 18_49_08.png]]
 >
-> **Se lee así:** los elementos de control en su forma práctica: interruptor, pulsadores NA/NC y el relé como pieza entre control y potencia.
+> **Pie de imagen:**
+>
+> 1. Los elementos de control en su forma práctica.
+> 2. Interruptor, pulsadores NA/NC y el relé como pieza entre control y potencia.
 >
 > **Por qué importa:** distinguir el estado por defecto (NA/NC, bobina fría) del accionado es la clave para programar automatismos sin quemar nada.
 
@@ -395,7 +422,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 19 may 2026, 23_02_18.png]]
 >
-> **Se lee así:** la versión visual de la tabla R vs C vs L: unidades, qué almacena cada uno y qué pasa en DC estacionario (bloqueo en C, corto en L).
+> **Pie de imagen:**
+>
+> 1. La versión visual de la tabla R vs C vs L.
+> 2. Unidades, qué almacena cada uno y qué pasa en DC estacionario (bloqueo en C, corto en L).
 >
 > **Por qué importa:** memorizarla elimina el 80 % de las dudas al analizar filtros y temporizaciones.
 

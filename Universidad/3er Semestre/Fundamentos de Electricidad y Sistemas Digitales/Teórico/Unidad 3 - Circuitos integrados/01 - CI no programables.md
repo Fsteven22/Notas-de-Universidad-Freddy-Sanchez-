@@ -106,7 +106,10 @@ dg-publish: true
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 22 jul 2026, 13_19_52.png]]
 > 
-> **Se lee así:** La infografía resume en un solo vistazo de qué trata el tema: qué es un CI no programable, sus ventajas principales, su clasificación (por nivel de integración SSI→VLSI y por función), los encapsulados más comunes (DIP, SOIC, TO-220, entre otros) y sus aplicaciones típicas. Es un mapa visual del contenido de la unidad, más que un diagrama de circuito.
+> **Pie de imagen:**
+>
+> 1. La infografía resume en un solo vistazo de qué trata el tema: qué es un CI no programable, sus ventajas principales, su clasificación (por nivel de integración SSI→VLSI y por función), los encapsulados más comunes (DIP, SOIC, TO-220, entre otros) y sus aplicaciones típicas.
+> 2. Es un mapa visual del contenido de la unidad, más que un diagrama de circuito.
 > 
 > **Por qué importa:** Sirve como repaso rápido antes de entrar en detalle: si algo de la infografía no te cuadra, es la señal de que esa parte conviene repasarla con las secciones siguientes antes de avanzar.
 

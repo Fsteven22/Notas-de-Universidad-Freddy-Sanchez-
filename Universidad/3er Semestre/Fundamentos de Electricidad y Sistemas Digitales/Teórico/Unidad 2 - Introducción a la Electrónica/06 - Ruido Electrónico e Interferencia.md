@@ -99,7 +99,10 @@ dg-publish: true
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 22 jul 2026, 13_11_08.png]]
 > 
-> **Se lee así:** el póster cubre el tema completo: tipos de ruido interno y modos de acoplamiento EMI con sus fuentes típicas (fuentes conmutadas, motores, iluminación, descargas), efectos sobre la señal, y —su énfasis— ocho técnicas prácticas de mitigación con pasivos y semiconductores: filtrado de alimentación, desacoplo (bypass), filtros RC, supresión con TVS/Zener/MOV, diseño de PCB, blindaje, ferritas y chokes, y puesta a tierra en estrella.
+> **Pie de imagen:**
+>
+> 1. El póster cubre el tema completo.
+> 2. Tipos de ruido interno y modos de acoplamiento EMI con sus fuentes típicas (fuentes conmutadas, motores, iluminación, descargas), efectos sobre la señal, y —su énfasis— ocho técnicas prácticas de mitigación con pasivos y semiconductores: filtrado de alimentación, desacoplo (bypass), filtros RC, supresión con TVS/Zener/MOV, diseño de PCB, blindaje, ferritas y chokes, y puesta a tierra en estrella.
 > 
 > **Por qué importa:** traduce el diagnóstico a decisiones de diseño concretas — qué capacitor, qué ferrita o qué supresión aplicar — en lugar de una lista suelta de nombres de técnicas.
 

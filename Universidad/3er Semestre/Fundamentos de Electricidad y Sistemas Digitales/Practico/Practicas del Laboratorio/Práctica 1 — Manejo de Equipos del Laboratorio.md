@@ -16,7 +16,10 @@ tags: [EYAG1037, laboratorio, practicas]
 >
 > ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260519230457.png]]
 > 
-> **Se lee así:** la imagen muestra la conexión en paralelo de varios tomacorrientes alimentados desde la misma línea, neutro y tierra (cableado de instalaciones).
+> **Pie de imagen:**
+>
+> 1. **Conexión:** la imagen muestra la conexión en paralelo de varios tomacorrientes alimentados desde la misma línea, neutro y tierra.
+> 2. **Contexto:** cableado de instalaciones.
 > 
 > **Por qué importa:** cada tomacorriente recibe el mismo voltaje de línea y las corrientes se suman en el punto común; por eso no se deben conectar más equipos de los que la línea admite, y por eso en el laboratorio las fuentes separadas alimentan cada práctica de forma controlada.
 
@@ -76,7 +79,10 @@ tags: [EYAG1037, laboratorio, practicas]
 > 
 > ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260525223659.png]]
 > 
-> **Se lee así:** La figura (Figura 18 de la guía) muestra el montaje para la medición de voltaje: dos fuentes de 15 V en serie con el nodo central referenciado a tierra en el punto C (cable entre CH3(+) y CH1(−)), y la resistencia R conectada entre A (+Vcc) y B (−Vcc), con C como referencia.
+> **Pie de imagen:**
+>
+> 1. La figura (Figura 18 de la guía) muestra el montaje para la medición de voltaje.
+> 2. Dos fuentes de 15 V en serie con el nodo central referenciado a tierra en el punto C (cable entre CH3(+) y CH1(−)), y la resistencia R conectada entre A (+Vcc) y B (−Vcc), con C como referencia.
 > 
 > **Por qué importa:** Es el circuito exacto sobre el que se completa la Tabla 1: sin el punto C como referencia, las lecturas (A↔B, A↔C, C↔B) no tendrían un signo consistente y la tabla saldría mal.
 > 
@@ -99,7 +105,10 @@ tags: [EYAG1037, laboratorio, practicas]
 > 
 > ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260525223728.png]]
 > 
-> **Se lee así:** La figura (Figura 19 de la guía) muestra el montaje para medir corriente: dos fuentes de 5 V en serie con el nodo central referenciado a tierra, y el multímetro conectado en serie en la rama derecha, entre el nodo superior y la resistencia R.
+> **Pie de imagen:**
+>
+> 1. La figura (Figura 19 de la guía) muestra el montaje para medir corriente.
+> 2. Dos fuentes de 5 V en serie con el nodo central referenciado a tierra, y el multímetro conectado en serie en la rama derecha, entre el nodo superior y la resistencia R.
 > 
 > **Por qué importa:** Medir corriente exige romper la rama y poner el instrumento en medio — nunca en paralelo —; la figura deja claro dónde va el multímetro antes de que lo conectes a 5 V.
 > 
@@ -121,7 +130,10 @@ tags: [EYAG1037, laboratorio, practicas]
 > 
 > ![[../../Teórico/Unidad 0 - Guías y Ejercicios/Figuras/Pasted image 20260525223751.png]]
 > 
-> **Se lee así:** La figura (Figura 20 de la guía) muestra el montaje del Procedimiento 2: el generador de funciones en su puerto de 50 Ω conectado con cable BNC–lagarto (rojo a la terminal positiva de la resistencia R y negro a referencia GND), que es también el punto donde conectarás la punta CH1 del osciloscopio.
+> **Pie de imagen:**
+>
+> 1. La figura (Figura 20 de la guía) muestra el montaje del Procedimiento 2.
+> 2. El generador de funciones en su puerto de 50 Ω conectado con cable BNC–lagarto (rojo a la terminal positiva de la resistencia R y negro a referencia GND), que es también el punto donde conectarás la punta CH1 del osciloscopio.
 > 
 > **Por qué importa:** Armar primero este lazo simple es lo que permite al osciloscopio mostrar las ondas sinusoidal, triangular y cuadrada con las amplitudes de la tabla (10, 5 y 12 Vpp) sin ambigüedad en el GND de referencia.
 > 

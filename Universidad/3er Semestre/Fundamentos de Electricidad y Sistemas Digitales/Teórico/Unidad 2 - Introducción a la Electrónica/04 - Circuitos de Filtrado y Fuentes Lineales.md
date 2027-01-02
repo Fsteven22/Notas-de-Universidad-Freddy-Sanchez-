@@ -200,7 +200,10 @@ dg-publish: true
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 14 jul 2026, 21_31_07.png]]
 > 
-> **Se lee así:** el póster muestra la cadena completa de la fuente lineal — red CA, transformador, rectificador de puente, filtro capacitivo y regulador (7805 como ejemplo) — con la forma de onda de la señal en cada etapa y el detalle de cada bloque: qué hace y qué componentes externos exige.
+> **Pie de imagen:**
+>
+> 1. El póster muestra la cadena completa de la fuente lineal — red CA, transformador, rectificador de puente, filtro capacitivo y regulador (7805 como ejemplo) — con la forma de onda de la señal en cada etapa y el detalle de cada bloque.
+> 2. Qué hace y qué componentes externos exige.
 > 
 > **Por qué importa:** ver la señal transformarse etapa por etapa evita estudiar el regulador como una caja negra aislada; es el puente directo al tema de reguladores que sigue.
 

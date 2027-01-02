@@ -158,7 +158,10 @@ dg-publish: true
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 18 ago 2026, 21_33_18.png]]
 > 
-> **Se lee así:** La infografía recoge las reglas para formar grupos en un mapa de Karnaugh de 4 variables (grupos de 1, 2, 4, 8 o 16 celdas adyacentes, envoltorio toroidal por bordes y esquinas, uso de 1 y X «don't care», grupos solapados y preferencia por los grupos más grandes) sobre el mapa completo AB × CD, y debajo resuelve el ejercicio de Nivel 3 del reloj BCD (hora ≥ 7) con F = D·C̄ + C·B·A usando los don't-care 10–15.
+> **Pie de imagen:**
+>
+> 1. **Reglas de agrupación:** grupos de 1, 2, 4, 8 o 16 celdas adyacentes, envoltorio toroidal por bordes y esquinas, uso de 1 y X «don't care», grupos solapados y preferencia por los grupos más grandes, sobre el mapa completo AB × CD.
+> 2. **Ejemplo del reloj BCD:** debajo resuelve el ejercicio de Nivel 3 (hora ≥ 7) con F = D·C̄ + C·B·A usando los don't care 10–15.
 > 
 > **Por qué importa:** Es la chuleta del método: tener estas reglas a la mano es lo que separa un mapa resuelto por intuición de uno resuelto sistemáticamente, y el ejemplo del reloj BCD muestra cómo explotar los don't-care para reducir el número de compuertas en un problema real.
 

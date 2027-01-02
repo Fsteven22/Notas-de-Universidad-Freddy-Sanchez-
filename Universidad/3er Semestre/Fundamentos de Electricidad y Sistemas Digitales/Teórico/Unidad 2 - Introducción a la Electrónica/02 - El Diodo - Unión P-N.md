@@ -22,7 +22,10 @@ dg-publish: true
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 14 jul 2026, 21_25_28.png]]
 > 
-> **Se lee así:** el póster presenta el diodo de un vistazo: qué es (unión P-N que deja pasar corriente en un solo sentido), el símbolo con ánodo y cátodo marcados, la comparación Si ($V_F \approx 0.7\text{ V}$, más usado y robusto) vs Ge ($V_F \approx 0.3\text{ V}$, menor umbral pero más sensible y con más corriente de fuga), y los tipos según aplicación (rectificador, LED, Zener, Schottky, fotodiodo, varactor).
+> **Pie de imagen:**
+>
+> 1. El póster presenta el diodo de un vistazo.
+> 2. Qué es (unión P-N que deja pasar corriente en un solo sentido), el símbolo con ánodo y cátodo marcados, la comparación Si ($V_F \approx 0.7\text{ V}$, más usado y robusto) vs Ge ($V_F \approx 0.3\text{ V}$, menor umbral pero más sensible y con más corriente de fuga), y los tipos según aplicación (rectificador, LED, Zener, Schottky, fotodiodo, varactor).
 > 
 > **Por qué importa:** concentra en una lámina el umbral, la polaridad y los tipos, y evita el error más común de los ejercicios — confundir ánodo con cátodo antes de calcular.
 
@@ -111,7 +114,10 @@ dg-publish: true
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 20 jun 2026, 21_45_03.png]]
 > 
-> **Se lee así:** la infografía recorre el diodo entero: formación de la unión y región de vaciamiento por difusión y recombinación, equilibrio sin polarización con la barrera interna (≈ 0.7 V Si, ≈ 0.3 V Ge), los efectos de polarización directa e inversa sobre esa barrera, y la curva I-V con sus tres zonas (directa, inversa y ruptura) y los parámetros $V_{umbral}$, $I_S$ y $V_{BR}$.
+> **Pie de imagen:**
+>
+> 1. La infografía recorre el diodo entero.
+> 2. Formación de la unión y región de vaciamiento por difusión y recombinación, equilibrio sin polarización con la barrera interna (≈ 0.7 V Si, ≈ 0.3 V Ge), los efectos de polarización directa e inversa sobre esa barrera, y la curva I-V con sus tres zonas (directa, inversa y ruptura) y los parámetros $V_{umbral}$, $I_S$ y $V_{BR}$.
 > 
 > **Por qué importa:** une en una sola figura formación, polarización y curva — la secuencia completa que el análisis de cualquier circuito con diodos exige dominar antes de elegir un modelo de aproximación.
 

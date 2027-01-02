@@ -108,7 +108,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 19 may 2026, 23_07_06.png]]
 > 
-> **Se lee así:** Infografía de la Ley de Ohm: el triángulo V–I–R (voltaje arriba, corriente y resistencia abajo) con la regla de "cubrir la variable que buscas", la fórmula principal $V = I \cdot R$, las unidades y las tres formas derivadas ($V = IR$, $I = V/R$, $R = V/I$). Incluye un ejemplo práctico (12 V sobre 4 Ω → 3 A) y la idea clave de que, a mayor voltaje, mayor corriente; a mayor resistencia, menor corriente.
+> **Pie de imagen:**
+>
+> 1. Infografía de la Ley de Ohm: el triángulo V–I–R (voltaje arriba, corriente y resistencia abajo) con la regla de "cubrir la variable que buscas", la fórmula principal $V = I \cdot R$, las unidades y las tres formas derivadas ($V = IR$, $I = V/R$, $R = V/I$).
+> 2. Incluye un ejemplo práctico (12 V sobre 4 Ω → 3 A) y la idea clave de que, a mayor voltaje, mayor corriente; a mayor resistencia, menor corriente.
 > 
 > **Por qué importa:** Es el recurso para despejar cualquiera de las tres variables sin memorizar tres fórmulas separadas. Evita el error más común al principio: invertir la división al despejar I o R.
 
@@ -173,7 +176,10 @@ tags: [EYAG1037, unidad1, electricidad]
 > 
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 31 may 2026, 23_42_42.png]]
 > 
-> **Se lee así:** Infografía de KCL: la plantea como conservación de la carga (la suma algebraica de corrientes en un nodo es cero; lo que entra debe salir), muestra un nodo con flechas entrantes y salientes y la equivalencia $\sum I_{entrantes} = \sum I_{salientes}$, y lista los pasos para aplicarla (identificar el nodo, asignar direcciones, entra + / sale −, escribir $\sum I = 0$ y resolver). Trae ejemplos resueltos, incluido uno sobre un circuito paralelo (12 V, 2/3/6 Ω → 6/4/2 A; $I_T$ = 12 A).
+> **Pie de imagen:**
+>
+> 1. Infografía de KCL: la plantea como conservación de la carga (la suma algebraica de corrientes en un nodo es cero; lo que entra debe salir), muestra un nodo con flechas entrantes y salientes y la equivalencia $\sum I_{entrantes} = \sum I_{salientes}$, y lista los pasos para aplicarla (identificar el nodo, asignar direcciones, entra + / sale −, escribir $\sum I = 0$ y resolver).
+> 2. Trae ejemplos resueltos, incluido uno sobre un circuito paralelo (12 V, 2/3/6 Ω → 6/4/2 A; $I_T$ = 12 A).
 > 
 > **Por qué importa:** Reúne en un solo panel el concepto, la convención de signos y la verificación con un caso numérico. Evita el doble error de contar mal las ramas o de asignar el mismo signo a corrientes que entran y a corrientes que salen.
 
@@ -237,7 +243,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 31 may 2026, 23_46_11.png]]
 > 
-> **Se lee así:** Infografía de KVL: la enuncia como conservación de la energía (en un lazo cerrado la suma algebraica de voltajes es cero; las elevaciones igualan a las caídas), define las convenciones de signo para resistencias y fuentes según el sentido de recorrido, y lista los pasos para aplicarla (seleccionar la malla, elegir el sentido, asignar polaridades, sumar algebraicamente y escribir $\sum V = 0$). Incluye ejemplos resueltos, uno de una sola malla (20 V, 2/3/5 Ω → I = 2 A) verificado como 4+6+10 = 20 V.
+> **Pie de imagen:**
+>
+> 1. Infografía de KVL: la enuncia como conservación de la energía (en un lazo cerrado la suma algebraica de voltajes es cero; las elevaciones igualan a las caídas), define las convenciones de signo para resistencias y fuentes según el sentido de recorrido, y lista los pasos para aplicarla (seleccionar la malla, elegir el sentido, asignar polaridades, sumar algebraicamente y escribir $\sum V = 0$).
+> 2. Incluye ejemplos resueltos, uno de una sola malla (20 V, 2/3/5 Ω → I = 2 A) verificado como 4+6+10 = 20 V.
 > 
 > **Por qué importa:** Condensa el método completo junto con su verificación, de modo que KVL se pueda aplicar mecánicamente en cualquier malla. Evita olvidar el signo de una caída o invertir una fuente al recorrerla de + a −.
 
@@ -275,7 +284,10 @@ tags: [EYAG1037, unidad1, electricidad]
 >
 > ![[../Unidad 0 - Guías y Ejercicios/Figuras/ChatGPT Image 31 may 2026, 23_56_09.png]]
 > 
-> **Se lee así:** Infografía del método de corrientes de malla con un ejemplo de tres mallas: define la malla independiente ($m = b - n + 1$), asigna corrientes de malla en sentido horario, aplica KVL a cada una expresando las ramas compartidas como diferencia ($I_{rama} = I_i - I_j$) y resuelve el sistema con su verificación ($I_1$ = 3.00 A, $I_2$ = 2.00 A, $I_3$ = 3.33 A). La nota desarrolla el caso de dos mallas; la figura muestra el mismo procedimiento escalado a tres.
+> **Pie de imagen:**
+>
+> 1. Infografía del método de corrientes de malla con un ejemplo de tres mallas: define la malla independiente ($m = b - n + 1$), asigna corrientes de malla en sentido horario, aplica KVL a cada una expresando las ramas compartidas como diferencia ($I_{rama} = I_i - I_j$) y resuelve el sistema con su verificación ($I_1$ = 3.00 A, $I_2$ = 2.00 A, $I_3$ = 3.33 A).
+> 2. La nota desarrolla el caso de dos mallas; la figura muestra el mismo procedimiento escalado a tres.
 > 
 > **Por qué importa:** Presenta el algoritmo completo (numerar mallas, plantear, resolver y convertir a corrientes de rama) con un caso más grande que el de la nota. Evita tratar las corrientes de las ramas compartidas como independientes, el error central de este método.
 
